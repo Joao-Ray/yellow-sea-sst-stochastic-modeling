@@ -1,0 +1,17 @@
+# Exclude these local review-only source-record artifacts from a code-only release.
+# This is a packaging choice, not a claim that NOAA data prohibit redistribution.
+# The scripts, summaries, hashes and URLs remain in the review/source package.
+docs/audit_2026-11-06/provenance/icoads_20230101_candidate_lines.json
+docs/audit_2026-11-06/provenance/icoads_probe_parsed.csv
+docs/audit_2026-11-06/provenance/icoads_probe_matches.csv
+docs/audit_2026-11-06/provenance/point_metadata_2200101_20230101.csv
+docs/audit_2026-11-06/provenance/duplicate_records.csv
+# Whole provider registry and directory snapshots are re-downloadable references.
+docs/audit_2026-11-06/provenance/kma_stations.txt
+docs/audit_2026-11-06/provenance/icoads_ncei.txt
+docs/audit_2026-11-06/provenance/icoads_2023.txt
+docs/audit_2026-11-06/provenance/icoads_202301.txt
+# Do not include unrelated local/raw data, credentials, HTTP cookies or caches.
+data/raw/
+data/processed/insitu/collocations.csv
+data/processed/destination_validation/matched_buoy_points.csv

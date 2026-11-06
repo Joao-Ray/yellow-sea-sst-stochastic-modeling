@@ -1,0 +1,956 @@
+{
+  "source_url": "https://star.nesdis.noaa.gov/pub/socd/sst/iquam/v2.10/202301-STAR-L2i_GHRSST-SST-iQuam-V2.10-v01.0-fv02.0.nc",
+  "etag": "\"12929ae6-61c59de15f35d\"",
+  "attributes": {
+    "Conventions": [
+      "CF-1.6"
+    ],
+    "title": [
+      "iQuam2 - in situ SST quality monitor"
+    ],
+    "summary": [
+      "in situ SST from ships, drifting buoys, moored buoys, argo floats, hi-res drifters, imos ship and coral reef watch buoy quality controlled by iQuam2"
+    ],
+    "history": [
+      "Created by iQuam version 2 at NOAA/NESDIS/STAR."
+    ],
+    "references": [
+      "Xu, F. and A. Ignatov, 2014: in situ SST quality monitor (iQuam), JTECH; http://www.star.nesdis.noaa.gov/sod/sst/iquam/v2"
+    ],
+    "institution": [
+      "NOAA/NESDIS/STAR"
+    ],
+    "comment": [
+      "none"
+    ],
+    "license": [
+      "freely and openly available, with no restrictions; reference/acknowledgement would be appreciated"
+    ],
+    "product_version": [
+      "V2.10"
+    ],
+    "id": [
+      "STAR-L2i-iQuam-V2.10"
+    ],
+    "naming_authority": [
+      "org.ghrsst"
+    ],
+    "l2i_version_id": [
+      "1.0"
+    ],
+    "keywords": [
+      "Oceans > Ocean Temperature > Sea Surface Temperature"
+    ],
+    "keywords_vocabulary": [
+      "NASA Global Change Master Directory (GCMD) Science Keywords"
+    ],
+    "standard_name_vocabulary": [
+      "CF Standard Name Table (v26, 08 November 2013)"
+    ],
+    "geospatial_lat_units": [
+      "degrees_north"
+    ],
+    "geospatial_lon_units": [
+      "degrees_east"
+    ],
+    "file_quality_level": [
+      "3"
+    ],
+    "processing_level": [
+      "L2i"
+    ],
+    "project": [
+      "Group for High Resolution Sea Surface Temperature"
+    ],
+    "creator_name": [
+      "Alex Ignatov"
+    ],
+    "creator_url": [
+      "http://www.star.nesdis.noaa.gov"
+    ],
+    "creator_email": [
+      "Alex.Ignatov@noaa.gov"
+    ],
+    "publisher_name": [
+      "The GHRSST Project Office"
+    ],
+    "publisher_url": [
+      "http://www.ghrsst.org"
+    ],
+    "publisher_email": [
+      "ghrsst-po@nceo.ac.uk"
+    ],
+    "acknowledgement": [
+      "Data are from NOAA in situ Quality Monitor (iQuam; Xu and Ignatov, 2014)"
+    ],
+    "creation_time": [
+      "Thu Feb 16 12:51:45 2023"
+    ],
+    "uuid": [
+      "7b2c59a7-bb4f-45d5-b01d-3b5f6856ac46"
+    ],
+    "netcdf_version_id": [
+      "4.3.2"
+    ],
+    "time_coverage_start": [
+      "20230101T000000Z"
+    ],
+    "time_coverage_end": [
+      "20230131T235900Z"
+    ],
+    "start_time": [
+      "20230101T000000Z"
+    ],
+    "stop_time": [
+      "20230131T235900Z"
+    ],
+    "northernmost_latitude": [
+      "  86.52"
+    ],
+    "southernmost_latitude": [
+      " -90.00"
+    ],
+    "easternmost_longitude": [
+      " 180.00"
+    ],
+    "westernmost_longitude": [
+      "-180.00"
+    ],
+    "source": [
+      "original data from \n            GTS (ftp://dds.nesdis.noaa.gov, 2007-), \n            ICOADS v2.5 (http://rda.ucar.edu/data/ds540.0, 1981-), \n            ARGO real time mode (ftp://www.usgodae.org/pub/outgoing/argo/latest_data/, 2012-), \n            ARGO post processing mode (ftp://ftp.nodc.noaa.gov/nodc/archive/arc0022/0042682/, 1997-), \n            Hi-Res Drifter (ftp://esurfmar.meteo.fr/pub/pb/ghrsst/data/, 2012-), \n            IMOS (http://thredds.aodn.org.au/thredds/catalog/IMOS/SOOP/catalog.html, 2002-) and \n            CRW (ftp://ftp.star.nesdis.noaa.gov/pub/sod/mecb/crw/data/insitu/compiled/iquam, 2004-)"
+    ],
+    "platform": [
+      "see \"platform_id\" variable for list of IDs"
+    ],
+    "Metadata_Conventions": [
+      "Unidata Dataset Discovery v1.0"
+    ],
+    "Metadata_Link": [
+      "http://www.star.nesdis.noaa.gov/sod/sst/iquam/v2/data.html"
+    ],
+    "featureType": [
+      "point"
+    ],
+    "cdm_data_type": [
+      "Station"
+    ],
+    "contact": [
+      "Alex.Ignatov@noaa.gov dean.hinshaw@noaa.gov"
+    ]
+  },
+  "variables": {
+    "obs": {
+      "shape": [
+        2695899
+      ],
+      "dtype": ">f4",
+      "attributes": {
+        "CLASS": "DIMENSION_SCALE",
+        "NAME": "This is a netCDF dimension but not a netCDF variable.   2695899"
+      }
+    },
+    "year": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int16",
+      "attributes": {
+        "long_name": [
+          "year"
+        ],
+        "standard_name": [
+          "year"
+        ],
+        "units": [
+          "year"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          32767
+        ],
+        "valid_min": [
+          1
+        ],
+        "_FillValue": [
+          -1
+        ]
+      }
+    },
+    "month": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "month"
+        ],
+        "standard_name": [
+          "month"
+        ],
+        "units": [
+          "month"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          12
+        ],
+        "valid_min": [
+          1
+        ],
+        "_FillValue": [
+          -1
+        ]
+      }
+    },
+    "day": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "day of month"
+        ],
+        "standard_name": [
+          "day"
+        ],
+        "units": [
+          "day"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          31
+        ],
+        "valid_min": [
+          1
+        ],
+        "_FillValue": [
+          -1
+        ]
+      }
+    },
+    "hour": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "hour"
+        ],
+        "standard_name": [
+          "hour"
+        ],
+        "units": [
+          "hour"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          23
+        ],
+        "valid_min": [
+          0
+        ],
+        "_FillValue": [
+          -1
+        ]
+      }
+    },
+    "minute": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "minute"
+        ],
+        "standard_name": [
+          "minute"
+        ],
+        "units": [
+          "minute"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          59
+        ],
+        "valid_min": [
+          0
+        ],
+        "_FillValue": [
+          -1
+        ]
+      }
+    },
+    "second": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "second"
+        ],
+        "standard_name": [
+          "second"
+        ],
+        "units": [
+          "second"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          59
+        ],
+        "valid_min": [
+          0
+        ],
+        "_FillValue": [
+          -1
+        ]
+      }
+    },
+    "lat": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "latitude"
+        ],
+        "standard_name": [
+          "latitude"
+        ],
+        "units": [
+          "degrees_north"
+        ]
+      }
+    },
+    "lon": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "longitude"
+        ],
+        "standard_name": [
+          "longitude"
+        ],
+        "units": [
+          "degrees_east"
+        ]
+      }
+    },
+    "platform_type": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "in situ platform type"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          127
+        ],
+        "valid_min": [
+          0
+        ],
+        "_FillValue": [
+          -1
+        ],
+        "comment": [
+          "1: Ship; 2: Drifting Buoy; 3: Tropical Moored Buoy; 4: Coastal Moored Buoy; 5: Argo Float; 6: High Resolution Drifter; 7: IMOS; 8: CRW Buoy; 9+: Reserved. Note: only type 1,2,3,4,5,6,7,8 are QCed."
+        ]
+      }
+    },
+    "platform_id": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "object",
+      "attributes": {
+        "long_name": [
+          "in situ platform ID"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "comment": [
+          "in situ platform ID, i.e. ship call sign or buoy WMO ID"
+        ]
+      }
+    },
+    "sst": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float64",
+      "attributes": {
+        "long_name": [
+          "in situ sea water temperature"
+        ],
+        "standard_name": [
+          "sea_water_temperature"
+        ],
+        "units": [
+          "kelvin"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          900.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "Sea water temperature from GTS, ICOADS, Argo Floats, HR-Drifters, IMOS and CRW"
+        ]
+      }
+    },
+    "sst_ref1": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "first reference sea surface temperature"
+        ],
+        "standard_name": [
+          "sst_reference_1"
+        ],
+        "units": [
+          "kelvin"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          900.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "ftp://eclipse.ncdc.noaa.gov/pub/OI-daily-v2/NetCDF/"
+        ],
+        "comment": [
+          "DOI_AV, Reynolds (AVHRR only)"
+        ]
+      }
+    },
+    "sst_ref2": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "second reference sea surface temperature"
+        ],
+        "standard_name": [
+          "sst_reference_2"
+        ],
+        "units": [
+          "kelvin"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          900.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "ftp://podaac.jpl.nasa.gov/OceanTemperature/ghrsst/data/GDS2/L4/GLOB/CMC/CMC0.2deg/v2/"
+        ],
+        "comment": [
+          "CMC 0.2, Environment Canada"
+        ]
+      }
+    },
+    "quality_level": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "measurement quality value"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          5
+        ],
+        "valid_min": [
+          0
+        ],
+        "_FillValue": [
+          -1
+        ],
+        "flag_meanings": [
+          "invalid not_used not_used low_quality acceptable_quality best_quality"
+        ],
+        "flag_values": [
+          "0b, 1b, 2b, 3b, 4b, 5b"
+        ],
+        "source": [
+          "iQuam2 quality control"
+        ]
+      }
+    },
+    "iquam_flags": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "uint8",
+      "attributes": {
+        "long_name": [
+          "iquam quality flags of in situ SST generated by iQuam2"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "comment": [
+          "iQuam Quality flags packed in 1 byte. \n                    Starting From Least Significant Bit:\n                    bit 0 (Duplicate Check): 0-Pass, 1-Fail;\n                    bit 1 (Track Check): 0-Pass, 1-Fail;\n                    bit 2 (Geolocation Check): 0-Pass, 1-Fail;\n                    bit 3 (SST Spike Check): 0-Pass, 1-Fail; \n                    bit 4 (ID Validity Check): 0-Valid, 1-Invalid;\n                    bit 5 (Performance History Check): 0-Pass, 1-Suspicious; \n                    bit 6 (Cross Platform Check, on top of reference check 1): 0-Pass, 1-Fail;\n                    bit 7 (Cross Platform Check, on top of reference check 2): 0-Pass, 1-Fail."
+        ],
+        "source": [
+          "iQuam2 quality control"
+        ]
+      }
+    },
+    "optional_flags1": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "uint32",
+      "attributes": {
+        "long_name": [
+          "optional quality flags of in situ SST inherited from data providers"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "source": [
+          "iQuam2 quality control"
+        ],
+        "comment": [
+          "optional Quality flags packed in 4 bytes.\n                    Starting From Least Significant Bit:\n                    bit 0-2 (ARGO vertical sampling scheme): \n                           000 - Primary sampling, \n                           001 - Secondary sampling, \n                           010 - Near-surface sampling, \n                           011 - Bounce sampling, \n                           100 - vertical_sampling_scheme unavailable; \n                    bit 3 (ARGO sensor): \n                            0 - Primary CTD, \n                            1 - Auxiliary sensor; \n                    bit 4 (ARGO Temperature Adjusted): \n                            0 - Adjusted, \n                            1 - Original; \n                    bit 5 (ARGO D mode/R mode): \n                            0 - D mode, \n                            1 - R mode;\n                    bit 6 (ARGO profile top in iQuam favored depth range i.e. 0dBar to 10dBar): \n                            0 - in, \n                            1 - out; \n                    bit 7 (ARGO POSITION_QC): \n                            0 - Pass QC, \n                            1 - Fail QC, \n                    bit 8 (ARGO JULD_QC): \n                            0 - Pass QC, \n                            1 - Fail QC, \n                    bit 9 (ARGO PRES_QC): \n                            0 - Pass QC, \n                            1 - Fail QC, \n                    bit 10 (ICOADS SourceExclusion flags): \n                            0 - Pass QC or QC unavailable, \n                            1 - Fail QC or Suspicious QC; \n                    bit 11 (ICOADS SourceID flags): \n                            0 - Pass QC or QC unavailable, \n                            1 - Fail QC or Suspicious QC; \n                    bit 12 (ICOADS NCDC flags): \n                            0 - Pass QC or QC unavailable, \n                            1 - Fail QC or Suspicious QC; \n                    bit 13 (ICOADS External/OSD flags): \n                            0 - Pass QC or QC unavailable, \n                            1 - Fail QC or Suspicious QC; \n                    bit 14 (ICOADS JCOMM MQCS flags): \n                            0 - Pass QC or QC unavailable, \n                            1 - Fail QC or Suspicious QC; \n                    bit 15-18 (ICOADS trimming flags): \n                         0001 - within 2.8\u03c3 limits (g \u2013 2.8*s1 \u2264 a1 \u2264 g + 2.8*s5), \n                         0010 - less than 2.8\u03c3 lower limit (g \u2013 3.5*s1 \u2264 a1 < g \u2013 2.8*s1), \n                         0011 - greater than 2.8\u03c3 upper limit (g + 2.8*s5 < a1 \u2264 g + 3.5*s5), \n                         0100 - less than 3.5\u03c3 lower limit (g \u2013 4.5*s1 \u2264 a1 < g \u2013 3.5*s1), \n                         0101 - greater than 3.5\u03c3 upper limit (g + 3.5*s5 < a1 \u2264 g + 4.5*s5), \n                         0110 - less than 4.5\u03c3 lower limit (a1 < g \u2013 4.5*s1), \n                         0111 - greater than 4.5\u03c3 upper limit (a1 > g + 4.5*s5), \n                         1011 - limits missing (ocean/coastal box); OSD buoy data correct (SF/PF only), \n                         1100 - limits missing (ocean/coastal box), \n                         1101 - landlocked 2\u00b0 box, \n                         1110 - data unusable (SF, AF, and PF, only; see Table 4), \n                         1111 - data missing or not computable (see Table 4); \n                    bit 19-26 (FNMOC QI): \n                           00 - Best, \n                           FF - Worst; \n                    bit 27-28 (Drogue off QC): \n                           00 - Drogue on, \n                           01 - Drogue off, \n                           10 - Drogue info unavailable;\n                    bit 29 (Rules for allocating WMO numbers): \n                            0 - Agree, \n                            1 - Not agree; \n                    bit 30 (CMS Buoy Blacklist / ARGO GreyList): \n                            0 - Not flagged, \n                            1 - Flagged; \n                    bit 31: reserved."
+        ]
+      }
+    },
+    "optional_flags2": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "uint16",
+      "attributes": {
+        "long_name": [
+          "optional quality flags of in situ SST inherited from data providers"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "source": [
+          "iQuam2 quality control"
+        ],
+        "comment": [
+          "Optional Quality flags packed in 2 bytes.\n                    bit 0-2 (IMOS SST QC): \n                          000 - Value_passed_all_test (QC range: B-Z), \n                          001 - Not Value_passed_all_test (QC range: B-Z), \n                          100 - Good_data (QC range: 0-9), \n                          101 - Probably_good_data (QC range: 0-9), \n                          110 - Bad_data/No_QC_performed/Missing_value (QC range: 0-9); \n                    bit 3-5 (IMOS TIME QC): same with IMOS SST QC; \n                    bit 6-8 (IMOS LAT QC): same with IMOS SST QC; \n                    bit 9-11 (IMOS LON QC): same with IMOS SST QC; \n                    bit 12-13 (High Resolution Drifter QC, DBCP-GHRSST Pilot Project): \n                           00 - Pass QC, \n                           01 - Fail QC, \n                           10 - QC file unavailable; \n                           11 - QC file available but this day is not included; \n                    bit 14-15: reserved."
+        ]
+      }
+    },
+    "sst_flags": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "uint16",
+      "attributes": {
+        "long_name": [
+          "SST flags"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "flag_meanings": [
+          "skin day cloud rain instrument_exception processing_exception low_platform_speed low_wind_speed land_proximity"
+        ],
+        "flag_masks": [
+          "1s, 2s, 4s, 8s, 16s, 32s, 64s, 128s, 256s"
+        ],
+        "comment": [
+          "sst_flags packed in 2 bytes.\n                    Starting From Least Significant Bit:\n                    bit 0: 0 if thermometric data,\n                           1 if radiometric data;\n                    bit 1: 0 if night,\n                           1 if day;\n                    bit 2: Set if cloudy, not applicable, refer to variable \"cloud_coverage\";\n                    bit 3: Set if rain or spray is detected, not applicable;\n                    bit 4: Set if an instrument exception is detected, not applicable, refer to variable \"optional_flags1\" and \"optional_flags2\";\n                    bit 5: Set if a processing exception is detected, not applicable;\n                    bit 6: Set if the platform speed is low, not applicable;\n                    bit 7: Set if the wind speed is low, not applicable, refer to variable \"wind_speed\"\n                    bit 8: Set if near to land, not applicable, refer to bit2 (Geolocation Check) in variable \"iquam_flags\"\n                    bit 9: (reserved);\n                    bit 10-15: User defined, not applicable, refer to variable \"iquam_flags\"."
+        ],
+        "source": [
+          "iQuam2 quality control"
+        ]
+      }
+    },
+    "res_flag": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "res flag"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          7
+        ],
+        "valid_min": [
+          0
+        ],
+        "_FillValue": [
+          -1
+        ],
+        "flag_meanings": [
+          "reserved, irregular each_5_minute each_10_minute each_15_minute each_20_minute half_hour integer_hour"
+        ],
+        "flag_values": [
+          "0b, 1b, 2b, 3b, 4b, 5b, 6b, 7b"
+        ],
+        "source": [
+          "iQuam2 quality control"
+        ]
+      }
+    },
+    "deploy_id": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "object",
+      "attributes": {
+        "long_name": [
+          "drifter deploy ID"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "comment": [
+          "drifter deploy ID, i.e. AOML buoy identification number (PKey)"
+        ]
+      }
+    },
+    "manuf": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "object",
+      "attributes": {
+        "long_name": [
+          "drifter manufacturer"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "comment": [
+          "drifter manufacturer"
+        ]
+      }
+    },
+    "depth": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "measurement depth"
+        ],
+        "standard_name": [
+          "depth"
+        ],
+        "units": [
+          "meters"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          12000.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "Depth from Argo Floats and IMOS"
+        ],
+        "comment": [
+          "Available for Argo Floats (platform_type = 5), IMOS (platform_type = 7) and CRW (platform_type = 8), unavailable for other platform types"
+        ]
+      }
+    },
+    "time": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "uint32",
+      "attributes": {
+        "long_name": [
+          "reference time of sst report"
+        ],
+        "standard_name": [
+          "time"
+        ],
+        "units": [
+          "seconds"
+        ],
+        "comment": [
+          "seconds since 1981-01-01 00:00:00"
+        ]
+      }
+    },
+    "wind_speed": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "in situ wind speed"
+        ],
+        "standard_name": [
+          "wind_speed"
+        ],
+        "units": [
+          "m s-1"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          900.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "Wind speed from GTS, ICOADS and IMOS"
+        ],
+        "comment": [
+          "Available for ships (platform_type = 1), drifting buoys (platform_type = 2), moored buoys (platform_type = 3 and 4) and IMOS (platform_type = 7), unavailable for other platform types"
+        ]
+      }
+    },
+    "wind_direction": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "in situ wind direction"
+        ],
+        "standard_name": [
+          "wind_to_direction"
+        ],
+        "units": [
+          "degrees"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          360.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "Wind direction from GTS, ICOADS and IMOS"
+        ],
+        "comment": [
+          "Available for ships (platform_type = 1), drifting buoys (platform_type = 2), moored buoys (platform_type = 3 and 4) and IMOS (platform_type = 7), unavailable for other platform types"
+        ]
+      }
+    },
+    "air_temperature": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "in situ air temperature at sea level"
+        ],
+        "standard_name": [
+          "air_temperature"
+        ],
+        "units": [
+          "kelvin"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          900.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "Air temperature from GTS, ICOADS and IMOS"
+        ],
+        "comment": [
+          "Available for ships (platform_type = 1), drifting buoys (platform_type = 2), moored buoys (platform_type = 3 and 4) and IMOS (platform_type = 7), unavailable for other platform types"
+        ]
+      }
+    },
+    "air_pressure": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "in situ air pressure at sea level"
+        ],
+        "standard_name": [
+          "air_pressure_at_sea_level"
+        ],
+        "units": [
+          "pascal"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          200000.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "Air pressure from GTS, ICOADS and IMOS"
+        ],
+        "comment": [
+          "Available for ships (platform_type = 1), drifting buoys (platform_type = 2), moored buoys (platform_type = 3 and 4) and IMOS (platform_type = 7), unavailable for other platform types"
+        ]
+      }
+    },
+    "cloud_coverage": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "int8",
+      "attributes": {
+        "long_name": [
+          "in situ cloud coverage"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          9
+        ],
+        "valid_min": [
+          0
+        ],
+        "_FillValue": [
+          -1
+        ],
+        "source": [
+          "Cloud coverage from GTS and ICOADS"
+        ],
+        "comment": [
+          "0: completely clear sky; ... 8: completely overcast; 9: sky obscured or observation is missing. Available for ships (platform_type = 1), drifting buoys (platform_type = 2) and moored buoys (platform_type = 3 and 4), unavailable for other platform types"
+        ]
+      }
+    },
+    "dew_point_temperature": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "float32",
+      "attributes": {
+        "long_name": [
+          "in situ dew point temperature"
+        ],
+        "standard_name": [
+          "dew_point_temperature"
+        ],
+        "units": [
+          "kelvin"
+        ],
+        "coordinates": [
+          "time lat lon"
+        ],
+        "valid_max": [
+          900.0
+        ],
+        "valid_min": [
+          0.0
+        ],
+        "_FillValue": [
+          -1.0
+        ],
+        "source": [
+          "Dew point temperature from GTS, ICOADS and IMOS"
+        ],
+        "comment": [
+          "Available for ships (platform_type = 1), drifting buoys (platform_type = 2), moored buoys (platform_type = 3 and 4) and IMOS (platform_type = 7), unavailable for other platform types"
+        ]
+      }
+    },
+    "source": {
+      "shape": [
+        2695899
+      ],
+      "dtype": "object",
+      "attributes": {}
+    }
+  }
+}

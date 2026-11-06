@@ -1,0 +1,17 @@
+{
+  "archived_preprocessing_refit_comparisons": 9,
+  "archived_preprocessing_refit_max_delta": 3.552713678800501e-15,
+  "regional_score_rows_verified": 360,
+  "regional_prediction_rows": 317790,
+  "regional_max_recomputed_rmse_difference": 0.0,
+  "regional_same_environment_refits_equal_tree_arrays": 36,
+  "spatial_score_rows_verified": 126,
+  "spatial_daily_loss_rows": 78813,
+  "spatial_max_recomputed_rmse_difference": 4.440892098500626e-16,
+  "spatial_grid_delta_reconstruction_max_rmse_difference": 1.1324274851176597e-14,
+  "paired_intervals": 792,
+  "preprocessing_repeats_identical": true,
+  "spatial_float32_training_inputs_identical_all_variants": true,
+  "historical_18_group_artifacts_verified": false,
+  "scientific_interpretation": "Internal consistency verification; not independent acquisition and not proof of global stability."
+}

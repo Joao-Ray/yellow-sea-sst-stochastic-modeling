@@ -1,0 +1,1163 @@
+{
+  "scope": "Local audit evidence excluding recursive manifests and PDF page renders",
+  "files": [
+    {
+      "path": "docs/audit_2026-11-06/ALTERNATIVE_SOURCE_FOLLOWUP.md",
+      "bytes": 5395,
+      "sha256": "167dd3f9515c2e832a6e3f77e106c91f37b03f789b63a4d515293dc2698625ac",
+      "git_blob_sha1": "e431fa10da64e14b953d776300c862b005785d95"
+    },
+    {
+      "path": "docs/audit_2026-11-06/AUDIT_REPORT_zh.md",
+      "bytes": 14345,
+      "sha256": "68abdbbfa619fe48f6fc6ed99bcd1bb77bf85a444255152d23e99b9146c8b20c",
+      "git_blob_sha1": "fc80870493a9e7894b88fe8fcf3ecc1193b1ade4"
+    },
+    {
+      "path": "docs/audit_2026-11-06/AUTHOR_REVIEW_zh.md",
+      "bytes": 3804,
+      "sha256": "824ba2519c7f6d1812a3ad38644bee24e1baf436ea92f5eb36f1b90cefdb7ec9",
+      "git_blob_sha1": "85ff8e41b06e5a3a0822655957897279abbd643f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/CLAIMS.md",
+      "bytes": 11257,
+      "sha256": "0b420b021447d13737038744f80232945349ac1cfa12b08feb3d939a3cc44bc8",
+      "git_blob_sha1": "7a113c27346d00ffb83d821402d664e23141e9c9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/DELIVERY_README_zh.md",
+      "bytes": 4260,
+      "sha256": "c199598a8a68882ae450ff5418e2d45e4b24c8c8ba5bc904fe4327d47b15a8b1",
+      "git_blob_sha1": "0deae230e09749057ac6d792409e17985b9c07e1"
+    },
+    {
+      "path": "docs/audit_2026-11-06/INDEPENDENT_REVIEW.md",
+      "bytes": 13592,
+      "sha256": "d7abcd72d924a45128ca1c19fb8241e9ee2dec02a03bc152a1ecf384520b3f98",
+      "git_blob_sha1": "0b60e26648e3360d912829a887b9e4891cfec0c2"
+    },
+    {
+      "path": "docs/audit_2026-11-06/LITERATURE_CHECK.md",
+      "bytes": 5835,
+      "sha256": "3a2c8fb49194a41c21ba4b0bce0edd7fd1534cb12600438c4af6b69994f26009",
+      "git_blob_sha1": "4db154547992a1f2b9697792e2d1fef77fa0805f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/PLAN.md",
+      "bytes": 1689,
+      "sha256": "14dabd199a43ddb70ac5ed8e6c944c4db432b7a78834c3eb7b9810356e481294",
+      "git_blob_sha1": "60e06bf6b4260a28cc11adae5f6dd8841c364781"
+    },
+    {
+      "path": "docs/audit_2026-11-06/PRESERVATION_CHECK.md",
+      "bytes": 4742,
+      "sha256": "d83e598db8210c3c5bdf467f952fcbc30db8ff9ebfdf506c637bd94668bc3960",
+      "git_blob_sha1": "46dc6636d4e4d6dce31483b0f2a2375be334e9ea"
+    },
+    {
+      "path": "docs/audit_2026-11-06/REVISION_LOG.md",
+      "bytes": 4279,
+      "sha256": "1346bbcde05b5a0e4690485fa3caf61f59930c5c30a395911c62b9ec9b4ff914",
+      "git_blob_sha1": "b927fe9bbb9e3100e54d42d469275f5e379585bc"
+    },
+    {
+      "path": "docs/audit_2026-11-06/assembly.log",
+      "bytes": 171,
+      "sha256": "14afbd15af89626ddd17d177629123d5dc047436a4ba845f843c81a4f80c00ff",
+      "git_blob_sha1": "78e7da4e32538766d2f761aa2a15c43c2b56068d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/before/manuscript_en.md",
+      "bytes": 76525,
+      "sha256": "eecfd123ad3fa6e1f7e373708299ce09288b5b8c7330f841314d1c8be01df2cc",
+      "git_blob_sha1": "2e1c1c9d7fc65f0b3a3f3feddc73c41234541c0a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/before/manuscript_en.template.md",
+      "bytes": 51241,
+      "sha256": "dd9d3d7505d5634be38c0d3db4400e3e5caa5f2d593638020be89981120c6f5e",
+      "git_blob_sha1": "24162cd56e58915cc8b2223e91f4484eee98f336"
+    },
+    {
+      "path": "docs/audit_2026-11-06/before/supplement_en.md",
+      "bytes": 86276,
+      "sha256": "5d5023778fb95c63057fd1700d27923ff9e6c6e51f542578f3a430ea14dda30b",
+      "git_blob_sha1": "82d169cec9b1920e4118237a0b75ddc877f39706"
+    },
+    {
+      "path": "docs/audit_2026-11-06/before/supplement_en.template.md",
+      "bytes": 47433,
+      "sha256": "f901980d45cd12a4079b730f2137ef1df40322a77ff2a672020368a1e4a15d92",
+      "git_blob_sha1": "d3c1b60f240e53c8773c6d074d9d44b1fc5ffec4"
+    },
+    {
+      "path": "docs/audit_2026-11-06/build_review_package.py",
+      "bytes": 6286,
+      "sha256": "f4a71e2426dbb4d4839f5ae616d06f1413725e03a0bca79dea3f510fb02eefb6",
+      "git_blob_sha1": "a3c15c5de35ab4975c9f6dd510d819239628c25f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/check_identities.py",
+      "bytes": 1748,
+      "sha256": "495f1d8d5c86e0ce87e5f42703d6224099c926bc0ac35a1fb34bf418c672f820",
+      "git_blob_sha1": "b94dd64a7d709bfac4baf7d96461babe4a424393"
+    },
+    {
+      "path": "docs/audit_2026-11-06/check_pdf.py",
+      "bytes": 1821,
+      "sha256": "236f78e0069ad30ee26eb93d7a486d7998faa42959dcc8c4190632350b4707e7",
+      "git_blob_sha1": "f819876a4bc6273f025ee89725064f10d03613a9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/document_integrity.log",
+      "bytes": 213,
+      "sha256": "016aeda6f26c50aec425fc56e367333e69d7e0363a08641357aa5d5a0bc072ff",
+      "git_blob_sha1": "21965a44e9d4b85042b001fd19fb09252ddea746"
+    },
+    {
+      "path": "docs/audit_2026-11-06/extreme_dates_public.csv",
+      "bytes": 243564,
+      "sha256": "430975c70becf8a94f8cd4255042356d78abde519d1f869697ae79e4515652c6",
+      "git_blob_sha1": "af371b2276154280fcffd4c44b3d38d7fc97757a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/identity_checks.json",
+      "bytes": 455,
+      "sha256": "dac6d064821162e20e740417037cd02a036b70a812a22f9fbfb6272d9b23eb34",
+      "git_blob_sha1": "2f91ec79c1edf690c8ee0c17a867f820cc74487c"
+    },
+    {
+      "path": "docs/audit_2026-11-06/initial_inventory.csv",
+      "bytes": 724942,
+      "sha256": "4d7abc007fdac61f060bd48579e742419e2a8b8a7141324ec6f71ec69ea59e4b",
+      "git_blob_sha1": "6860f118bc46a64c589013e87a566566b3e6093e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/inventory.py",
+      "bytes": 2413,
+      "sha256": "263d6da07504edcbdd4583f48b0508a5e0ac769d167c27b9c654b797a44db38e",
+      "git_blob_sha1": "3138ee63a46be5221e4cd996fc61ceaa5c8d523d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/LOCAL_EVIDENCE_NOTE.md",
+      "bytes": 1170,
+      "sha256": "92f7aa83041add766010674027671e0f5463bb01064fde1c31f64300c0d7bac9",
+      "git_blob_sha1": "33c28eede1c107e1541bcdbbbcb90b1810542cb9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/REPORT_zh.md",
+      "bytes": 17002,
+      "sha256": "c59ddbe0348147d1246775a5daa80131659c105bb75aae38dd8bf0617d3bd235",
+      "git_blob_sha1": "a8f49604b1ae0e777a937d881ab053ae60d3ebf2"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/archive_climate_retrain.csv",
+      "bytes": 1334,
+      "sha256": "db5b790ec6604bf10d2e536b2be910de5bf82a4996ab9a66fffa082d45dd826a",
+      "git_blob_sha1": "391be9c538a33af6878ab23e90079a6cfe10cc8f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/archive_climate_retrain.log",
+      "bytes": 3233,
+      "sha256": "265ece8d6f3f20a843ce59075d051f28b2f69ad3e70d0f863e7a654fef8de962",
+      "git_blob_sha1": "7c2e1dd643d98473aa01845a966f100c77fa95ef"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/archive_climate_retrain_plan.json",
+      "bytes": 944,
+      "sha256": "e3034b6cbf52434558a6f55747c583d6d68232fcb171c805933d0e60f4f567aa",
+      "git_blob_sha1": "aba1d2d4d14181633eebb5de3321ddbd1dfff783"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/archive_climate_retrain_plan.json.sha256",
+      "bytes": 100,
+      "sha256": "096121b127c759a12297834c8390c5c5f931a9fe09710e349d4f3fd981c2c078",
+      "git_blob_sha1": "4d17c0eeb9cf4b13fe47e2e0883f66b8ee3d955d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/archive_climate_retrain_summary.json",
+      "bytes": 330,
+      "sha256": "17688e25ab827d7635935501b67807e7d576678e3439e37bea2100dd36e234b9",
+      "git_blob_sha1": "2d42181fc643d1d3ffadd9f0d50c046d3dc2091b"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/archive_comparison.csv",
+      "bytes": 11083,
+      "sha256": "808bc9a91c473f37cb81aa7668421a13f8b72eadeb073874f182f8f3a0c6d417",
+      "git_blob_sha1": "f8c9179632a267927eaa017d42885c3404873a3b"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/environment.json",
+      "bytes": 2697,
+      "sha256": "031538d668583d9519a1ca78eea03d5f8afac54a4a81858df6d670d7e9bf5366",
+      "git_blob_sha1": "85665f7032159dafbd2a462c623a5a8318ff5b12"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/extreme_dates.csv",
+      "bytes": 341913,
+      "sha256": "046a7392d32a9a12df96d80e5dc9d6af7508844c0ddad7b47d6988b70744c293",
+      "git_blob_sha1": "6e10392e0914921bceeebd0a64a83529bc2c26c0"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/final_checksums.json",
+      "bytes": 6825,
+      "sha256": "65714863037a6aad6060793afba8f197ab606c348680a4b2ba6c902db9b3ad39",
+      "git_blob_sha1": "7be5f8d65d6ec87c8beb315292aec93aa5316a30"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/input_chain.json",
+      "bytes": 118067,
+      "sha256": "ecd190ccce759ab87a13fdcbfd3d8aa832ce5c05d7fc3b86ce59d50b7d95342a",
+      "git_blob_sha1": "a1790589033e1cadfecb782bf6aabed012027552"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/installed_packages.txt",
+      "bytes": 2260,
+      "sha256": "815297ca7179e8ec0360c7b7517d94d8b8146bdf2ce37c013326b359e4915418",
+      "git_blob_sha1": "c4d528d563e9b6f93e78534156e04e843bf4bb1f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/interim_manifest.json",
+      "bytes": 4723,
+      "sha256": "ca8ef7739f1cb2901a26efa891fe346dc4eda18699faddd2a7737edd5a8e6c1e",
+      "git_blob_sha1": "70e2ef81bb6f03fc8419c8434252db4bda96da4d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/make_report.py",
+      "bytes": 19578,
+      "sha256": "235061e2b0021a4135faf77a73079f311b24f216a9d2ff88740f4668c6ceb54d",
+      "git_blob_sha1": "c62359220e781930878baf7979c6df29e6fa9f13"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/numpy_config.txt",
+      "bytes": 1159,
+      "sha256": "2c71e33acb134ed6b7083e3d3da44ac71aeb6cf913da0f6cc96f0844202e378b",
+      "git_blob_sha1": "5d48c40da59ba24176066aac349466b86389c1ec"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/official_method_source.md",
+      "bytes": 1083,
+      "sha256": "204a99bbb91304b4aa74ed0c1d6e89aea31859db930dc5af4e5c8991b5c3bc69",
+      "git_blob_sha1": "bc4f615f39eea3ffa2c19fb7eb747c72d615559c"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/paired_block_intervals.csv",
+      "bytes": 147950,
+      "sha256": "fae611acd9f5061664c0f3bdc1d7ddb6d06679711dcc7bc2df3858226474f26b",
+      "git_blob_sha1": "3fa2d9a377ef3362ba23685617b5abf8651cb3af"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/paired_predictions.csv.gz",
+      "bytes": 11098868,
+      "sha256": "6e355f5c0ed2cc46db840f949d2086f7a8f18e41f6cb535f25baa2bba9aa21be",
+      "git_blob_sha1": "6dad1ef792bb688380b486a92f7fc76bc296537e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/plot_audit.py",
+      "bytes": 4175,
+      "sha256": "dbffef346b6a75a09ecfbfa1b64d73adb0ff5cd62ca554776e292d5ed67c009a",
+      "git_blob_sha1": "a99e88aa88065db5956d057fb2ddcdf1d04bd83f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/preprocessing_repeat.log",
+      "bytes": 15,
+      "sha256": "7c80c6e822450b7693a0fd9976840d358217eff6c1ab61f869c9cce16da01253",
+      "git_blob_sha1": "e0d9c7f6cae3c943b232ca77b801947fb487b1bd"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/preprocessing_repeat_plan.json",
+      "bytes": 715,
+      "sha256": "447f3466f887efea88e9f2ee16c3a8ffb23057b1aad3f17086c68b390c8d4ea1",
+      "git_blob_sha1": "cf43609a1172dca46211500a8aa4e88314a1d970"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/preprocessing_repeat_plan.json.sha256",
+      "bytes": 97,
+      "sha256": "9b0b96a8f460a70212a564744aaef6133fcadab03edb38bf9120d875c4b06801",
+      "git_blob_sha1": "dc83d684b05dc2ea84320b3d795dcd9ca06bffb2"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/preprocessing_repeats.json",
+      "bytes": 16535,
+      "sha256": "88d9a57765ff80fc8eee61e2874fab78fb8ef9c7f3b3a7533b8150acfcf7847e",
+      "git_blob_sha1": "940d737b5c1007e3864a84f0df7609273571d8ca"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/protocol.json",
+      "bytes": 4067,
+      "sha256": "c80a9283c5a83314125155a652b2a23ae43aab237d58b88fe4c637a34abb300d",
+      "git_blob_sha1": "d6288506216c9139dd17b72c3d710a4fd2c8a92a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/protocol.json.sha256",
+      "bytes": 80,
+      "sha256": "950f81d2099cf954c41652a62c54e3e4fee5b0a4e0c65abe92824967858eca75",
+      "git_blob_sha1": "d1abed5f2345ff6ec151c46dcf7cdbf26153d5b7"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/rankings.csv",
+      "bytes": 87731,
+      "sha256": "21c41c50f9b182af2554367aae1eac43685e0de30f8cb0a4334c77aa31d2599f",
+      "git_blob_sha1": "97fe23d6878131b23f5405f3973ff702b64de90b"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/regional_effect_scale_comparison.csv",
+      "bytes": 132697,
+      "sha256": "1064503ad0d5c0aee9d354b5f6980c6392e4ab7c5498c50ecd86c5f07a5ccf03",
+      "git_blob_sha1": "4c43edb34f4ed48bf0fd89e971b8f6fe28ba9a6a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/regional_manuscript_text.md",
+      "bytes": 2961,
+      "sha256": "2771cc0d3903c65437c1365bc4255b6a2212c0d212dd0bf52b96f2878d830b71",
+      "git_blob_sha1": "bcd42e171485e8df993df1ef19111ef26b9fe0fa"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/repeat_preprocessing.py",
+      "bytes": 1469,
+      "sha256": "10a5bb42249d2d5411534afda418980144484c2d5845d5f67da96491b944c788",
+      "git_blob_sha1": "390eae725c1a319cc56040f41ed8b309e4d5552d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/retrain_archived_climate.py",
+      "bytes": 2867,
+      "sha256": "17490639acffad66e61231fee605a7a55324398db249466c88b5f1c56c1c0b78",
+      "git_blob_sha1": "8f06a802f05ed24dd595194b0e332c620daca5c6"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/run.log",
+      "bytes": 9114,
+      "sha256": "23aae8b924d4be4d4924ea4e3216794579fcd960ed8d00116e68dc64bf721b60",
+      "git_blob_sha1": "2cbf15e08be9a6284a0be9884df420f1498a4e09"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/run_audit.py",
+      "bytes": 16933,
+      "sha256": "7f7e3dd4061f4527ee89934dd2500e516c6d3a0de4756d7d3baaa3639aba87b6",
+      "git_blob_sha1": "7af121adc33b3c2b99661d9a93137007b6529319"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/run_spatial_audit.py",
+      "bytes": 15026,
+      "sha256": "a4b1e4e1d837438aa787b4426a889550a0416318b75c94787f27e3aa170ac6c6",
+      "git_blob_sha1": "f65ec7e3a01e1c206aa125f2b3ef70c4385d4468"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/scores.csv",
+      "bytes": 119451,
+      "sha256": "b03c821ed9bd625ed24576916082a2a8399ab6a306f6ef3b3e2c5e49276ffe0f",
+      "git_blob_sha1": "1751fcc3f7a184f495b0e9a118b91ddcbb4ebe70"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/seasonal_differences.csv",
+      "bytes": 182359,
+      "sha256": "643dfde7618e430ab5c938c3ff90ead6ddb0266aa462fc7b122c305b0e95380f",
+      "git_blob_sha1": "4f8bdd624cc1308c85b51a154d6772fc7c3f92d3"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/sensitivity_summary.png",
+      "bytes": 192990,
+      "sha256": "9d0ee4461d709747ab68750352aecda182930ae623fa9ca790dcebda31552a5a",
+      "git_blob_sha1": "bd788f9012358d2cde354b9cb596ca07fab522c0"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/sensitivity_summary.svg",
+      "bytes": 42621,
+      "sha256": "003e934acc3fd202f4dda7de1460bd5bbef970f27bce9fe1e6a0d6cab33387f6",
+      "git_blob_sha1": "26c9cf68189d3cd88a678a5faec7488faffede54"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/sensitivity_summary_caption.md",
+      "bytes": 673,
+      "sha256": "aa975ca2333f81137e5b89ee50441b58902d9ff45d1018c94a16b1018e1774b2",
+      "git_blob_sha1": "caf549d1ef392fbd60a7172703cb3fca35cb9c19"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/setup_failure.log",
+      "bytes": 1186,
+      "sha256": "af85679e6c2c329bacbe7d4d0db4422f20febf60ecc3da675c5e65c83ffde89a",
+      "git_blob_sha1": "abe2c12e205d22dd605b8e6a34be0b7affe5a26f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_archive_comparison.csv",
+      "bytes": 1787,
+      "sha256": "725fd91fd69638e1bfe61951d3e29e69a61e2daf54dee750923f815f091eafab",
+      "git_blob_sha1": "79d790ad920bf770f9f57706eb8b874e17dc9138"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_current_forecasts.npz",
+      "bytes": 8907545,
+      "sha256": "a0c7a6d42bc61de1ab0a2ef2baa10b7a2effaf98b2218da1ae83486166fe6898",
+      "git_blob_sha1": "343e38b8d2eb5634842093cc2d6a6cc2e821b808"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_daily_losses.csv.gz",
+      "bytes": 4073850,
+      "sha256": "8411cac3c8ec1df12bd6620ca543f376b9fd510deb51d36bf33d75d5678c18e7",
+      "git_blob_sha1": "93bb0a0c939d7f87fc2e98d03040461c885d8e2f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_effect_scale_comparison.csv",
+      "bytes": 50607,
+      "sha256": "3a2ca3cf014b957b06a51bee3565bbdf28a4ae33fe87ff0a075c70cc707f51b6",
+      "git_blob_sha1": "cb7be63c30ee10c2f37a06cfb8e662bc3a83c3a1"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_exact_perturbations.json",
+      "bytes": 209996,
+      "sha256": "1cd51fddb772107e0f31648f3ac3c8412b05c4ef2a6696c6e6143602da57f0c6",
+      "git_blob_sha1": "f57865ad8c009ca9035658d97e69d5b26056e09a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_extreme_dates.csv",
+      "bytes": 96989,
+      "sha256": "89a3f6d3616dd4f4b2f726f73fcb339ba4cb932e1548e77fc1bbb8d8ed06d005",
+      "git_blob_sha1": "8fccc74e18e42d81854061367df2ec40000c7305"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_input_chain.json",
+      "bytes": 312284,
+      "sha256": "c1550f5df105a4b5a3660365e2556582ea57e34c88d2979d8818cb5b529ec01d",
+      "git_blob_sha1": "36904a6b19dd365015c04d5370fa55316a977032"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_manuscript_text.md",
+      "bytes": 2503,
+      "sha256": "5e3fb4bbbd82905efd1fed8781530ab7f9c8747fbbc21a72eeecbb68c8d41c39",
+      "git_blob_sha1": "1afcc91afa607b9e5964d1f0ed068a9ec4d38f62"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_paired_intervals.csv",
+      "bytes": 50071,
+      "sha256": "bebd4f1910c885a42c9090acb4a1a79082352068319422cdc22a4b07634d32f5",
+      "git_blob_sha1": "903578a0996d7893d51580f37c2d05f1b7180633"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_prediction_deltas.npz",
+      "bytes": 18079779,
+      "sha256": "6fac16373aa6a42d2fd25db3156dc174e1ca6a9919c5b91ea00f65b513c63750",
+      "git_blob_sha1": "19fac49ebc95e22b647aa303284583ea66b7391e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_protocol.json",
+      "bytes": 3246,
+      "sha256": "45d259dc70ac43fbda8d8f5da41a33a6207c8c5c5c1829dd0c0c4707a6b39a6f",
+      "git_blob_sha1": "3b2d9e86bfa09cc0ea63f233380f2aebf660da3e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_protocol.json.sha256",
+      "bytes": 88,
+      "sha256": "d4f72a30564f605950abf640f53c999ee5103d008cc1597af8716a3a5b44e3c7",
+      "git_blob_sha1": "e36e66899369d7549e4cea158676e6a5241a1ff4"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_rankings.csv",
+      "bytes": 15524,
+      "sha256": "2a95619f4997abcc35ed0661440e7d6d36d88f5b02e95776742c0f51bedea195",
+      "git_blob_sha1": "7f36981555bc71c6c1c5990a290b0fa37feb83c9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_run.log",
+      "bytes": 3112,
+      "sha256": "9d42b3fbd67e790107c9df0726cd9e69b7c38acbc600d4448d92cd22d894e2d7",
+      "git_blob_sha1": "d057bcb7a25485280992978242a8b7edddd307d3"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_scores.csv",
+      "bytes": 45142,
+      "sha256": "9885b7fcb4368dbdac3fffbd994bcb5b7320c77c5c90a6102ee565adf44a840d",
+      "git_blob_sha1": "d4fab7fa5d8ed1aefdc6c657889576779fa21702"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_seasonal_differences.csv",
+      "bytes": 52213,
+      "sha256": "283e1be272ce29b3e751354adc4a387d62de84d11485e088afa1800c34bb3c9b",
+      "git_blob_sha1": "ff9626a6ea2b561c49f2623315610bde1e10e1e0"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_summary.json",
+      "bytes": 1923,
+      "sha256": "383516bea23fc69ae949e404d980afc7a66483c14c32869e96ed3d7fae6c2e45",
+      "git_blob_sha1": "22b3a099099e44838c3dbb8c4f4959a436581015"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_target_trace.log",
+      "bytes": 51,
+      "sha256": "7488cc4ebd2eab75b326a17c76b0407e4bb7278848aab0249468b11a0be6e88d",
+      "git_blob_sha1": "2ab873faffd5ecf84750ee2e7ae8a95c0fcb9a3b"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_trace.json",
+      "bytes": 2003583,
+      "sha256": "bb7c89ac188102e3b76aae84a7a373b45c9c372bb71e3b752fd0d1e1a811e571",
+      "git_blob_sha1": "3fd478f85d0a5bf87563511713826393d47119db"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_training_target_arrays.npz",
+      "bytes": 6521811,
+      "sha256": "232b9f8dab21999d9ddea964cb16e28b7b416262900bb3e1d8c88136adc4894e",
+      "git_blob_sha1": "5660495a34de3c569a0ee0b39ac2ac2bb8133a0d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/spatial_training_target_trace.json",
+      "bytes": 30874,
+      "sha256": "63b5cd7606a893bf27c644e1b81f99084b750676c586a471a5ac69587f5f029c",
+      "git_blob_sha1": "8584ae5ead42120a10550348d80944b18e50fb2d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/summary.json",
+      "bytes": 1618,
+      "sha256": "929524c14621b7515546acc92aa252db5938883c49af70e8f78dd1aac3d24bd7",
+      "git_blob_sha1": "532132b175219d6de30359e956e9f6ff6016fd3c"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/trace.json",
+      "bytes": 611549,
+      "sha256": "cf7e36e5dbd60dd956b1843eea6f7e1f1a8bd4d781cdfc0333315313f59a390f",
+      "git_blob_sha1": "c54a5c2d881ac2411eb77063ab60aa628355f6ae"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/trace_spatial_targets.py",
+      "bytes": 3382,
+      "sha256": "58b0db0751c5a8a0eeea3ba47f348b96869032bc4bfe1b84445e16ce78ab1ce6",
+      "git_blob_sha1": "4ed7703f380dc3b8765186318e8013ffd40463b1"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/tree_array_hashes.json",
+      "bytes": 16215021,
+      "sha256": "2177462b9efc18377dcfedd99d625fb68c6be10d056f8ce08fcef5c40aa6173d",
+      "git_blob_sha1": "debedc45a40fd2e8629456c9a786bca25efe6301"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/verification.json",
+      "bytes": 849,
+      "sha256": "1d87d0c05870f4e5d3cb9f541371ef74a09d6397ff29446ff9f3f7fc5b549bae",
+      "git_blob_sha1": "560d50709710a05faeb642fbf02010bf259e866a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/verification.log",
+      "bytes": 849,
+      "sha256": "1d87d0c05870f4e5d3cb9f541371ef74a09d6397ff29446ff9f3f7fc5b549bae",
+      "git_blob_sha1": "560d50709710a05faeb642fbf02010bf259e866a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/numerics/verify_results.py",
+      "bytes": 4100,
+      "sha256": "071b0ef2dc43a7e290e2f271770a7d9aa87bee0df7a33fe5408046efd337afae",
+      "git_blob_sha1": "3c24bcc4d50c11dc164e3295128f1a3eeee9eb58"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf/SUPPLEMENT_VISUAL_REVIEW.md",
+      "bytes": 7117,
+      "sha256": "14795a0b203286ab875992db6678592f3eb4a105a00b4627c4c8cd45fd452af4",
+      "git_blob_sha1": "3283b1844c448c47e33ea3d89173345935116966"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf/VISUAL_REVIEW.md",
+      "bytes": 1509,
+      "sha256": "0999f9ba7ebb4d67ddcabfd9f4b05b954d94d3135d6e37a0f2f923dcb267b99c",
+      "git_blob_sha1": "8dc5b87eb1ae216b566879faf346a0435f5416f5"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf/manuscript_en.pdf",
+      "bytes": 3354020,
+      "sha256": "67316ffe83cb4db41ae3a57c1b95a3b9bd4394bf5ec72f70db03bf9a1da8480f",
+      "git_blob_sha1": "9737771b5ec4d354446064febc45cfe1e8f68f86"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf/page_checks.json",
+      "bytes": 16007,
+      "sha256": "29ba121d38f794aaca1c1eb05114ca7b48b7c482634ba5d056a12c290d7cfc74",
+      "git_blob_sha1": "780d4fd447399139de524332a0006e9cbdf7f4b9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf/pdf_manifest.json",
+      "bytes": 1712,
+      "sha256": "811e40e70f5beb5cbd48197db2c35202bce5a76bba38d87fba6888d33e92d3ea",
+      "git_blob_sha1": "7b7a3865ebfb0f1798333a6a8b3c475cc5d4dff2"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf/render_review.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf/supplement_en.pdf",
+      "bytes": 3513097,
+      "sha256": "d2297f22bf203e12bcbecface0a87efe7c75fc9182859a950ae3608599c14359",
+      "git_blob_sha1": "90bd33df3d9c07c25ce7528e521f12979437b81f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/pdf_render.log",
+      "bytes": 384,
+      "sha256": "13b9a0d1e9928e4925de553dfe02ced094aeee262e58da3a3c5c57a30f6d5a21",
+      "git_blob_sha1": "bd9d2710a98b8f7c966d245c5f5455b9d801a505"
+    },
+    {
+      "path": "docs/audit_2026-11-06/preservation_check.json",
+      "bytes": 1974910,
+      "sha256": "17feec83685218e21f95bb9d4d7dad3d28ff2b278899f46969eb52128a6e3b7a",
+      "git_blob_sha1": "9677ef682d937d926367dd66f2506c1713456945"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/MANUSCRIPT_REVIEW.md",
+      "bytes": 3425,
+      "sha256": "17bf6cd0f0707c5bf5e0c9930e50bb78dbdde6f5e610799659536e3f7638084c",
+      "git_blob_sha1": "c4cb676cb2f322f9827f75b9871cf524228058eb"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/REPORT_zh.md",
+      "bytes": 11563,
+      "sha256": "f89fe8e59595635ea9b7c1234d24fb177592bff6b0721e272679dac6d39ab54d",
+      "git_blob_sha1": "253e5301d66ff6bcc3689f3fb39efa86dc8a190d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/acquire_point_metadata.py",
+      "bytes": 1271,
+      "sha256": "4dc401b04d75aee324d6ea8e3cafacd292eeb9c88d70ef55facc16f43d84a342",
+      "git_blob_sha1": "234174722890a745994c799ad1e4556a350082b3"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/checksums.json",
+      "bytes": 5242,
+      "sha256": "13a434c232a5d444fc13fcfca30e962cac204e533c6207a0acb8854c2294134a",
+      "git_blob_sha1": "416d0c9ca524dc95d97ab88be9ddeb29c89ed338"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/collocation_recheck.json",
+      "bytes": 1916,
+      "sha256": "a59da6560dbb6e424c4db540257ea4229588d2ed88126230e3ff92a120526902",
+      "git_blob_sha1": "6fe951136f67d00f8d209f4360d2d5a51a56a11d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/data_permissions.csv",
+      "bytes": 4649,
+      "sha256": "ab0fd5ec061bef62ecce0e96f7d728a4a58904684bbbc1d7e647048179d7a544",
+      "git_blob_sha1": "6ac2bf3d0547be415d7dcecebe4d4762d8c44708"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/directory_requests.json",
+      "bytes": 601,
+      "sha256": "0baa682706bbc07a8194bec17eea4486c19614f66035b46e992b406156ec2d3b",
+      "git_blob_sha1": "11ed2f550ffd12fe2e01dec82b0b613f9e8c5c75"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/duplicate_check_plan.json",
+      "bytes": 1112,
+      "sha256": "14295c2e18b89d919b21eb2f45579ecca16e840976d9702995419c9d32dcc9d7",
+      "git_blob_sha1": "f5ba58575e06812b0a24c74f6a15732f41b19e0b"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/duplicate_records.csv",
+      "bytes": 6022,
+      "sha256": "7e6ed24ccd821a16c3c422b87d0decd349daa227c2f66f57baab0d53b3197aac",
+      "git_blob_sha1": "8a3ba6d6d80478c70768ec6260551ffc0cced0ed"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/duplicate_sensitivity_all_metrics.csv",
+      "bytes": 83284,
+      "sha256": "b9b74f4d21b0b89b1c478a50d7e067f5bd3e4ee5c7d32d623f0f95434da643bd",
+      "git_blob_sha1": "9104513ffbd1ce94106468b9f78894030bc09ea6"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/duplicate_sensitivity_changes.csv",
+      "bytes": 78556,
+      "sha256": "682dc3c475c9e07ccde7d6e78f2488eccc49709e2d2be91406bd27e296218643",
+      "git_blob_sha1": "92f40873bbea287b8cfff09b9d9c3a0581f5abc8"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/fetch_icoads_probe.py",
+      "bytes": 2100,
+      "sha256": "1f562e786280521c70249dcaf34a1b172228052ad11388c238ec498c33229bfe",
+      "git_blob_sha1": "578d858cd85ceccc2578ac516567c7adbb9dfc3e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/icoads_2023.txt",
+      "bytes": 2388,
+      "sha256": "1d618566cc6b0441c2bcc4e156c150432c29dac3f547c566dff1e1b9e2096394",
+      "git_blob_sha1": "b21f4230d778cc8d536b4fd15dc670d0c5922709"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/icoads_202301.txt",
+      "bytes": 21890,
+      "sha256": "46e3d2eaaba2e324a0196f72b9655a698fcef0269dc063efbac03d4ff36a4c67",
+      "git_blob_sha1": "0d4daf6a705971fc7fda61fc269b2fdef032a3b4"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/icoads_20230101_candidate_lines.json",
+      "bytes": 27644,
+      "sha256": "2a9aa2c39cf90693bf0e07169ebd2e9d6a844f1e1a3eb531062df46b2e9517aa",
+      "git_blob_sha1": "642dc840c85451bdf38488f8590245767d778dfd"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/icoads_ncei.txt",
+      "bytes": 2426,
+      "sha256": "4640015a28cfe009e50f484bdb76f4981d6b44f251ddfd91de38df308c3c194d",
+      "git_blob_sha1": "95b58a822ef647a2d66569ba6e980f5826be644a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/icoads_probe_matches.csv",
+      "bytes": 16559,
+      "sha256": "76d6d4e579cb90d9865a9064573d27f22ed0384707baaeff772ba600e971edb1",
+      "git_blob_sha1": "9de0efa65530b68eff7877b333e93db60d398e70"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/icoads_probe_parsed.csv",
+      "bytes": 5521,
+      "sha256": "59d06c333a3df0b7fd26859240a8f852849ccbb07f29346e3c7b678d885691bf",
+      "git_blob_sha1": "5dbd2fb22746ede2bf4002b7363510eed99d486f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/icoads_probe_summary.json",
+      "bytes": 1789,
+      "sha256": "1785853fec362da82188df9fa3e63a828b73f5cf4f76e444767d31eae3a82a47",
+      "git_blob_sha1": "ef70ac6bd42641a43ecc478c5f57472c5e22da14"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/inventory_sources.py",
+      "bytes": 2059,
+      "sha256": "f339ff405a27bbc1cfec40d1fb70b03f03b02d467c13f26fade5291d4eb3df4e",
+      "git_blob_sha1": "f22a5e1ec9d62e7c08884e39760ec36ce92a0462"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/iquam_monthly_trace.csv",
+      "bytes": 16329,
+      "sha256": "619c6a8c1d3492efa83e1e56fff93fc9ba0b7270082467865db470c7eeddf1dc",
+      "git_blob_sha1": "51586c57d88103d1708fa4675c4459cf196fb803"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/kma_platform_registry.csv",
+      "bytes": 6707,
+      "sha256": "20e66c6b8f9cfdef92b486f0f180ce5fb050187877b30be53f1886d596168267",
+      "git_blob_sha1": "cc10430977697d105604a7753f75d91baa48ed93"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/kma_stations.txt",
+      "bytes": 66138,
+      "sha256": "9215dc93146ad14a68c0473110e308ca8f3d6d9a3fbc7f024985aa47f0f6d83f",
+      "git_blob_sha1": "f7b76959c8a244fb6b863bb4f8b8677a51c2c0c7"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/local_check_summary.json",
+      "bytes": 1653,
+      "sha256": "64b7146ca798601ee4c12db0d4ae97f5abf163b7cc00a1503c37b44bdac7e1c9",
+      "git_blob_sha1": "2aedaac7f0f6c0b1d26ecb50f5940f99f917a656"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/local_provenance_audit.py",
+      "bytes": 5602,
+      "sha256": "92a4a4f66603359b37772f923c583971e0eff6696190ba161e8ef72645ffd23f",
+      "git_blob_sha1": "eee8b432f3482910b68525434dea3219aab24d9e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/match_icoads_probe.py",
+      "bytes": 3469,
+      "sha256": "1fe9634fe52b118ac8e2b936eae9c8db5b81f48a95fbe2d27805f4fd4c867d1e",
+      "git_blob_sha1": "ff90443e8d755dce90b1c680370c30a2f89ed62e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/official_evidence.csv",
+      "bytes": 6934,
+      "sha256": "5714ca970bfc446da5f2dc298014ac064a8763f20b8e02032b11208a59c4dea8",
+      "git_blob_sha1": "198eb9849fdb3a22579d66abd660cf782a9ef282"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/oisst_file_trace.csv",
+      "bytes": 337895,
+      "sha256": "855db26a48215d0df8b99f768b8b7d03de7ba291dc203341dd9530a053fbe8c7",
+      "git_blob_sha1": "53cdbf4e79bc69ce9499c0bd9b15052ce7a73911"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/package_exclusions.txt",
+      "bytes": 1026,
+      "sha256": "a954abdb3da0633af6f2b5d965223cc23ce2f9cde28d20f59965e427bfaf13d8",
+      "git_blob_sha1": "56802b80742fcc182a14db29836f42200df4a5ac"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/platform_trace.csv",
+      "bytes": 48483,
+      "sha256": "68cb8f9aeae63752ff3c0a6bf1fba6d0670a8e63ce417e592f6171ff1e6a7d08",
+      "git_blob_sha1": "93dbaf431c61f9784a3b57e392ffcab97442e004"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/point_metadata_2200101_20230101.csv",
+      "bytes": 5217,
+      "sha256": "55f81d8f351c18a4aff4814c2592588ed20d23393886f39beb33e32a0665c26e",
+      "git_blob_sha1": "230b068fe0fbed637c00799fbdf4491a42f5d207"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/point_metadata_request.json",
+      "bytes": 5831,
+      "sha256": "4b997395078768659fa51d85cdbe9ffbea4154d4afac56a88879b82b600f1753",
+      "git_blob_sha1": "f189328622b8adadcb3a0e154f5b7afe2f5a6dde"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/probe_202301_metadata.json",
+      "bytes": 27651,
+      "sha256": "5ab65358b2ea5278005ee8f937aa919513418b3db813b78f666dcc8337e9c3f2",
+      "git_blob_sha1": "f463bc6d8e6c1c6d366b5b23fe78393b673396ef"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/probe_metadata.py",
+      "bytes": 721,
+      "sha256": "4a6863bd2eb46a66c16b5ea2eb4a43df283351b1f467547fc5fe0afbfad53842",
+      "git_blob_sha1": "c6b4060b575476430dde04892c8b097e0a2ea4e9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/record_overlap_scope.csv",
+      "bytes": 494,
+      "sha256": "7a1094b1a10d933489ccd32ed58595039004ac2fd559c3c5fd590225ea68f079",
+      "git_blob_sha1": "84e83c63e69514e47f16851112a4a65822b3f4f8"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/verify_collocations.py",
+      "bytes": 4081,
+      "sha256": "e90378971a08c2c72ffea75647e6967ee0b09ac83d2b1f928e0979264eb0f3c3",
+      "git_blob_sha1": "87d2f34840a2e182a310f31e87e881e6dcea570a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/provenance/write_evidence_tables.py",
+      "bytes": 12950,
+      "sha256": "587639433f3c01186c6a877aca148ce69757c7f88b0b3ce2e2201d5f7cf70ae5",
+      "git_blob_sha1": "8c5ca59b3e667def116ef0e2fa1526d9158fb44e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/remote_tree_4a1fcf.json",
+      "bytes": 100224,
+      "sha256": "e3f83cf2bf77d9622d6183647faf7a38c15e1261ece9c6603be9986f4c1c24cc",
+      "git_blob_sha1": "f5fa8b0dcf786b99923d8ba62d741da117f1b040"
+    },
+    {
+      "path": "docs/audit_2026-11-06/render_pdfs.cjs",
+      "bytes": 4126,
+      "sha256": "ca9e1194c7fe66a1433c77db005700b7b19dd7ee86bf5713cfb6cf5727009811",
+      "git_blob_sha1": "4c72e2f9fc1e4dc56d584fa60e8bbec026d3e89f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/FINAL_SUMMARY.json",
+      "bytes": 2772,
+      "sha256": "23c99438e88eb2636c02c46dcc3d05788a2c329fe530d446d511894b84b3b978",
+      "git_blob_sha1": "5bfbd5c01e8b2aab6edd65a049ec5faf47d6bddd"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/LEAKAGE_AND_AVAILABILITY.md",
+      "bytes": 6922,
+      "sha256": "d0fe1e95ea6d64007e6b176cf2f3ea8b3176f7582ab02483c0945eefd7ec5699",
+      "git_blob_sha1": "36ffe680ea96c9915c535f249474a203fa03d27b"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/README.md",
+      "bytes": 7785,
+      "sha256": "0e897ac3e28af3233d11df1d2c38e8e02fe92e5bf50290a8ccfa7c29d744bdce",
+      "git_blob_sha1": "eb1138e13af844cfff21d34da785aa0ecc382c7a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/REPRODUCE.md",
+      "bytes": 6903,
+      "sha256": "2e3cb1c02810fa548125e9aaec47d6e81a3e5dd6e91ad071d2ee49bf56dc0cdc",
+      "git_blob_sha1": "1cec475c7220645cb2cffe9df00671b259f26e54"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/annual_score_checks.csv",
+      "bytes": 1241134,
+      "sha256": "277791961c9c2b503a1f8db81732c66f3e3e516be83cc2a1fb16a39bf26b30ef",
+      "git_blob_sha1": "6bce830dd0c6c1a0a54acf5533934fe697f28f0e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/archive_identity.json",
+      "bytes": 1443,
+      "sha256": "3b6b5425229ced38c2056c5c5b9e52a1ac4b8198dd53b3acfc7bf27fd700e878",
+      "git_blob_sha1": "c239ebfc83ba1c101cfff593a15916ea5b4ac54c"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/archive_manifest_checks.csv",
+      "bytes": 43867,
+      "sha256": "78afc785c5a976572f698d7e5cc1f41bc97279452baa7ddb6b1f698f18d64243",
+      "git_blob_sha1": "e573f07954ec80c1c96362da014fbcfa489b3e18"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/check_research_storage_precision.py",
+      "bytes": 1580,
+      "sha256": "ffa21395c6c370d0c9b25c9f7f41a761ef14ef20079c802b565ec0afecc132aa",
+      "git_blob_sha1": "d34784520c71432bc6029d2ac476435eeb0e2fe0"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/checksums.json",
+      "bytes": 4738,
+      "sha256": "e391b2b98fa4acb15e5d6ec805920ff78608f47aab9e10626dc784fd12111fe8",
+      "git_blob_sha1": "a8f6ea563e37cbbde55ebb410eff9affecf74d28"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_constrained_install.log",
+      "bytes": 438,
+      "sha256": "3ed958876feb5dd7203eeccc7d308ac04cc2ed521725792038b989cdbb7bb5b4",
+      "git_blob_sha1": "9d6e5bfc8571deeded35cc1b00d845384e7e78dd"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_demo.log",
+      "bytes": 2037,
+      "sha256": "085fff23c88c67b8bd36c48730651e10e6f3bed530c34204f8c9c4347462b4f3",
+      "git_blob_sha1": "b8294b9277b6a4a6c207475a07f333c2d8ac8d73"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_empirical.log",
+      "bytes": 62,
+      "sha256": "8fadbb3c0e346b231831d96980382ae0b3bd1707dd60c3b4b8e2b7f8b8088f78",
+      "git_blob_sha1": "47b38c95a6a578b953b2355757ca5dcd97758c8a"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_empirical_check.py",
+      "bytes": 2050,
+      "sha256": "db181972e504b3d44a6a96086d48214afe917f8f2511a2d911672dcddd2014c5",
+      "git_blob_sha1": "e59abdf2aca3da8448c232f66325298b7fc21a39"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_empirical_results.csv",
+      "bytes": 2475,
+      "sha256": "ea0e44456859c80c830a011a44d1d7ed90b5768382ac0057dc9f6033e4dcb75c",
+      "git_blob_sha1": "ac04906b35c08c172d58788174cf7006d49cb5c1"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_environment.json",
+      "bytes": 9885,
+      "sha256": "928e9d4457dfcf2eea810453d978f9f9722d6de58183baf962b5a4f0f7645113",
+      "git_blob_sha1": "5d3735a9fab5aec44e6fa1c564e6256fb2e58e8e"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_exact_network_install.log",
+      "bytes": 3044,
+      "sha256": "043b111e7bf66db8a274ba05efbb9490ffcb55a9408e99b0250335f370796f69",
+      "git_blob_sha1": "77483e2c86da3aa39accde9ebed2bd1efcf100c6"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_install.log",
+      "bytes": 585,
+      "sha256": "28f1a243c37d5b329a15696c25d71e51e793a67063d9924c86bcf118c6a5696a",
+      "git_blob_sha1": "673dc040424755f3f1185091435eb48704f6b7ce"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_network_install.log",
+      "bytes": 1786,
+      "sha256": "afdcf1f5882c208ad5f6fb43ddbc750db6ab7ec1e21b601e170fbfe4913beeba",
+      "git_blob_sha1": "00165f1f5f0e51e55747856115cb24051b0bd73b"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_online_install.log",
+      "bytes": 3184,
+      "sha256": "615ec27e51caafb590330c0ecc83d45930edcc2e22140663adbd27492e142462",
+      "git_blob_sha1": "7f4f83a2b6b51506df355b886de936c96a6d1e00"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/clean_tests.log",
+      "bytes": 604,
+      "sha256": "93f079c294b5212ca15007c754e1c9c59842129416a219e2c7394a6d9a6ec61d",
+      "git_blob_sha1": "9c5f4a920989a465e536bef604d55041cd71388d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/confirmation_parameter_differences.json",
+      "bytes": 168,
+      "sha256": "426798b899feb50991e2f84d225f0a9f1318751b9fd21d77a4a1d4d7a67316a3",
+      "git_blob_sha1": "f59743209a6d947d0e8fb1dc265347722bdf1588"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/confirmation_rebuild.log",
+      "bytes": 3268,
+      "sha256": "0996caa235ba3a80eae26c62e9a00a9ee7aeb684baaf05ce767ebec643cd14f2",
+      "git_blob_sha1": "47d12b0aa07fc7b08959b836977ebc29467bfa55"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/confirmation_reconstruction_audit.json",
+      "bytes": 1652,
+      "sha256": "5c1fa6a28cf98f2ca1b2a3e529db61b8c05a758da981c07a2c5c64b8b65aaa05",
+      "git_blob_sha1": "d0226a0b19bf043e1284854e64ae0e6bc68aa03f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/destination_rebuild.log",
+      "bytes": 220,
+      "sha256": "e5d863bd5235a10886efc1515be1181a68087043d9f20fc3862827c2161c4aaa",
+      "git_blob_sha1": "46dba3336fa76d1445bf6c0c75f682b6433975a1"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/destination_rebuild_checks.csv",
+      "bytes": 6035,
+      "sha256": "6d185cc25e2973b25405c51a84439c65384348ef9da56f45a1ada08b8ff5c249",
+      "git_blob_sha1": "a80c77b282710628984762480bfe80db995426c8"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/destination_rebuild_record.json",
+      "bytes": 315,
+      "sha256": "567cacd3f1881cc31e1cd46dd765c18a78555facc71c888ba75d6a7b2148823c",
+      "git_blob_sha1": "56e594e0191925ee1c208983dccd3385fe821884"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/environment.json",
+      "bytes": 11025,
+      "sha256": "61b4d324b346319cdfe478a0a55a35ece644a4cd75538b4a0b53ddcaf36dbf98",
+      "git_blob_sha1": "7e70a59d33af247b327b725c9c59cb0555f99216"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/environment_constraints.txt",
+      "bytes": 2260,
+      "sha256": "815297ca7179e8ec0360c7b7517d94d8b8146bdf2ce37c013326b359e4915418",
+      "git_blob_sha1": "c4d528d563e9b6f93e78534156e04e843bf4bb1f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/flow_checks.log",
+      "bytes": 642,
+      "sha256": "6132410fd726416cb24055d43dc2aca65a00f24074add60f7a47a8d67548775c",
+      "git_blob_sha1": "5c299531f0fb4775d6b2cab523803d45bf9033fc"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/future_input_mutation.csv",
+      "bytes": 3061,
+      "sha256": "28695a6f5e488bdc78358c614790cf66a90a8926c153fb7c44b2842861469c16",
+      "git_blob_sha1": "23feefa42e2190c0dd7e15d26f2ea55608d883cd"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/input_hashes.json",
+      "bytes": 4353,
+      "sha256": "175be798e2b0fcd1be45750c7ada65f26d5fb38a09cc7bd92d675efb8492b237",
+      "git_blob_sha1": "aaf7e9f83958a25e57391ebed32778d7dbd40a12"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/integrate_matrix.py",
+      "bytes": 6606,
+      "sha256": "9f1e2380192fcb73a429da3ae95b6f19c641686ec53faa79668e0733e7178def",
+      "git_blob_sha1": "5e5c35c912183ad20f0bb0e02555ec69410ed729"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/isolated_tests.log",
+      "bytes": 603,
+      "sha256": "a82d8b4be839aab2d69d872f979d414d6f71b24a1f8afadbb73b0d62ccb08185",
+      "git_blob_sha1": "64ef777aa745242cfc97119cdc9346cd804fded2"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/matrix_summary.json",
+      "bytes": 484,
+      "sha256": "f25efa03dbaf62259534387cf1050c977ea55a06dbf5b32ed9bd7999afeb3fcb",
+      "git_blob_sha1": "24c2f447dfd30527271ce718ed97515e0d6ba5f9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/prediction_checks.csv",
+      "bytes": 48900,
+      "sha256": "15d3a34d20d45c0ffc2f272e50802db4a6d641682435a43f90109b18824b16d4",
+      "git_blob_sha1": "c5bd2d8278f450024161938c46ba75610df723f2"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/protocol.json",
+      "bytes": 1495,
+      "sha256": "27657099e32f6fa4411e014e6f2516a83ce143a52f105e16ecfeff8b69b5f924",
+      "git_blob_sha1": "7f474d9558ec0303557aef061aec1cb13974cb26"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/raw_sst_hashes.json",
+      "bytes": 97175,
+      "sha256": "e5f850bb920e2427cfe521754eccc7edcb3b246624186b0f2a68597e534e5f03",
+      "git_blob_sha1": "3b6d26dabf5b9e86f4bc0734dc4913bceead60b9"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/raw_to_regional_checks.csv",
+      "bytes": 302,
+      "sha256": "7d6361e45924d711333713725cc3bda8e5cac18169437ef2fdd3c52086f1c7e0",
+      "git_blob_sha1": "f72f141fec5279cd35e6c53665bdd8edb5b92bed"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/reproduction_matrix.csv",
+      "bytes": 802165,
+      "sha256": "4ece4038f2a2c2ecc4a3356836e00b6bc25b891bb3a1757b8e27a9d21bbbf50e",
+      "git_blob_sha1": "5d4235a29a129fdf80d23b8a6dd93bbf7a94292f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/research_refit.log",
+      "bytes": 464,
+      "sha256": "61c50f666eeeb72e71189d2967f6c4d31f1434c63c0f0ac396ca7284cff9d3f3",
+      "git_blob_sha1": "150b8d411738d0441a82fc44e4715265639adf16"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/research_refit_prediction_checks.csv",
+      "bytes": 71625,
+      "sha256": "c3ed77a9618e330ecb37f97bf1df42abab7cc4cbae55e47b5070ed7fa469e603",
+      "git_blob_sha1": "3636efad657e8a6cb2c3c088972d1f36f40ec2e7"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/research_refit_protocol.json",
+      "bytes": 492,
+      "sha256": "a0cc06f42436b3ead373f463f3e0b03f64c75507fbbac88095397108f303db2a",
+      "git_blob_sha1": "4f2de67740acf64145ad454b31b62df8ddde9668"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/research_storage_diagnostic.csv",
+      "bytes": 74333,
+      "sha256": "fc9a69651337b7386e9b3b3c842470142ccdc4f565b7dd0e1bdbd7175eb3b26f",
+      "git_blob_sha1": "11be111da00525756f842bc4621415977b3ffd8d"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/research_storage_diagnostic.log",
+      "bytes": 397,
+      "sha256": "18d3d07ca0c31b966faedb53b3b5138c53cfe7874037dbe92e821484bd3725a6",
+      "git_blob_sha1": "3d2271ef823fc4bd914bb57140d9db17030ab223"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/run_audit.log",
+      "bytes": 123,
+      "sha256": "12f16cbdcfcf71fd39b7218e11fc9afd20dd922deceba636d19b968fb1a412bc",
+      "git_blob_sha1": "ac3b5534c1445e29316517113903d98e3ead2f9f"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/run_audit.py",
+      "bytes": 11537,
+      "sha256": "ebe9b8880512c4189c1ac01f6b482987007ee2629eefa7767e1e74bf8e1651f1",
+      "git_blob_sha1": "9001e3c15c7f4cdd3fb2f14c3847e24dffd083e0"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/run_destination_rebuild.py",
+      "bytes": 1650,
+      "sha256": "29d40c419ff414ceb0502fb514e149f0947421f1ba9e72a3ae0003b0262b11a1",
+      "git_blob_sha1": "b0a77de586e90183c04493b03c1a5167b3893df3"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/run_flow_checks.py",
+      "bytes": 2631,
+      "sha256": "b8b460863cf10742a16d659e64302e2e9ebf6b72a2c5d5adf638205b50117194",
+      "git_blob_sha1": "418107b14de372ecaa03470aac5f698409041dbb"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/run_research_refits.py",
+      "bytes": 2388,
+      "sha256": "69ac4795152d5334a99c1d814666af9973d8d2ff487158eda6da5158d20d7e66",
+      "git_blob_sha1": "dce955cc52fe2436915a8a593cf3827eaf2f8c05"
+    },
+    {
+      "path": "docs/audit_2026-11-06/reproduction/summary.json",
+      "bytes": 273,
+      "sha256": "6a558f02c1726b663ff362cfa0f4ac9cc225c99fbf34165b5d8093c26489ba9a",
+      "git_blob_sha1": "fe43cc096154abdcb70a4b156fcc937fc2750212"
+    },
+    {
+      "path": "docs/audit_2026-11-06/revise_manuscript.py",
+      "bytes": 10755,
+      "sha256": "3ea1933b130edb62315ebc1da94be58a7feede81ce19447fc72dd38c687f5047",
+      "git_blob_sha1": "6a8062191774017212c61a7c03cf525a688f22af"
+    },
+    {
+      "path": "docs/audit_2026-11-06/spatial_extreme_dates_public.csv",
+      "bytes": 74329,
+      "sha256": "6c0fba6e57213905e2f69dd9ae7f3a951c2419c0e9571c4a8de2b8a30f22cb3d",
+      "git_blob_sha1": "5d5a4c575939c5e4b4a52bc65ac4ff7ede134fa6"
+    },
+    {
+      "path": "docs/audit_2026-11-06/verified_advantage_identity.csv",
+      "bytes": 2901,
+      "sha256": "3c71d6ceb6fbb6e9aff95be17a077cc0093c25a114e1549e25f3db83612bdf40",
+      "git_blob_sha1": "a7ea52667a678f7661e7572098306a8550a395d5"
+    },
+    {
+      "path": "docs/audit_2026-11-06/version_comparison.json",
+      "bytes": 74041,
+      "sha256": "4dc954d4dbc28c5f2aade57d42b2fc5148ad8ea323adfe6c12f6226276afeb7e",
+      "git_blob_sha1": "68cec5131931083e3ff521b92aa6c035d7644784"
+    }
+  ]
+}

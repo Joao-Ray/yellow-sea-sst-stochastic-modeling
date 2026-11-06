@@ -1,0 +1,24 @@
+{
+  "feature_mutation_cases": 36,
+  "feature_cases_passed": 36,
+  "raw_regional_checks": [
+    {
+      "domain": "yellow_bohai",
+      "n_dates": 6087,
+      "n_cells": 651,
+      "max_abs_difference_celsius": 0.0,
+      "tolerance": 1e-10,
+      "pass": true,
+      "origin": "cached source NetCDF + fixed polygon masks -> regional SST; no download rerun"
+    },
+    {
+      "domain": "northern_ecs",
+      "n_dates": 6087,
+      "n_cells": 230,
+      "max_abs_difference_celsius": 0.0,
+      "tolerance": 1e-10,
+      "pass": true,
+      "origin": "cached source NetCDF + fixed polygon masks -> regional SST; no download rerun"
+    }
+  ]
+}

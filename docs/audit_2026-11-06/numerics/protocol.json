@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "recorded_utc": "2026-11-06T14:10:34.868411+00:00",
+  "scope": "New retrospective audit, not the unlocated historical 18-comparison experiment and not a prospective scientific test. Saved before the scored runs. One pilot current-environment fit and climate-coefficient comparison was performed to measure feasibility; it revealed non-bit-identical recomputed versus archived climate coefficients; no forecast score used to choose scope.",
+  "domains": [
+    "yellow_bohai",
+    "northern_ecs"
+  ],
+  "horizons": [
+    1,
+    7,
+    30
+  ],
+  "representations": [
+    "raw",
+    "seasonal_anomaly"
+  ],
+  "groups": [
+    "sst",
+    "sst_heat",
+    "sst_heat_wind"
+  ],
+  "training_end": "2019-12-31",
+  "selection": "Reuse archived source-selected hyperparameters; no reselection",
+  "contexts": [
+    "source_local",
+    "destination_local",
+    "source_transfer"
+  ],
+  "test_periods": {
+    "2023-2025": [
+      "2023-01-01",
+      "2025-12-31"
+    ],
+    "2026-Jan-Aug": [
+      "2026-01-01",
+      "2026-08-31"
+    ]
+  },
+  "skip_rule": "2026 only for sst group; unavailable complete forcing is not filled",
+  "families": [
+    "ExtraTreesRegressor"
+  ],
+  "tree_estimators": 200,
+  "random_seed": 20261016,
+  "tree_n_jobs": 2,
+  "blas_threads": 1,
+  "variants": [
+    "current_refit",
+    "same_environment_repeat",
+    "equivalent_seasonal_sum",
+    "sst_intercept_nextafter_positive",
+    "sst_intercept_nextafter_negative"
+  ],
+  "baseline": "Recompute training climatologies from upstream CSV parsed round_trip, retaining archived input dates and sorted feature columns; use source-selected archived hyperparameters. Score current_refit against both archived predictions and its paired variants.",
+  "equivalent_seasonal_sum": "Replace seasonal design @ coefficients with np.sum(design * coefficients[None,:],axis=1), retaining coefficients and scales. This is algebraically equivalent, not guaranteed numerically identical. Apply to SST and all forcing driver cycles; no other changes.",
+  "perturbation": "For each local climate only move SST harmonic intercept coefficient [0] one representable float64 step toward +/-infinity; coefficients other than [0] and all normalization scales fixed. Exact repr and hex stored. Source/destination both perturbed by same direction in transfer context.",
+  "raw_control": "All five variants retained even though climate not used by raw design or decode; this is a negative control",
+  "environment_comparison": "Archived climate parameters and tree structures versus regenerated current environment; CSV round_trip versus default parsing is diagnosed without treating default parsing as an approved fix. Historical BLAS/package configuration is not established by this comparison.",
+  "metrics": [
+    "RMSE",
+    "MAE",
+    "bias",
+    "RMSE_skill_vs_local_anomaly_persistence",
+    "abs_prediction_difference_quantiles_0_0.5_0.9_0.95_0.99_1",
+    "max_difference_date",
+    "seasonal_difference_distribution",
+    "rank_among_same_representation_fitting_domain_horizon_archived_family_group"
+  ],
+  "uncertainty": {
+    "replicates": 1999,
+    "circular_calendar_block_days": [
+      30,
+      60
+    ],
+    "seed": 20261106,
+    "pairing": "Keep observed/current/variant/baseline on identical target dates, same resampled date positions for all losses. Regional predictions already aggregate fixed spatial support; no pseudo-independent cell bootstrap. Pointwise descriptive 95% intervals, no p-values or confirmatory multiple-test claim.",
+    "summaries": [
+      "RMSE(variant)-RMSE(current)",
+      "skill(variant)-skill(current)",
+      "skill(current)",
+      "skill(variant)"
+    ]
+  },
+  "reporting": "All configured fits/scores retained. Numerical failure never silently dropped. No global error bound, no claim that rounding/seed/thread changes fixes a root cause. Original archived files unchanged. EOF spatial ensemble is outside this specific regional anomaly-tree audit and cannot inherit its stability conclusions.",
+  "code_head": "fcc072f154d9800f21ea5bfbfb0c464b030707f4"
+}

@@ -1,0 +1,73 @@
+completed current_refit h 1 elapsed 19.3
+completed current_refit h 7 elapsed 25.5
+completed current_refit h 30 elapsed 30.4
+completed same_environment_repeat h 1 elapsed 36.4
+completed same_environment_repeat h 7 elapsed 44.2
+completed same_environment_repeat h 30 elapsed 50.9
+completed equivalent_seasonal_sum h 1 elapsed 58.9
+completed equivalent_seasonal_sum h 7 elapsed 65.7
+completed equivalent_seasonal_sum h 30 elapsed 72.6
+completed single_intercept_nextafter_positive h 1 elapsed 80.9
+completed single_intercept_nextafter_positive h 7 elapsed 88.8
+completed single_intercept_nextafter_positive h 30 elapsed 96.5
+completed single_intercept_nextafter_negative h 1 elapsed 106.6
+completed single_intercept_nextafter_negative h 7 elapsed 115.8
+completed single_intercept_nextafter_negative h 30 elapsed 122.9
+completed all_intercepts_nextafter_positive h 1 elapsed 131.9
+completed all_intercepts_nextafter_positive h 7 elapsed 140.6
+completed all_intercepts_nextafter_positive h 30 elapsed 148.5
+completed all_intercepts_nextafter_negative h 1 elapsed 161.8
+completed all_intercepts_nextafter_negative h 7 elapsed 175.0
+completed all_intercepts_nextafter_negative h 30 elapsed 185.0
+{
+  "completed_utc": "2026-11-06T14:19:17.931639+00:00",
+  "elapsed_seconds": 198.57540822029114,
+  "fits": 21,
+  "scores": 126,
+  "original_archives_unchanged": true,
+  "max_abs_grid_prediction_difference": 0.05999135971069336,
+  "max_abs_precast_prediction_difference": 0.05999135448697235,
+  "max_abs_rmse_difference": 0.0013376556308357657,
+  "max_current_vs_archive_grid_difference": 0.0,
+  "ranking_changes": 1,
+  "baseline_skill_sign_changes": 0,
+  "by_variant": [
+    {
+      "variant": "all_intercepts_nextafter_negative",
+      "max_grid_delta": 0.05999135971069336,
+      "max_rmse_delta": 0.0013376556308357657
+    },
+    {
+      "variant": "all_intercepts_nextafter_positive",
+      "max_grid_delta": 0.05337715148925781,
+      "max_rmse_delta": 0.000972854479145302
+    },
+    {
+      "variant": "current_refit",
+      "max_grid_delta": 0.0,
+      "max_rmse_delta": 0.0
+    },
+    {
+      "variant": "equivalent_seasonal_sum",
+      "max_grid_delta": 0.053150177001953125,
+      "max_rmse_delta": 0.0011256603209726102
+    },
+    {
+      "variant": "same_environment_repeat",
+      "max_grid_delta": 0.0,
+      "max_rmse_delta": 0.0
+    },
+    {
+      "variant": "single_intercept_nextafter_negative",
+      "max_grid_delta": 0.04215049743652344,
+      "max_rmse_delta": 0.00036275654886064324
+    },
+    {
+      "variant": "single_intercept_nextafter_positive",
+      "max_grid_delta": 0.027820587158203125,
+      "max_rmse_delta": 0.0003705438417505036
+    }
+  ],
+  "scope": "Separate pre-run retrospective audit of the source-region EOF ExtraTrees main comparison. No scoring results from this new experiment viewed before saving. Does not replace earlier regional protocol.",
+  "limitation": "Locked seasonal field/EOF basis retained; no refit of eigenvectors, no numerical sensitivity study of buoy matching, no original historical 18-group reconstruction, no original roundoff root cause identified."
+}

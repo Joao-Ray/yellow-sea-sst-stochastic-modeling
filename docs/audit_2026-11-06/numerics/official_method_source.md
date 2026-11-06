@@ -1,0 +1,5 @@
+# Numeric implementation source checked on 2026-11-06
+
+[scikit-learn 1.7.2 ExtraTreesRegressor documentation](https://scikit-learn.org/1.7/modules/generated/sklearn.ensemble.ExtraTreesRegressor.html), `fit` parameters X; `predict` parameters X; `n_jobs` and `random_state`. The installed version is 1.7.2. The official API documentation states that training and prediction input X is converted internally to float32 and that the ensemble output averages its constituent trees. The installed `_forest.py` independently confirms DTYPE conversion during input validation. This justifies recording both float64 preprocessing arrays and float32 model inputs; it does not establish why any historical run differed. Tree thresholds and values are inspected directly from each fitted estimator.
+
+Relevant local code: `.venv/lib/python3.11/site-packages/sklearn/ensemble/_forest.py`, validation near line 365 and prediction near line 1062 in this installed copy. Local dependency files are not added to source distribution. The package version and installed package list accompany the audit.

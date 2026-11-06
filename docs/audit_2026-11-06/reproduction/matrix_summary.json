@@ -1,0 +1,14 @@
+{
+  "matrix_rows": 1764,
+  "phase_counts": {
+    "destination_validation": 468,
+    "confirmation": 378,
+    "anomaly_transfer": 330,
+    "research": 216,
+    "process_transfer": 162,
+    "publication": 120,
+    "insitu": 84,
+    "validation": 6
+  },
+  "note": "One row per scored daily archive and region/lead/model/context/period/target/pass; annual-only rows and pooled rows may describe different supports. No status means full fresh-download end-to-end empirical replication."
+}

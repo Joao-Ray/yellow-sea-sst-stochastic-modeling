@@ -1,0 +1,17 @@
+{
+  "created_date": "2026-11-06",
+  "stage": "saved before rescoring; exact-duplicate counts already inspected",
+  "label": "retrospective data-processing sensitivity, not a new confirmatory test",
+  "domains": ["source", "northern_ecs"],
+  "horizons": [1,7,30],
+  "models": "all models present in each frozen forecast archive",
+  "passes": ["nighttime","daytime"],
+  "targets": ["iQuam_buoys","matched_OISST"],
+  "duplicate_key": ["platform_type","platform_id","time","lat","lon","sst"],
+  "keep": "first stored record; no approximate or alias-based merge",
+  "weighting": "original: average losses within platform/date, then platforms within date, then dates",
+  "metrics": ["RMSE","MAE","bias","RMSE skill against fixed domain baseline"],
+  "fixed_baselines": {"source":"grid_anomaly_persistence", "northern_ecs":"grid_source_ar1"},
+  "outputs": "all full-vs-deduplicated metrics and all duplicate records, with original files unchanged",
+  "uncertainty": "paired deterministic processing comparison only; no p values or independence claims; inferential model comparison remains original date-block design"
+}

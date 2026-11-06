@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "recorded_utc": "2026-11-06T14:14:30.165546+00:00",
+  "scope": "Separate pre-run retrospective audit of the source-region EOF ExtraTrees main comparison. No scoring results from this new experiment viewed before saving. Does not replace earlier regional protocol.",
+  "domain": "yellow_bohai fixed 651 cells only; no destination spatial tree model exists in this archive",
+  "horizons": [
+    1,
+    7,
+    30
+  ],
+  "model": "eof_extra_trees",
+  "base": "Locked 2010-2019 seasonal field and EOF basis, archived selected hyperparameters, refit trees only using same calendar and raw cached OISST cells. Do not refit/reselect EOF basis.",
+  "variants": [
+    "current_refit",
+    "same_environment_repeat",
+    "equivalent_seasonal_sum",
+    "single_intercept_nextafter_positive",
+    "single_intercept_nextafter_negative",
+    "all_intercepts_nextafter_positive",
+    "all_intercepts_nextafter_negative"
+  ],
+  "perturbation": "single = seasonal coefficients[0,0], the intercept at first stored fixed cell (not selected from outcomes); all = every cell intercept [0,:] stepped independently once. Exact hex lists stored. Other coefficients, EOF basis, weights, seed, tree count and training/scoring dates fixed. Equivalent sum changes only harmonic cycle evaluation from matmul to sequential coefficient-column addition, retaining all model parameters.",
+  "environment": "same as regional experiment, all BLAS/OpenMP environment controls=1, original ExtraTrees n_jobs=2 and original random seed",
+  "targets": [
+    "full_grid_OISST",
+    "matched_grid_AMSR2 ascending",
+    "matched_grid_AMSR2 descending"
+  ],
+  "periods": [
+    "2023-2025",
+    "2026-Jan-Aug"
+  ],
+  "external": "Use every originally scored quality-screened AMSR2 day and same fixed mask/minimum20 cells, validate cache subset hashes; every date equal weight, cosine latitude normalized inside available cell support. No outcome filtering.",
+  "score_precision": "Reconstructed forecasts cast to float32 exactly as original archive; also retain pre-cast float64 maximum difference.",
+  "metrics": [
+    "daily/cell absolute difference quantiles",
+    "max date latitude longitude",
+    "RMSE",
+    "MAE",
+    "bias",
+    "skill against unchanged grid_anomaly_persistence",
+    "rank versus original seven archived models",
+    "seasonal differences"
+  ],
+  "uncertainty": {
+    "replicates": 1999,
+    "circular_calendar_block_days": [
+      30,
+      60
+    ],
+    "seed": 20261106,
+    "pairing": "Pair full spatial weighted loss per calendar date between current and variant and fixed baseline. Whole dates resampled; never treat cells independent. Missing matched-instrument dates preserved as missing on daily calendar.",
+    "scope": "descriptive pointwise percentile intervals for RMSE difference, baseline skills and difference; not a new significance test."
+  },
+  "outputs": "complete daily paired losses, grid prediction delta NPZ and current forecasts NPZ, scores/ranks/intervals, structural hashes and exact parameter changes; all original frozen files remain unchanged",
+  "limits": "Local representable-neighbor probes only, no universal stability bound or proof of original root cause. Same-environment repeat is one rerun per horizon."
+}

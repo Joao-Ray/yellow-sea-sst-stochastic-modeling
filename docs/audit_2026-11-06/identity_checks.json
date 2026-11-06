@@ -1,0 +1,10 @@
+{
+  "daily_rows_decomposition": 6600,
+  "daily_rows_advantage": 6600,
+  "loss_identity_max_abs_celsius2": 2.1316282072803006e-14,
+  "aggregation_identity_max_abs_celsius2": 1.4210854715202004e-14,
+  "advantage_identity_max_abs_celsius2": 2.042810365310288e-14,
+  "same_key_order": true,
+  "scope": "Current independent recomputation from archived daily CSV terms; not a new extraction or independent physical validation.",
+  "tolerance_celsius2": 1e-10
+}

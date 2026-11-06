@@ -1,0 +1,74 @@
+{
+  "audit_date": "2026-11-06",
+  "matrix_rows": 1764,
+  "score_checks": 5100,
+  "first_float64_csv_score_failures": 864,
+  "research_dtype_diagnostic": {
+    "rows": 864,
+    "max_abs_rmse_mae_bias_difference_after_original_dtype_restoration": 0,
+    "initial_failures_retained": true
+  },
+  "nonresearch_score_max_abs_difference": 3.552713678800501e-15,
+  "regional_replay_ridge_refit_baseline_checks": {
+    "n": 372,
+    "all_passed_1e_10": true,
+    "max_abs_difference": 3.836930773104541e-13
+  },
+  "research_refit_and_temporal_replay": {
+    "n": 438,
+    "all_passed_1e_10": true,
+    "max_abs_difference": 9.237055564881302e-14
+  },
+  "confirmation": {
+    "forecast_cube_byte_exact": true,
+    "tree_models_byte_exact": true,
+    "selection_csv_byte_exact": true,
+    "all_output_bytes_exact": false,
+    "parameter_difference": "VAR spectral radius only: 1.7763568394002505e-15"
+  },
+  "destination_grid_rebuild": {
+    "n": 39,
+    "all_passed_1e_10": true,
+    "max_abs_difference": 4.973799150320701e-14
+  },
+  "tree_refit_numerics": {
+    "n": 72,
+    "comparisons_with_prediction_difference_over_1e_10": 9,
+    "max_abs_difference": 0.0983331118575776,
+    "scope": "seasonal_anomaly sst_heat_wind refits with re-estimated preprocessing still differ; separate archived-preprocessing refit diagnosis succeeds",
+    "archived_preprocessing_diagnosis": {
+      "estimators_refit": 6,
+      "evaluation_comparisons": 9,
+      "all_prediction_checks_within_1e_10": true,
+      "all_tree_arrays_exact": true,
+      "max_abs_prediction_difference": 3.552713678800501e-15,
+      "evidence": "../numerics/archive_climate_retrain.csv",
+      "original_preprocessing_last_bit_origin_resolved": false,
+      "supersedes_reestimated_preprocessing_failures": false,
+      "scope": "conditional training reproduction with archived climate coefficients and scales; not complete upstream raw-input reconstruction"
+    }
+  },
+  "fresh_environment": {
+    "installed": true,
+    "installed_versions_equal_original": true,
+    "copied_source_hashes_equal_original": true,
+    "tests_passed": 118,
+    "warning": "netCDF4/NumPy ndarray-size import warning persists",
+    "demo_completed": true,
+    "empirical_checks": 48,
+    "empirical_max_abs_difference": 5.3290705182007514e-14,
+    "empirical_models": [
+      "ar_day",
+      "ar_harmonic",
+      "ar_harmonic_trend",
+      "climatology",
+      "persistence",
+      "raw_persistence",
+      "ridge_harmonic_trend",
+      "trend_seasonal"
+    ],
+    "scope": "same-platform fresh exact environment; original source 2023-2025 fold only; archived explicit daily aggregate; no complete empirical raw acquisition rerun"
+  },
+  "processed_archive_hashes_verified": 219,
+  "complete_all_models_end_to_end_reproduction": false
+}

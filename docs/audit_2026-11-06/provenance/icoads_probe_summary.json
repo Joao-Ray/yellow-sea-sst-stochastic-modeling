@@ -1,0 +1,34 @@
+{
+  "investigation_date": "2026-11-06",
+  "design": "first accepted date and platform 2200101 selected for explicit provider registry match; only this platform/day queried, no score-based choice",
+  "platform": "2200101",
+  "date": "2023-01-01",
+  "iquam_records": 24,
+  "accepted_scoring_record_pass_counts": {
+    "daytime": 10,
+    "nighttime": 14
+  },
+  "iquam_creation_time_attribute": "Thu Feb 16 12:51:45 2023 (timezone not embedded)",
+  "icoads_core_id_records": 44,
+  "candidate_pairs_on_exact_utc": 44,
+  "matched_pairs_at_source_precision": 44,
+  "unique_iquam_rows_matched": 24,
+  "max_abs_lat_diff": 0.0,
+  "max_abs_lon_diff": 0.0,
+  "max_abs_temperature_diff_c": 1.8310546852084997e-05,
+  "iquam_upstream_source": [
+    "FNMOC"
+  ],
+  "depth_values": [
+    -1.0
+  ],
+  "icoads_url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/nrt/daily/2023/01/icoads3.0.2_daily_total_updated_d20230101_c20231012.dat.gz",
+  "icoads_response_sha256": "3fe26028748cb0351e37dbdce870f90471bfa625073b8d3147966b365f3a5f6c",
+  "imma_document": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/doc/R3.0-imma1_short.pdf",
+  "imma_locator": "Table C0 p33; field units pp48,58",
+  "match_tolerance": "UTC exact; platform ID exact (no alias needed); latitude/longitude half of ICOADS 0.01deg unit; SST half of ICOADS 0.1C unit; preserves float32 Kelvin conversion",
+  "input_stream_overlap": "confirmed overlap in archived ICOADS daily stream for this platform/date",
+  "oisst_accepted_input_or_bias_correction_overlap": "insufficient evidence: archived daily file updated 2023-10-12 is not an OISST acceptance log or necessarily the January operational vintage",
+  "excluded_scope": "none",
+  "root_originals_unchanged": true
+}

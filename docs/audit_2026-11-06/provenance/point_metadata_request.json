@@ -1,0 +1,168 @@
+{
+  "url": "https://star.nesdis.noaa.gov/pub/socd/sst/iquam/v2.10/202301-STAR-L2i_GHRSST-SST-iQuam-V2.10-v01.0-fv02.0.nc",
+  "etag": "\"12929ae6-61c59de15f35d\"",
+  "bytes": 24117248,
+  "range_records": [
+    {
+      "start": 0,
+      "end": 1048575,
+      "sha256": "f5ca51bdca451b00872b08f00e34c9f76b91d9b8b27f59189b6a8593b2002e24",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 223346688,
+      "end": 224395263,
+      "sha256": "624cbc70c39ca9fcfe5326e7888009ad81ce3799c210a7b1f94445a9de2f6fda",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 230686720,
+      "end": 231735295,
+      "sha256": "1c99c6fa01a0c1b3c3484369e71447b56145a9ec9e204ab2dbc3109011888f4b",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 253755392,
+      "end": 254803967,
+      "sha256": "2b900564bcf0e2ca2b48eacf909a17aa0155546e7134eed3562c6d3a817a50f0",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 236978176,
+      "end": 238026751,
+      "sha256": "11d0a8b43e25c938a481224a770c8712a47b3fd9b8af88ec478501205c2a803d",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 231735296,
+      "end": 232783871,
+      "sha256": "5d1f8a3064ae365ed4b6586cbf3c8668b65b25c661208ee5824d839d718a0c94",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 238026752,
+      "end": 239075327,
+      "sha256": "755061dc7f7c04315f6c68810402190ce03caa54079e3616cd9da8459f6a86a8",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 239075328,
+      "end": 240123903,
+      "sha256": "065e31340147dce705f681e85303bdb3da06948dee17416e9a3561608e7719c2",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 232783872,
+      "end": 233832447,
+      "sha256": "a6c584530ac8c7da263db65a87eab67c558b378aaa402e9e1db56bfd5102187e",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 220200960,
+      "end": 221249535,
+      "sha256": "d6bc842e94b2a0222570dcf537c6a20dbfd7ffdcdac781a7a3fc2c1a682e97d8",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 6291456,
+      "end": 7340031,
+      "sha256": "ff0be6db86f23a22ebc8fef23049d20048229893c2bc1e5d70cac6d81994964c",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 29360128,
+      "end": 30408703,
+      "sha256": "a05e567472515d63012018d54709295ffe99c89ddcfd70f97885afe523d58923",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 12582912,
+      "end": 13631487,
+      "sha256": "1de1b796ddc23993289bebde77c59108c6be054862d35d1b963fb13a6942ac20",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 13631488,
+      "end": 14680063,
+      "sha256": "7f4b5228bc9dee2085d2de3c3822a8059166ef92af46782890e3de0a4c4e86a7",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 7340032,
+      "end": 8388607,
+      "sha256": "4b5bb8dbe45fbc2dc63f9972218c05ad58f98f27c52c7675c346ca78229fc1b9",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 3145728,
+      "end": 4194303,
+      "sha256": "11c6aa66201fe03b2c0345d44b835d2f229573ba7d497eb900ce24c9ef4bb86a",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 4194304,
+      "end": 5242879,
+      "sha256": "8b71fe16bfd36899906977b7177a11c3774722302483f0ab14954bb7c083b5e6",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 1048576,
+      "end": 2097151,
+      "sha256": "79f68b349314cf81ac0264b27c68374b01c38ca1e032ccefbf3b4f1f247562de",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 216006656,
+      "end": 217055231,
+      "sha256": "32f288ecef3e2c23a11888c5f87159fd131bcc092da682033e3f56f7684ad922",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 218103808,
+      "end": 219152383,
+      "sha256": "b7396590099c25b0bfd5c5cc967227c8e217495a10f7f22ade4dcbba528fe952",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 217055232,
+      "end": 218103807,
+      "sha256": "bc0036fba4b3d9694dc3f4e041ce636e742eb7ef01adfb1b3fbc3d4c9f43e235",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 308281344,
+      "end": 309329919,
+      "sha256": "90918dc4d736164f05f8e05d19052108ecaf5fb0db667439145c1acbf9f52c72",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    },
+    {
+      "start": 310378496,
+      "end": 311427071,
+      "sha256": "9624106b6baa5562dec8865561ce74ef067bc9968ca8846576579fb77d4e733c",
+      "etag": "\"12929ae6-61c59de15f35d\"",
+      "last_modified": "Wed, 03 Jul 2024 15:56:03 GMT"
+    }
+  ]
+}

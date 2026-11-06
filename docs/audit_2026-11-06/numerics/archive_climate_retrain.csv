@@ -1,0 +1,10 @@
+domain,fitting,horizon_days,period,group,representation,n_days,max_abs_prediction_difference,n_diff_over_1e_10,tree_array_different_count,rmse_archive,rmse_diagnostic
+yellow_bohai,source_local,1,2023-2025,sst_heat_wind,seasonal_anomaly,1096,0.0,0,0,0.14920764355517513,0.14920764355517513
+northern_ecs,destination_local,1,2023-2025,sst_heat_wind,seasonal_anomaly,1096,0.0,0,0,0.18113756571652817,0.18113756571652817
+northern_ecs,source_transfer,1,2023-2025,sst_heat_wind,seasonal_anomaly,1096,0.0,0,0,0.16700102116972126,0.16700102116972126
+yellow_bohai,source_local,7,2023-2025,sst_heat_wind,seasonal_anomaly,1096,0.0,0,0,0.6039690564392305,0.6039690564392305
+northern_ecs,destination_local,7,2023-2025,sst_heat_wind,seasonal_anomaly,1096,3.552713678800501e-15,0,0,0.6521507341245552,0.6521507341245552
+northern_ecs,source_transfer,7,2023-2025,sst_heat_wind,seasonal_anomaly,1096,3.552713678800501e-15,0,0,0.6744206515670756,0.6744206515670756
+yellow_bohai,source_local,30,2023-2025,sst_heat_wind,seasonal_anomaly,1096,3.552713678800501e-15,0,0,0.7366415115591931,0.7366415115591931
+northern_ecs,destination_local,30,2023-2025,sst_heat_wind,seasonal_anomaly,1096,0.0,0,0,0.8983439606642307,0.8983439606642307
+northern_ecs,source_transfer,30,2023-2025,sst_heat_wind,seasonal_anomaly,1096,0.0,0,0,0.8562063279126756,0.8562063279126756

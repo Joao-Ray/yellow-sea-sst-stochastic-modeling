@@ -1,0 +1,22 @@
+Matplotlib is building the font cache; this may take a moment.
+SYNTHETIC DEMO — not observational research results
+     split  horizon_days       model   n      mae     rmse  coverage_95  rmse_skill_vs_persistence
+      test             1         ar1 730 0.190481 0.238330     0.895890                   0.005717
+      test             1 climatology 730 0.825190 0.976559          NaN                  -3.074078
+      test             1 persistence 730 0.192172 0.239701          NaN                   0.000000
+      test             7         ar1 730 0.464635 0.574496     0.908219                   0.038029
+      test             7 climatology 730 0.825190 0.976559          NaN                  -0.635210
+      test             7 persistence 730 0.478144 0.597207          NaN                   0.000000
+      test            30         ar1 730 0.729498 0.894308     0.849315                   0.128779
+      test            30 climatology 730 0.825190 0.976559          NaN                   0.048651
+      test            30 persistence 730 0.807643 1.026499          NaN                   0.000000
+validation             1         ar1 718 0.196723 0.250359     0.887187                   0.007424
+validation             1 climatology 718 0.798387 0.970011          NaN                  -2.845720
+validation             1 persistence 718 0.197401 0.252231          NaN                   0.000000
+validation             7         ar1 712 0.477742 0.599538     0.875000                   0.047886
+validation             7 climatology 712 0.800570 0.972748          NaN                  -0.544800
+validation             7 persistence 712 0.491165 0.629692          NaN                   0.000000
+validation            30         ar1 707 0.759358 0.913806     0.842999                   0.169002
+validation            30 climatology 707 0.807014 0.976862          NaN                   0.111660
+validation            30 persistence 707 0.906712 1.099649          NaN                   0.000000
+Report: data/processed/demo/summary.md

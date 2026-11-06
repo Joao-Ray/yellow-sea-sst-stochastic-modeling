@@ -1,5 +1,7 @@
 # Yellow Sea SST Stochastic Modeling
 
+> 2026-11-06 evidence audit: this is a retrospective SST archive study and remains a research draft. Data independence, issue-time availability and numerical reconstruction are explicitly bounded. [Read the current audit and revised manuscript guide](docs/audit_2026-11-06/AUDIT_REPORT_zh.md).
+
 ## Latest support check — 30 October 2026
 
 The [buoy robustness analysis](docs/BUOY_ROBUSTNESS_zh.md) reproduces every prior

@@ -1,0 +1,137 @@
+completed raw__trees__sst__h1 current_refit elapsed_s 19.8
+completed raw__trees__sst__h1 same_environment_repeat elapsed_s 26.5
+completed raw__trees__sst__h1 equivalent_seasonal_sum elapsed_s 31.8
+completed raw__trees__sst__h1 sst_intercept_nextafter_positive elapsed_s 38.3
+completed raw__trees__sst__h1 sst_intercept_nextafter_negative elapsed_s 43.7
+completed raw__trees__sst__h7 current_refit elapsed_s 51.2
+completed raw__trees__sst__h7 same_environment_repeat elapsed_s 58.8
+completed raw__trees__sst__h7 equivalent_seasonal_sum elapsed_s 66.6
+completed raw__trees__sst__h7 sst_intercept_nextafter_positive elapsed_s 74.1
+completed raw__trees__sst__h7 sst_intercept_nextafter_negative elapsed_s 80.9
+completed raw__trees__sst__h30 current_refit elapsed_s 85.2
+completed raw__trees__sst__h30 same_environment_repeat elapsed_s 90.6
+completed raw__trees__sst__h30 equivalent_seasonal_sum elapsed_s 96.1
+completed raw__trees__sst__h30 sst_intercept_nextafter_positive elapsed_s 106.6
+completed raw__trees__sst__h30 sst_intercept_nextafter_negative elapsed_s 113.4
+completed raw__trees__sst_heat__h1 current_refit elapsed_s 122.2
+completed raw__trees__sst_heat__h1 same_environment_repeat elapsed_s 141.5
+completed raw__trees__sst_heat__h1 equivalent_seasonal_sum elapsed_s 155.8
+completed raw__trees__sst_heat__h1 sst_intercept_nextafter_positive elapsed_s 168.6
+completed raw__trees__sst_heat__h1 sst_intercept_nextafter_negative elapsed_s 177.2
+completed raw__trees__sst_heat__h7 current_refit elapsed_s 183.8
+completed raw__trees__sst_heat__h7 same_environment_repeat elapsed_s 190.0
+completed raw__trees__sst_heat__h7 equivalent_seasonal_sum elapsed_s 196.0
+completed raw__trees__sst_heat__h7 sst_intercept_nextafter_positive elapsed_s 206.1
+completed raw__trees__sst_heat__h7 sst_intercept_nextafter_negative elapsed_s 211.7
+completed raw__trees__sst_heat__h30 current_refit elapsed_s 219.0
+completed raw__trees__sst_heat__h30 same_environment_repeat elapsed_s 227.9
+completed raw__trees__sst_heat__h30 equivalent_seasonal_sum elapsed_s 233.5
+completed raw__trees__sst_heat__h30 sst_intercept_nextafter_positive elapsed_s 239.9
+completed raw__trees__sst_heat__h30 sst_intercept_nextafter_negative elapsed_s 245.7
+completed raw__trees__sst_heat_wind__h1 current_refit elapsed_s 250.8
+completed raw__trees__sst_heat_wind__h1 same_environment_repeat elapsed_s 255.6
+completed raw__trees__sst_heat_wind__h1 equivalent_seasonal_sum elapsed_s 260.1
+completed raw__trees__sst_heat_wind__h1 sst_intercept_nextafter_positive elapsed_s 266.7
+completed raw__trees__sst_heat_wind__h1 sst_intercept_nextafter_negative elapsed_s 272.8
+completed raw__trees__sst_heat_wind__h7 current_refit elapsed_s 278.7
+completed raw__trees__sst_heat_wind__h7 same_environment_repeat elapsed_s 284.6
+completed raw__trees__sst_heat_wind__h7 equivalent_seasonal_sum elapsed_s 290.8
+completed raw__trees__sst_heat_wind__h7 sst_intercept_nextafter_positive elapsed_s 296.2
+completed raw__trees__sst_heat_wind__h7 sst_intercept_nextafter_negative elapsed_s 302.4
+completed raw__trees__sst_heat_wind__h30 current_refit elapsed_s 308.2
+completed raw__trees__sst_heat_wind__h30 same_environment_repeat elapsed_s 315.1
+completed raw__trees__sst_heat_wind__h30 equivalent_seasonal_sum elapsed_s 321.0
+completed raw__trees__sst_heat_wind__h30 sst_intercept_nextafter_positive elapsed_s 328.1
+completed raw__trees__sst_heat_wind__h30 sst_intercept_nextafter_negative elapsed_s 334.4
+completed seasonal_anomaly__trees__sst__h1 current_refit elapsed_s 345.4
+completed seasonal_anomaly__trees__sst__h1 same_environment_repeat elapsed_s 355.6
+completed seasonal_anomaly__trees__sst__h1 equivalent_seasonal_sum elapsed_s 367.1
+completed seasonal_anomaly__trees__sst__h1 sst_intercept_nextafter_positive elapsed_s 378.5
+completed seasonal_anomaly__trees__sst__h1 sst_intercept_nextafter_negative elapsed_s 394.5
+completed seasonal_anomaly__trees__sst__h7 current_refit elapsed_s 408.7
+completed seasonal_anomaly__trees__sst__h7 same_environment_repeat elapsed_s 420.7
+completed seasonal_anomaly__trees__sst__h7 equivalent_seasonal_sum elapsed_s 431.4
+completed seasonal_anomaly__trees__sst__h7 sst_intercept_nextafter_positive elapsed_s 440.8
+completed seasonal_anomaly__trees__sst__h7 sst_intercept_nextafter_negative elapsed_s 451.3
+completed seasonal_anomaly__trees__sst__h30 current_refit elapsed_s 466.6
+completed seasonal_anomaly__trees__sst__h30 same_environment_repeat elapsed_s 480.7
+completed seasonal_anomaly__trees__sst__h30 equivalent_seasonal_sum elapsed_s 489.1
+completed seasonal_anomaly__trees__sst__h30 sst_intercept_nextafter_positive elapsed_s 497.5
+completed seasonal_anomaly__trees__sst__h30 sst_intercept_nextafter_negative elapsed_s 504.9
+completed seasonal_anomaly__trees__sst_heat__h1 current_refit elapsed_s 513.1
+completed seasonal_anomaly__trees__sst_heat__h1 same_environment_repeat elapsed_s 525.0
+completed seasonal_anomaly__trees__sst_heat__h1 equivalent_seasonal_sum elapsed_s 536.4
+completed seasonal_anomaly__trees__sst_heat__h1 sst_intercept_nextafter_positive elapsed_s 546.2
+completed seasonal_anomaly__trees__sst_heat__h1 sst_intercept_nextafter_negative elapsed_s 555.6
+completed seasonal_anomaly__trees__sst_heat__h7 current_refit elapsed_s 564.5
+completed seasonal_anomaly__trees__sst_heat__h7 same_environment_repeat elapsed_s 574.3
+completed seasonal_anomaly__trees__sst_heat__h7 equivalent_seasonal_sum elapsed_s 580.8
+completed seasonal_anomaly__trees__sst_heat__h7 sst_intercept_nextafter_positive elapsed_s 592.4
+completed seasonal_anomaly__trees__sst_heat__h7 sst_intercept_nextafter_negative elapsed_s 600.4
+completed seasonal_anomaly__trees__sst_heat__h30 current_refit elapsed_s 607.4
+completed seasonal_anomaly__trees__sst_heat__h30 same_environment_repeat elapsed_s 615.0
+completed seasonal_anomaly__trees__sst_heat__h30 equivalent_seasonal_sum elapsed_s 623.4
+completed seasonal_anomaly__trees__sst_heat__h30 sst_intercept_nextafter_positive elapsed_s 630.8
+completed seasonal_anomaly__trees__sst_heat__h30 sst_intercept_nextafter_negative elapsed_s 639.4
+completed seasonal_anomaly__trees__sst_heat_wind__h1 current_refit elapsed_s 652.3
+completed seasonal_anomaly__trees__sst_heat_wind__h1 same_environment_repeat elapsed_s 664.6
+completed seasonal_anomaly__trees__sst_heat_wind__h1 equivalent_seasonal_sum elapsed_s 677.1
+completed seasonal_anomaly__trees__sst_heat_wind__h1 sst_intercept_nextafter_positive elapsed_s 693.1
+completed seasonal_anomaly__trees__sst_heat_wind__h1 sst_intercept_nextafter_negative elapsed_s 709.5
+completed seasonal_anomaly__trees__sst_heat_wind__h7 current_refit elapsed_s 731.8
+completed seasonal_anomaly__trees__sst_heat_wind__h7 same_environment_repeat elapsed_s 744.7
+completed seasonal_anomaly__trees__sst_heat_wind__h7 equivalent_seasonal_sum elapsed_s 756.4
+completed seasonal_anomaly__trees__sst_heat_wind__h7 sst_intercept_nextafter_positive elapsed_s 766.5
+completed seasonal_anomaly__trees__sst_heat_wind__h7 sst_intercept_nextafter_negative elapsed_s 777.3
+completed seasonal_anomaly__trees__sst_heat_wind__h30 current_refit elapsed_s 788.8
+completed seasonal_anomaly__trees__sst_heat_wind__h30 same_environment_repeat elapsed_s 799.7
+completed seasonal_anomaly__trees__sst_heat_wind__h30 equivalent_seasonal_sum elapsed_s 816.7
+completed seasonal_anomaly__trees__sst_heat_wind__h30 sst_intercept_nextafter_positive elapsed_s 827.8
+completed seasonal_anomaly__trees__sst_heat_wind__h30 sst_intercept_nextafter_negative elapsed_s 837.8
+{
+  "completed_utc": "2026-11-06T14:26:17.550419+00:00",
+  "elapsed_seconds": 842.2857809066772,
+  "protocol_sha256": "c80a9283c5a83314125155a652b2a23ae43aab237d58b88fe4c637a34abb300d",
+  "n_fits": 180,
+  "n_scores": 360,
+  "n_archive_comparisons": 72,
+  "n_paired_intervals": 576,
+  "all_original_archives_unchanged": true,
+  "max_abs_daily_prediction_delta": 0.13125851718881165,
+  "max_abs_rmse_delta": 0.0036255542142064057,
+  "ranking_changes": 0,
+  "baseline_skill_sign_changes": 0,
+  "by_variant": [
+    {
+      "variant": "current_refit",
+      "max_abs_daily_difference": 0.0,
+      "max_abs_rmse_difference": 0.0,
+      "n_scores": 72
+    },
+    {
+      "variant": "equivalent_seasonal_sum",
+      "max_abs_daily_difference": 0.12218091524202634,
+      "max_abs_rmse_difference": 0.0027676522287644056,
+      "n_scores": 72
+    },
+    {
+      "variant": "same_environment_repeat",
+      "max_abs_daily_difference": 3.552713678800501e-15,
+      "max_abs_rmse_difference": 2.220446049250313e-16,
+      "n_scores": 72
+    },
+    {
+      "variant": "sst_intercept_nextafter_negative",
+      "max_abs_daily_difference": 0.13125851718881165,
+      "max_abs_rmse_difference": 0.0036255542142064057,
+      "n_scores": 72
+    },
+    {
+      "variant": "sst_intercept_nextafter_positive",
+      "max_abs_daily_difference": 0.09909013143508005,
+      "max_abs_rmse_difference": 0.0024771338642484153,
+      "n_scores": 72
+    }
+  ],
+  "caveat": "regional ExtraTrees audit only; no spatial EOF/AMSR2/iQuam scores; original historical 18 groups not located; no claim of global bounds or original root-cause resolution"
+}

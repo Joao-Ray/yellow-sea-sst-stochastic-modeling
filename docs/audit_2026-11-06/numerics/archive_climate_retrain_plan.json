@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-11-06T14:30:24.915207+00:00",
+  "scope": "Post-result targeted diagnosis after 9 seasonal_anomaly SST+heat+wind current-refit archive discrepancies were observed. Not an independent validation or repair.",
+  "operation": "For both regions and h1/7/30, refit fixed source-selected tree hyperparameters from the same aggregate inputs using the originally stored climate coefficients and normalization scales. Compare all9 context predictions to untouched archive and current-refit outputs. No test-target-based selection.",
+  "retained": "old original forecasts/model objects; this diagnostic writes only new audit files",
+  "limits": "Successful predictions would locate the current-vs-archive path difference upstream of tree fitting conditional on frozen climate parameters; it would not explain why independently refitted climate coefficients differ at machine precision or establish end-to-end raw regeneration."
+}

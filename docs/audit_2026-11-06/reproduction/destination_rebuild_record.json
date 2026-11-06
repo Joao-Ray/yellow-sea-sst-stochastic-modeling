@@ -1,0 +1,7 @@
+{
+  "scope": "post-outcome reconstruction only; not a new lock",
+  "archived_npz_sha256": "36056f12cbbac25b87663309183b3b033ef8b0857ddf30cbc4277d85ecf15193",
+  "new_npz_sha256": "851a231a8e16a50391e7c42910eb019a68ed35df6606af34fc6e0a8b8be04d67",
+  "max_abs_difference": 4.973799150320701e-14,
+  "comparisons": 39
+}

@@ -339,7 +339,7 @@ def write_documents(tables, selection, spatial, config, output_dir):
         manuscript,
         output_dir / "manuscript_en.html",
         output_dir,
-        "SST predictability across scales and observation sources",
+        "Retrospective SST prediction across scales and observation sources",
     )
     supplement = Path("paper/submission/supplement_en.template.md").read_text()
     for key, value in data.items():
@@ -351,7 +351,7 @@ def write_documents(tables, selection, spatial, config, output_dir):
         supplement,
         output_dir / "supplement_en.html",
         output_dir,
-        "Supplementary information — SST scale and source verification",
+        "Supplementary information: retrospective SST scale and source verification",
     )
 
 

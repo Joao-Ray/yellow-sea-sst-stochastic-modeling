@@ -1,0 +1,47 @@
+Using Python 3.11.16 environment at: /Users/jr/Documents/Codex/2026-10-02/ban/work/audit-2026-11-06-clean/.venv
+WARN Retry attempt #0. Sleeping 1.13407017s before the next attempt
+WARN Retry attempt #0. Sleeping 1.089707875s before the next attempt
+WARN Retry attempt #0. Sleeping 1.662712942s before the next attempt
+WARN Retry attempt #0. Sleeping 1.042379457s before the next attempt
+WARN Retry attempt #0. Sleeping 1.604709617s before the next attempt
+WARN Retry attempt #0. Sleeping 1.87584685s before the next attempt
+WARN Retry attempt #0. Sleeping 1.831905732s before the next attempt
+WARN Retry attempt #0. Sleeping 1.12567075s before the next attempt
+WARN Retry attempt #0. Sleeping 1.409968778s before the next attempt
+WARN Retry attempt #0. Sleeping 1.168881671s before the next attempt
+WARN Retry attempt #0. Sleeping 1.932315444s before the next attempt
+WARN Retry attempt #0. Sleeping 1.990640127s before the next attempt
+WARN Retry attempt #0. Sleeping 1.154769419s before the next attempt
+WARN Retry attempt #0. Sleeping 1.636619252s before the next attempt
+WARN Retry attempt #0. Sleeping 1.662932261s before the next attempt
+WARN Retry attempt #0. Sleeping 1.874728082s before the next attempt
+WARN Retry attempt #1. Sleeping 1.047869266s before the next attempt
+WARN Retry attempt #1. Sleeping 1.438397779s before the next attempt
+WARN Retry attempt #1. Sleeping 3.526996555s before the next attempt
+WARN Retry attempt #1. Sleeping 1.566909488s before the next attempt
+WARN Retry attempt #1. Sleeping 1.283352677s before the next attempt
+WARN Retry attempt #1. Sleeping 3.502067654s before the next attempt
+WARN Retry attempt #1. Sleeping 3.502610536s before the next attempt
+WARN Retry attempt #1. Sleeping 1.39442735s before the next attempt
+WARN Retry attempt #1. Sleeping 3.633001104s before the next attempt
+WARN Retry attempt #1. Sleeping 1.373155475s before the next attempt
+WARN Retry attempt #1. Sleeping 2.826788143s before the next attempt
+WARN Retry attempt #1. Sleeping 1.189508139s before the next attempt
+WARN Retry attempt #1. Sleeping 2.052824941s before the next attempt
+WARN Retry attempt #1. Sleeping 2.048593432s before the next attempt
+WARN Retry attempt #1. Sleeping 1.804852744s before the next attempt
+WARN Retry attempt #1. Sleeping 3.291934718s before the next attempt
+WARN Retry attempt #2. Sleeping 7.137386183s before the next attempt
+WARN Retry attempt #2. Sleeping 7.498155897s before the next attempt
+WARN Retry attempt #2. Sleeping 6.743397124s before the next attempt
+WARN Retry attempt #2. Sleeping 1.11559749s before the next attempt
+WARN Retry attempt #2. Sleeping 2.628541022s before the next attempt
+WARN Retry attempt #2. Sleeping 7.828290137s before the next attempt
+WARN Retry attempt #2. Sleeping 3.20147691s before the next attempt
+WARN Retry attempt #2. Sleeping 2.949493892s before the next attempt
+error: Request failed after 3 retries in 3.9s
+  cause: Failed to fetch: `https://pypi.org/simple/h5py/`
+  cause: error sending request for url (https://pypi.org/simple/h5py/)
+  cause: client error (Connect)
+  cause: dns error
+  cause: failed to lookup address information: nodename nor servname provided, or not known

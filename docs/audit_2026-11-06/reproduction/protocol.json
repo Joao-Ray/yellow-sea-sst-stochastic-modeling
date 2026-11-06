@@ -1,0 +1,14 @@
+{
+  "protocol_date": "2026-11-06",
+  "design": "Post-outcome reproducibility audit; not confirmatory model evaluation",
+  "protected": "Do not modify production source, frozen protocols, archived forecasts or raw data",
+  "score_scope": "All discoverable annual/yearly metrics with associated daily prediction/score files in research, process_transfer, anomaly_transfer, confirmation, insitu, destination_validation; validation pooled metrics additionally",
+  "prediction_scope": "All process_transfer and anomaly_transfer retained model objects on archived aggregate SST/forcing inputs; all ridge coefficients refit at fixed stored hyperparameters; source spatial forecasts reconstructed from archived seasonal/EOF/AR coefficients and retained tree objects",
+  "absolute_tolerance_celsius": 1e-10,
+  "relative_tolerance": 0,
+  "metric_tolerance": 1e-10,
+  "floating_point_scope": "float64 for regional series; original explicit float32 storage for gridded forecast cubes",
+  "clean_environment": "Attempt offline fresh venv installation of exact requirements in new directory; run suite and synthetic demo from copied source/configs without project data/cache",
+  "exclusions": "No claim of complete raw-data acquisition, original model selection or every training pipeline rerun from a clean source. Tree retraining audited separately by numerics agent. No universal numeric error bound.",
+  "resources": "Single native Python process; BLAS OMP limited to 1; model-native n_jobs=2 retained"
+}

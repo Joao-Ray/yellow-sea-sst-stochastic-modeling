@@ -181,6 +181,16 @@ def main():
         "multiyear_protocol_sha256": sha256("paper/confirmation/frozen_protocol.json"),
         "insitu_protocol_sha256": sha256("paper/insitu/frozen_protocol.json"),
         "assembly_software_sha256": sha256(__file__),
+        "publication_report_software_sha256": sha256(
+            "src/evaluation/publication_report.py"
+        ),
+        "manuscript_template_sha256": sha256(
+            "paper/submission/manuscript_en.template.md"
+        ),
+        "supplement_template_sha256": sha256(
+            "paper/submission/supplement_en.template.md"
+        ),
+        "reference_list_sha256": sha256("paper/submission/references_verified.md"),
         "document_software_sha256": sha256("src/evaluation/manuscript_extension.py"),
         "process_document_software_sha256": sha256(
             "src/evaluation/process_transfer_report.py"
@@ -196,6 +206,26 @@ def main():
         ),
         "scope": "Documents assembled from completed locked evaluations; no fitting, tuning or recalibration. Original primary records preserved.",
     }
+    evidence_audit = Path("docs/audit_2026-11-06")
+    audit_sources = [
+        "reproduction/FINAL_SUMMARY.json",
+        "reproduction/reproduction_matrix.csv",
+        "numerics/summary.json",
+        "numerics/spatial_summary.json",
+        "numerics/archive_climate_retrain.csv",
+        "provenance/icoads_probe_summary.json",
+        "provenance/local_check_summary.json",
+    ]
+    if all((evidence_audit / name).exists() for name in audit_sources):
+        record["current_evidence_audit_sha256"] = {
+            str(evidence_audit / name): sha256(evidence_audit / name)
+            for name in audit_sources
+        }
+        record["historical_reconstruction_scope"] = (
+            "The copied confirmation reconstruction audit is the original historical "
+            "record. Current per-model reproduction findings are identified separately "
+            "by current_evidence_audit_sha256; not all upstream refits reproduce."
+        )
     (reviewed / "assembly_audit.json").write_text(json.dumps(record, indent=2) + "\n")
     for stage in ["confirmation", "insitu"]:
         stage_results = Path("paper") / stage / "results"

@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-06",
+  "plan_sha256": "14295c2e18b89d919b21eb2f45579ecca16e840976d9702995419c9d32dcc9d7",
+  "script_sha256": "92a4a4f66603359b37772f923c583971e0eff6696190ba161e8ef72645ffd23f",
+  "domains": [
+    {
+      "domain": "source",
+      "point_file": "data/processed/insitu/collocations.csv",
+      "point_sha256": "b936da7bd8ffb84eaaf31a97fb121f89da15e86c22b333217bfe2e7ba988e3ce",
+      "forecast_file": "data/processed/confirmation/locked_forecasts.npz",
+      "forecast_sha256": "456e910b868f12e9ee9a5e983d1753a71fbcbdd8beec20b94de6ce237a4dd97c",
+      "n_records": 246904,
+      "n_duplicate_excess": 12,
+      "n_duplicate_groups": 12,
+      "n_platform_type_id_pairs": 25,
+      "missing_depth": true,
+      "source_dataset_field_retained": false
+    },
+    {
+      "domain": "northern_ecs",
+      "point_file": "data/processed/destination_validation/matched_buoy_points.csv",
+      "point_sha256": "aadff2e009bdf9398b8375a18f2830a0eec8df114d7a55473e75c079e924d1c5",
+      "forecast_file": "data/processed/destination_validation/locked_forecasts.npz",
+      "forecast_sha256": "36056f12cbbac25b87663309183b3b033ef8b0857ddf30cbc4277d85ecf15193",
+      "n_records": 88845,
+      "n_duplicate_excess": 5,
+      "n_duplicate_groups": 5,
+      "n_platform_type_id_pairs": 29,
+      "missing_depth": true,
+      "source_dataset_field_retained": false
+    }
+  ],
+  "iquam_months": 36,
+  "all_month_hashes_match": true,
+  "duplicate_sensitivity_comparisons": 240,
+  "max_abs_rmse_change": 1.6469519862116755e-05,
+  "max_abs_skill_change": 3.003380630950403e-05,
+  "baseline_skill_sign_reversals": 0,
+  "all_scoring_day_counts_equal": true
+}

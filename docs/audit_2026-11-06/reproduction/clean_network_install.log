@@ -1,0 +1,25 @@
+Using Python 3.11.16 environment at: /Users/jr/Documents/Codex/2026-10-02/ban/work/audit-2026-11-06-clean/.venv
+WARN Fixing invalid version specifier by inserting missing dot (before: `>=2.7,!=3.0*,!=3.1*,!=3.2*`; after: `>=2.7,!=3.0.*,!=3.1.*,!=3.2.*`)
+Resolved 126 packages in 12.61s
+Downloading jedi (4.7MiB)
+Downloading scikit-learn (8.2MiB)
+Downloading pillow (4.6MiB)
+Downloading h5py (2.7MiB)
+Downloading fonttools (3.0MiB)
+Downloading pyzmq (1.2MiB)
+WARN Retry attempt #0. Sleeping 1.312030873s before the next attempt
+WARN Retry attempt #0. Sleeping 1.739996635s before the next attempt
+WARN Retry attempt #0. Sleeping 1.472982778s before the next attempt
+WARN Retry attempt #1. Sleeping 3.317009272s before the next attempt
+WARN Retry attempt #1. Sleeping 1.977684731s before the next attempt
+WARN Retry attempt #1. Sleeping 3.06650264s before the next attempt
+WARN Retry attempt #2. Sleeping 3.373186812s before the next attempt
+WARN Retry attempt #2. Sleeping 4.614874373s before the next attempt
+WARN Retry attempt #2. Sleeping 5.820039309s before the next attempt
+error: Failed to download `wcwidth==0.9.4`
+  cause: Request failed after 3 retries in 126.9s
+  cause: Failed to fetch: `https://files.pythonhosted.org/packages/04/e9/dfdca30ca36c472de3e260406dee29fc108499ec590c63b3fe279887ee9d/wcwidth-0.9.4-cp310-abi3-macosx_11_0_arm64.whl`
+  cause: error sending request for url (https://files.pythonhosted.org/packages/04/e9/dfdca30ca36c472de3e260406dee29fc108499ec590c63b3fe279887ee9d/wcwidth-0.9.4-cp310-abi3-macosx_11_0_arm64.whl)
+  cause: operation timed out
+
+hint: `wcwidth` (v0.9.4) was included because `jupyterlab` (v4.3.1) depends on `ipykernel` (v7.4.0) which depends on `ipython` (v9.18.1) which depends on `prompt-toolkit` (v3.0.53) which depends on `wcwidth`

@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-11-06T14:12:15.345504+00:00",
+  "python": "3.11.16 (main, Sep  1 2026, 14:08:22) [Clang 22.1.3 ]",
+  "platform": "macOS-27.2-arm64-arm-64bit",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "scipy": "1.17.1",
+  "sklearn": "1.7.2",
+  "joblib": "1.5.2",
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "filepath": "/Users/jr/Documents/Codex/2026-10-02/ban/outputs/yellow-sea-sst-stochastic-modeling/.venv/lib/python3.11/site-packages/sklearn/.dylibs/libomp.dylib",
+      "version": null
+    }
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "tree_n_jobs": 2,
+  "random_seed": 20261016,
+  "fit_order": "representation,group,horizon,variant,domain in protocol list order; all target dates ascending; feature columns as code emits",
+  "float_type": "float64 preprocessing/scaling/targets; scikit-learn ExtraTrees validates X to float32; threshold/value storage float64",
+  "source_hashes": {
+    "configs/anomaly_transfer.json": "90cf9bbdcd22af50d065c8b9276e5a0c5dc29fefb3fa735d0ca653d98174758f",
+    "src/models/seasonal.py": "50f2344be527905c672f31023b03afa0491f9e20fa09962fe9c157801023cb0b",
+    "src/models/process_transfer.py": "d5a66566d3f8a7394ac1cc5207780d8775a6c55955350006f24b46c42ba4daf3",
+    "src/models/anomaly_transfer.py": "e5d932b386c6f9dbaa7309858ca571132857ddb17fd18b700b069950bf763702",
+    "src/anomaly_transfer.py": "4aaec3b06d7118df650271dfc5b16f1069481278963f59361fc06adb4564fc30",
+    "docs/audit_2026-11-06/numerics/run_audit.py": "7f7e3dd4061f4527ee89934dd2500e516c6d3a0de4756d7d3baaa3639aba87b6"
+  },
+  "protocol_sha256": "c80a9283c5a83314125155a652b2a23ae43aab237d58b88fe4c637a34abb300d",
+  "protected_archives": {
+    "data/processed/anomaly_transfer/models.joblib": "505b2dde81b47fabc18be6ade48950939e1900e93d7e81872e19db985483bd12",
+    "data/processed/anomaly_transfer/predictions.csv": "059d5b789ed2508dfa9ba7516d393bf65747777482bd68e5686657cdb6c68bd2",
+    "data/processed/anomaly_transfer/climatology_parameters.json": "70804459b436b9a172774b056137bdf1f9e156208ee76a880c6567e674a399e2",
+    "data/processed/anomaly_transfer/parameters.json": "697f40a4ce33c3dbf533ef6beef34caecc83a147b4881e1cbbe1b72c82341923",
+    "data/processed/anomaly_transfer/selection.csv": "8817f9157372c4f41bdaf8ff2fbea33b761c1421ec67ce3d6994b9397bcc2b1f",
+    "data/processed/anomaly_transfer/metrics.csv": "cc7d7757a172bc49554d0fa1a82a492dc35e90f703d9183e47b4367525ed0649"
+  },
+  "git_head": "fcc072f154d9800f21ea5bfbfb0c464b030707f4"
+}

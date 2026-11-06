@@ -1,0 +1,19 @@
+[
+  {
+    "source": "icoads_ncei",
+    "url": "https://www.ncei.noaa.gov/data/international-comprehensive-ocean-atmosphere/v3/archive/nrt/daily/",
+    "status": 200,
+    "bytes": 2426
+  },
+  {
+    "source": "icoads_ncar",
+    "url": "https://tds.gdex.ucar.edu/thredds/catalog/files/d548003/netcdf_r3.0.2_2023/catalog.xml",
+    "error": "HTTPSConnectionPool(host='tds.gdex.ucar.edu', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+    "source": "kma_stations",
+    "url": "https://wis2box.kma.go.kr/oapi/collections/stations/items?f=json&limit=1000",
+    "status": 200,
+    "bytes": 66138
+  }
+]

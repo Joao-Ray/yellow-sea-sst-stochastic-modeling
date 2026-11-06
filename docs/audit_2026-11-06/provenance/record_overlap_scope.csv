@@ -1,0 +1,2 @@
+domain,platform_type,platform_id,date,scored_night_records,scored_day_records,upstream_archived_overlap,oisst_accepted_use,exclusion_confirmed,source_versions,evidence
+source,4,2200101,2023-01-01,14,10,confirmed: all24 scored records match44 ICOADS-D entries,insufficient evidence: no OISST acceptance/weight log,none,"iQuam original202301 same ETag; ICOADS updated c20231012, not operational January snapshot",icoads_probe_summary.json; point_metadata_request.json; icoads_probe_matches.csv

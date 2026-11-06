@@ -1,0 +1,68 @@
+{
+  "audit_date": "2026-11-06",
+  "renderer": "fresh headless Chrome via Playwright",
+  "records": [
+    {
+      "name": "manuscript_en",
+      "source_html": "data/processed/submission/manuscript_en.html",
+      "source_html_sha256": "a1c8d1b1d220935d01a99bce7a6143b7c17dcb297272c19e3524d18223a697b7",
+      "source_md_sha256": "4723615ff8994ae3c4fc5c36af43a31eca0f40e70a28f2fcd3b490ff6efc222e",
+      "pdf": "docs/audit_2026-11-06/pdf/manuscript_en.pdf",
+      "pdf_sha256": "67316ffe83cb4db41ae3a57c1b95a3b9bd4394bf5ec72f70db03bf9a1da8480f",
+      "layout": {
+        "figures": 8,
+        "tables": 9,
+        "brokenImages": [],
+        "tableColumns": [
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          7,
+          6,
+          6
+        ],
+        "overflow": []
+      }
+    },
+    {
+      "name": "supplement_en",
+      "source_html": "data/processed/submission/supplement_en.html",
+      "source_html_sha256": "b9f54141828d8d8df636f68133f6b83f3abf6872ded884c68f0dae79ebcc3bbf",
+      "source_md_sha256": "eadb05105b07d5bb8bb14b2bb245d83aa961186bfbc0f6b6f479c6d0d388fd8b",
+      "pdf": "docs/audit_2026-11-06/pdf/supplement_en.pdf",
+      "pdf_sha256": "d2297f22bf203e12bcbecface0a87efe7c75fc9182859a950ae3608599c14359",
+      "layout": {
+        "figures": 11,
+        "tables": 21,
+        "brokenImages": [],
+        "tableColumns": [
+          5,
+          7,
+          6,
+          7,
+          4,
+          7,
+          9,
+          7,
+          6,
+          6,
+          5,
+          7,
+          6,
+          8,
+          7,
+          9,
+          9,
+          7,
+          4,
+          5,
+          6
+        ],
+        "overflow": []
+      }
+    }
+  ]
+}

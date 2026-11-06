@@ -1,0 +1,52 @@
+[
+  {
+    "domain": "source",
+    "collocations_checked": 246904,
+    "original_subset_source_index_unique": true,
+    "all_source_fields_equal_at_original_storage_dtype": {
+      "lat": true,
+      "lon": true,
+      "sst": true,
+      "time": true,
+      "quality_level": true,
+      "platform_type": true,
+      "platform_id": true,
+      "iquam_flags": true,
+      "sst_flags": true
+    },
+    "utc_dates_match": true,
+    "nearest_cell_matches": true,
+    "independent_haversine_atan2_vs_original_arcsin_max_distance_difference_km": 0.00037533811692291863,
+    "all_configured_qc_gates_pass": true,
+    "independent_20km_inclusion_gate_pass": true,
+    "day_night_flags_match": true,
+    "destination_source_distance_gate_pass": null,
+    "destination_source_distance_max_recomputed_difference_km": null,
+    "scope": "checks every retained record; does not independently prove completeness of every rejected record or upstream OISST QC"
+  },
+  {
+    "domain": "northern_ecs",
+    "collocations_checked": 88845,
+    "original_subset_source_index_unique": true,
+    "all_source_fields_equal_at_original_storage_dtype": {
+      "lat": true,
+      "lon": true,
+      "sst": true,
+      "time": true,
+      "quality_level": true,
+      "platform_type": true,
+      "platform_id": true,
+      "iquam_flags": true,
+      "sst_flags": true
+    },
+    "utc_dates_match": true,
+    "nearest_cell_matches": true,
+    "independent_haversine_atan2_vs_original_arcsin_max_distance_difference_km": 0.00037669345838509116,
+    "all_configured_qc_gates_pass": true,
+    "independent_20km_inclusion_gate_pass": true,
+    "day_night_flags_match": true,
+    "destination_source_distance_gate_pass": true,
+    "destination_source_distance_max_recomputed_difference_km": 0.0006816632382964372,
+    "scope": "checks every retained record; does not independently prove completeness of every rejected record or upstream OISST QC"
+  }
+]

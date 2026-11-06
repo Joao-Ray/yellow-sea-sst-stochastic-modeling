@@ -1,0 +1,47 @@
+{
+  "completed_utc": "2026-11-06T14:26:17.550419+00:00",
+  "elapsed_seconds": 842.2857809066772,
+  "protocol_sha256": "c80a9283c5a83314125155a652b2a23ae43aab237d58b88fe4c637a34abb300d",
+  "n_fits": 180,
+  "n_scores": 360,
+  "n_archive_comparisons": 72,
+  "n_paired_intervals": 576,
+  "all_original_archives_unchanged": true,
+  "max_abs_daily_prediction_delta": 0.13125851718881165,
+  "max_abs_rmse_delta": 0.0036255542142064057,
+  "ranking_changes": 0,
+  "baseline_skill_sign_changes": 0,
+  "by_variant": [
+    {
+      "variant": "current_refit",
+      "max_abs_daily_difference": 0.0,
+      "max_abs_rmse_difference": 0.0,
+      "n_scores": 72
+    },
+    {
+      "variant": "equivalent_seasonal_sum",
+      "max_abs_daily_difference": 0.12218091524202634,
+      "max_abs_rmse_difference": 0.0027676522287644056,
+      "n_scores": 72
+    },
+    {
+      "variant": "same_environment_repeat",
+      "max_abs_daily_difference": 3.552713678800501e-15,
+      "max_abs_rmse_difference": 2.220446049250313e-16,
+      "n_scores": 72
+    },
+    {
+      "variant": "sst_intercept_nextafter_negative",
+      "max_abs_daily_difference": 0.13125851718881165,
+      "max_abs_rmse_difference": 0.0036255542142064057,
+      "n_scores": 72
+    },
+    {
+      "variant": "sst_intercept_nextafter_positive",
+      "max_abs_daily_difference": 0.09909013143508005,
+      "max_abs_rmse_difference": 0.0024771338642484153,
+      "n_scores": 72
+    }
+  ],
+  "caveat": "regional ExtraTrees audit only; no spatial EOF/AMSR2/iQuam scores; original historical 18 groups not located; no claim of global bounds or original root-cause resolution"
+}

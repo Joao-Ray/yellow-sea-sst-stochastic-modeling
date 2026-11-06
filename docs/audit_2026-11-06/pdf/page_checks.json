@@ -1,0 +1,530 @@
+[
+  {
+    "name": "manuscript_en",
+    "sha256": "67316ffe83cb4db41ae3a57c1b95a3b9bd4394bf5ec72f70db03bf9a1da8480f",
+    "pages": [
+      {
+        "page": 1,
+        "characters": 4066,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 2,
+        "characters": 4358,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 3,
+        "characters": 4639,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 4,
+        "characters": 4313,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 5,
+        "characters": 4026,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 6,
+        "characters": 4667,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 7,
+        "characters": 4859,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 8,
+        "characters": 3995,
+        "figure_captions": [],
+        "table_captions": [
+          "Table 1."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 9,
+        "characters": 1737,
+        "figure_captions": [
+          "Figure 1."
+        ],
+        "table_captions": [
+          "Table 2."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 10,
+        "characters": 2464,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S8."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 11,
+        "characters": 2167,
+        "figure_captions": [
+          "Figure 2."
+        ],
+        "table_captions": [
+          "Table 3.",
+          "Table 4."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 12,
+        "characters": 1540,
+        "figure_captions": [
+          "Figure 3."
+        ],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 13,
+        "characters": 2494,
+        "figure_captions": [
+          "Figure 4."
+        ],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 14,
+        "characters": 1555,
+        "figure_captions": [],
+        "table_captions": [
+          "Table 5."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 15,
+        "characters": 1750,
+        "figure_captions": [
+          "Figure 5."
+        ],
+        "table_captions": [
+          "Table 6."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 16,
+        "characters": 3128,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 17,
+        "characters": 2770,
+        "figure_captions": [
+          "Figure 6."
+        ],
+        "table_captions": [
+          "Table 7."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 18,
+        "characters": 2568,
+        "figure_captions": [],
+        "table_captions": [
+          "Table 8.",
+          "Table S17."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 19,
+        "characters": 2548,
+        "figure_captions": [
+          "Figure 7."
+        ],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 20,
+        "characters": 2869,
+        "figure_captions": [
+          "Figure 8."
+        ],
+        "table_captions": [
+          "Table 9.",
+          "Table S18."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 21,
+        "characters": 4032,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 22,
+        "characters": 4653,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 23,
+        "characters": 3732,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 24,
+        "characters": 3771,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      }
+    ]
+  },
+  {
+    "name": "supplement_en",
+    "sha256": "d2297f22bf203e12bcbecface0a87efe7c75fc9182859a950ae3608599c14359",
+    "pages": [
+      {
+        "page": 1,
+        "characters": 3731,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 2,
+        "characters": 1859,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S1."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 3,
+        "characters": 2309,
+        "figure_captions": [
+          "Figure S1."
+        ],
+        "table_captions": [
+          "Table S2."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 4,
+        "characters": 1657,
+        "figure_captions": [
+          "Figure S2."
+        ],
+        "table_captions": [
+          "Table S3."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 5,
+        "characters": 2080,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S4."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 6,
+        "characters": 2249,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S5.",
+          "Table S6."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 7,
+        "characters": 2546,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S7."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 8,
+        "characters": 1916,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 9,
+        "characters": 1974,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 10,
+        "characters": 2031,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 11,
+        "characters": 2028,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 12,
+        "characters": 1976,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 13,
+        "characters": 2126,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S8."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 14,
+        "characters": 2692,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 15,
+        "characters": 2955,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S9."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 16,
+        "characters": 1525,
+        "figure_captions": [
+          "Figure S3."
+        ],
+        "table_captions": [
+          "Table S10.",
+          "Table S2."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 17,
+        "characters": 1174,
+        "figure_captions": [
+          "Figure S4.",
+          "Figure S5."
+        ],
+        "table_captions": [
+          "Table S11."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 18,
+        "characters": 3059,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 19,
+        "characters": 1564,
+        "figure_captions": [
+          "Figure S6."
+        ],
+        "table_captions": [
+          "Table S12."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 20,
+        "characters": 4418,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 21,
+        "characters": 2607,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S13."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 22,
+        "characters": 1640,
+        "figure_captions": [
+          "Figure S7."
+        ],
+        "table_captions": [
+          "Table S14."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 23,
+        "characters": 3434,
+        "figure_captions": [
+          "Figure S8."
+        ],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 24,
+        "characters": 3852,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S15."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 25,
+        "characters": 2767,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S16."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "visual_note": "Minor within-cell wrapping in Table S16 (representation / seasonal_anomaly); complete and legible.",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 26,
+        "characters": 1804,
+        "figure_captions": [
+          "Figure S9."
+        ],
+        "table_captions": [
+          "Table S17."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 27,
+        "characters": 4468,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 28,
+        "characters": 2612,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S18.",
+          "Table S19."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 29,
+        "characters": 2344,
+        "figure_captions": [
+          "Figure S10."
+        ],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 30,
+        "characters": 3869,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page"
+      },
+      {
+        "page": 31,
+        "characters": 2832,
+        "figure_captions": [],
+        "table_captions": [
+          "Table S20.",
+          "Table S21."
+        ],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 32,
+        "characters": 2751,
+        "figure_captions": [
+          "Figure S11."
+        ],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 33,
+        "characters": 4874,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      },
+      {
+        "page": 34,
+        "characters": 4816,
+        "figure_captions": [],
+        "table_captions": [],
+        "visual_review": "checked in rendered contact sheet; no evident clipping, overlap or missing page",
+        "enlarged_single_page_checked": true
+      }
+    ]
+  }
+]

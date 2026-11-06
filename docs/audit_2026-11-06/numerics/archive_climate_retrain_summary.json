@@ -1,0 +1,8 @@
+{
+  "plan_sha256": "e3034b6cbf52434558a6f55747c583d6d68232fcb171c805933d0e60f4f567aa",
+  "n_fits": 6,
+  "n_prediction_comparisons": 9,
+  "all_within_1e_10": true,
+  "maximum_prediction_difference": 3.552713678800501e-15,
+  "scope": "Targeted diagnosis using archived preprocessing state, not full preprocessing reconstruction."
+}

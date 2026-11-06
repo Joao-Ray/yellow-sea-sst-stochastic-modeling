@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-06T14:18:27.903417+00:00",
+  "scope": "Additional unscored test to complement tree-fit repeats; current-vs-archive coefficient difference already observed.",
+  "repeat_count": 3,
+  "operation": "Independently reread upstream input CSVs, fit each local training-only climate, rebuild seasonal_anomaly features for h1/7/30 and all3groups; compare exact coefficient/scaling/state/features hashes against the first repeat. No forecast scoring, model selection or parameter modification.",
+  "environments": [
+    "existing .venv with all configured BLAS/OpenMP env=1"
+  ],
+  "limits": "Does not reconstruct the historical backend; repetition alone cannot identify historical root cause."
+}

@@ -1,0 +1,833 @@
+{
+  "scope": "Post-result trace of predetermined variants, no new scores or model selection. Shows where the deliberate numerical perturbations entered training; does not identify the historical environment cause.",
+  "rows": [
+    {
+      "variant": "current_refit",
+      "horizon_days": 1,
+      "n_training": 3638,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 0,
+      "training_target_max_difference": 0.0,
+      "standardized_training_target_changed_values": 0,
+      "standardized_training_target_max_difference": 0.0,
+      "current_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "variant_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "first_differences": []
+    },
+    {
+      "variant": "current_refit",
+      "horizon_days": 7,
+      "n_training": 3632,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 0,
+      "training_target_max_difference": 0.0,
+      "standardized_training_target_changed_values": 0,
+      "standardized_training_target_max_difference": 0.0,
+      "current_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "variant_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "first_differences": []
+    },
+    {
+      "variant": "current_refit",
+      "horizon_days": 30,
+      "n_training": 3609,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 0,
+      "training_target_max_difference": 0.0,
+      "standardized_training_target_changed_values": 0,
+      "standardized_training_target_max_difference": 0.0,
+      "current_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "variant_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "first_differences": []
+    },
+    {
+      "variant": "same_environment_repeat",
+      "horizon_days": 1,
+      "n_training": 3638,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 0,
+      "training_target_max_difference": 0.0,
+      "standardized_training_target_changed_values": 0,
+      "standardized_training_target_max_difference": 0.0,
+      "current_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "variant_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "first_differences": []
+    },
+    {
+      "variant": "same_environment_repeat",
+      "horizon_days": 7,
+      "n_training": 3632,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 0,
+      "training_target_max_difference": 0.0,
+      "standardized_training_target_changed_values": 0,
+      "standardized_training_target_max_difference": 0.0,
+      "current_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "variant_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "first_differences": []
+    },
+    {
+      "variant": "same_environment_repeat",
+      "horizon_days": 30,
+      "n_training": 3609,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 0,
+      "training_target_max_difference": 0.0,
+      "standardized_training_target_changed_values": 0,
+      "standardized_training_target_max_difference": 0.0,
+      "current_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "variant_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "first_differences": []
+    },
+    {
+      "variant": "equivalent_seasonal_sum",
+      "horizon_days": 1,
+      "n_training": 3638,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 33481,
+      "training_target_max_difference": 1.3322676295501878e-15,
+      "standardized_training_target_changed_values": 34182,
+      "standardized_training_target_max_difference": 1.1379786002407855e-14,
+      "current_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "variant_standardized_target_sha256": "dd2e1ff1b15053bfabc1e2a5d3ad7cdf9a1975f60ebfbaee473809ce1a3bb27c",
+      "first_differences": [
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 0,
+          "current_hex": "0x1.25f7167647778p-4",
+          "variant_hex": "0x1.25f716764776ep-4"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 1,
+          "current_hex": "-0x1.0d80df1ebfe9cp+0",
+          "variant_hex": "-0x1.0d80df1ebfe97p+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 2,
+          "current_hex": "-0x1.f7442ab2c5adap-1",
+          "variant_hex": "-0x1.f7442ab2c5ad9p-1"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 3,
+          "current_hex": "0x1.bec4ad5275fdfp+0",
+          "variant_hex": "0x1.bec4ad5275fdbp+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 4,
+          "current_hex": "-0x1.f84708e85da72p+0",
+          "variant_hex": "-0x1.f84708e85da6ep+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 5,
+          "current_hex": "0x1.b47f6119d2a8cp-4",
+          "variant_hex": "0x1.b47f6119d2aa6p-4"
+        }
+      ]
+    },
+    {
+      "variant": "equivalent_seasonal_sum",
+      "horizon_days": 7,
+      "n_training": 3632,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 32752,
+      "training_target_max_difference": 1.3322676295501878e-15,
+      "standardized_training_target_changed_values": 33153,
+      "standardized_training_target_max_difference": 5.329070518200751e-15,
+      "current_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "variant_standardized_target_sha256": "9b5f57b9dcee70c5a4d0a5aeb81dd0c0f5c13146c3239a97188763cc8c4cb6f0",
+      "first_differences": [
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 1,
+          "current_hex": "-0x1.ee7ca61391c23p-5",
+          "variant_hex": "-0x1.ee7ca61391b8ep-5"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 4,
+          "current_hex": "-0x1.c73f8eab532efp-3",
+          "variant_hex": "-0x1.c73f8eab532ebp-3"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 5,
+          "current_hex": "-0x1.4e4db402454b6p+0",
+          "variant_hex": "-0x1.4e4db402454b7p+0"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 6,
+          "current_hex": "-0x1.56470a351e91ap+0",
+          "variant_hex": "-0x1.56470a351e918p+0"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 7,
+          "current_hex": "-0x1.efed429e1e2e7p+0",
+          "variant_hex": "-0x1.efed429e1e2e9p+0"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 8,
+          "current_hex": "0x1.7766554e26274p-1",
+          "variant_hex": "0x1.7766554e26270p-1"
+        }
+      ]
+    },
+    {
+      "variant": "equivalent_seasonal_sum",
+      "horizon_days": 30,
+      "n_training": 3609,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 31908,
+      "training_target_max_difference": 1.3322676295501878e-15,
+      "standardized_training_target_changed_values": 32805,
+      "standardized_training_target_max_difference": 4.884981308350689e-15,
+      "current_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "variant_standardized_target_sha256": "9fd498a55ba87dc65a547bfdf0a22469533fba79fd815d45a1fe93d85cecbd8a",
+      "first_differences": [
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 0,
+          "current_hex": "-0x1.69408c7d92debp-2",
+          "variant_hex": "-0x1.69408c7d92defp-2"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 1,
+          "current_hex": "0x1.25445d0855891p-2",
+          "variant_hex": "0x1.25445d0855896p-2"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 2,
+          "current_hex": "-0x1.730843e169ca5p-1",
+          "variant_hex": "-0x1.730843e169ca1p-1"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 3,
+          "current_hex": "-0x1.21f7031376324p-1",
+          "variant_hex": "-0x1.21f7031376323p-1"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 4,
+          "current_hex": "-0x1.c0f0eb4e39d93p-7",
+          "variant_hex": "-0x1.c0f0eb4e39e5fp-7"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 5,
+          "current_hex": "-0x1.3b9a6e93cc934p-3",
+          "variant_hex": "-0x1.3b9a6e93cc939p-3"
+        }
+      ]
+    },
+    {
+      "variant": "single_intercept_nextafter_positive",
+      "horizon_days": 1,
+      "n_training": 3638,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 5110,
+      "training_target_max_difference": 2.220446049250313e-16,
+      "standardized_training_target_changed_values": 6475,
+      "standardized_training_target_max_difference": 1.3322676295501878e-15,
+      "current_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "variant_standardized_target_sha256": "6d971e18fa088df9213924f963339b2c118901a9725afbdf0129cd7b03729728",
+      "first_differences": [
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 9,
+          "current_hex": "0x1.2c123b11f53d0p+0",
+          "variant_hex": "0x1.2c123b11f53cep+0"
+        },
+        {
+          "training_date": "2010-01-16",
+          "mode_index": 3,
+          "current_hex": "-0x1.08a0bff5acebfp-2",
+          "variant_hex": "-0x1.08a0bff5aceb5p-2"
+        },
+        {
+          "training_date": "2010-01-16",
+          "mode_index": 6,
+          "current_hex": "-0x1.48bcbd990c9a5p-2",
+          "variant_hex": "-0x1.48bcbd990c9a9p-2"
+        },
+        {
+          "training_date": "2010-01-17",
+          "mode_index": 3,
+          "current_hex": "-0x1.600fd75ca7b95p+0",
+          "variant_hex": "-0x1.600fd75ca7b98p+0"
+        },
+        {
+          "training_date": "2010-01-17",
+          "mode_index": 6,
+          "current_hex": "0x1.132687a66cd27p-1",
+          "variant_hex": "0x1.132687a66cd29p-1"
+        },
+        {
+          "training_date": "2010-01-17",
+          "mode_index": 8,
+          "current_hex": "-0x1.b83f4efadf223p-4",
+          "variant_hex": "-0x1.b83f4efadf224p-4"
+        }
+      ]
+    },
+    {
+      "variant": "single_intercept_nextafter_positive",
+      "horizon_days": 7,
+      "n_training": 3632,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 4649,
+      "training_target_max_difference": 4.440892098500626e-16,
+      "standardized_training_target_changed_values": 6311,
+      "standardized_training_target_max_difference": 8.881784197001252e-16,
+      "current_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "variant_standardized_target_sha256": "00b4a116c7fa4e7fd31f68108f15d88c72af1957eb1b16477f01904316c51b72",
+      "first_differences": [
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 1,
+          "current_hex": "-0x1.ee7ca61391c23p-5",
+          "variant_hex": "-0x1.ee7ca61391c24p-5"
+        },
+        {
+          "training_date": "2010-01-22",
+          "mode_index": 9,
+          "current_hex": "-0x1.34dfa6246ffcbp+1",
+          "variant_hex": "-0x1.34dfa6246ffccp+1"
+        },
+        {
+          "training_date": "2010-01-23",
+          "mode_index": 3,
+          "current_hex": "-0x1.0643ea92b7cf8p-6",
+          "variant_hex": "-0x1.0643ea92b7d4ap-6"
+        },
+        {
+          "training_date": "2010-01-23",
+          "mode_index": 6,
+          "current_hex": "-0x1.681a88d3e5632p-6",
+          "variant_hex": "-0x1.681a88d3e5633p-6"
+        },
+        {
+          "training_date": "2010-01-24",
+          "mode_index": 3,
+          "current_hex": "0x1.8d257822b4c71p-1",
+          "variant_hex": "0x1.8d257822b4c70p-1"
+        },
+        {
+          "training_date": "2010-01-24",
+          "mode_index": 6,
+          "current_hex": "-0x1.c2ef9061ab710p-4",
+          "variant_hex": "-0x1.c2ef9061ab717p-4"
+        }
+      ]
+    },
+    {
+      "variant": "single_intercept_nextafter_positive",
+      "horizon_days": 30,
+      "n_training": 3609,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 4349,
+      "training_target_max_difference": 4.440892098500626e-16,
+      "standardized_training_target_changed_values": 6266,
+      "standardized_training_target_max_difference": 8.881784197001252e-16,
+      "current_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "variant_standardized_target_sha256": "9b440b6b0b5c18193f48c5a94f5a289be49b8ec9f7b12f2bde9eb8904943aa77",
+      "first_differences": [
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 4,
+          "current_hex": "-0x1.c0f0eb4e39d93p-7",
+          "variant_hex": "-0x1.c0f0eb4e39d95p-7"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 8,
+          "current_hex": "0x1.4adb1b7a482acp-4",
+          "variant_hex": "0x1.4adb1b7a482adp-4"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 9,
+          "current_hex": "-0x1.08c9619ee5873p-2",
+          "variant_hex": "-0x1.08c9619ee5876p-2"
+        },
+        {
+          "training_date": "2010-02-14",
+          "mode_index": 8,
+          "current_hex": "-0x1.e2850ffa3142bp-2",
+          "variant_hex": "-0x1.e2850ffa3142ap-2"
+        },
+        {
+          "training_date": "2010-02-15",
+          "mode_index": 2,
+          "current_hex": "-0x1.c458f44bb4495p-5",
+          "variant_hex": "-0x1.c458f44bb448ap-5"
+        },
+        {
+          "training_date": "2010-02-16",
+          "mode_index": 4,
+          "current_hex": "-0x1.6e2bec5ff9e47p-2",
+          "variant_hex": "-0x1.6e2bec5ff9e49p-2"
+        }
+      ]
+    },
+    {
+      "variant": "single_intercept_nextafter_negative",
+      "horizon_days": 1,
+      "n_training": 3638,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 5109,
+      "training_target_max_difference": 4.440892098500626e-16,
+      "standardized_training_target_changed_values": 7470,
+      "standardized_training_target_max_difference": 2.220446049250313e-15,
+      "current_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "variant_standardized_target_sha256": "11faf6acf63685e26f350c1f582ff1ac04c7ed5abfa1f60280b74cabdc568a2a",
+      "first_differences": [
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 1,
+          "current_hex": "-0x1.0d80df1ebfe9cp+0",
+          "variant_hex": "-0x1.0d80df1ebfe9ap+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 4,
+          "current_hex": "-0x1.f84708e85da72p+0",
+          "variant_hex": "-0x1.f84708e85da70p+0"
+        },
+        {
+          "training_date": "2010-01-16",
+          "mode_index": 4,
+          "current_hex": "-0x1.3653c7a1f2920p+0",
+          "variant_hex": "-0x1.3653c7a1f291fp+0"
+        },
+        {
+          "training_date": "2010-01-17",
+          "mode_index": 4,
+          "current_hex": "0x1.f1a25980677b7p-2",
+          "variant_hex": "0x1.f1a25980677b6p-2"
+        },
+        {
+          "training_date": "2010-01-17",
+          "mode_index": 9,
+          "current_hex": "-0x1.4d549298974b8p-1",
+          "variant_hex": "-0x1.4d549298974bcp-1"
+        },
+        {
+          "training_date": "2010-01-18",
+          "mode_index": 4,
+          "current_hex": "0x1.d9498729bacdap-1",
+          "variant_hex": "0x1.d9498729bacd9p-1"
+        }
+      ]
+    },
+    {
+      "variant": "single_intercept_nextafter_negative",
+      "horizon_days": 7,
+      "n_training": 3632,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 4591,
+      "training_target_max_difference": 4.440892098500626e-16,
+      "standardized_training_target_changed_values": 5728,
+      "standardized_training_target_max_difference": 8.881784197001252e-16,
+      "current_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "variant_standardized_target_sha256": "b603f2a164f03e42247ed70339bc53ead4359fede12b5610d08b466b8e878d20",
+      "first_differences": [
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 1,
+          "current_hex": "-0x1.ee7ca61391c23p-5",
+          "variant_hex": "-0x1.ee7ca61391c0ap-5"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 4,
+          "current_hex": "-0x1.c73f8eab532efp-3",
+          "variant_hex": "-0x1.c73f8eab532f1p-3"
+        },
+        {
+          "training_date": "2010-01-22",
+          "mode_index": 0,
+          "current_hex": "0x1.fd662eca337c1p-3",
+          "variant_hex": "0x1.fd662eca337c2p-3"
+        },
+        {
+          "training_date": "2010-01-22",
+          "mode_index": 2,
+          "current_hex": "-0x1.06c552dfe40f7p-5",
+          "variant_hex": "-0x1.06c552dfe40f3p-5"
+        },
+        {
+          "training_date": "2010-01-23",
+          "mode_index": 2,
+          "current_hex": "0x1.809b41378347cp-1",
+          "variant_hex": "0x1.809b41378347bp-1"
+        },
+        {
+          "training_date": "2010-01-23",
+          "mode_index": 6,
+          "current_hex": "-0x1.681a88d3e5632p-6",
+          "variant_hex": "-0x1.681a88d3e5631p-6"
+        }
+      ]
+    },
+    {
+      "variant": "single_intercept_nextafter_negative",
+      "horizon_days": 30,
+      "n_training": 3609,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 4394,
+      "training_target_max_difference": 4.440892098500626e-16,
+      "standardized_training_target_changed_values": 7255,
+      "standardized_training_target_max_difference": 8.881784197001252e-16,
+      "current_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "variant_standardized_target_sha256": "43061dad879d5703e231b1b57466309ca33dd021b85768fa764f2979f82e65f6",
+      "first_differences": [
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 1,
+          "current_hex": "0x1.25445d0855891p-2",
+          "variant_hex": "0x1.25445d0855893p-2"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 4,
+          "current_hex": "-0x1.c0f0eb4e39d93p-7",
+          "variant_hex": "-0x1.c0f0eb4e39d4fp-7"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 8,
+          "current_hex": "0x1.4adb1b7a482acp-4",
+          "variant_hex": "0x1.4adb1b7a482adp-4"
+        },
+        {
+          "training_date": "2010-02-14",
+          "mode_index": 8,
+          "current_hex": "-0x1.e2850ffa3142bp-2",
+          "variant_hex": "-0x1.e2850ffa3142ap-2"
+        },
+        {
+          "training_date": "2010-02-15",
+          "mode_index": 2,
+          "current_hex": "-0x1.c458f44bb4495p-5",
+          "variant_hex": "-0x1.c458f44bb4497p-5"
+        },
+        {
+          "training_date": "2010-02-16",
+          "mode_index": 2,
+          "current_hex": "0x1.21299890278a7p-3",
+          "variant_hex": "0x1.21299890278a6p-3"
+        }
+      ]
+    },
+    {
+      "variant": "all_intercepts_nextafter_positive",
+      "horizon_days": 1,
+      "n_training": 3638,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 34572,
+      "training_target_max_difference": 2.6645352591003757e-15,
+      "standardized_training_target_changed_values": 35548,
+      "standardized_training_target_max_difference": 1.587618925213974e-14,
+      "current_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "variant_standardized_target_sha256": "1487e1ea2dcc39bb81c5f17b39e9d0e3263ed4db7f89e415490ba9bdcd75fa84",
+      "first_differences": [
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 0,
+          "current_hex": "0x1.25f7167647778p-4",
+          "variant_hex": "0x1.25f71676477b1p-4"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 1,
+          "current_hex": "-0x1.0d80df1ebfe9cp+0",
+          "variant_hex": "-0x1.0d80df1ebfeadp+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 2,
+          "current_hex": "-0x1.f7442ab2c5adap-1",
+          "variant_hex": "-0x1.f7442ab2c5ad3p-1"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 3,
+          "current_hex": "0x1.bec4ad5275fdfp+0",
+          "variant_hex": "0x1.bec4ad5275fd3p+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 4,
+          "current_hex": "-0x1.f84708e85da72p+0",
+          "variant_hex": "-0x1.f84708e85da65p+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 5,
+          "current_hex": "0x1.b47f6119d2a8cp-4",
+          "variant_hex": "0x1.b47f6119d2a5cp-4"
+        }
+      ]
+    },
+    {
+      "variant": "all_intercepts_nextafter_positive",
+      "horizon_days": 7,
+      "n_training": 3632,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 33947,
+      "training_target_max_difference": 1.9984014443252818e-15,
+      "standardized_training_target_changed_values": 34450,
+      "standardized_training_target_max_difference": 6.217248937900877e-15,
+      "current_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "variant_standardized_target_sha256": "bd9e29325ffb291fb9c9310c2a40ce798eacac2f8283196d6d15b153ca9d4829",
+      "first_differences": [
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 0,
+          "current_hex": "-0x1.6bb21efefd951p-6",
+          "variant_hex": "-0x1.6bb21efefd9e5p-6"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 1,
+          "current_hex": "-0x1.ee7ca61391c23p-5",
+          "variant_hex": "-0x1.ee7ca61391bf6p-5"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 2,
+          "current_hex": "-0x1.9e1ac5c3d59a8p-1",
+          "variant_hex": "-0x1.9e1ac5c3d59a4p-1"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 3,
+          "current_hex": "0x1.9efbf4e7bb971p+0",
+          "variant_hex": "0x1.9efbf4e7bb978p+0"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 4,
+          "current_hex": "-0x1.c73f8eab532efp-3",
+          "variant_hex": "-0x1.c73f8eab532fcp-3"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 5,
+          "current_hex": "-0x1.4e4db402454b6p+0",
+          "variant_hex": "-0x1.4e4db402454b4p+0"
+        }
+      ]
+    },
+    {
+      "variant": "all_intercepts_nextafter_positive",
+      "horizon_days": 30,
+      "n_training": 3609,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 33437,
+      "training_target_max_difference": 2.4424906541753444e-15,
+      "standardized_training_target_changed_values": 33822,
+      "standardized_training_target_max_difference": 7.105427357601002e-15,
+      "current_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "variant_standardized_target_sha256": "4619b91dedaf9a909ec5aa3b37a883b6764e84d9fa2d3da6de0d6ca55aa8c11a",
+      "first_differences": [
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 0,
+          "current_hex": "-0x1.69408c7d92debp-2",
+          "variant_hex": "-0x1.69408c7d92de8p-2"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 1,
+          "current_hex": "0x1.25445d0855891p-2",
+          "variant_hex": "0x1.25445d085588dp-2"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 2,
+          "current_hex": "-0x1.730843e169ca5p-1",
+          "variant_hex": "-0x1.730843e169ca2p-1"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 3,
+          "current_hex": "-0x1.21f7031376324p-1",
+          "variant_hex": "-0x1.21f7031376323p-1"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 4,
+          "current_hex": "-0x1.c0f0eb4e39d93p-7",
+          "variant_hex": "-0x1.c0f0eb4e39d95p-7"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 5,
+          "current_hex": "-0x1.3b9a6e93cc934p-3",
+          "variant_hex": "-0x1.3b9a6e93cc961p-3"
+        }
+      ]
+    },
+    {
+      "variant": "all_intercepts_nextafter_negative",
+      "horizon_days": 1,
+      "n_training": 3638,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 34578,
+      "training_target_max_difference": 2.4424906541753444e-15,
+      "standardized_training_target_changed_values": 35228,
+      "standardized_training_target_max_difference": 1.6431300764452317e-14,
+      "current_standardized_target_sha256": "8b25742efe9ca4df458259840d1f5c15916a7d4af2d0a6e8676cfeb679888afe",
+      "variant_standardized_target_sha256": "20fe0f0a8b0216453d8eb67bec4b66bcd9c9eb77c6bba4f87e832698c6f1806f",
+      "first_differences": [
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 0,
+          "current_hex": "0x1.25f7167647778p-4",
+          "variant_hex": "0x1.25f71676477a9p-4"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 1,
+          "current_hex": "-0x1.0d80df1ebfe9cp+0",
+          "variant_hex": "-0x1.0d80df1ebfea6p+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 2,
+          "current_hex": "-0x1.f7442ab2c5adap-1",
+          "variant_hex": "-0x1.f7442ab2c5aebp-1"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 3,
+          "current_hex": "0x1.bec4ad5275fdfp+0",
+          "variant_hex": "0x1.bec4ad5275fdbp+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 4,
+          "current_hex": "-0x1.f84708e85da72p+0",
+          "variant_hex": "-0x1.f84708e85da66p+0"
+        },
+        {
+          "training_date": "2010-01-15",
+          "mode_index": 5,
+          "current_hex": "0x1.b47f6119d2a8cp-4",
+          "variant_hex": "0x1.b47f6119d2a41p-4"
+        }
+      ]
+    },
+    {
+      "variant": "all_intercepts_nextafter_negative",
+      "horizon_days": 7,
+      "n_training": 3632,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 33913,
+      "training_target_max_difference": 2.4424906541753444e-15,
+      "standardized_training_target_changed_values": 34229,
+      "standardized_training_target_max_difference": 7.105427357601002e-15,
+      "current_standardized_target_sha256": "ac1b019e859a0fd2b18dcb40705ab520b83a1cd347c67ff107e550231bb0c81e",
+      "variant_standardized_target_sha256": "593a2fef4ca33c028af20b2fc458ae064af857c4f0a9fb9817b8eaeb48bdac80",
+      "first_differences": [
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 0,
+          "current_hex": "-0x1.6bb21efefd951p-6",
+          "variant_hex": "-0x1.6bb21efefd911p-6"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 1,
+          "current_hex": "-0x1.ee7ca61391c23p-5",
+          "variant_hex": "-0x1.ee7ca61391acap-5"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 2,
+          "current_hex": "-0x1.9e1ac5c3d59a8p-1",
+          "variant_hex": "-0x1.9e1ac5c3d59b0p-1"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 3,
+          "current_hex": "0x1.9efbf4e7bb971p+0",
+          "variant_hex": "0x1.9efbf4e7bb96ep+0"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 4,
+          "current_hex": "-0x1.c73f8eab532efp-3",
+          "variant_hex": "-0x1.c73f8eab532a2p-3"
+        },
+        {
+          "training_date": "2010-01-21",
+          "mode_index": 5,
+          "current_hex": "-0x1.4e4db402454b6p+0",
+          "variant_hex": "-0x1.4e4db402454b2p+0"
+        }
+      ]
+    },
+    {
+      "variant": "all_intercepts_nextafter_negative",
+      "horizon_days": 30,
+      "n_training": 3609,
+      "float32_training_features_identical": true,
+      "training_target_changed_values": 33437,
+      "training_target_max_difference": 2.220446049250313e-15,
+      "standardized_training_target_changed_values": 33679,
+      "standardized_training_target_max_difference": 5.551115123125783e-15,
+      "current_standardized_target_sha256": "59cd02c6d91caf269c066894ac673f61fe153fd5334161c6239bc83d4c512df0",
+      "variant_standardized_target_sha256": "0a3f3eaac181e19729fbd9c14cf7110fd127578f632ff9ced8974b675ac2625f",
+      "first_differences": [
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 0,
+          "current_hex": "-0x1.69408c7d92debp-2",
+          "variant_hex": "-0x1.69408c7d92de9p-2"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 1,
+          "current_hex": "0x1.25445d0855891p-2",
+          "variant_hex": "0x1.25445d085589fp-2"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 2,
+          "current_hex": "-0x1.730843e169ca5p-1",
+          "variant_hex": "-0x1.730843e169ca8p-1"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 3,
+          "current_hex": "-0x1.21f7031376324p-1",
+          "variant_hex": "-0x1.21f7031376328p-1"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 4,
+          "current_hex": "-0x1.c0f0eb4e39d93p-7",
+          "variant_hex": "-0x1.c0f0eb4e39d4ep-7"
+        },
+        {
+          "training_date": "2010-02-13",
+          "mode_index": 5,
+          "current_hex": "-0x1.3b9a6e93cc934p-3",
+          "variant_hex": "-0x1.3b9a6e93cc91fp-3"
+        }
+      ]
+    }
+  ]
+}

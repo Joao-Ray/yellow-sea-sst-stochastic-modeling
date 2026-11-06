@@ -1,0 +1,149 @@
+{
+  "audit_date": "2026-11-06",
+  "files": {
+    "MANUSCRIPT_REVIEW.md": {
+      "bytes": 3425,
+      "sha256": "17bf6cd0f0707c5bf5e0c9930e50bb78dbdde6f5e610799659536e3f7638084c"
+    },
+    "REPORT_zh.md": {
+      "bytes": 11563,
+      "sha256": "f89fe8e59595635ea9b7c1234d24fb177592bff6b0721e272679dac6d39ab54d"
+    },
+    "acquire_point_metadata.py": {
+      "bytes": 1271,
+      "sha256": "4dc401b04d75aee324d6ea8e3cafacd292eeb9c88d70ef55facc16f43d84a342"
+    },
+    "collocation_recheck.json": {
+      "bytes": 1916,
+      "sha256": "a59da6560dbb6e424c4db540257ea4229588d2ed88126230e3ff92a120526902"
+    },
+    "data_permissions.csv": {
+      "bytes": 4649,
+      "sha256": "ab0fd5ec061bef62ecce0e96f7d728a4a58904684bbbc1d7e647048179d7a544"
+    },
+    "directory_requests.json": {
+      "bytes": 601,
+      "sha256": "0baa682706bbc07a8194bec17eea4486c19614f66035b46e992b406156ec2d3b"
+    },
+    "duplicate_check_plan.json": {
+      "bytes": 1112,
+      "sha256": "14295c2e18b89d919b21eb2f45579ecca16e840976d9702995419c9d32dcc9d7"
+    },
+    "duplicate_records.csv": {
+      "bytes": 6022,
+      "sha256": "7e6ed24ccd821a16c3c422b87d0decd349daa227c2f66f57baab0d53b3197aac"
+    },
+    "duplicate_sensitivity_all_metrics.csv": {
+      "bytes": 83284,
+      "sha256": "b9b74f4d21b0b89b1c478a50d7e067f5bd3e4ee5c7d32d623f0f95434da643bd"
+    },
+    "duplicate_sensitivity_changes.csv": {
+      "bytes": 78556,
+      "sha256": "682dc3c475c9e07ccde7d6e78f2488eccc49709e2d2be91406bd27e296218643"
+    },
+    "fetch_icoads_probe.py": {
+      "bytes": 2100,
+      "sha256": "1f562e786280521c70249dcaf34a1b172228052ad11388c238ec498c33229bfe"
+    },
+    "icoads_2023.txt": {
+      "bytes": 2388,
+      "sha256": "1d618566cc6b0441c2bcc4e156c150432c29dac3f547c566dff1e1b9e2096394"
+    },
+    "icoads_202301.txt": {
+      "bytes": 21890,
+      "sha256": "46e3d2eaaba2e324a0196f72b9655a698fcef0269dc063efbac03d4ff36a4c67"
+    },
+    "icoads_20230101_candidate_lines.json": {
+      "bytes": 27644,
+      "sha256": "2a9aa2c39cf90693bf0e07169ebd2e9d6a844f1e1a3eb531062df46b2e9517aa"
+    },
+    "icoads_ncei.txt": {
+      "bytes": 2426,
+      "sha256": "4640015a28cfe009e50f484bdb76f4981d6b44f251ddfd91de38df308c3c194d"
+    },
+    "icoads_probe_matches.csv": {
+      "bytes": 16559,
+      "sha256": "76d6d4e579cb90d9865a9064573d27f22ed0384707baaeff772ba600e971edb1"
+    },
+    "icoads_probe_parsed.csv": {
+      "bytes": 5521,
+      "sha256": "59d06c333a3df0b7fd26859240a8f852849ccbb07f29346e3c7b678d885691bf"
+    },
+    "icoads_probe_summary.json": {
+      "bytes": 1789,
+      "sha256": "1785853fec362da82188df9fa3e63a828b73f5cf4f76e444767d31eae3a82a47"
+    },
+    "inventory_sources.py": {
+      "bytes": 2059,
+      "sha256": "f339ff405a27bbc1cfec40d1fb70b03f03b02d467c13f26fade5291d4eb3df4e"
+    },
+    "iquam_monthly_trace.csv": {
+      "bytes": 16329,
+      "sha256": "619c6a8c1d3492efa83e1e56fff93fc9ba0b7270082467865db470c7eeddf1dc"
+    },
+    "kma_platform_registry.csv": {
+      "bytes": 6707,
+      "sha256": "20e66c6b8f9cfdef92b486f0f180ce5fb050187877b30be53f1886d596168267"
+    },
+    "kma_stations.txt": {
+      "bytes": 66138,
+      "sha256": "9215dc93146ad14a68c0473110e308ca8f3d6d9a3fbc7f024985aa47f0f6d83f"
+    },
+    "local_check_summary.json": {
+      "bytes": 1653,
+      "sha256": "64b7146ca798601ee4c12db0d4ae97f5abf163b7cc00a1503c37b44bdac7e1c9"
+    },
+    "local_provenance_audit.py": {
+      "bytes": 5602,
+      "sha256": "92a4a4f66603359b37772f923c583971e0eff6696190ba161e8ef72645ffd23f"
+    },
+    "match_icoads_probe.py": {
+      "bytes": 3469,
+      "sha256": "1fe9634fe52b118ac8e2b936eae9c8db5b81f48a95fbe2d27805f4fd4c867d1e"
+    },
+    "official_evidence.csv": {
+      "bytes": 6934,
+      "sha256": "5714ca970bfc446da5f2dc298014ac064a8763f20b8e02032b11208a59c4dea8"
+    },
+    "oisst_file_trace.csv": {
+      "bytes": 337895,
+      "sha256": "855db26a48215d0df8b99f768b8b7d03de7ba291dc203341dd9530a053fbe8c7"
+    },
+    "package_exclusions.txt": {
+      "bytes": 1026,
+      "sha256": "a954abdb3da0633af6f2b5d965223cc23ce2f9cde28d20f59965e427bfaf13d8"
+    },
+    "platform_trace.csv": {
+      "bytes": 48483,
+      "sha256": "68cb8f9aeae63752ff3c0a6bf1fba6d0670a8e63ce417e592f6171ff1e6a7d08"
+    },
+    "point_metadata_2200101_20230101.csv": {
+      "bytes": 5217,
+      "sha256": "55f81d8f351c18a4aff4814c2592588ed20d23393886f39beb33e32a0665c26e"
+    },
+    "point_metadata_request.json": {
+      "bytes": 5831,
+      "sha256": "4b997395078768659fa51d85cdbe9ffbea4154d4afac56a88879b82b600f1753"
+    },
+    "probe_202301_metadata.json": {
+      "bytes": 27651,
+      "sha256": "5ab65358b2ea5278005ee8f937aa919513418b3db813b78f666dcc8337e9c3f2"
+    },
+    "probe_metadata.py": {
+      "bytes": 721,
+      "sha256": "4a6863bd2eb46a66c16b5ea2eb4a43df283351b1f467547fc5fe0afbfad53842"
+    },
+    "record_overlap_scope.csv": {
+      "bytes": 494,
+      "sha256": "7a1094b1a10d933489ccd32ed58595039004ac2fd559c3c5fd590225ea68f079"
+    },
+    "verify_collocations.py": {
+      "bytes": 4081,
+      "sha256": "e90378971a08c2c72ffea75647e6967ee0b09ac83d2b1f928e0979264eb0f3c3"
+    },
+    "write_evidence_tables.py": {
+      "bytes": 12950,
+      "sha256": "587639433f3c01186c6a877aca148ce69757c7f88b0b3ce2e2201d5f7cf70ae5"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "assembled_utc": "2026-11-06T14:45:52.897386+00:00",
+  "original_temporal_protocol_sha256": "8a11e5b9b56845936cbd72495a2f066bd2d5ae2a2a9044bc18282169ce684aa4",
+  "original_instrument_protocol_sha256": "ecc8c46b5f2653dc2e4f3e636c9206a2460bbe2c5dd15123f82ad51cdaba2f03",
+  "multiyear_protocol_sha256": "cf6a462d4d55ecd80915925cea8bba313680f11402a708d9764bc8715a761502",
+  "insitu_protocol_sha256": "4eac347075875db867689e80369b43b04d289efcf0dc7d6cff85966dceb4ddcf",
+  "assembly_software_sha256": "d54a586f0cf92935c50007f4928252724b7547bce36e64fd95f6afa6b5a61fe2",
+  "publication_report_software_sha256": "e6363548e6d5428d7d71e2dacfd4d42317d0f7d79e7520279cafbb4294ce8385",
+  "manuscript_template_sha256": "695bbe0e6f9f65a2ff0418335d3101edc23b40a48f3fce5ad1d92586e7fa5f9e",
+  "supplement_template_sha256": "f26ed248b3be42f587f958258d8ca55fd0316741fed7097aacfbcd7baad45e30",
+  "reference_list_sha256": "89b4d0534d82b8d2d147971040cd387cad0864c9468cd5305188d9c286d5cf50",
+  "document_software_sha256": "65c9ba6924e041c065f80b669623a81b96378640433b8e46bb35390ef0aa4320",
+  "process_document_software_sha256": "1d0d6a6f6956e2bc2d884ce99f09f9127770cc8c4684ac9915bd503e48180f28",
+  "anomaly_document_software_sha256": "f02b3fbad8791b7ba82ac18e1d6442e9cdf06c67e06adbdc49808cb02a1191d6",
+  "destination_document_software_sha256": "aca6a4f3078556a14ef3480e9805f77076898afdac447532b2cfa2ea429e319e",
+  "buoy_robustness_document_software_sha256": "19d39f1069394a2ef8f61410ce709fff602afb92b1ea01613d5401a0498556c2",
+  "scope": "Documents assembled from completed locked evaluations; no fitting, tuning or recalibration. Original primary records preserved.",
+  "current_evidence_audit_sha256": {
+    "docs/audit_2026-11-06/reproduction/FINAL_SUMMARY.json": "23c99438e88eb2636c02c46dcc3d05788a2c329fe530d446d511894b84b3b978",
+    "docs/audit_2026-11-06/reproduction/reproduction_matrix.csv": "4ece4038f2a2c2ecc4a3356836e00b6bc25b891bb3a1757b8e27a9d21bbbf50e",
+    "docs/audit_2026-11-06/numerics/summary.json": "929524c14621b7515546acc92aa252db5938883c49af70e8f78dd1aac3d24bd7",
+    "docs/audit_2026-11-06/numerics/spatial_summary.json": "383516bea23fc69ae949e404d980afc7a66483c14c32869e96ed3d7fae6c2e45",
+    "docs/audit_2026-11-06/numerics/archive_climate_retrain.csv": "db5b790ec6604bf10d2e536b2be910de5bf82a4996ab9a66fffa082d45dd826a",
+    "docs/audit_2026-11-06/provenance/icoads_probe_summary.json": "1785853fec362da82188df9fa3e63a828b73f5cf4f76e444767d31eae3a82a47",
+    "docs/audit_2026-11-06/provenance/local_check_summary.json": "64b7146ca798601ee4c12db0d4ae97f5abf163b7cc00a1503c37b44bdac7e1c9"
+  },
+  "historical_reconstruction_scope": "The copied confirmation reconstruction audit is the original historical record. Current per-model reproduction findings are identified separately by current_evidence_audit_sha256; not all upstream refits reproduce."
+}

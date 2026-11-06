@@ -1,0 +1,7 @@
+                   max_difference       ... within_original_tolerance     
+                              min  max  ...                       max  sum
+file                                    ...                               
+metrics.csv                   0.0  0.0  ...                      True  216
+yearly_metrics.csv            0.0  0.0  ...                      True  648
+
+[2 rows x 6 columns]

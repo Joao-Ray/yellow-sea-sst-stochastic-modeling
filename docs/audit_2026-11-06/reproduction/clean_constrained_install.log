@@ -1,0 +1,4 @@
+Using Python 3.11.16 environment at: /Users/jr/Documents/Codex/2026-10-02/ban/work/audit-2026-11-06-clean/.venv
+Resolved 126 packages in 40ms
+error: Failed to download `netcdf4==1.7.4`
+  cause: Network connectivity is disabled, but the requested data wasn't found in the cache for: `https://files.pythonhosted.org/packages/e5/70/2f73c133b71709c412bc81d8b721e28dc6237ba9d7dad861b7bfbb70408a/netcdf4-1.7.4-cp311-abi3-macosx_14_0_arm64.whl`

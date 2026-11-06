@@ -1,0 +1,9 @@
+{
+  "score_rows": 5100,
+  "score_rows_failing_tolerance": 864,
+  "max_score_difference": 2.2256799607489608e-07,
+  "prediction_comparisons": 372,
+  "prediction_comparisons_failing_tolerance": 0,
+  "max_prediction_difference": 3.836930773104541e-13,
+  "matrix_rows": 1410
+}

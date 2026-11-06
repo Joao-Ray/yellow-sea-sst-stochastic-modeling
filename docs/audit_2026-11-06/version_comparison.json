@@ -1,0 +1,2026 @@
+{
+  "audit_date": "2026-11-06",
+  "local_HEAD": "fcc072f154d9800f21ea5bfbfb0c464b030707f4",
+  "remote_branch": "codex/phase2-reproducible-experiment",
+  "remote_commit": "4a1fcf02e14f8c56d19136080b68ed38819c630a",
+  "remote_tree_truncated": false,
+  "all_remote_blobs_match_local_before_audit": true,
+  "comparison": [
+    {
+      "path": ".github/workflows/tests.yml",
+      "remote_blob": "7c69e0a4765b76993b0fc74e651e42623638a0a4",
+      "local_blob": "7c69e0a4765b76993b0fc74e651e42623638a0a4",
+      "equal": true
+    },
+    {
+      "path": ".gitignore",
+      "remote_blob": "3e62bc74ab57aca95d5e1b477a23c1f467a7903f",
+      "local_blob": "3e62bc74ab57aca95d5e1b477a23c1f467a7903f",
+      "equal": true
+    },
+    {
+      "path": "CITATION.cff",
+      "remote_blob": "7daa70b6a0729720c709208df55bfb9e287f4840",
+      "local_blob": "7daa70b6a0729720c709208df55bfb9e287f4840",
+      "equal": true
+    },
+    {
+      "path": "LICENSE",
+      "remote_blob": "dec3a1c92a9c83271e2032375d0cbcd42a01c56e",
+      "local_blob": "dec3a1c92a9c83271e2032375d0cbcd42a01c56e",
+      "equal": true
+    },
+    {
+      "path": "README.md",
+      "remote_blob": "4ca995fd6ab4af8c6ae23363f402cb3259610848",
+      "local_blob": "4ca995fd6ab4af8c6ae23363f402cb3259610848",
+      "equal": true
+    },
+    {
+      "path": "configs/anomaly_transfer.json",
+      "remote_blob": "6759dfc699b1342d66d9f83fdbb8667887286e18",
+      "local_blob": "6759dfc699b1342d66d9f83fdbb8667887286e18",
+      "equal": true
+    },
+    {
+      "path": "configs/confirmation.json",
+      "remote_blob": "77abd949a7de72d6b7192952ad702bd046807dff",
+      "local_blob": "77abd949a7de72d6b7192952ad702bd046807dff",
+      "equal": true
+    },
+    {
+      "path": "configs/destination_validation.json",
+      "remote_blob": "ff6ea6e8ad79e378cf5a333f895e6a4e37f400c6",
+      "local_blob": "ff6ea6e8ad79e378cf5a333f895e6a4e37f400c6",
+      "equal": true
+    },
+    {
+      "path": "configs/independent.json",
+      "remote_blob": "741f80423a8c1fe65a7cc5623a85a8371bd6d1af",
+      "local_blob": "741f80423a8c1fe65a7cc5623a85a8371bd6d1af",
+      "equal": true
+    },
+    {
+      "path": "configs/pilot.json",
+      "remote_blob": "7146e6a292e3db5952fa84554ffe6c000dbf467f",
+      "local_blob": "7146e6a292e3db5952fa84554ffe6c000dbf467f",
+      "equal": true
+    },
+    {
+      "path": "configs/process_transfer.json",
+      "remote_blob": "048b6d30095317869caaabc3e7681fbeb7096642",
+      "local_blob": "048b6d30095317869caaabc3e7681fbeb7096642",
+      "equal": true
+    },
+    {
+      "path": "configs/publication.json",
+      "remote_blob": "b7106ffae53bd1a06f01fb82666876f840ed9235",
+      "local_blob": "b7106ffae53bd1a06f01fb82666876f840ed9235",
+      "equal": true
+    },
+    {
+      "path": "configs/research.json",
+      "remote_blob": "783a7d15d132086c9bc005183c12a319f9c69daa",
+      "local_blob": "783a7d15d132086c9bc005183c12a319f9c69daa",
+      "equal": true
+    },
+    {
+      "path": "configs/validation.json",
+      "remote_blob": "4b06328b2eea2877e130667ab142de05fc6017aa",
+      "local_blob": "4b06328b2eea2877e130667ab142de05fc6017aa",
+      "equal": true
+    },
+    {
+      "path": "data/README.md",
+      "remote_blob": "077d640fc1d40ee0ebe0ebe6ae5bbc65a11c4dd2",
+      "local_blob": "077d640fc1d40ee0ebe0ebe6ae5bbc65a11c4dd2",
+      "equal": true
+    },
+    {
+      "path": "docs/ANOMALY_TRANSFER_zh.md",
+      "remote_blob": "1d96f9b8f476a68b78e4297f031977614a22e9c1",
+      "local_blob": "1d96f9b8f476a68b78e4297f031977614a22e9c1",
+      "equal": true
+    },
+    {
+      "path": "docs/BUOY_ROBUSTNESS_zh.md",
+      "remote_blob": "a9d8bc77c32073fb263e470dc1b99c62ae0717fd",
+      "local_blob": "a9d8bc77c32073fb263e470dc1b99c62ae0717fd",
+      "equal": true
+    },
+    {
+      "path": "docs/COMPLETION_zh.md",
+      "remote_blob": "214b7dbc9916d267820bca98815bdd925ba0adae",
+      "local_blob": "214b7dbc9916d267820bca98815bdd925ba0adae",
+      "equal": true
+    },
+    {
+      "path": "docs/DESTINATION_VALIDATION_zh.md",
+      "remote_blob": "d0382aaf6f534d9885269ab94d0ea0966d14b809",
+      "local_blob": "d0382aaf6f534d9885269ab94d0ea0966d14b809",
+      "equal": true
+    },
+    {
+      "path": "docs/INDEPENDENT_VALIDATION_zh.md",
+      "remote_blob": "b0f7c5ae2e6eb03b533fb25d27a0f71fb3f5458f",
+      "local_blob": "b0f7c5ae2e6eb03b533fb25d27a0f71fb3f5458f",
+      "equal": true
+    },
+    {
+      "path": "docs/PROCESS_TRANSFER_zh.md",
+      "remote_blob": "c7fc050afe9a95090e1ef209b8554f2ed32c835e",
+      "local_blob": "c7fc050afe9a95090e1ef209b8554f2ed32c835e",
+      "equal": true
+    },
+    {
+      "path": "docs/PROJECT_STATUS.md",
+      "remote_blob": "43836cb788ac46cf9ab7e23819852e25654cdfc3",
+      "local_blob": "43836cb788ac46cf9ab7e23819852e25654cdfc3",
+      "equal": true
+    },
+    {
+      "path": "docs/PUBLICATION_UPGRADE_zh.md",
+      "remote_blob": "d2d23e6a8e6f575ab558cb1b364bdad521c62e1a",
+      "local_blob": "d2d23e6a8e6f575ab558cb1b364bdad521c62e1a",
+      "equal": true
+    },
+    {
+      "path": "docs/QUICKSTART_zh.md",
+      "remote_blob": "958672c0764933af37b3611831311b5aafb714b5",
+      "local_blob": "958672c0764933af37b3611831311b5aafb714b5",
+      "equal": true
+    },
+    {
+      "path": "docs/REVIEWER_GAP_ASSESSMENT_zh.md",
+      "remote_blob": "b9fb76b66c7d07dcbfe934e47216440017045395",
+      "local_blob": "b9fb76b66c7d07dcbfe934e47216440017045395",
+      "equal": true
+    },
+    {
+      "path": "docs/TEMPORAL_VALIDATION_zh.md",
+      "remote_blob": "2254cf7577b17afe20e4ad92774df6f991f364c4",
+      "local_blob": "2254cf7577b17afe20e4ad92774df6f991f364c4",
+      "equal": true
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "remote_blob": "a72cb6b2c56fb88e661666fc100c7a94564397a1",
+      "local_blob": "a72cb6b2c56fb88e661666fc100c7a94564397a1",
+      "equal": true
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-30-buoy-robustness.md",
+      "remote_blob": "f6a5dc0380d83306361c59849a7540994adcdb8f",
+      "local_blob": "f6a5dc0380d83306361c59849a7540994adcdb8f",
+      "equal": true
+    },
+    {
+      "path": "notebooks/01_explore_yellow_sea_sst.ipynb",
+      "remote_blob": "9fe49266f0e32bdf19475db6cbf053cf85c34c15",
+      "local_blob": "9fe49266f0e32bdf19475db6cbf053cf85c34c15",
+      "equal": true
+    },
+    {
+      "path": "paper/README.md",
+      "remote_blob": "185077e867b43f2d4d7e8d0cefab4f7ae237eea8",
+      "local_blob": "185077e867b43f2d4d7e8d0cefab4f7ae237eea8",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/README.md",
+      "remote_blob": "e772b753428a00c125cd6b108ec6adc79e5cbc34",
+      "local_blob": "e772b753428a00c125cd6b108ec6adc79e5cbc34",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/benchmark_design.json",
+      "remote_blob": "e74b090a05736485b388f777f09821a1919b33e0",
+      "local_blob": "e74b090a05736485b388f777f09821a1919b33e0",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/design_record.json",
+      "remote_blob": "9b11acd5d63430cbfe19d30a8220a43d8107202f",
+      "local_blob": "9b11acd5d63430cbfe19d30a8220a43d8107202f",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/annual_metrics.csv",
+      "remote_blob": "6252873f2abfd51f56686d14f65415bb61b98e73",
+      "local_blob": "6252873f2abfd51f56686d14f65415bb61b98e73",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/anomaly_transfer_controls.png",
+      "remote_blob": "a30f4007a366712d29f9c7451c4c1b45234eac19",
+      "local_blob": "a30f4007a366712d29f9c7451c4c1b45234eac19",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/anomaly_transfer_controls.svg",
+      "remote_blob": "218217f0ff878554d57bccd0e56199ef00507476",
+      "local_blob": "218217f0ff878554d57bccd0e56199ef00507476",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/benchmark_annual_metrics.csv",
+      "remote_blob": "6ccd6c124dd13b1f3eff5ce5f5f452e9f8543449",
+      "local_blob": "6ccd6c124dd13b1f3eff5ce5f5f452e9f8543449",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/benchmark_audit.json",
+      "remote_blob": "ea14bfdca3229f4d90a4ddf55743e0fb3643a63d",
+      "local_blob": "ea14bfdca3229f4d90a4ddf55743e0fb3643a63d",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/benchmark_metrics.csv",
+      "remote_blob": "9a28c83cd739563b438ac0cb5e37ea77bcef96b1",
+      "local_blob": "9a28c83cd739563b438ac0cb5e37ea77bcef96b1",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/checksums.json",
+      "remote_blob": "c8cf601472e62961659b0f333583983f68131524",
+      "local_blob": "c8cf601472e62961659b0f333583983f68131524",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/climatology_parameters.json",
+      "remote_blob": "e615397a63d256a8c4d190138fbb8808ac12eb6d",
+      "local_blob": "e615397a63d256a8c4d190138fbb8808ac12eb6d",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/decay_reference_intervals.csv",
+      "remote_blob": "3db34013e4b89e6a437f262a47a00d83014f80be",
+      "local_blob": "3db34013e4b89e6a437f262a47a00d83014f80be",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/descriptive_intervals.csv",
+      "remote_blob": "61eea26aa311323bcd355775cda3c68fbd9ff1b1",
+      "local_blob": "61eea26aa311323bcd355775cda3c68fbd9ff1b1",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/evaluation_audit.json",
+      "remote_blob": "704bd37a1ec9412469bec6860391c9e8cbec1a05",
+      "local_blob": "704bd37a1ec9412469bec6860391c9e8cbec1a05",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/expanded_source_selection.png",
+      "remote_blob": "c867f1f4900b6d7786de5e00ffc590e8ded205fe",
+      "local_blob": "c867f1f4900b6d7786de5e00ffc590e8ded205fe",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/expanded_source_selection.svg",
+      "remote_blob": "214c2744152368da5ed8a9dd68c04c4f62da2f2e",
+      "local_blob": "214c2744152368da5ed8a9dd68c04c4f62da2f2e",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/external_annual_metrics.csv",
+      "remote_blob": "36ed052ca11e0f0440c4f4715f79d6c0738b8988",
+      "local_blob": "36ed052ca11e0f0440c4f4715f79d6c0738b8988",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/external_audit.json",
+      "remote_blob": "eb0d4f7179cf97ecd1ead95322a22f50dd44e695",
+      "local_blob": "eb0d4f7179cf97ecd1ead95322a22f50dd44e695",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/external_benchmark_annual_metrics.csv",
+      "remote_blob": "a683759548025b36fe3a32fd0694ec6d0d9d4e9e",
+      "local_blob": "a683759548025b36fe3a32fd0694ec6d0d9d4e9e",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/external_benchmark_metrics.csv",
+      "remote_blob": "34fa106bbdde219f8dc034670655267b9eb38692",
+      "local_blob": "34fa106bbdde219f8dc034670655267b9eb38692",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/external_decay_intervals.csv",
+      "remote_blob": "1d234642c3e44b548f1b6911a3ebcac5b589c0c5",
+      "local_blob": "1d234642c3e44b548f1b6911a3ebcac5b589c0c5",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/external_metrics.csv",
+      "remote_blob": "058729fac928511e1d926242649797b86f86b8e1",
+      "local_blob": "058729fac928511e1d926242649797b86f86b8e1",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/external_reference_audit.json",
+      "remote_blob": "ad67c4f87e8f890f4cd0d061b47588cca9332f70",
+      "local_blob": "ad67c4f87e8f890f4cd0d061b47588cca9332f70",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/metrics.csv",
+      "remote_blob": "01d15eb093103389274082fca41b2d98e4c6fe1f",
+      "local_blob": "01d15eb093103389274082fca41b2d98e4c6fe1f",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/parameters.json",
+      "remote_blob": "c8602b5218485a5b8b0fe4b6337ab8341fc48359",
+      "local_blob": "c8602b5218485a5b8b0fe4b6337ab8341fc48359",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/reconstruction_audit.json",
+      "remote_blob": "52945740f2e159637737f30ddb3ddda5b9b05f67",
+      "local_blob": "52945740f2e159637737f30ddb3ddda5b9b05f67",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/report_en.md",
+      "remote_blob": "f9f564d5280304a43ac3ca25c9dfbac982195155",
+      "local_blob": "f9f564d5280304a43ac3ca25c9dfbac982195155",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/seasonal_metrics.csv",
+      "remote_blob": "526fe56bac577a7b0331bd42797108ff54b951bf",
+      "local_blob": "526fe56bac577a7b0331bd42797108ff54b951bf",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/selection.csv",
+      "remote_blob": "3018c6e8c9b811ac5fa36156c5a4349d408de132",
+      "local_blob": "3018c6e8c9b811ac5fa36156c5a4349d408de132",
+      "equal": true
+    },
+    {
+      "path": "paper/anomaly_transfer/results/transfer_summary.csv",
+      "remote_blob": "9f0e5a3bd9ec5d0699d7ef77374b3d9a87b79cea",
+      "local_blob": "9f0e5a3bd9ec5d0699d7ef77374b3d9a87b79cea",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/README.md",
+      "remote_blob": "25eb851ad1f71f25538347de386c38aefcaaa111",
+      "local_blob": "25eb851ad1f71f25538347de386c38aefcaaa111",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/annual_metrics.csv",
+      "remote_blob": "d6a33734d011c3fdfec9a10f9658b0c978d11e90",
+      "local_blob": "d6a33734d011c3fdfec9a10f9658b0c978d11e90",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/buoy_platform_sensitivity.png",
+      "remote_blob": "55273cf72c9801e671844b5d05368cbdbc1440eb",
+      "local_blob": "55273cf72c9801e671844b5d05368cbdbc1440eb",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/buoy_platform_sensitivity.svg",
+      "remote_blob": "6d35a6843d7802a108d11385861e4da41ee75ab9",
+      "local_blob": "6d35a6843d7802a108d11385861e4da41ee75ab9",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/checksums.json",
+      "remote_blob": "f26f2b8396042b6f5abee743584117b5888e34a5",
+      "local_blob": "f26f2b8396042b6f5abee743584117b5888e34a5",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/deletion_metrics.csv.gz",
+      "remote_blob": "22180d0bbf294163993f33a6a1a078aebebc22f6",
+      "local_blob": "22180d0bbf294163993f33a6a1a078aebebc22f6",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/deletion_summary.csv",
+      "remote_blob": "7f3d794c51c9452fccc293a2e1cd6da8e66c2fdf",
+      "local_blob": "7f3d794c51c9452fccc293a2e1cd6da8e66c2fdf",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/evaluation_audit.json",
+      "remote_blob": "955c072c8a1eb4a9c95a92ed1b98c33e50f286f3",
+      "local_blob": "955c072c8a1eb4a9c95a92ed1b98c33e50f286f3",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/full_metrics.csv",
+      "remote_blob": "1c5f0b01dfc0d4d7881d4571d06390f50a667315",
+      "local_blob": "1c5f0b01dfc0d4d7881d4571d06390f50a667315",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/platform_weights.csv",
+      "remote_blob": "6685006dafa1528414b981700e1aa18a58a91a11",
+      "local_blob": "6685006dafa1528414b981700e1aa18a58a91a11",
+      "equal": true
+    },
+    {
+      "path": "paper/buoy_robustness/results/report_en.md",
+      "remote_blob": "7238b524ea14a481c4c7b9a338dacbc3bdd652e2",
+      "local_blob": "7238b524ea14a481c4c7b9a338dacbc3bdd652e2",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/benchmark_parameters.json",
+      "remote_blob": "74770343a0a6940097fbf9567742c13a8526ed21",
+      "local_blob": "74770343a0a6940097fbf9567742c13a8526ed21",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/benchmark_selection.csv",
+      "remote_blob": "1506da6418982d175760de3d917610abb9596805",
+      "local_blob": "1506da6418982d175760de3d917610abb9596805",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/frozen_protocol.json",
+      "remote_blob": "e414381049de3f44d05eb7b6c7448601b7c5fa9c",
+      "local_blob": "e414381049de3f44d05eb7b6c7448601b7c5fa9c",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/annual_external_skill.png",
+      "remote_blob": "deb3509d4f809f7b6f9cb6a648ac6f1f40be7b98",
+      "local_blob": "deb3509d4f809f7b6f9cb6a648ac6f1f40be7b98",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/annual_external_skill.svg",
+      "remote_blob": "82ac189b6090d7ad15573f24aa0ff1491f3aac8d",
+      "local_blob": "82ac189b6090d7ad15573f24aa0ff1491f3aac8d",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/annual_metrics.csv",
+      "remote_blob": "688b0380e012859c4a86c4cb120a789d353124a5",
+      "local_blob": "688b0380e012859c4a86c4cb120a789d353124a5",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/annual_skill.csv",
+      "remote_blob": "914e29eb5756a0defedfa3c314b20f5442373265",
+      "local_blob": "914e29eb5756a0defedfa3c314b20f5442373265",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/benchmark_parameters.json",
+      "remote_blob": "74770343a0a6940097fbf9567742c13a8526ed21",
+      "local_blob": "74770343a0a6940097fbf9567742c13a8526ed21",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/benchmark_selection.csv",
+      "remote_blob": "1506da6418982d175760de3d917610abb9596805",
+      "local_blob": "1506da6418982d175760de3d917610abb9596805",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/checksums.json",
+      "remote_blob": "d4e6c9a53f7f1c50b3c091596f431bf185451005",
+      "local_blob": "d4e6c9a53f7f1c50b3c091596f431bf185451005",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/chronology_audit.json",
+      "remote_blob": "053daff143640fc0648d566bba05452867c16007",
+      "local_blob": "053daff143640fc0648d566bba05452867c16007",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/coverage.csv",
+      "remote_blob": "608befef2910714b741a80ee88994609bd331ade",
+      "local_blob": "608befef2910714b741a80ee88994609bd331ade",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/evaluation_audit.json",
+      "remote_blob": "00e078418344448a089d2a992f69d1b066b44fad",
+      "local_blob": "00e078418344448a089d2a992f69d1b066b44fad",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/external_coverage_calendar.png",
+      "remote_blob": "da09dc0038fe7a2ca299156578319dca725b6f78",
+      "local_blob": "da09dc0038fe7a2ca299156578319dca725b6f78",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/external_coverage_calendar.svg",
+      "remote_blob": "84bcc199cca5ffac32e20f0050c1302a5718b76a",
+      "local_blob": "84bcc199cca5ffac32e20f0050c1302a5718b76a",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/loss_decomposition.csv",
+      "remote_blob": "7534f8b59ff6fbc926509c0c444a2accaded74da",
+      "local_blob": "7534f8b59ff6fbc926509c0c444a2accaded74da",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/metrics.csv",
+      "remote_blob": "2754fa8c02007aba17ee60fa28b80274b22f02ae",
+      "local_blob": "2754fa8c02007aba17ee60fa28b80274b22f02ae",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/monthly_coverage.csv",
+      "remote_blob": "311533de77216e2f046980f50c491f44083368b6",
+      "local_blob": "311533de77216e2f046980f50c491f44083368b6",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/multiyear_sources.png",
+      "remote_blob": "f96411ddb17b75136b49bb3dbdd1c96aaffaa203",
+      "local_blob": "f96411ddb17b75136b49bb3dbdd1c96aaffaa203",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/multiyear_sources.svg",
+      "remote_blob": "698c3c2a447aa0bacb569a89b7706a226fc3c623",
+      "local_blob": "698c3c2a447aa0bacb569a89b7706a226fc3c623",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/primary_external_intervals.png",
+      "remote_blob": "7099a21bda6c80b6f88d7e5d55b0bd99a5e0c03d",
+      "local_blob": "7099a21bda6c80b6f88d7e5d55b0bd99a5e0c03d",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/primary_external_intervals.svg",
+      "remote_blob": "c32deae6748cdf2d99ac20ef0bb32f1ff7a185e0",
+      "local_blob": "c32deae6748cdf2d99ac20ef0bb32f1ff7a185e0",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/primary_inference.csv",
+      "remote_blob": "0a04ac10dfb4cfcc311c23f1a9b9ede151af8f8f",
+      "local_blob": "0a04ac10dfb4cfcc311c23f1a9b9ede151af8f8f",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/provenance.json",
+      "remote_blob": "638b94e7177e628bc365b6e032e6362311a1b7a0",
+      "local_blob": "638b94e7177e628bc365b6e032e6362311a1b7a0",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/reconstruction_audit.json",
+      "remote_blob": "f70f7fc94989e69df6ed38b3583ab3335290ff52",
+      "local_blob": "f70f7fc94989e69df6ed38b3583ab3335290ff52",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/report_en.md",
+      "remote_blob": "eec426bc94afe88ccf9931ebdc4d147d31c4d770",
+      "local_blob": "eec426bc94afe88ccf9931ebdc4d147d31c4d770",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/seasonal_metrics.csv",
+      "remote_blob": "0efd605bbdc49974e0133d503701cbc6c425bb60",
+      "local_blob": "0efd605bbdc49974e0133d503701cbc6c425bb60",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/seasonal_skill.csv",
+      "remote_blob": "7b756ec659d0ff2708a19d2029027644a8fa9760",
+      "local_blob": "7b756ec659d0ff2708a19d2029027644a8fa9760",
+      "equal": true
+    },
+    {
+      "path": "paper/confirmation/results/skill_transfer.csv",
+      "remote_blob": "8a63d6677e6e1559a22b2e93d9012037980a3cf3",
+      "local_blob": "8a63d6677e6e1559a22b2e93d9012037980a3cf3",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/README.md",
+      "remote_blob": "e01de3c47ff1b34b6e4e51651fceb498a7465900",
+      "local_blob": "e01de3c47ff1b34b6e4e51651fceb498a7465900",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/frozen_protocol.json",
+      "remote_blob": "53df5ecab80601936fb4df21f33aa4d040f25df4",
+      "local_blob": "53df5ecab80601936fb4df21f33aa4d040f25df4",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/grid_parameters.json",
+      "remote_blob": "4574088c16e78de2b2307e15faf505d5570262cb",
+      "local_blob": "4574088c16e78de2b2307e15faf505d5570262cb",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/public_lock.json",
+      "remote_blob": "7079032c2e7283d32c2d4506f922785e88d6a58a",
+      "local_blob": "7079032c2e7283d32c2d4506f922785e88d6a58a",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/buoy_annual_metrics.csv",
+      "remote_blob": "b4cb41d496c5e4ec789d6e00292811787f24ef46",
+      "local_blob": "b4cb41d496c5e4ec789d6e00292811787f24ef46",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/buoy_coverage.csv",
+      "remote_blob": "7c2b69b571a30a179a05544f24aae34592503f76",
+      "local_blob": "7c2b69b571a30a179a05544f24aae34592503f76",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/buoy_metrics.csv",
+      "remote_blob": "71dbeaeb4536de94821a3696e12ed3f4225f89c0",
+      "local_blob": "71dbeaeb4536de94821a3696e12ed3f4225f89c0",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/buoy_platform_support.csv",
+      "remote_blob": "454795a1217c1b0e42d22e641b31f23cc08a4458",
+      "local_blob": "454795a1217c1b0e42d22e641b31f23cc08a4458",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/buoy_seasonal_metrics.csv",
+      "remote_blob": "6e2a2e95e6589926ddba0bacdef1df935eb7c71c",
+      "local_blob": "6e2a2e95e6589926ddba0bacdef1df935eb7c71c",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/checksums.json",
+      "remote_blob": "2cc70ee14edf8b5afaf0110756cf4e528629c8a0",
+      "local_blob": "2cc70ee14edf8b5afaf0110756cf4e528629c8a0",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/destination_instrument_comparison.png",
+      "remote_blob": "cb7c62054405b89476bdfdb604042d4fa996ed3c",
+      "local_blob": "cb7c62054405b89476bdfdb604042d4fa996ed3c",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/destination_instrument_comparison.svg",
+      "remote_blob": "6e4b0754d7332ff8ff5bcd9c893772cee55450a6",
+      "local_blob": "6e4b0754d7332ff8ff5bcd9c893772cee55450a6",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/destination_observation_coverage.png",
+      "remote_blob": "a25d16e1acdde169f63ffa14da3bc9c7da2cd032",
+      "local_blob": "a25d16e1acdde169f63ffa14da3bc9c7da2cd032",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/destination_observation_coverage.svg",
+      "remote_blob": "d4c67d4ac9b36e83b362c918504ea30e10dafe7f",
+      "local_blob": "d4c67d4ac9b36e83b362c918504ea30e10dafe7f",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/evaluation_audit.json",
+      "remote_blob": "e95c0e68aeda9c459cac3ca4809bff8045771f7e",
+      "local_blob": "e95c0e68aeda9c459cac3ca4809bff8045771f7e",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/independent_audit.json",
+      "remote_blob": "b26e5aad2663aca9dc44ad4161f51018d1ded63c",
+      "local_blob": "b26e5aad2663aca9dc44ad4161f51018d1ded63c",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/primary_inference.csv",
+      "remote_blob": "0a8ef9e20fc2f5ef72e1bcc5171304c3f05ce500",
+      "local_blob": "0a8ef9e20fc2f5ef72e1bcc5171304c3f05ce500",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/report_en.md",
+      "remote_blob": "a9170b69a8a61a9e3b3d71e0d1c63c953b4beec2",
+      "local_blob": "a9170b69a8a61a9e3b3d71e0d1c63c953b4beec2",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/satellite_annual_metrics.csv",
+      "remote_blob": "ad9c3d33f2994e22da734d0401cb04f00b083a87",
+      "local_blob": "ad9c3d33f2994e22da734d0401cb04f00b083a87",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/satellite_coverage.csv",
+      "remote_blob": "119e61e7a343e7a086219550c6793daf88f755c9",
+      "local_blob": "119e61e7a343e7a086219550c6793daf88f755c9",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/satellite_metrics.csv",
+      "remote_blob": "c34427006b91d5118a4d40b5c07b9f1b0c25b6bb",
+      "local_blob": "c34427006b91d5118a4d40b5c07b9f1b0c25b6bb",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/results/satellite_seasonal_metrics.csv",
+      "remote_blob": "ae802ba344922cba3ba34e4c05d3bd149fa4a48d",
+      "local_blob": "ae802ba344922cba3ba34e4c05d3bd149fa4a48d",
+      "equal": true
+    },
+    {
+      "path": "paper/destination_validation/source_manifest.json",
+      "remote_blob": "f611d290b3c8c41f7dfa375e8d81be51d7f314e5",
+      "local_blob": "f611d290b3c8c41f7dfa375e8d81be51d7f314e5",
+      "equal": true
+    },
+    {
+      "path": "paper/figures/block_sensitivity.png",
+      "remote_blob": "0ef5735fbe88d263be91cc040bb5346fc51f806e",
+      "local_blob": "0ef5735fbe88d263be91cc040bb5346fc51f806e",
+      "equal": true
+    },
+    {
+      "path": "paper/figures/domain_map.png",
+      "remote_blob": "1ae3da24a61f3b2c0e5de6ac2bd3515ba6d3745b",
+      "local_blob": "1ae3da24a61f3b2c0e5de6ac2bd3515ba6d3745b",
+      "equal": true
+    },
+    {
+      "path": "paper/figures/independent_validation.png",
+      "remote_blob": "0b78417ca6a99823f2e07c071d4d5a687a052a1d",
+      "local_blob": "0b78417ca6a99823f2e07c071d4d5a687a052a1d",
+      "equal": true
+    },
+    {
+      "path": "paper/figures/research_overview.png",
+      "remote_blob": "2077bb0b319ce62d0ce249cd6a09228deed31c52",
+      "local_blob": "2077bb0b319ce62d0ce249cd6a09228deed31c52",
+      "equal": true
+    },
+    {
+      "path": "paper/figures/residual_diagnostics.png",
+      "remote_blob": "937a0f0326876945a88cef90c181d11095769132",
+      "local_blob": "937a0f0326876945a88cef90c181d11095769132",
+      "equal": true
+    },
+    {
+      "path": "paper/figures/robustness.png",
+      "remote_blob": "949184b427603b9967b742715a947213987b5324",
+      "local_blob": "949184b427603b9967b742715a947213987b5324",
+      "equal": true
+    },
+    {
+      "path": "paper/figures/temporal_validation.png",
+      "remote_blob": "ab47ac21feda702a4e5a92def26f3b2ad55d2afa",
+      "local_blob": "ab47ac21feda702a4e5a92def26f3b2ad55d2afa",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/README.md",
+      "remote_blob": "9c386ec73140547d05d68d87736dc09b395823c9",
+      "local_blob": "9c386ec73140547d05d68d87736dc09b395823c9",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/block_sensitivity.csv",
+      "remote_blob": "8819394b3d8fb2963728ef6093e7a3b52e3f14b7",
+      "local_blob": "8819394b3d8fb2963728ef6093e7a3b52e3f14b7",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/coverage.csv",
+      "remote_blob": "3443445ee71a28461b55c8de41b8e6988c53f783",
+      "local_blob": "3443445ee71a28461b55c8de41b8e6988c53f783",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/frozen_protocol.json",
+      "remote_blob": "d2e2323e0e1809fc1d5fe8259b2db65d128d0150",
+      "local_blob": "d2e2323e0e1809fc1d5fe8259b2db65d128d0150",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/matched_product_agreement.csv",
+      "remote_blob": "857fe7e7e33b9fcff165ba0cad6b56e3c1ef6144",
+      "local_blob": "857fe7e7e33b9fcff165ba0cad6b56e3c1ef6144",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/metrics.csv",
+      "remote_blob": "a023564ceca115416df74d863410ebbd95533f38",
+      "local_blob": "a023564ceca115416df74d863410ebbd95533f38",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/provenance.json",
+      "remote_blob": "e6a4ba7287f1def5baf1f010279295a507abb0f4",
+      "local_blob": "e6a4ba7287f1def5baf1f010279295a507abb0f4",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/source_audit.json",
+      "remote_blob": "825350b38a1c52ac1157c1a26edc276fcd84ffc9",
+      "local_blob": "825350b38a1c52ac1157c1a26edc276fcd84ffc9",
+      "equal": true
+    },
+    {
+      "path": "paper/independent/\u72ec\u7acb\u89c2\u6d4b\u9a8c\u8bc1\u62a5\u544a_zh.md",
+      "remote_blob": "6d4c13f6ecad2f8fc09df381fca19867a031ae6f",
+      "local_blob": "6d4c13f6ecad2f8fc09df381fca19867a031ae6f",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/frozen_protocol.json",
+      "remote_blob": "5bb20d309159ce158d613c160cc234ec652bd391",
+      "local_blob": "5bb20d309159ce158d613c160cc234ec652bd391",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/annual_metrics.csv",
+      "remote_blob": "b13dd9723d41f83949195d710d58f9e3bc64751e",
+      "local_blob": "b13dd9723d41f83949195d710d58f9e3bc64751e",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/buoy_support.png",
+      "remote_blob": "ce5740bb904129dd683354eaaad934a34e607955",
+      "local_blob": "ce5740bb904129dd683354eaaad934a34e607955",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/buoy_support.svg",
+      "remote_blob": "cfb79725fc1091bbf5f2e22738ea8d03b40d375c",
+      "local_blob": "cfb79725fc1091bbf5f2e22738ea8d03b40d375c",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/checksums.json",
+      "remote_blob": "b1d5089a92c1783e93a72185e1257254cc0342cf",
+      "local_blob": "b1d5089a92c1783e93a72185e1257254cc0342cf",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/chronology_audit.json",
+      "remote_blob": "aa100fe14826190660c68ba8bf7d31ff5263d64a",
+      "local_blob": "aa100fe14826190660c68ba8bf7d31ff5263d64a",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/compatibility_audit.json",
+      "remote_blob": "434eddca2a9ce9cc44133deab0659128d680fa31",
+      "local_blob": "434eddca2a9ce9cc44133deab0659128d680fa31",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/coverage.csv",
+      "remote_blob": "45ac26886b41e604128a8de03c6f8e635ca5a495",
+      "local_blob": "45ac26886b41e604128a8de03c6f8e635ca5a495",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/evaluation_audit.json",
+      "remote_blob": "b3c62124338b633ebf038415e636aa2c12b78403",
+      "local_blob": "b3c62124338b633ebf038415e636aa2c12b78403",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/extraction_audit.json",
+      "remote_blob": "f84e7ff0b34155a76e43a16e765a12b22022ea78",
+      "local_blob": "f84e7ff0b34155a76e43a16e765a12b22022ea78",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/metrics.csv",
+      "remote_blob": "7b10917ff37c93d40dc2696d633fa5adf6ee9898",
+      "local_blob": "7b10917ff37c93d40dc2696d633fa5adf6ee9898",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/platform_support.csv",
+      "remote_blob": "1b73cda7bff35bd9a4069090a7aa34f15ecf6c61",
+      "local_blob": "1b73cda7bff35bd9a4069090a7aa34f15ecf6c61",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/provenance.json",
+      "remote_blob": "12a02665276159c3a3250f5d8b8633029b4b32d5",
+      "local_blob": "12a02665276159c3a3250f5d8b8633029b4b32d5",
+      "equal": true
+    },
+    {
+      "path": "paper/insitu/results/report_en.md",
+      "remote_blob": "f467c27d0c012e8a2bd0b7b32fca05f12c635db3",
+      "local_blob": "f467c27d0c012e8a2bd0b7b32fca05f12c635db3",
+      "equal": true
+    },
+    {
+      "path": "paper/manuscript_zh.md",
+      "remote_blob": "e9743062632b2669295de5fd843bb4efd8c9ffdd",
+      "local_blob": "e9743062632b2669295de5fd843bb4efd8c9ffdd",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/README.md",
+      "remote_blob": "970771a69e642de3df0803e1d2e1bd3875130637",
+      "local_blob": "970771a69e642de3df0803e1d2e1bd3875130637",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/design_record.json",
+      "remote_blob": "52ee084de785ddae89328c6e134935b45ff826c3",
+      "local_blob": "52ee084de785ddae89328c6e134935b45ff826c3",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/acquisition_status.json",
+      "remote_blob": "98ed17e6e5d6a903bd0f6ed590feb8dc51841cd7",
+      "local_blob": "98ed17e6e5d6a903bd0f6ed590feb8dc51841cd7",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/alignment_annual_metrics.csv",
+      "remote_blob": "5c48c79f9e075d3bdf8634099d15a5f9f7b385a6",
+      "local_blob": "5c48c79f9e075d3bdf8634099d15a5f9f7b385a6",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/alignment_audit.json",
+      "remote_blob": "c1c252330722f7f7344d4494a1de44164079834e",
+      "local_blob": "c1c252330722f7f7344d4494a1de44164079834e",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/alignment_metrics.csv",
+      "remote_blob": "fee41d18789ac18a0aee81741b5f754ae7f1faa2",
+      "local_blob": "fee41d18789ac18a0aee81741b5f754ae7f1faa2",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/annual_metrics.csv",
+      "remote_blob": "de21068bc569554d6fbc5d6aa44cc3f45110a125",
+      "local_blob": "de21068bc569554d6fbc5d6aa44cc3f45110a125",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/checksums.json",
+      "remote_blob": "af2310d176da7ba8a62a8f05629866d1bc527661",
+      "local_blob": "af2310d176da7ba8a62a8f05629866d1bc527661",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/evaluation_audit.json",
+      "remote_blob": "9f9d1c0105686edd7594b0988e0f5e7afdd436c4",
+      "local_blob": "9f9d1c0105686edd7594b0988e0f5e7afdd436c4",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/external_annual_metrics.csv",
+      "remote_blob": "75532586c95af0924f0141c7a88be7b2c9d674b8",
+      "local_blob": "75532586c95af0924f0141c7a88be7b2c9d674b8",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/external_audit.json",
+      "remote_blob": "b2356e751b623ce08e094fb311e1c6a2320cbf65",
+      "local_blob": "b2356e751b623ce08e094fb311e1c6a2320cbf65",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/external_metrics.csv",
+      "remote_blob": "97a4240b465217d4e0cc570e2603623e627c3d29",
+      "local_blob": "97a4240b465217d4e0cc570e2603623e627c3d29",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/forcing_inference.csv",
+      "remote_blob": "bc9860e2e98aabaf2b3c32c3a0a4304f10ead679",
+      "local_blob": "bc9860e2e98aabaf2b3c32c3a0a4304f10ead679",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/metrics.csv",
+      "remote_blob": "24209288362094c7a87391c65d26372fb2a2c685",
+      "local_blob": "24209288362094c7a87391c65d26372fb2a2c685",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/parameters.json",
+      "remote_blob": "4da5d9355565ca5a4bfcc903a828af29fe3c5a27",
+      "local_blob": "4da5d9355565ca5a4bfcc903a828af29fe3c5a27",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/past_forcing_ablation.png",
+      "remote_blob": "c84bcecc610554ba176cec1b0e9b3e9f503eb0da",
+      "local_blob": "c84bcecc610554ba176cec1b0e9b3e9f503eb0da",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/past_forcing_ablation.svg",
+      "remote_blob": "be5a00d33deb27b75856f324cdbe4b51fb88bc61",
+      "local_blob": "be5a00d33deb27b75856f324cdbe4b51fb88bc61",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/process_domains_and_seasonality.png",
+      "remote_blob": "4b0b240a7b7d57c30fa124b7ec362a3062da828e",
+      "local_blob": "4b0b240a7b7d57c30fa124b7ec362a3062da828e",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/process_domains_and_seasonality.svg",
+      "remote_blob": "e2353dddb00ca4386b079b479a5e8506d5b3677b",
+      "local_blob": "e2353dddb00ca4386b079b479a5e8506d5b3677b",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/provenance.json",
+      "remote_blob": "852600ed190e93be731eb20dfcfdd5277402977c",
+      "local_blob": "852600ed190e93be731eb20dfcfdd5277402977c",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/reconstruction_audit.json",
+      "remote_blob": "268a82d78f12f413b2bea6b32d93acd3014434a1",
+      "local_blob": "268a82d78f12f413b2bea6b32d93acd3014434a1",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/regional_transfer.png",
+      "remote_blob": "f8812c86b33316f504fea93994e10da59fd7eaf0",
+      "local_blob": "f8812c86b33316f504fea93994e10da59fd7eaf0",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/regional_transfer.svg",
+      "remote_blob": "d449c59418528e987288377f32b9800314339fe4",
+      "local_blob": "d449c59418528e987288377f32b9800314339fe4",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/report_en.md",
+      "remote_blob": "59db8ba1637effe863e59d14b083749b1bd9dedd",
+      "local_blob": "59db8ba1637effe863e59d14b083749b1bd9dedd",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/seasonal_metrics.csv",
+      "remote_blob": "522dd63765336ffb746694844beecc7b0b2d4d83",
+      "local_blob": "522dd63765336ffb746694844beecc7b0b2d4d83",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/selection.csv",
+      "remote_blob": "9024d2f8eaad86bcbe48b047e0a94e93280fca29",
+      "local_blob": "9024d2f8eaad86bcbe48b047e0a94e93280fca29",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/skill.csv",
+      "remote_blob": "0ac27e4b7545772c32577e1bc4e340c01d7fab6b",
+      "local_blob": "0ac27e4b7545772c32577e1bc4e340c01d7fab6b",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/sst_provenance.json",
+      "remote_blob": "e0e66ba18efc5c258b0f2f5bf376efbe98b9ca97",
+      "local_blob": "e0e66ba18efc5c258b0f2f5bf376efbe98b9ca97",
+      "equal": true
+    },
+    {
+      "path": "paper/process_transfer/results/transfer_summary.csv",
+      "remote_blob": "34923b9926640254cd42a184f44bcd09d9df14ce",
+      "local_blob": "34923b9926640254cd42a184f44bcd09d9df14ce",
+      "equal": true
+    },
+    {
+      "path": "paper/results/README.md",
+      "remote_blob": "7d1026e111e73889cab478174b1fdba155c094ab",
+      "local_blob": "7d1026e111e73889cab478174b1fdba155c094ab",
+      "equal": true
+    },
+    {
+      "path": "paper/results/block_sensitivity.csv",
+      "remote_blob": "61309dc7c0ea3ce0b009786e44fedc181e6c8aff",
+      "local_blob": "61309dc7c0ea3ce0b009786e44fedc181e6c8aff",
+      "equal": true
+    },
+    {
+      "path": "paper/results/data_quality.csv",
+      "remote_blob": "b46c66c0f21b9979dc4e6716c42744adf8766611",
+      "local_blob": "b46c66c0f21b9979dc4e6716c42744adf8766611",
+      "equal": true
+    },
+    {
+      "path": "paper/results/metrics.csv",
+      "remote_blob": "7fa2977fc6a6382e80480ab8f3e0c62ea2ca6874",
+      "local_blob": "7fa2977fc6a6382e80480ab8f3e0c62ea2ca6874",
+      "equal": true
+    },
+    {
+      "path": "paper/results/residual_diagnostics.csv",
+      "remote_blob": "2e24e587fdaa812e7fb72bd9f4276687adbd0b61",
+      "local_blob": "2e24e587fdaa812e7fb72bd9f4276687adbd0b61",
+      "equal": true
+    },
+    {
+      "path": "paper/results/yearly_metrics.csv",
+      "remote_blob": "6cda4b5bb15ff3a061ef02aad5cbcb1cd20e4e4a",
+      "local_blob": "6cda4b5bb15ff3a061ef02aad5cbcb1cd20e4e4a",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/README.md",
+      "remote_blob": "2c1e9ed3627825a719c579dda61e2151a6a600c8",
+      "local_blob": "2c1e9ed3627825a719c579dda61e2151a6a600c8",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/annual_external_skill.png",
+      "remote_blob": "deb3509d4f809f7b6f9cb6a648ac6f1f40be7b98",
+      "local_blob": "deb3509d4f809f7b6f9cb6a648ac6f1f40be7b98",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/annual_external_skill.svg",
+      "remote_blob": "82ac189b6090d7ad15573f24aa0ff1491f3aac8d",
+      "local_blob": "82ac189b6090d7ad15573f24aa0ff1491f3aac8d",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/anomaly_transfer_controls.png",
+      "remote_blob": "a30f4007a366712d29f9c7451c4c1b45234eac19",
+      "local_blob": "a30f4007a366712d29f9c7451c4c1b45234eac19",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/anomaly_transfer_controls.svg",
+      "remote_blob": "218217f0ff878554d57bccd0e56199ef00507476",
+      "local_blob": "218217f0ff878554d57bccd0e56199ef00507476",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/assembly_audit.json",
+      "remote_blob": "e4feee2449178f7b3e094014a3027a5448ffbf4d",
+      "local_blob": "e4feee2449178f7b3e094014a3027a5448ffbf4d",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/buoy_platform_sensitivity.png",
+      "remote_blob": "55273cf72c9801e671844b5d05368cbdbc1440eb",
+      "local_blob": "55273cf72c9801e671844b5d05368cbdbc1440eb",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/buoy_platform_sensitivity.svg",
+      "remote_blob": "6d35a6843d7802a108d11385861e4da41ee75ab9",
+      "local_blob": "6d35a6843d7802a108d11385861e4da41ee75ab9",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/buoy_support.png",
+      "remote_blob": "ce5740bb904129dd683354eaaad934a34e607955",
+      "local_blob": "ce5740bb904129dd683354eaaad934a34e607955",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/buoy_support.svg",
+      "remote_blob": "cfb79725fc1091bbf5f2e22738ea8d03b40d375c",
+      "local_blob": "cfb79725fc1091bbf5f2e22738ea8d03b40d375c",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/checksums.json",
+      "remote_blob": "5d7a6da81658bcea865d7302ff5e39559ae69bd2",
+      "local_blob": "5d7a6da81658bcea865d7302ff5e39559ae69bd2",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/destination_instrument_comparison.png",
+      "remote_blob": "cb7c62054405b89476bdfdb604042d4fa996ed3c",
+      "local_blob": "cb7c62054405b89476bdfdb604042d4fa996ed3c",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/destination_instrument_comparison.svg",
+      "remote_blob": "6e4b0754d7332ff8ff5bcd9c893772cee55450a6",
+      "local_blob": "6e4b0754d7332ff8ff5bcd9c893772cee55450a6",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/destination_observation_coverage.png",
+      "remote_blob": "a25d16e1acdde169f63ffa14da3bc9c7da2cd032",
+      "local_blob": "a25d16e1acdde169f63ffa14da3bc9c7da2cd032",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/destination_observation_coverage.svg",
+      "remote_blob": "d4c67d4ac9b36e83b362c918504ea30e10dafe7f",
+      "local_blob": "d4c67d4ac9b36e83b362c918504ea30e10dafe7f",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/evaluation_scales.png",
+      "remote_blob": "a546fc098ffb84e341012b933a3f8195040adadb",
+      "local_blob": "a546fc098ffb84e341012b933a3f8195040adadb",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/evaluation_scales.svg",
+      "remote_blob": "434378903497aeb512698f7eb74173b38ebd2f54",
+      "local_blob": "434378903497aeb512698f7eb74173b38ebd2f54",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/expanded_source_selection.png",
+      "remote_blob": "c867f1f4900b6d7786de5e00ffc590e8ded205fe",
+      "local_blob": "c867f1f4900b6d7786de5e00ffc590e8ded205fe",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/expanded_source_selection.svg",
+      "remote_blob": "214c2744152368da5ed8a9dd68c04c4f62da2f2e",
+      "local_blob": "214c2744152368da5ed8a9dd68c04c4f62da2f2e",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/extension_design.json",
+      "remote_blob": "fb652a04609b72f7d1dd26674ca93cdb0ae88610",
+      "local_blob": "fb652a04609b72f7d1dd26674ca93cdb0ae88610",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/external_coverage_calendar.png",
+      "remote_blob": "da09dc0038fe7a2ca299156578319dca725b6f78",
+      "local_blob": "da09dc0038fe7a2ca299156578319dca725b6f78",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/external_coverage_calendar.svg",
+      "remote_blob": "84bcc199cca5ffac32e20f0050c1302a5718b76a",
+      "local_blob": "84bcc199cca5ffac32e20f0050c1302a5718b76a",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/loss_decomposition.png",
+      "remote_blob": "d62d98dde214c851b58d3fd81a675282fed0995a",
+      "local_blob": "d62d98dde214c851b58d3fd81a675282fed0995a",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/loss_decomposition.svg",
+      "remote_blob": "0bcc728857fe7d2c51412a59404cc3d6b4149261",
+      "local_blob": "0bcc728857fe7d2c51412a59404cc3d6b4149261",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/manuscript_en.md",
+      "remote_blob": "2e1c1c9d7fc65f0b3a3f3feddc73c41234541c0a",
+      "local_blob": "2e1c1c9d7fc65f0b3a3f3feddc73c41234541c0a",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/manuscript_en.template.md",
+      "remote_blob": "24162cd56e58915cc8b2223e91f4484eee98f336",
+      "local_blob": "24162cd56e58915cc8b2223e91f4484eee98f336",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/multiyear_sources.png",
+      "remote_blob": "f96411ddb17b75136b49bb3dbdd1c96aaffaa203",
+      "local_blob": "f96411ddb17b75136b49bb3dbdd1c96aaffaa203",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/multiyear_sources.svg",
+      "remote_blob": "698c3c2a447aa0bacb569a89b7706a226fc3c623",
+      "local_blob": "698c3c2a447aa0bacb569a89b7706a226fc3c623",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/past_forcing_ablation.png",
+      "remote_blob": "c84bcecc610554ba176cec1b0e9b3e9f503eb0da",
+      "local_blob": "c84bcecc610554ba176cec1b0e9b3e9f503eb0da",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/past_forcing_ablation.svg",
+      "remote_blob": "be5a00d33deb27b75856f324cdbe4b51fb88bc61",
+      "local_blob": "be5a00d33deb27b75856f324cdbe4b51fb88bc61",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/primary_external_intervals.png",
+      "remote_blob": "7099a21bda6c80b6f88d7e5d55b0bd99a5e0c03d",
+      "local_blob": "7099a21bda6c80b6f88d7e5d55b0bd99a5e0c03d",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/primary_external_intervals.svg",
+      "remote_blob": "c32deae6748cdf2d99ac20ef0bb32f1ff7a185e0",
+      "local_blob": "c32deae6748cdf2d99ac20ef0bb32f1ff7a185e0",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/process_domains_and_seasonality.png",
+      "remote_blob": "4b0b240a7b7d57c30fa124b7ec362a3062da828e",
+      "local_blob": "4b0b240a7b7d57c30fa124b7ec362a3062da828e",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/process_domains_and_seasonality.svg",
+      "remote_blob": "e2353dddb00ca4386b079b479a5e8506d5b3677b",
+      "local_blob": "e2353dddb00ca4386b079b479a5e8506d5b3677b",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/product_spatial_diagnostics.png",
+      "remote_blob": "c0dbf5d03f22a3798381b3bbc67d99ee4afe72ce",
+      "local_blob": "c0dbf5d03f22a3798381b3bbc67d99ee4afe72ce",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/product_spatial_diagnostics.svg",
+      "remote_blob": "d068ba86be8c12ad0e6572c384b8a83d456fadd3",
+      "local_blob": "d068ba86be8c12ad0e6572c384b8a83d456fadd3",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/references.bib",
+      "remote_blob": "1f20fa2a6fe2039ca5a9265ec93102f240403f46",
+      "local_blob": "1f20fa2a6fe2039ca5a9265ec93102f240403f46",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/references_verified.md",
+      "remote_blob": "a312a83a5c1720f58437010ba5f8f6a81c8022a2",
+      "local_blob": "a312a83a5c1720f58437010ba5f8f6a81c8022a2",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/regional_transfer.png",
+      "remote_blob": "f8812c86b33316f504fea93994e10da59fd7eaf0",
+      "local_blob": "f8812c86b33316f504fea93994e10da59fd7eaf0",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/regional_transfer.svg",
+      "remote_blob": "d449c59418528e987288377f32b9800314339fe4",
+      "local_blob": "d449c59418528e987288377f32b9800314339fe4",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/interval_diagnostics.csv",
+      "remote_blob": "0083a3664196f60999cd4994b89b2e9b7e36277a",
+      "local_blob": "0083a3664196f60999cd4994b89b2e9b7e36277a",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/loss_decomposition.csv",
+      "remote_blob": "4bdffd6ae5674b54a16f35d7b6edf49040ed9a2d",
+      "local_blob": "4bdffd6ae5674b54a16f35d7b6edf49040ed9a2d",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/metrics.csv",
+      "remote_blob": "e6d257430590f55f4b1d6f30f3701e4eda913b9c",
+      "local_blob": "e6d257430590f55f4b1d6f30f3701e4eda913b9c",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/primary_inference.csv",
+      "remote_blob": "84dbb7dfc8531413f7b7eb10218f7071c37d4411",
+      "local_blob": "84dbb7dfc8531413f7b7eb10218f7071c37d4411",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/product_distance.csv",
+      "remote_blob": "6173314427b003f0f4955982b3841f3bf786ff62",
+      "local_blob": "6173314427b003f0f4955982b3841f3bf786ff62",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/product_grid.csv",
+      "remote_blob": "a41de451d7e26730ee04558c29b42c6f7f1ad682",
+      "local_blob": "a41de451d7e26730ee04558c29b42c6f7f1ad682",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/protocol.json",
+      "remote_blob": "143a3e459a83e3aaf3e38fd684b8cb5cce98d483",
+      "local_blob": "143a3e459a83e3aaf3e38fd684b8cb5cce98d483",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/seasonal_memory.csv",
+      "remote_blob": "22a9d569a4df1547a8e3148cea644d4fbacaead4",
+      "local_blob": "22a9d569a4df1547a8e3148cea644d4fbacaead4",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/seasonal_scores.csv",
+      "remote_blob": "7517d879994b5b42c286f6c5e0d59665f261fb80",
+      "local_blob": "7517d879994b5b42c286f6c5e0d59665f261fb80",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/skill_transfer.csv",
+      "remote_blob": "efe85eb02ee3735958f476bc1c92cc7998ae44fa",
+      "local_blob": "efe85eb02ee3735958f476bc1c92cc7998ae44fa",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/spatial_intervals.csv",
+      "remote_blob": "72c1a2ec38fa84275a1cd61ff49722ea64932ce9",
+      "local_blob": "72c1a2ec38fa84275a1cd61ff49722ea64932ce9",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/spatial_parameters.json",
+      "remote_blob": "e0dafdba79cbc94a729d473226da75db64f22f07",
+      "local_blob": "e0dafdba79cbc94a729d473226da75db64f22f07",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/results/spatial_selection.csv",
+      "remote_blob": "d128d3e4e29d815e61c0dfadf4ed2f81bf469cf0",
+      "local_blob": "d128d3e4e29d815e61c0dfadf4ed2f81bf469cf0",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/seasonal_diagnostics.png",
+      "remote_blob": "f678a4ec9b51867bbe7329fb02948f825b2b8793",
+      "local_blob": "f678a4ec9b51867bbe7329fb02948f825b2b8793",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/seasonal_diagnostics.svg",
+      "remote_blob": "5b9ac798d225b8d84ded194e08eaae6a94bd5ee2",
+      "local_blob": "5b9ac798d225b8d84ded194e08eaae6a94bd5ee2",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/secondary_inference.png",
+      "remote_blob": "60ab6e1e0c1f33195139657db3c70f65d89b6bab",
+      "local_blob": "60ab6e1e0c1f33195139657db3c70f65d89b6bab",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/secondary_inference.svg",
+      "remote_blob": "51a87aa45dc6815329f3483176e568ef0bd2934e",
+      "local_blob": "51a87aa45dc6815329f3483176e568ef0bd2934e",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/spatial_modes.png",
+      "remote_blob": "c01dd44cf43fbd01fb315b75b497d30c27eba491",
+      "local_blob": "c01dd44cf43fbd01fb315b75b497d30c27eba491",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/spatial_modes.svg",
+      "remote_blob": "83c104f5b8d17ed4d4240571d652f5adae7b7279",
+      "local_blob": "83c104f5b8d17ed4d4240571d652f5adae7b7279",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/supplement_en.md",
+      "remote_blob": "82d169cec9b1920e4118237a0b75ddc877f39706",
+      "local_blob": "82d169cec9b1920e4118237a0b75ddc877f39706",
+      "equal": true
+    },
+    {
+      "path": "paper/submission/supplement_en.template.md",
+      "remote_blob": "d3c1b60f240e53c8773c6d074d9d44b1fc5ffec4",
+      "local_blob": "d3c1b60f240e53c8773c6d074d9d44b1fc5ffec4",
+      "equal": true
+    },
+    {
+      "path": "paper/validation/README.md",
+      "remote_blob": "e4396391bd32954a339beea77c67e0fba2d202b0",
+      "local_blob": "e4396391bd32954a339beea77c67e0fba2d202b0",
+      "equal": true
+    },
+    {
+      "path": "paper/validation/block_sensitivity.csv",
+      "remote_blob": "bbd8772bff3344404ba06fc35343987c770e3799",
+      "local_blob": "bbd8772bff3344404ba06fc35343987c770e3799",
+      "equal": true
+    },
+    {
+      "path": "paper/validation/evaluation_protocol.json",
+      "remote_blob": "48eee2780d41a90fc1e70dc04dcc65bdf61e38ba",
+      "local_blob": "48eee2780d41a90fc1e70dc04dcc65bdf61e38ba",
+      "equal": true
+    },
+    {
+      "path": "paper/validation/frozen_protocol.json",
+      "remote_blob": "fb1e19409b6de4c4bfe4fe4df33e7befb3937968",
+      "local_blob": "fb1e19409b6de4c4bfe4fe4df33e7befb3937968",
+      "equal": true
+    },
+    {
+      "path": "paper/validation/metrics.csv",
+      "remote_blob": "19f27978501373a5621b5926303477d89f04fa96",
+      "local_blob": "19f27978501373a5621b5926303477d89f04fa96",
+      "equal": true
+    },
+    {
+      "path": "paper/validation/selection_scores.csv",
+      "remote_blob": "7dd23264c82e68111f23352672a94207e5c29cb7",
+      "local_blob": "7dd23264c82e68111f23352672a94207e5c29cb7",
+      "equal": true
+    },
+    {
+      "path": "paper/validation/\u65f6\u95f4\u9a8c\u8bc1\u62a5\u544a_zh.md",
+      "remote_blob": "f11423de0b6c3674fa20a509fa18deddfc35b3e9",
+      "local_blob": "f11423de0b6c3674fa20a509fa18deddfc35b3e9",
+      "equal": true
+    },
+    {
+      "path": "requirements.txt",
+      "remote_blob": "a9787bb221af09557a0fb0c5bcf0c79776c0420e",
+      "local_blob": "a9787bb221af09557a0fb0c5bcf0c79776c0420e",
+      "equal": true
+    },
+    {
+      "path": "src/__init__.py",
+      "remote_blob": "2327fb4423e8324d976394e2dd3d528370866335",
+      "local_blob": "2327fb4423e8324d976394e2dd3d528370866335",
+      "equal": true
+    },
+    {
+      "path": "src/anomaly_benchmarks.py",
+      "remote_blob": "fc6019f2b0540bdab3a2cafa43bee3cc27dd3f39",
+      "local_blob": "fc6019f2b0540bdab3a2cafa43bee3cc27dd3f39",
+      "equal": true
+    },
+    {
+      "path": "src/anomaly_reference_external.py",
+      "remote_blob": "9221786526e2b999bb26e50ed8a561d14bec313f",
+      "local_blob": "9221786526e2b999bb26e50ed8a561d14bec313f",
+      "equal": true
+    },
+    {
+      "path": "src/anomaly_transfer.py",
+      "remote_blob": "2e53138a45c331e80bc47d4669d1d0a9edb56e48",
+      "local_blob": "2e53138a45c331e80bc47d4669d1d0a9edb56e48",
+      "equal": true
+    },
+    {
+      "path": "src/buoy_robustness.py",
+      "remote_blob": "3c69346b27dbdf5baf460fb9c711ac2d8ae01f9c",
+      "local_blob": "3c69346b27dbdf5baf460fb9c711ac2d8ae01f9c",
+      "equal": true
+    },
+    {
+      "path": "src/confirmation.py",
+      "remote_blob": "5c0d7341e78f9500ef7da72959d8957c40502a33",
+      "local_blob": "5c0d7341e78f9500ef7da72959d8957c40502a33",
+      "equal": true
+    },
+    {
+      "path": "src/confirmation_evaluation.py",
+      "remote_blob": "6b85a991accdb12fbf34bdfc7662f2e6169f99ee",
+      "local_blob": "6b85a991accdb12fbf34bdfc7662f2e6169f99ee",
+      "equal": true
+    },
+    {
+      "path": "src/confirmation_rebuild.py",
+      "remote_blob": "c50dc30d9a652e812e895dee38909dc0ac45fed3",
+      "local_blob": "c50dc30d9a652e812e895dee38909dc0ac45fed3",
+      "equal": true
+    },
+    {
+      "path": "src/data/__init__.py",
+      "remote_blob": "4899cb14374ac7f3b88025dffc6f840adf972714",
+      "local_blob": "4899cb14374ac7f3b88025dffc6f840adf972714",
+      "equal": true
+    },
+    {
+      "path": "src/data/download_amsr2.py",
+      "remote_blob": "85cf57b7b04cefcf858f7973179ca1968c67015f",
+      "local_blob": "85cf57b7b04cefcf858f7973179ca1968c67015f",
+      "equal": true
+    },
+    {
+      "path": "src/data/download_iquam.py",
+      "remote_blob": "ddcf7ca7379fddedeebf508d7ff3e5e690120970",
+      "local_blob": "ddcf7ca7379fddedeebf508d7ff3e5e690120970",
+      "equal": true
+    },
+    {
+      "path": "src/data/download_oisst.py",
+      "remote_blob": "a3d15a327e95f39665511b2b3414b1b691f26363",
+      "local_blob": "a3d15a327e95f39665511b2b3414b1b691f26363",
+      "equal": true
+    },
+    {
+      "path": "src/data/download_processes.py",
+      "remote_blob": "7dc763874e3df4ac2cff19239b40640e72f982a0",
+      "local_blob": "7dc763874e3df4ac2cff19239b40640e72f982a0",
+      "equal": true
+    },
+    {
+      "path": "src/data/download_psl.py",
+      "remote_blob": "9cdb922af7a0de5ea851a74500d7da4bc0280131",
+      "local_blob": "9cdb922af7a0de5ea851a74500d7da4bc0280131",
+      "equal": true
+    },
+    {
+      "path": "src/data/marine_boundary.py",
+      "remote_blob": "520dc0ab46bbe5769ef26bef5ed0e00cc09a81cb",
+      "local_blob": "520dc0ab46bbe5769ef26bef5ed0e00cc09a81cb",
+      "equal": true
+    },
+    {
+      "path": "src/data/preprocess.py",
+      "remote_blob": "eec1a0b2e90ada2919876a4b13579727ec1de30d",
+      "local_blob": "eec1a0b2e90ada2919876a4b13579727ec1de30d",
+      "equal": true
+    },
+    {
+      "path": "src/data/research_series.py",
+      "remote_blob": "5d8c1377ed47db826576e99eae429c6ff23e570f",
+      "local_blob": "5d8c1377ed47db826576e99eae429c6ff23e570f",
+      "equal": true
+    },
+    {
+      "path": "src/demo.py",
+      "remote_blob": "a40bbed2b25365dd5c9a5b3b857b5e4077089d75",
+      "local_blob": "a40bbed2b25365dd5c9a5b3b857b5e4077089d75",
+      "equal": true
+    },
+    {
+      "path": "src/destination_audit.py",
+      "remote_blob": "97937c801c4430b644a6c0a02ea135913870a407",
+      "local_blob": "97937c801c4430b644a6c0a02ea135913870a407",
+      "equal": true
+    },
+    {
+      "path": "src/destination_validation.py",
+      "remote_blob": "ab5de99d2a57b67cedca54f53f19c0dfdf2c0203",
+      "local_blob": "ab5de99d2a57b67cedca54f53f19c0dfdf2c0203",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/__init__.py",
+      "remote_blob": "f808dbe845be9d147179a3a3fcd19a95b6ecaae9",
+      "local_blob": "f808dbe845be9d147179a3a3fcd19a95b6ecaae9",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/anomaly_transfer_report.py",
+      "remote_blob": "08b31a6f04076c8c0b75addb92be8caff3d15dd7",
+      "local_blob": "08b31a6f04076c8c0b75addb92be8caff3d15dd7",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/bootstrap.py",
+      "remote_blob": "aa8de3295c215ff229ac55c360eefe5318f0f9d9",
+      "local_blob": "aa8de3295c215ff229ac55c360eefe5318f0f9d9",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/buoy_robustness_report.py",
+      "remote_blob": "13c26a409e78d46e7eeeb92c17a41a8964a2576f",
+      "local_blob": "13c26a409e78d46e7eeeb92c17a41a8964a2576f",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/calibration.py",
+      "remote_blob": "7359fd0e96d177403397ba0123ef7acaad946125",
+      "local_blob": "7359fd0e96d177403397ba0123ef7acaad946125",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/confirmation_report.py",
+      "remote_blob": "12b401df49d02c49bd7f10d63f38dabd51f193d2",
+      "local_blob": "12b401df49d02c49bd7f10d63f38dabd51f193d2",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/destination_report.py",
+      "remote_blob": "d97b64fa611d318284bd9fe1efde60258d0ad7fd",
+      "local_blob": "d97b64fa611d318284bd9fe1efde60258d0ad7fd",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/diagnostics.py",
+      "remote_blob": "03ab3f2064e6a97c8ed43b11b00afb4c43087488",
+      "local_blob": "03ab3f2064e6a97c8ed43b11b00afb4c43087488",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/experiment.py",
+      "remote_blob": "411122d2b01b9cebd956b4dbe1718d5aa7d77c78",
+      "local_blob": "411122d2b01b9cebd956b4dbe1718d5aa7d77c78",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/manuscript_extension.py",
+      "remote_blob": "8eebb4df63c8bfcf3e835676fa341eb36e9274bd",
+      "local_blob": "8eebb4df63c8bfcf3e835676fa341eb36e9274bd",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/metrics.py",
+      "remote_blob": "69af821474131d8f00afbacd09d9a5b18c5a9b3f",
+      "local_blob": "69af821474131d8f00afbacd09d9a5b18c5a9b3f",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/process_transfer_report.py",
+      "remote_blob": "28cdb4f61b004422889884644a596bb7b70aeef0",
+      "local_blob": "28cdb4f61b004422889884644a596bb7b70aeef0",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/publication_report.py",
+      "remote_blob": "2ec011a4e22f7c09ce0ec76bda948c948fc2c3c2",
+      "local_blob": "2ec011a4e22f7c09ce0ec76bda948c948fc2c3c2",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/publication_stats.py",
+      "remote_blob": "86d3af10d646f63b83f130111f669132334f9b9d",
+      "local_blob": "86d3af10d646f63b83f130111f669132334f9b9d",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/report.py",
+      "remote_blob": "2fb18abe74dd87cfcb9fd55c2e7b2035d8f8a330",
+      "local_blob": "2fb18abe74dd87cfcb9fd55c2e7b2035d8f8a330",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/report_zh.py",
+      "remote_blob": "a34fb50c9516565352a51d4dfc49eee895e96585",
+      "local_blob": "a34fb50c9516565352a51d4dfc49eee895e96585",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/research_experiment.py",
+      "remote_blob": "d2040f91ad939ae491c914afc047f39bf385dd6a",
+      "local_blob": "d2040f91ad939ae491c914afc047f39bf385dd6a",
+      "equal": true
+    },
+    {
+      "path": "src/evaluation/research_report.py",
+      "remote_blob": "327164c4c9d6e3c02890d7105aba3a63c73844fe",
+      "local_blob": "327164c4c9d6e3c02890d7105aba3a63c73844fe",
+      "equal": true
+    },
+    {
+      "path": "src/independent.py",
+      "remote_blob": "0b813c0374dba78f5adabad563957b191b3660ce",
+      "local_blob": "0b813c0374dba78f5adabad563957b191b3660ce",
+      "equal": true
+    },
+    {
+      "path": "src/insitu.py",
+      "remote_blob": "4fb7fc9e3dd80e5e56d00a689bfb3d3fd717ea24",
+      "local_blob": "4fb7fc9e3dd80e5e56d00a689bfb3d3fd717ea24",
+      "equal": true
+    },
+    {
+      "path": "src/models/__init__.py",
+      "remote_blob": "e4b212caefcd179d363b264d6d4d98f9207d2d28",
+      "local_blob": "e4b212caefcd179d363b264d6d4d98f9207d2d28",
+      "equal": true
+    },
+    {
+      "path": "src/models/anomaly_transfer.py",
+      "remote_blob": "6e37de897711efb561b6ef2c9205b1226788def8",
+      "local_blob": "6e37de897711efb561b6ef2c9205b1226788def8",
+      "equal": true
+    },
+    {
+      "path": "src/models/ar1.py",
+      "remote_blob": "5b8b070a9228a3a123f5f89587c333765c6e9f2e",
+      "local_blob": "5b8b070a9228a3a123f5f89587c333765c6e9f2e",
+      "equal": true
+    },
+    {
+      "path": "src/models/autoregression.py",
+      "remote_blob": "c58c5a440745179688f07c22c399b2061f1a44ed",
+      "local_blob": "c58c5a440745179688f07c22c399b2061f1a44ed",
+      "equal": true
+    },
+    {
+      "path": "src/models/persistence.py",
+      "remote_blob": "8eb67501977f528f89c329b91f757157dee34829",
+      "local_blob": "8eb67501977f528f89c329b91f757157dee34829",
+      "equal": true
+    },
+    {
+      "path": "src/models/process_transfer.py",
+      "remote_blob": "a34264e19558cca8a426287c5e3bb376f5dcafc5",
+      "local_blob": "a34264e19558cca8a426287c5e3bb376f5dcafc5",
+      "equal": true
+    },
+    {
+      "path": "src/models/ridge.py",
+      "remote_blob": "fd6a8f6969c5903fa73d6b3537331baaca090706",
+      "local_blob": "fd6a8f6969c5903fa73d6b3537331baaca090706",
+      "equal": true
+    },
+    {
+      "path": "src/models/seasonal.py",
+      "remote_blob": "0584df08514ae7145efc93cc49e586751a862474",
+      "local_blob": "0584df08514ae7145efc93cc49e586751a862474",
+      "equal": true
+    },
+    {
+      "path": "src/models/spatial.py",
+      "remote_blob": "86bcfc1b98bdf2d602b1c5f517c612ec91471ee4",
+      "local_blob": "86bcfc1b98bdf2d602b1c5f517c612ec91471ee4",
+      "equal": true
+    },
+    {
+      "path": "src/models/spatial_benchmarks.py",
+      "remote_blob": "53cef001f7b06531679d80518f2ccaf9ea9bc51f",
+      "local_blob": "53cef001f7b06531679d80518f2ccaf9ea9bc51f",
+      "equal": true
+    },
+    {
+      "path": "src/pilot.py",
+      "remote_blob": "0b66f66bae541d53bbe764be2ec9989413c84ca1",
+      "local_blob": "0b66f66bae541d53bbe764be2ec9989413c84ca1",
+      "equal": true
+    },
+    {
+      "path": "src/process_alignment.py",
+      "remote_blob": "1bf8e215ea7205a7ef2852f7a71976d5e1e8c7d1",
+      "local_blob": "1bf8e215ea7205a7ef2852f7a71976d5e1e8c7d1",
+      "equal": true
+    },
+    {
+      "path": "src/process_external.py",
+      "remote_blob": "d8ada9cb42f4a50292722aa9b0abf85993e6a2e8",
+      "local_blob": "d8ada9cb42f4a50292722aa9b0abf85993e6a2e8",
+      "equal": true
+    },
+    {
+      "path": "src/process_transfer.py",
+      "remote_blob": "649db852b8f1afe5439003aa7155d698c7a07b31",
+      "local_blob": "649db852b8f1afe5439003aa7155d698c7a07b31",
+      "equal": true
+    },
+    {
+      "path": "src/publication.py",
+      "remote_blob": "0b71da08f3b0ac647d68c50e6dc01d674ce5f2fa",
+      "local_blob": "0b71da08f3b0ac647d68c50e6dc01d674ce5f2fa",
+      "equal": true
+    },
+    {
+      "path": "src/publication_delivery.py",
+      "remote_blob": "459efd74d1f35a27cbadfe70dba2c2ae06b46856",
+      "local_blob": "459efd74d1f35a27cbadfe70dba2c2ae06b46856",
+      "equal": true
+    },
+    {
+      "path": "src/research.py",
+      "remote_blob": "533ed8855cf233d2aa23d29b51dc6d7fe99bf200",
+      "local_blob": "533ed8855cf233d2aa23d29b51dc6d7fe99bf200",
+      "equal": true
+    },
+    {
+      "path": "src/validation.py",
+      "remote_blob": "0cad10ec1e0609a38545593d724ca4d877cc4389",
+      "local_blob": "0cad10ec1e0609a38545593d724ca4d877cc4389",
+      "equal": true
+    },
+    {
+      "path": "tests/test_anomaly_transfer.py",
+      "remote_blob": "0448666444186d8780a03349cd097634a8872f1c",
+      "local_blob": "0448666444186d8780a03349cd097634a8872f1c",
+      "equal": true
+    },
+    {
+      "path": "tests/test_ar1.py",
+      "remote_blob": "0c75f0d63532dc975ecc1c3dce277a42afba49ae",
+      "local_blob": "0c75f0d63532dc975ecc1c3dce277a42afba49ae",
+      "equal": true
+    },
+    {
+      "path": "tests/test_autoregression.py",
+      "remote_blob": "db8339b137af8e19ab401b842c3a8b7eb4d64ba6",
+      "local_blob": "db8339b137af8e19ab401b842c3a8b7eb4d64ba6",
+      "equal": true
+    },
+    {
+      "path": "tests/test_bootstrap.py",
+      "remote_blob": "e0f157aac62dca725d1fef48ba2f5429c7132dc1",
+      "local_blob": "e0f157aac62dca725d1fef48ba2f5429c7132dc1",
+      "equal": true
+    },
+    {
+      "path": "tests/test_buoy_robustness.py",
+      "remote_blob": "6b01b03db1bc51164029e1d1d0d17cb5f0f6b112",
+      "local_blob": "6b01b03db1bc51164029e1d1d0d17cb5f0f6b112",
+      "equal": true
+    },
+    {
+      "path": "tests/test_destination_audit.py",
+      "remote_blob": "cf35f89b25fc7514e7c9a9fbca2f5cf5f140e203",
+      "local_blob": "cf35f89b25fc7514e7c9a9fbca2f5cf5f140e203",
+      "equal": true
+    },
+    {
+      "path": "tests/test_destination_validation.py",
+      "remote_blob": "94ba2c36ee7485a940ac5db5e77667bc2f91e1f3",
+      "local_blob": "94ba2c36ee7485a940ac5db5e77667bc2f91e1f3",
+      "equal": true
+    },
+    {
+      "path": "tests/test_download_iquam.py",
+      "remote_blob": "5da98d3a76943baed859bf264ef8e2ff0e8f1847",
+      "local_blob": "5da98d3a76943baed859bf264ef8e2ff0e8f1847",
+      "equal": true
+    },
+    {
+      "path": "tests/test_download_oisst.py",
+      "remote_blob": "57caaa98e9dac9dc575622e098fbe7620b8e3d44",
+      "local_blob": "57caaa98e9dac9dc575622e098fbe7620b8e3d44",
+      "equal": true
+    },
+    {
+      "path": "tests/test_download_psl.py",
+      "remote_blob": "2f565c69f59d18d4bfe4b8ebd1bcff78c47349bf",
+      "local_blob": "2f565c69f59d18d4bfe4b8ebd1bcff78c47349bf",
+      "equal": true
+    },
+    {
+      "path": "tests/test_experiment.py",
+      "remote_blob": "7856723bf1ff3efc9c6d8f7e219536660f2af79b",
+      "local_blob": "7856723bf1ff3efc9c6d8f7e219536660f2af79b",
+      "equal": true
+    },
+    {
+      "path": "tests/test_independent.py",
+      "remote_blob": "776543da97cdff57a36543c07650a3a89ba8ce5a",
+      "local_blob": "776543da97cdff57a36543c07650a3a89ba8ce5a",
+      "equal": true
+    },
+    {
+      "path": "tests/test_insitu.py",
+      "remote_blob": "1eba063f12c115b5ad03d7ba4fc9c0df288ea2f0",
+      "local_blob": "1eba063f12c115b5ad03d7ba4fc9c0df288ea2f0",
+      "equal": true
+    },
+    {
+      "path": "tests/test_persistence.py",
+      "remote_blob": "3654e8d22e05ecb7126bb7987489e17749f6cfb6",
+      "local_blob": "3654e8d22e05ecb7126bb7987489e17749f6cfb6",
+      "equal": true
+    },
+    {
+      "path": "tests/test_preprocess.py",
+      "remote_blob": "6b1133b57f0c7b9e616dad82f9354429a6e8e9c5",
+      "local_blob": "6b1133b57f0c7b9e616dad82f9354429a6e8e9c5",
+      "equal": true
+    },
+    {
+      "path": "tests/test_process_transfer.py",
+      "remote_blob": "d128e53229d36244d8b07f262f62e5a561eecb17",
+      "local_blob": "d128e53229d36244d8b07f262f62e5a561eecb17",
+      "equal": true
+    },
+    {
+      "path": "tests/test_publication.py",
+      "remote_blob": "4111ce7681405fac15db2647df4e4574162ddc67",
+      "local_blob": "4111ce7681405fac15db2647df4e4574162ddc67",
+      "equal": true
+    },
+    {
+      "path": "tests/test_research.py",
+      "remote_blob": "af5285be6100a3cfcbf7159126a63a0ee155d3a2",
+      "local_blob": "af5285be6100a3cfcbf7159126a63a0ee155d3a2",
+      "equal": true
+    },
+    {
+      "path": "tests/test_spatial_benchmarks.py",
+      "remote_blob": "34b1a7ed934770469141dbfe2bae7092c2a6a929",
+      "local_blob": "34b1a7ed934770469141dbfe2bae7092c2a6a929",
+      "equal": true
+    },
+    {
+      "path": "tests/test_validation.py",
+      "remote_blob": "99dcad424580e789c9b7f7dcf2948008cbdf85bf",
+      "local_blob": "99dcad424580e789c9b7f7dcf2948008cbdf85bf",
+      "equal": true
+    }
+  ]
+}

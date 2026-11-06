@@ -1,0 +1,97 @@
+{
+  "protocol_sha256": "48107a2bb32bf46caedbe90e30384edbd7ebbb918eafa43a2756ff93495e3eea",
+  "var_order": 1,
+  "var_alpha": 0.0001,
+  "tree_settings": {
+    "hyperparameters": {
+      "bootstrap": false,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "max_features": 0.5,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 200,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 20261010,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "target_center": [
+      0.0005137843841539848,
+      0.0006688170962773853,
+      7.90805657532915e-05,
+      -0.00011040715753772615,
+      6.822227818864771e-05,
+      -0.0005569696481926098,
+      -1.13196332005825e-05,
+      5.085927165980158e-05,
+      -0.00014158532003922663,
+      0.00013702930946710135
+    ],
+    "target_scale": [
+      0.6390241138699437,
+      0.32283517254097505,
+      0.2697754039004133,
+      0.19630360117651377,
+      0.1752573250779371,
+      0.16915191523093573,
+      0.1424001143547844,
+      0.14010248875372222,
+      0.12374866054040147,
+      0.12237432450308422
+    ],
+    "feature_lags": [
+      0,
+      1,
+      6,
+      13
+    ],
+    "horizon_days": 7,
+    "n_training": 3632,
+    "features": "origin modal states at lags 0/1/6/13 and known target calendar/trend",
+    "target": "standardized retained-mode increment from origin to target"
+  },
+  "locked_dates": 1339
+}
+{
+  "verified_utc": "2026-11-06T14:16:09.692291+00:00",
+  "runtime": {
+    "python": "3.11.16",
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2"
+  },
+  "original_protocol_sha256": "cf6a462d4d55ecd80915925cea8bba313680f11402a708d9764bc8715a761502",
+  "files": {
+    "benchmark_selection.csv": {
+      "expected_sha256": "196e629de268c6e5953ba1122d599ff79a2ed3e010c344fa108db018d62f07e4",
+      "reconstructed_sha256": "196e629de268c6e5953ba1122d599ff79a2ed3e010c344fa108db018d62f07e4",
+      "exactly_reproduced": true
+    },
+    "benchmark_parameters.json": {
+      "expected_sha256": "da2020b0a817e040cf998e2abc273f263d4919757168f3a469a692bcb147bc1f",
+      "reconstructed_sha256": "92b71a7a66750f5ab840f55aaa4fc0e89ee78997b8496647b6d54b9151f98c4a",
+      "exactly_reproduced": false
+    },
+    "tree_models.joblib": {
+      "expected_sha256": "b2a2b29247f4ab96548a024a598d3846ff9cbab77241395ee4495fff25794475",
+      "reconstructed_sha256": "b2a2b29247f4ab96548a024a598d3846ff9cbab77241395ee4495fff25794475",
+      "exactly_reproduced": true
+    },
+    "locked_forecasts.npz": {
+      "expected_sha256": "456e910b868f12e9ee9a5e983d1753a71fbcbdd8beec20b94de6ce237a4dd97c",
+      "reconstructed_sha256": "456e910b868f12e9ee9a5e983d1753a71fbcbdd8beec20b94de6ce237a4dd97c",
+      "exactly_reproduced": true
+    }
+  },
+  "all_frozen_output_bytes_reproduced": false,
+  "scope": "Independent rerun of the locked fitting code with unchanged upstream inputs; external targets are not used for fitting or selection. No refitting of the archived model or replacement of original results."
+}

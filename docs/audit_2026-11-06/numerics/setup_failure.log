@@ -1,0 +1,11 @@
+/Users/jr/Documents/Codex/2026-10-02/ban/outputs/yellow-sea-sst-stochastic-modeling/.venv/bin/python: No module named pip
+Traceback (most recent call last):
+  File "/Users/jr/Documents/Codex/2026-10-02/ban/outputs/yellow-sea-sst-stochastic-modeling/docs/audit_2026-11-06/numerics/run_audit.py", line 72, in <module>
+    (OUT/'pip_freeze.txt').write_text(subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jr/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jr/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/jr/Documents/Codex/2026-10-02/ban/outputs/yellow-sea-sst-stochastic-modeling/.venv/bin/python', '-m', 'pip', 'freeze']' returned non-zero exit status 1.

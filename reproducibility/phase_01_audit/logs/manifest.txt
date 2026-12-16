@@ -1,0 +1,14 @@
+product  response_match  historical_comparison
+4302     no              different processing level       1
+4303     unknown         different processing level       1
+AMSR2    unknown         match                         1339
+ICOADS   yes             different processing level       1
+NCEI     unknown         different processing level       1
+OISST    no              subset bytes differ              9
+         unknown         subset bytes differ            191
+R1       yes             different processing level     128
+iQuam    unknown         match                           36
+dtype: int64
+Historical completed retrieval dates
+AMSR2 2026-10-10T03:36:06.767481+00:00 2026-10-15T08:54:04.954557+00:00
+iQuam 2026-10-10T04:05:22.773351+00:00 2026-10-15T09:18:50.717164+00:00

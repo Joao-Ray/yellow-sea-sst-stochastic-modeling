@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/sst/reproducibility/phase_01_audit/scripts/forcing.py", line 32, in <module>
+    x=[feature_matrix(s,w,h,group) for s,w in zip(ss,weather)]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/h/src/models/process_transfer.py", line 59, in feature_matrix
+    validate_calendar(forcing)
+  File "/tmp/h/src/models/process_transfer.py", line 36, in validate_calendar
+    raise ValueError("series must be finite, without imputed values")
+ValueError: series must be finite, without imputed values

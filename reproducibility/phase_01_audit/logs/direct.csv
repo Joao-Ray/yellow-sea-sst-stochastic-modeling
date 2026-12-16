@@ -1,0 +1,11 @@
+period,baseline,n,skill
+all,eof_ar_increments,1002,0.2370301233587946
+all,grid_anomaly_persistence,1002,7.594425325432397
+JJA,eof_ar_increments,253,-10.121738688765136
+JJA,grid_anomaly_persistence,253,15.141456939256804
+2023,eof_ar_increments,334,-1.5188887926975259
+2023,grid_anomaly_persistence,334,6.354067320944434
+2024,eof_ar_increments,335,2.9716050952661277
+2024,grid_anomaly_persistence,335,7.48552718969856
+2025,eof_ar_increments,333,-1.2583988780806576
+2025,grid_anomaly_persistence,333,8.717684922527946

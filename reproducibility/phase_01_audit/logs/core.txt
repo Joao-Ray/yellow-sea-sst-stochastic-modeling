@@ -1,0 +1,17 @@
+dates,grid,min,max,cells (6087, 44, 44) -1.8 32.13 651 230 NOAA High-resolution Blended Analysis
+selection {'1': 'ridge_harmonic_trend', '7': 'ar_harmonic_trend', '30': 'ar_harmonic_trend'} {'1': 'ridge_harmonic_trend', '7': 'ar_harmonic_trend', '30': 'ar_harmonic_trend'}
+refit                   model      rmse  rmse_skill_vs_persistence
+0           persistence  0.153777                   0.000000
+1  ridge_harmonic_trend  0.121338                   0.210947
+2           persistence  0.590310                   0.000000
+3     ar_harmonic_trend  0.576179                   0.023937
+4           persistence  0.643245                   0.000000
+5     ar_harmonic_trend  0.747625                  -0.162271
+frozen                   model      rmse  rmse_skill_vs_persistence
+0           persistence  0.153777                   0.000000
+1  ridge_harmonic_trend  0.121338                   0.210946
+2           persistence  0.590310                   0.000000
+3     ar_harmonic_trend  0.576180                   0.023937
+4           persistence  0.643245                   0.000000
+5     ar_harmonic_trend  0.747625                  -0.162271
+EOF 10 7 True 0.8447997873435287 0.8351229614013185 4.551914400963142e-15

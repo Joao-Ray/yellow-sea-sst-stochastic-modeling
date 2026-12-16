@@ -1,0 +1,19 @@
+NCEI vs PSL 2023-01-01 max abs 0.0
+version
+OISST v2.1 metadata                                                                128
+Legacy OISST v2 metadata; NOAA NCEI states SST before 2016 is unchanged in v2.1     72
+Name: count, dtype: int64 0
+interpolation future mutation 2.0 5.0
+ascending all pairs 49400 scored pairs 49079
+zero 306 max med thresholds [(1, np.float64(3.8588554809220117), np.float64(1.5190550224434354)), (10, np.float64(3.8588554809220117), np.float64(1.5187999201946585)), (30, np.float64(3.8588554809220117), np.float64(1.469412236420525)), (120, np.float64(3.8588554809220117), np.float64(1.4663285879825387))]
+zero 306 max med thresholds [(1, np.float64(3.8588554809220117), np.float64(1.5123047439760229)), (10, np.float64(3.8588554809220117), np.float64(1.4933019792007522)), (30, np.float64(3.8588554809220117), np.float64(1.4581783201235932)), (120, np.float64(3.8588554809220117), np.float64(1.457772472943808))]
+bias RMS -0.8747171507243776 1.8135830753253919
+descending all pairs 46673 scored pairs 46393
+zero 302 max med thresholds [(1, np.float64(8.204561797945964), np.float64(1.6648740515317653)), (10, np.float64(5.039619600391243), np.float64(1.640347828873004)), (30, np.float64(5.039619600391243), np.float64(1.671566568993107)), (120, np.float64(5.039619600391243), np.float64(1.6432413608700513))]
+zero 302 max med thresholds [(1, np.float64(8.204561797945964), np.float64(1.6269744824849564)), (10, np.float64(5.039619600391243), np.float64(1.6216086702083372)), (30, np.float64(5.039619600391243), np.float64(1.6782590864544487)), (120, np.float64(5.039619600391243), np.float64(1.6163884659077892))]
+bias RMS -0.7225097504321911 2.0893273650094453
+count mismatches (all/scored) 34 0
+top cells [(np.float64(37.875), np.float64(122.625), np.int64(4), np.float64(8.204561797945964)), (np.float64(35.375), np.float64(123.625), np.int64(131), np.float64(5.039619600391243))]
+submission/manuscript_en.md 81224 [('7.62', True, True), ('20261218', False, True), ('0.7366', False, True), ('21.1%', True, True), ('10.00%', False, True)]
+submission/supplement_en.md 97179 [('7.62', False, True), ('20261218', False, True), ('0.7366', False, True), ('21.1%', False, True), ('10.00%', False, True)]
+manuscript_zh.md 12220 [('7.62', False, True), ('20261218', False, True), ('0.7366', False, True), ('21.1%', True, True), ('10.00%', False, True)]

@@ -1,0 +1,12 @@
+source nearest cell changed for accepted points 12
+source daytime 122423 1039 24 2
+source night top3 0.23752056609199468 annual [362, 365, 309]
+source ['platform_type', 'platform_id'] 25 {'grid_anomaly_persistence': 0.0, 'eof_extra_trees': 11.066249435999842} {'grid_anomaly_persistence': 0.0, 'eof_extra_trees': 13.173201675708102}
+source ['platform_type'] 2 {'grid_anomaly_persistence': 0.0, 'eof_extra_trees': 11.629349602969096} {'grid_anomaly_persistence': 0.0, 'eof_extra_trees': 18.795762161762674}
+source nighttime 124481 1036 25 10
+east nearest cell changed for accepted points 31
+east daytime 44956 1054 29 3
+east night top3 0.6803067373476508 annual [361, 365, 325]
+east ['platform_type', 'platform_id'] 29 {'grid_source_ar1': 0.0, 'anomaly_ridge': -24.21279754899217, 'anomaly_trees': -25.765536336722363} {'grid_source_ar1': 0.0, 'anomaly_ridge': -17.774542069216448, 'anomaly_trees': -18.429656756793733}
+east ['platform_type'] 2 {'grid_source_ar1': 0.0, 'anomaly_ridge': -24.02024676631216, 'anomaly_trees': -24.534495338839825} {'grid_source_ar1': 0.0, 'anomaly_ridge': -11.07298303639832, 'anomaly_trees': -13.079303877238235}
+east nighttime 43889 1051 29 2

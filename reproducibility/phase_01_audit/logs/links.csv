@@ -1,0 +1,13 @@
+root,path,unresolved_relative_link
+h,docs/audit_2026-11-06/DELIVERY_README_zh.md,pdf/manuscript_en.pdf
+h,docs/audit_2026-11-06/DELIVERY_README_zh.md,pdf/supplement_en.pdf
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,spatial_trace.json
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,spatial_training_target_arrays.npz
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,spatial_extreme_dates.csv
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,spatial_prediction_deltas.npz
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,paired_predictions.csv.gz
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,paired_predictions.csv.gz
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,spatial_daily_losses.csv.gz
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,tree_array_hashes.json
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,spatial_trace.json
+h,docs/audit_2026-11-06/numerics/REPORT_zh.md,spatial_training_target_arrays.npz

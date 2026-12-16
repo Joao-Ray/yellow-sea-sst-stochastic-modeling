@@ -1,0 +1,58 @@
+Traceback (most recent call last):
+  File "/workspace/sst/reproducibility/phase_01_audit/scripts/plots.py", line 17, in <module>
+    pub.write_publication(tables,tables['spatial_selection'],sp,grid.lat.values,grid.lon.values,sp.weights,cfg,out)
+  File "/tmp/h/src/evaluation/publication_report.py", line 278, in write_publication
+    write_documents(tables, selection, spatial, config, output_dir)
+  File "/tmp/h/src/evaluation/publication_report.py", line 338, in write_documents
+    render_markdown(
+  File "/tmp/h/src/evaluation/publication_report.py", line 284, in render_markdown
+    _html_report(source.splitlines(), image_dir)
+  File "/tmp/h/src/evaluation/research_report.py", line 495, in _html_report
+    data = base64.b64encode((output_dir / name).read_bytes()).decode()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/processed/submission/multiyear_sources.png'
+Traceback (most recent call last):
+  File "/workspace/sst/reproducibility/phase_01_audit/scripts/plots.py", line 33, in <module>
+    pr.write_report(out,read(H/'configs/process_transfer.json'))
+                               ^^^^^^^^^^^^^^
+  File "/tmp/h/src/evaluation/destination_report.py", line 258, in deliver
+    points = pd.read_csv(
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pandas/io/common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/processed/destination_validation/matched_buoy_points.csv'
+submission loss_decomposition.png (3600, 1500)
+submission evaluation_scales.png (3300, 2400)
+submission product_spatial_diagnostics.png (3000, 2700)
+submission seasonal_diagnostics.png (3600, 2100)
+submission secondary_inference.png (3300, 1440)
+submission spatial_modes.png (4200, 1440)
+confirmation annual_external_skill.png (3600, 1380)
+confirmation external_coverage_calendar.png (3600, 1650)
+confirmation multiyear_sources.png (3450, 2400)
+confirmation primary_external_intervals.png (3450, 1500)
+process_transfer past_forcing_ablation.png (3750, 1290)
+process_transfer regional_transfer.png (3750, 1290)
+process_transfer process_domains_and_seasonality.png (3750, 1380)
+anomaly_transfer expanded_source_selection.png (3600, 2040)
+anomaly_transfer anomaly_transfer_controls.png (3300, 2160)
+destination_validation destination_instrument_comparison.png (3750, 1380)

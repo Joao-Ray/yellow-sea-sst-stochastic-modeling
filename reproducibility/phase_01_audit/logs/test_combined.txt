@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.3.3, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/sst/reproducibility/phase_01_audit
+plugins: anyio-4.14.2
+collecting ... collected 20 items
+
+scripts/test_offline.py::test_historical_adjustments PASSED              [  5%]
+scripts/test_offline.py::test_calendar_bootstrap[30] PASSED              [ 10%]
+scripts/test_offline.py::test_calendar_bootstrap[60] PASSED              [ 15%]
+scripts/test_audit.py::test_calendar PASSED                              [ 20%]
+scripts/test_audit.py::test_integrity PASSED                             [ 25%]
+scripts/test_audit.py::test_coordinates PASSED                           [ 30%]
+scripts/test_audit.py::test_calibration_test_isolation PASSED            [ 35%]
+scripts/test_audit.py::test_eof_training_and_selection PASSED            [ 40%]
+scripts/test_audit.py::test_no_future[1] PASSED                          [ 45%]
+scripts/test_audit.py::test_no_future[7] PASSED                          [ 50%]
+scripts/test_audit.py::test_no_future[30] PASSED                         [ 55%]
+scripts/test_audit.py::test_training_scaler_and_seed PASSED              [ 60%]
+scripts/test_audit.py::test_metrics_and_identity PASSED                  [ 65%]
+scripts/test_audit.py::test_blocks PASSED                                [ 70%]
+scripts/test_audit.py::test_figures PASSED                               [ 75%]
+scripts/test_audit.py::test_issue_vintage SKIPPED (Historical releas...) [ 80%]
+scripts/test_audit.py::test_original_pdf SKIPPED (Original PDF absent)   [ 85%]
+scripts/test_audit.py::test_historical_and_direct_calendar_alignment PASSED [ 90%]
+scripts/test_audit.py::test_interval_against_calibration PASSED          [ 95%]
+scripts/test_audit.py::test_age_duplicate_information PASSED             [100%]
+
+=========================== short test summary info ============================
+SKIPPED [1] scripts/test_audit.py:143: Historical release snapshots absent
+SKIPPED [1] scripts/test_audit.py:149: Original PDF absent
+======================== 18 passed, 2 skipped in 4.94s =========================

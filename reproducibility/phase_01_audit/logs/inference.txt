@@ -1,0 +1,17 @@
+                                                    size    <lambda_0>
+source
+anomaly_transfer/results/decay_reference_intervals   144  2.902052e-02
+anomaly_transfer/results/descriptive_intervals       864  3.440933e-02
+anomaly_transfer/results/external_decay_intervals    288  4.615431e-03
+confirmation/results/primary_inference               126  6.000000e-03
+destination_validation/results/primary_inference     252  2.797762e-14
+independent/block_sensitivity                         48  3.707934e-07
+process_transfer/results/forcing_inference           504  4.630000e-01
+results/block_sensitivity                            792  3.742088e-06
+submission/results/primary_inference                  84  4.277510e-06
+submission/results/spatial_intervals                  72  1.317273e-07
+validation/block_sensitivity                          12  2.734479e-06
+confirmation/results/primary_inference 0 0.006000000000000005
+destination_validation/results/primary_inference 0 0.0
+process_transfer/results/forcing_inference 0 0.46299999999999997
+submission/results/primary_inference 0 0.0

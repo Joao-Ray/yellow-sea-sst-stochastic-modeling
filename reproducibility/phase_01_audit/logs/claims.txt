@@ -1,0 +1,24 @@
+Status
+PARTIALLY_VERIFIED    1463
+VERIFIED              1351
+SIMULATION_ONLY          7
+MISSING_ASSETS           3
+NOT_REPRODUCED           3
+INCONSISTENT             1
+Name: count, dtype: int64
+Manuscript_Location  Status
+1                    PARTIALLY_VERIFIED     2
+                     VERIFIED              13
+2                    VERIFIED              54
+3                    VERIFIED              12
+4                    VERIFIED              18
+5                    PARTIALLY_VERIFIED    10
+                     VERIFIED              35
+6                    PARTIALLY_VERIFIED     6
+                     VERIFIED              78
+7                    PARTIALLY_VERIFIED     8
+                     VERIFIED              22
+8                    PARTIALLY_VERIFIED     1
+                     VERIFIED              23
+9                    VERIFIED              24
+dtype: int64

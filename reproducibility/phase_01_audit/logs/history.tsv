@@ -1,0 +1,27 @@
+e9fd37aa7e336f3277ebda180b184a55ce15e2b0	2026-09-10T17:43:00+08:00	chore: scaffold reproducible research project
+d8353cb4ffaf84198163896973baa99e1678925e	2026-09-10T17:43:00+08:00	feat: add NOAA OISST data pipeline
+28c5659422fbdd384808190425ecf220a63b828a	2026-09-10T17:43:01+08:00	feat: add SST exploration notebook
+e0e0adcb3ff94d62d10d20f46079f1749524324d	2026-09-10T17:43:01+08:00	test: add persistence baseline and unit tests
+710f54d249134dac8ac782184527a33181b856ef	2026-09-10T17:48:43+08:00	fix: add stable notebook cell identifiers
+a7773c6f0d19a640cecbf625dbd9bd23f16e87dc	2026-09-10T17:55:00+08:00	docs: add repository URL to citation metadata
+1b7876efc07c09b6340d45f911fd18388cdf2790	2026-10-03T13:59:08+08:00	feat: add reproducible SST forecasting and audited observational pilot
+afc0d118f299086f6dbcf40dc45c35f8418276a3	2026-10-03T14:39:33+08:00	feat: complete exploratory SST study and manuscript
+d0f6f17d84054df852c96640fe8ca5a9033c8fcf	2026-10-03T14:52:39+08:00	Freeze 2026 temporal validation design and selected fits before acquiring holdout
+1e42dad6b35d93a80ed7a061dbda252affb2f0a8	2026-10-03T15:05:15+08:00	Validate frozen methods on 2026 holdout and revise manuscript with horizon-dependent findings
+a3deb64aba90017d59b47ac1c9404f0efbe41ad7	2026-10-04T21:24:46+08:00	Freeze independent AMSR2 matched-observation protocol before acquiring external targets
+afc57a5313dc485192598e7caca65c611f754220	2026-10-05T09:52:01+08:00	Complete frozen AMSR2 instrument verification, decoding audit and integrated manuscript
+1e75417236c3b1f4f42fb4df21f159539a3e0bb9	2026-10-10T11:12:12+08:00	Add English manuscript and retrospective scale/source verification extension
+6edc533f2cd5f7d0d6f61a0b441f6610cd54ebed	2026-10-10T11:34:52+08:00	Freeze three-year AMSR2 extension before target acquisition
+16fa9b784692c9bf2eacdf5513433865a3e602db	2026-10-10T11:55:21+08:00	Freeze three-year iQuam source versions and point-matching rules before SST acquisition
+fbb78acc5ce46834e25208e97b3b6a78191a9de2	2026-10-15T17:27:42+08:00	Complete locked three-year AMSR2 and buoy verification, stronger controls and integrated manuscript
+12fd2396c6dfdf3df9ad7d1ea68ee76883d5afe2	2026-10-16T11:37:53+08:00	Add audited past-forcing ablations and northern ECS transfer diagnostics
+6ef34c40e663ca0894844d84444ae3137acf1924	2026-10-16T11:43:15+08:00	Clarify exploratory effect ranges and manuscript wording
+a63d0f67a1b39bb8e99eb440a8944e003532428a	2026-10-16T17:05:14+08:00	Add expanded-grid climatology-assisted transfer and fixed anomaly-decay controls
+0d9d318fece43baa067ae853e598e7681ce10767	2026-10-21T09:23:54+08:00	Lock destination satellite and buoy verification before scoring cached observation subset
+fcc072f154d9800f21ea5bfbfb0c464b030707f4	2026-10-26T18:04:10+08:00	Complete locked destination instrument validation, independent matching audit and evidence-bounded manuscript
+3d7ceff19ef2f63586b513089cf6e2c95eca1cb5	2026-10-30T16:41:08+08:00	Strengthen buoy support checks and polish scientific manuscript
+bb06773dce63394fc8db23861ae58a3bd56c7c81	2026-10-30T21:51:11+08:00	Refine manuscript framing and observation-support discussion
+ba699238cd81d82a3132ab3891a5961dc7595397	2026-10-30T21:54:11+08:00	Polish methods, results and supplementary explanations
+4a1fcf02e14f8c56d19136080b68ed38819c630a	2026-10-30T21:56:18+08:00	Clarify aggregation identity and document publication evidence gaps
+99aaaec4fee5c34b41f60ef784875830dbf44a1a	2026-11-07T00:00:56+08:00	Audit retrospective SST evidence and narrow manuscript claims
+bb9c2671b7231ed0ab3f4bd94d125ade558f137d	2026-12-16T14:58:20+08:00	docs: sync December 2026 SST manuscript text and research status

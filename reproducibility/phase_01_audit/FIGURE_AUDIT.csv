@@ -1,0 +1,21 @@
+Object,Page,Line,Experiment,Units,Evidence,Plot_or_analysis,Regenerated,PNG_size,Status,Check,Encoding,Visual_limit
+Figure 1,9,520,OISST / AMSR2 2026,"d, °C, %, °C²","grid, frozen, sat2026",99aaaec src/evaluation/publication_report.py,figures/evaluation_scales.png,"(3300, 2400)",历史绘图函数重跑，非十二月原图,T1/T2；末两列同掩膜，RMSE 相对量依赖分母,四种空间支持；正值有利,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Figure 2,11,646,OISST / AMSR2 2026,"d, °C²",sat2026,99aaaec src/evaluation/publication_report.py,figures/loss_decomposition.png,"(3600, 1500)",历史绘图函数重跑，非十二月原图,T3/T4；日损失恒等式,Gap 与 Total 分色阶；保留 Cross 符号,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Figure 3,12,760,OISST / AMSR2 2026,"°E, °N, d, °C",data.txt; submission/results/product_grid,99aaaec src/evaluation/publication_report.py,figures/product_spatial_diagnostics.png,"(3000, 2700)",历史绘图函数重跑，非十二月原图,302 格夜间零匹配；最大值 8.20 来自4天；10天门槛后5.04,灰无匹配，白点1–9天；Natural Earth 底图文件缺失,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Figure 4,13,848,OISST seasonal PI,"°C, %, d",intervals,99aaaec src/evaluation/publication_report.py,figures/seasonal_diagnostics.png,"(3600, 2100)",历史绘图函数重跑，非十二月原图,7d 对照标签冲突；30d 41次漏覆复现,95%虚线；上下尾分开；冬季不全,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Figure 5,14,940,AMSR2 2023–25,"d, %, °C, p","direct, sat2023, inference2023",99aaaec src/evaluation/confirmation_report.py,figures/primary_external_intervals.png,"(3450, 1500)",历史绘图函数重跑，非十二月原图,T5；树对 EOF–AR 不属于九项族,60d 逐项区间；粗体 Holm<0.05 仅a,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Figure 6,17,1125,R1 ablation,"d, %, p",forcing,99aaaec src/evaluation/process_transfer_report.py,figures/past_forcing_ablation.png,"(3750, 1290)",历史绘图函数重跑，非十二月原图,36项探索族，比较相同输入之外的增量,灰30/彩60，粗体60d Holm<0.05,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Figure 7,18,1222,ECS transfer,"d, °C, %","transfer, decay_reference_intervals",99aaaec src/evaluation/anomaly_transfer_report.py,figures/anomaly_transfer_controls.png,"(3300, 2160)",历史绘图函数重跑，非十二月原图,T7/T8；目的地区域训练信息,60d点区间对当地 AR(1),原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Figure 8,20,1343,ECS instruments,"d, °C, %, p","buoys, sat2023, inference2023",99aaaec src/evaluation/destination_report.py,figures/destination_instrument_comparison.png,"(3750, 1380)",历史绘图函数重跑，非十二月原图,T9；浮标支持另计，投影和逐格衰减不同,灰30/彩60；18项族；60d Holm,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Table 1,8,441,regional & night,d °C %,frozen sat2026,core external,,,数值逐列比对，见矩阵,区域243，夜间225,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 2,10,535,full grid,d °C fraction,grid,core,,,数值逐列比对，见矩阵,技能为比例,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 3,10,578,decomposition,d °C²,sat2026,external,,,数值逐列比对，见矩阵,有符号交互,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 4,11,653,advantage,d °C²,sat2026,external,,,数值逐列比对，见矩阵,统一以区域异常持续投影为基准,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 5,15,956,night,d °C % p,inference2023 sat2023,external,,,数值逐列比对，见矩阵,60日九项族,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 6,15,982,iQuam,d °C %,buoys,external,,,数值逐列比对，见矩阵,先平台日再等日,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 7,16,1050,raw transfer,d °C %,transfer,transfer,,,数值逐列比对，见矩阵,窄网格，源尺度,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 8,19,1238,normalized transfer,d °C,transfer,transfer,,,数值逐列比对，见矩阵,扩大网格，目的地训练季节态,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Table 9,19,1274,ECS night,d °C,sat2023,external,,,数值逐列比对，见矩阵,896日，同格比较,见原表头及 CLAIM_EVIDENCE_MATRIX,无图轴，原PDF排版未核
+Extended Data Fig. 1,26,1706,simulation,km μ %,ED1,simulate.py,figures/synthetic.png,"(2040, 629)",按文字独立实现，三图合并展示,真实计数和合成高斯场；橙色为负值；指定弦距,4000 次，未用于经验显著性,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Extended Data Fig. 2,27,1794,simulation,ρ w φ %,ED2,simulate.py,figures/synthetic.png,"(2040, 629)",按文字独立实现，三图合并展示,合成参考误差；菱形为期望过零；两类事件分开,4000 次，未用于经验显著性,原PDF缺失，字体、色标、图例、星号和版面未目视核实
+Extended Data Fig. 3,28,1877,simulation,day %,ED3,simulate.py,figures/synthetic.png,"(2040, 629)",按文字独立实现，三图合并展示,合成重叠误差；虚线95%；Oracle只供机制对照,4000 次，未用于经验显著性,原PDF缺失，字体、色标、图例、星号和版面未目视核实

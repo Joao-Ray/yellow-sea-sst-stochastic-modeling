@@ -1,0 +1,9 @@
+654 27 525 Integrity
+Git blob OK    653
+EMPTY            1
+Name: count, dtype: int64 60
+at_99aaaec
+absent                  374
+ok                      196
+changed since freeze      1
+Name: count, dtype: int64

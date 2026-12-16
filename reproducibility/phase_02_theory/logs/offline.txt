@@ -1,0 +1,22 @@
+.................................................                        [100%]
+49 passed in 1.66s
+simulate executed
+pilot executed
+seasons executed
+certificate executed
+figures executed
+check executed
+report executed
+SIMULATION_VALIDATION.csv byte match
+logs/pairs.csv byte match
+logs/rank.csv byte match
+logs/matrix.csv byte match
+logs/uncertainty.csv byte match
+logs/concordance.csv byte match
+logs/intervals.csv byte match
+logs/lens.csv byte match
+logs/outer.csv byte match
+logs/seasonal.csv byte match
+logs/joint.csv byte match
+FINAL_THEORY_REPORT.pdf text match
+MATHEMATICAL_FRAMEWORK.pdf text match

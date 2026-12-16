@@ -1,0 +1,17 @@
+inputs 63
+CLAIM_EVIDENCE_MATRIX Status
+PARTIALLY_VERIFIED    1463
+VERIFIED              1351
+SIMULATION_ONLY          7
+MISSING_ASSETS           3
+NOT_REPRODUCED           3
+INCONSISTENT             1
+Name: count, dtype: int64
+ISSUE_TRACKER Priority
+P1    10
+P2     7
+P0     2
+P3     1
+Name: count, dtype: int64
+checked 12024 losses, 2026 O/A/shift [np.float64(-0.26136428236629267), np.float64(0.07484180277693572)] 0.3362060851432285
+counts 1002 225

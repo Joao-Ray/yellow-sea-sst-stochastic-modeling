@@ -1,0 +1,8 @@
+id,url,http,PDF,sha256
+60.0,https://arxiv.org/pdf/2106.11104,200,True,0cdaf8b28e5ae23c2f746f03f5cbed6a09d0dda18801adcf59cc58aaee04fbdb
+31.3,https://projecteuclid.org/journals/annals-of-applied-statistics/volume-17/issue-3/Using-proxies-to-improve-forecast-evaluation/10.1214/22-AOAS1716.pdf,200,False,
+31.3,https://arxiv.org/pdf/2109.02432,200,True,bf955a3acd7593175dfb7b2a073495bac421d6404c6b74e3fac448a25fc7186a
+61.1,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/biom.13419,403,False,
+61.1,https://arxiv.org/pdf/1812.05507,200,True,de0e8536995725508fd966470e3b5d18618ba1c6ecf526092c0e39ba5723eb71
+10.1,https://www.econstor.eu/bitstream/10419/100950/1/wp2005-07.pdf,200,True,6351080cced824f6eff2de3136e345e59bef961d4f24de59a515e56b32a3d163
+0.0,https://ascmo.copernicus.org/articles/7/53/2021/ascmo-7-53-2021.pdf,200,True,f14b4bcb4a1db8174397ea33bd6f23bacd83318e8b65c19bdc52be823d0ef3f2

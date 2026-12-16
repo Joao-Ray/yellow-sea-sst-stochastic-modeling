@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,xcolor,fancyhdr,hyperref,microtype}
+\definecolor{ink}{HTML}{14384C}\definecolor{sea}{HTML}{00766F}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{sea} SST \quad / \quad RANK UNCERTAINTY}\rhead{\small Working paper \quad 02}\cfoot{\thepage}
+\setlength{\headheight}{15pt}
+\newtheorem{prop}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\gap}{\medskip\par}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\begin{document}\color{ink}
+{\LARGE\bfseries Statistical Stability of Sea Surface Temperature Forecast Rankings under Observational Uncertainty\par}
+{\color{sea}\large Mathematical framework and proofs \quad / \quad Exploratory analysis}
+\gap
+\textbf{Abstract.} Two observing systems can agree on a winner and jointly admit a latent target with the opposite ordering. We derive the smallest simultaneous root mean square (RMS) budget consistent with an equal-loss target. The calculation uses observed margins, forecast separation and distances between products. We give sharp finite-support bounds for two products, a simplex dual for more products, and a conservative projection of simultaneous moment intervals. The procedure allows an inconclusive outcome. It requires external justification for any physically meaningful budget. None is inferred from product disagreement alone.
+
+\section{The target and the experiment}
+Fix the desired temperature definition, depth, footprint and time. Write $T$ for that field on an agreed verification grid, and $Y_k=H_k[T]+b_k+\epsilon_k$ for a collocated proxy. The response $H_k$ may include temporal smoothing and retrieval-depth differences. Set $e_k=Y_k-T$. It includes representativeness error. Its conditional mean need not vanish even if an instrument is unbiased before quality control. Masks may depend on sea state, temperature and innovations. We do not equate the distribution given successful retrieval with the full-domain distribution.
+
+For $n$ valid days let $w_{ts}=n^{-1}m_{ts}a_s/\sum_u m_{tu}a_u$ with cell areas $a_s>0$ and a common binary mask. Remove zero weights. Use the inner product $\ip{x}{z}=\sum_i w_i x_i z_i$. For population results replace the finite average by expectation over a specified distribution of accepted days and their within-day weights, on a common probability space. Assume square integrability. Fix aligned forecasts $A,B$ and define
+\[
+ g=B-A,\quad G=\norm g,\quad M=(B+A)/2,\qquad
+ D(y)=\norm{B-y}^2-\norm{A-y}^2=2\ip{g}{M-y}.
+\]
+Positive values favour $A$. Results for corrected scores, quantiles or unequal model-specific supports require separate arguments. All ranking statements below use squared error. A common square root of each average loss preserves order. Averaging daily roots need not do so.
+
+\section{Observable reversals and hidden targets}
+Write $Y_0=O$, $Y_1=S$ (nighttime satellite), $d_i=D(Y_i)$, $R=\norm{S-O}$. For $G R>0$ the signed alignment is $c=(d_1-d_0)/(2GR)$. The exact sign and threshold are proved below. A common shift in both products disappears from their difference and can still change the latent margin. The key uncertainty is the component of error along the forecast contrast.
+\clearpage
+\input{THEOREMS_AND_PROOFS}
+\clearpage
+\section{Which probability?}
+For a specified random evaluation unit $U$ define $p_{01}=\Pr\{D_0(U)D_1(U)<0\}$. For a random valid day this is a conditional frequency. For a future $n$-day window it refers to two jointly averaged margins and a new sampling law. Separately, $\Pr\{D_k(U)D_k(U')<0\}$ compares windows on one product under a specified coupling (independent copies give $2p_+p_-$). Finally $p_{kT}=\Pr\{D_k(U)D_T(U)<0\}$ requires a joint law with truth. A fixed table of scores yields a binary outcome. Resampling the table specifies a computational law. It cannot recover $p_{kT}$ without restrictions.
+
+\subsection{Conditional error laws}
+Condition on forecasts, latent target, support and weights. In ordinary coordinates let $q=2Wg$ with $W=\operatorname{diag}(w)$, $m_k=\E(e_k\mid\mathcal F)$ and $K_{jk}=\operatorname{Cov}(e_j,e_k\mid\mathcal F)$. Then
+\[
+ \mu_k=D(T)-q^\top m_k,\quad \sigma_k^2=q^\top K_{kk}q,\qquad
+ \Sigma_{jk}=q^\top K_{jk}q .
+\]
+The full block covariance must be positive semidefinite (PSD). These follow by affine transformation. Conditional joint normality gives, for positive marginal scales and $z_i=-\mu_i/\sigma_i$,
+\[
+ p_{01}\mid\mathcal F=\Phi(z_0)+\Phi(z_1)-2\Phi_2(z_0,z_1;\rho),\qquad
+ \rho=\Sigma_{01}/(\sigma_0\sigma_1).
+\]
+Indeed, subtract the intersection twice from the sum of marginal negative probabilities. At zero means the angular measure is $\arccos(\rho)/\pi$ by rotational symmetry of two whitened coordinates. For deterministic zero the strict flip probability is zero. For one fixed nonzero margin use the opposite tail of its partner. For perfect positive or negative dependence use the corresponding one-dimensional half-line intersection. For fixed nonzero truth, $p_{kT}\mid\mathcal F=\Phi(-\operatorname{sign}(D(T))\mu_k/\sigma_k)$ in the nondegenerate case. If the conditioning variables vary, integrate the conditional probabilities. Total covariance is $\E\Sigma+\operatorname{Cov}(\mu)$. Plugging random $g$ into an unconditional Gaussian covariance need not give the correct law. To include fitting noise one needs independent training replication or a valid outer refit design.
+
+For a joint Student law with common mixing scale, replace both CDFs by their $t_\nu$ counterparts using \emph{scale} matrices. Conditional on the first standardized variate $x$, the second has location $\rho x$, scale $\sqrt{(1-\rho^2)(\nu+x^2)/(\nu+1)}$ and $\nu+1$ degrees of freedom by completing the square. Covariance exists only for $\nu>2$ and multiplies scale by $\nu/(\nu-2)$. For mixtures average component probabilities, preserving shared mixture labels. For skew or contaminated laws integrate the strict sign indicator against paired draws. The binomial Monte Carlo SE applies only to independent draws from that specified law.
+
+\subsection{Robust risk and dependence}
+For strictly positive mean $m$ and variance $v$, Markov's inequality on $(X-m-v/m)^2$ gives $\Pr(X\le0)\le v/(v+m^2)$. Reverse signs for a negative mean. With two nonzero means of equal sign, the sum of the two bounds capped at one bounds a flip. For opposite means one minus the sum, floored at zero, is a lower bound. For continuous margins with known negative probabilities $p,q$ the Fr\'echet bounds are $|p-q|\le p_{01}\le\min(p+q,2-p-q)$ by varying the joint negative mass. Ties require their own mass. For mean bounded below by $m_*>0$ and variance at most $v^*$ the same upper bound holds uniformly over the moment class using $m_*,v^*$. This is a distributionally robust guarantee conditional on those restrictions.
+
+For equal daily weights, stationary scalar margin variance $\gamma_0$ and autocorrelation $\rho_\ell$, summing all covariance pairs gives
+\[
+ \operatorname{Var}(\bar D_n)=\gamma_0/n_{\rm eff},\qquad
+ n_{\rm eff}=n/\{1+2\sum_{\ell=1}^{n-1}(1-\ell/n)\rho_\ell\}.
+\]
+With irregular supports use the actual quadratic form. A larger spatial range can reduce variance if $q$ has opposite signs across cells. For two cells $q=(1,-1)$ gives $2(1-\rho)$ at unit variance. With $q=(1,1)$ it gives $2(1+\rho)$. Dependence has no universal monotonic effect on flips. A nonnegative mixture $\sum_j c_j k_j(d)\phi_j^{|t-u|}$ is PSD for valid spatial kernels and $|\phi_j|<1$ by the Schur product theorem. Distinct nonproportional spatial and temporal factors can produce nonseparability. Local scale changes $K\mapsto SKS^\top$ preserve PSD.
+
+\section{Multiple forecasts and inference}
+Let $f_i$ be forecasts and $V_i(y)=\norm{f_i}^2-2\ip{f_i}{y}$. Loss ordering equals the ordering of $V$. Contrasts telescope, so at most $m-1$ independent contrast coordinates are needed per product. Under Gaussian observations the vector $V$ is Gaussian, possibly singular. For permutation $\pi$ the strict-order probability is the orthant probability of $(V_{\pi(i+1)}-V_{\pi(i)})_{i<m}$. Draw a single underlying field per replicate and sort. For exact ties distribute mass uniformly over the occupied positions. Report rank mass $p_{ir}$, $\sum_r rp_{ir}$, $\sum_{r\le3}p_{ir}$ and $-\sum_r p_{ir}\log p_{ir}$. Under this tie convention the matrix is doubly stochastic by averaging permutation matrices. A strict pair flip excludes ties. Report Kendall $\tau_b$ and Spearman correlation separately.
+
+Suppose intervals $[l_{ij},u_{ij}]$ cover all population losses $L_j-L_i$ simultaneously with probability at least $1-\alpha$. Then all compatible ranks lie simultaneously in
+\[
+ [1+\#\{j:u_{ij}<0\},\ m-\#\{j:l_{ij}>0\}].
+\]
+On that event the counted competitors must precede or follow $i$, respectively, which proves the claim including ties. In the pilot we calibrate the maximum absolute centered standardized contrast over 42 comparisons at fixed period, horizon and block rule. This yields approximate control only if the joint bootstrap consistently estimates that maximum and its quantile is regular. With invalid stationarity assumptions even this scope is unsupported. Rank mass alone provides no such coverage.
+
+\clearpage
+\section{Application and limits}
+\includegraphics[width=\linewidth]{figures/threshold.png}
+\textbf{Figure 1.} Frozen regional selected increment against regional anomaly persistence on 225 matched nights in January--August 2026 at 30 days. Linear blending locates the tie and does not estimate the ocean state. The right panel uses equal, hypothetical product RMS bounds. The feasible radius starts at 1.04466 and a tie enters at 1.0503 degrees Celsius. The gap is only 0.00562 degrees. No physical calibration at that precision is available.
+\gap
+The observed margins were $-0.261364$ and $+0.074842$ square degrees. The shift $+0.336206$ has a mean-product contribution $+0.37497$ and a centered contribution $-0.03876$. Removing the sample mean discrepancy is a useful counterfactual, without establishing an instrument bias. The matched sample was previously examined. All results are exploratory.
+\gap
+\textbf{Related work.} Patton (2011), Hoga and Dimitriadis (2023), and Holzmann and Klar (2023) study proxy-robust forecast evaluation. Buccheri, Ren\`o and Vocalelli (2025) explicitly address proxy reliability and include SST. Ferro (2017) and Bessac and Naveau (2021) address imperfect verification. Al Mohamad et al.\ (2022) develop simultaneous rank intervals. We claim no priority for probability-of-correct-ranking, convex duality or simultaneous comparison. See the accompanying literature matrix for provenance and overlap.
+\end{document}

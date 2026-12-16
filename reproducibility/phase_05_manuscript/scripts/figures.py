@@ -67,13 +67,13 @@ class Plate:
         )
         self.axes = self.ax.ravel()
         self.fig.suptitle(
-            title + "\n" + sub, x=0.02, ha="left", weight="semibold", fontsize=11
+            title + "\n" + sub, x=0.02, ha="left", weight="bold", fontsize=11
         )
         self.data = {}
 
     def title(self, index, title):
         a = self.axes[index]
-        a.set_title(f"{chr(97 + index)}   {title}", loc="left", weight="semibold")
+        a.set_title(f"{chr(97 + index)}   {title}", loc="left", weight="bold")
         return a
 
     def map(
@@ -333,7 +333,7 @@ p.map(1, "RSS AMSR2", cm(A), (7, 24), c, cm="inferno")
 p.map(2, "OSTIA, sampled", cm(S), (7, 24), c, cm="inferno")
 p.map(3, "OISST minus AMSR2", cm(O - A), (-1.8, 1.8), c)
 p.map(4, "OISST minus OSTIA", cm(O - S), (-1.8, 1.8), c)
-p.map(5, "Loss contrast: AMSR2 minus OISST", cm(2 * (E - T) * (O - A)), (-1.6, 1.6), d)
+p.map(5, "Loss shift, RSS minus OISST", cm(2 * (E - T) * (O - A)), (-1.6, 1.6), d)
 p.finish()
 
 v = pd.read_csv(P4 / "logs/local_bounds.csv")

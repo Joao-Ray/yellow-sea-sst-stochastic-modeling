@@ -1,0 +1,8 @@
+Phase 5 analytical and figure tests: 6 passed.
+Inherited Phase 4 checks: 10 passed.
+Inherited Phase 3 and core checks: 60 passed.
+Manuscript LaTeX output: 17 pages, nine embedded plates.
+Supplement: 15 pages, proofs and numbered experiment tables.
+Word: editable manuscript, 17 pages in the bundled LibreOffice render.
+All rendered pages inspected at layout scale. Text blocks checked for page extents.
+No Tectonic overfull boxes or missing glyph messages reported.

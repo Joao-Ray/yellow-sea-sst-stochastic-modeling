@@ -1,0 +1,36 @@
+id,claim,grade,evidence,record,limitation
+P5-01,Frozen objects match prior digests,E3,../phase_04_validation/logs/archive.csv,confirmation and destination rows,Original manuscript and environment unavailable
+P5-02,1002 nights and 0.26165 percent archived RMSE gain,E3,../phase_04_validation/logs/replay.json,days improve D se p winter_summer,Historical product support
+P5-03,Reconstruction gives 0.237 percent,E3,../phase_03_empirical/DIRECT_INFERENCE.md,paired prediction tests,Refitted model differs
+P5-04,17483 strict matches and held budget infeasible,F,../phase_04_validation/logs/matching.csv,20 km 3 h cal hold all,Four held platforms and year shift
+P5-05,All nine gates fail necessary geometry,F,results/anchor_transport.csv,min_common_scale,Necessary threshold only
+P5-06,No qualified new independent anchor,F,logs/acquisition.jsonl,KMA KHOA NDBC,Catalog access is not a paired sequence
+P5-07,78 infeasible and 546 outer intervals include zero,E3,../phase_04_validation/PARTIAL_IDENTIFICATION_VALIDATION.csv,columns lens outer_excludes,Inherited developmental envelopes
+P5-08,288 empirically never scored and 43.72 percent weight,E3,../phase_04_validation/logs/replay.json,never zero_area,No claim of future permanent zero observation
+P5-09,Box sensitivity width and interval,E3,../phase_04_validation/logs/missing.csv,-3 to 35,Conditional on observed values as exact
+P5-10,Exact width of free coordinates,E1,SUPPLEMENT.md,Proposition 1,Assumes zero columns and product box
+P5-11,RMS transport falsification,E1,SUPPLEMENT.md,Proposition 2,Assumes bounded density ratio and conditional discrepancy
+P5-12,Fixed and simultaneous variance and bias intervals,E1,SUPPLEMENT.md,Note 2,Population covariance upper bound and bias radii required
+P5-13,Finite-box numerical check,E2,results/geometry_checks.csv,three LP cases,Synthetic examples
+P5-14,Daily false winners under persistent null,E2,results/daily.csv,persistent_null,Finite synthetic path design
+P5-15,Daily MNAR failure,E2,results/daily.csv,mnar,Error caused jointly by selection bias and dependent variability
+P5-16,Monthly shift reduces lens coverage,E2,../phase_04_validation/MONTE_CARLO_RESULTS.csv,shift control unequal,Separate monthly synthetic design
+P5-17,Common model signs change under scale transfer,E3,results/regions.csv,aging 0 OISST,Previously explored small tiles
+P5-18,Yellow–Bohai product switch and support,E3,results/regions.csv,OSTIA-common scaled,Shared product inputs possible
+P5-19,16-day aging sensitivity,E3,results/regions.csv,aging 16 OISST,No accessible release vintage chain
+P5-20,Cold events remain undercovered,F,results/intervals.csv,2025 cold,Post-hoc OISST event masks
+P5-21,Adaptive aggregate interval score improves,E3,results/intervals.csv,2025 all,One evaluation year
+P5-22,Monthly cold-stratified diagnostic and storage,E3,results/marine.csv,2024-08-15 and 2024-09-15,Monthly reanalysis and conditional mask
+P5-23,Closed heat budget,H,results/marine.csv,effective_flux_W_m2,Effective residual and missing verified fluxes
+P5-24,71 of 72 kernel fits at boundary,F,../phase_03_empirical/logs/kernels.csv,model=mix,Mechanism not identified
+P5-25,Historical archive first-availability unknown,H,../phase_03_empirical/logs/availability.csv,final file modification lag,Modification is not first release
+P5-26,Buccheri SST use and common algebra,E3,ORIGINALITY.md,Sections 2 3 and 5.3,Focused publisher HTML review
+F01,Native environment plate,E3,scripts/figures.py,Figure_1.npz,Missing tiles retained
+F02,Archived prediction map,E3,scripts/figures.py,Figure_2.npz,Calendar-selected day and fixed 0.25 degree grid
+F03,Product differences and loss shift,E3,scripts/figures.py,Figure_3.npz,Triple support and minimum count gate
+F04,Cellwise geometric thresholds,E1,scripts/figures.py,Figure_4.npz,Assumed 0.55R does not certify real coverage
+F05,Calibration and holdout discrepancies,F,scripts/figures.py,Figure_5.npz,Seasonal and geographic composition shift
+F06,Daily operating characteristics,E2,scripts/figures.py,Figure_6.npz,Reference calibration in a known generator
+F07,Monthly anomalies and local signs,E3,scripts/figures.py,Figure_7.npz,Full-field OISST and descriptive point signs
+F08,Regional forecast contrasts,E3,scripts/figures.py,Figure_8.npz,Common model pair and exploratory p-values
+F09,Extreme episodes and conditional coverage,E3,scripts/figures.py,Figure_9.npz,Fixed climatology and event-defined subgroup

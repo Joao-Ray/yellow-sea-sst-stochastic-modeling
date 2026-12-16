@@ -3,6 +3,10 @@
 A reproducible research project for studying Yellow Sea sea-surface-temperature
 (SST) anomalies with stochastic-process and statistical-learning methods.
 
+## Latest manuscript
+
+[December 16, 2026 figure-revision draft](paper/README.md) — extracted text available; original PDF and figures not included in this commit.
+
 ## Research question
 
 How predictable are daily Yellow Sea SST anomalies from their own temporal
@@ -10,9 +14,7 @@ history, and which stochastic or statistical models describe their persistence,
 variability, and forecast uncertainty without overstating the available
 evidence?
 
-Phase 1 establishes the auditable data pipeline, exploratory workflow, and a
-minimal persistence baseline. It does **not** report experimental results or
-claim that any model outperforms the baseline.
+The original Phase 1 implementation establishes the data pipeline, exploratory workflow and persistence baseline. A December 2026 research draft is now available in text form; its broader experiments are not yet reproducible from the Phase 1 code.
 
 ## Data source
 
@@ -41,7 +43,7 @@ src/models/              Forecast baselines (Phase 1: persistence only)
 src/evaluation/          Forecast metrics
 notebooks/               Reproducible exploration notebooks
 tests/                   Unit tests for core transformations
-paper/                   Manuscript materials (intentionally empty in Phase 1)
+paper/                   Research draft and manuscript notes
 ```
 
 ## Reproduction
@@ -98,8 +100,6 @@ python -m pytest
 
 ## Current status
 
-**Phase 1 only.** Repository scaffolding, NOAA download tooling, preprocessing,
+**Code: Phase 1; manuscript: December 2026 research draft.** Repository scaffolding, NOAA download tooling, preprocessing,
 exploratory analysis, a persistence baseline, and unit tests are included.
-No observational data, generated results, fitted AR/OU/XGBoost models, or paper
-conclusions are committed. Later phases must define a leakage-safe validation
-protocol before comparing models.
+No observational datasets, fitted AR/OU/XGBoost models or corresponding experiment outputs are committed with this update. The draft reports retrospective comparisons; operational forecasts and independent reproducibility are not established by the current repository.

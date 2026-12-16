@@ -1,0 +1,44 @@
+\section{A common field under incomplete support}
+Fix forecasts $B,A\in\R^n$, nonnegative full-calendar weights summing to one, $q_i=2w_i(B_i-A_i)$ and $c=\sum w_i(B_i^2-A_i^2)$. A positive $D(t)=c-q^\top t$ favours $A$. The box $K=[l,u]$ has finite ordered endpoints. Stack observed responses as $Ht-y$, allowing distinct footprints, missing rows and repeated measurements. Impose $\|M_j(Ht-y)\|_2\le r_j$ for finitely many fixed maps and nonnegative radii. Row selectors give separate budgets, while linear combinations can restrict shared or differential errors. For example, a covariance shape is a sensitivity parameter until converted into a justified simultaneous bound. A singular shape additionally requires range restrictions if off-range errors are impossible.
+
+\begin{prop}
+Let $F$ be the feasible subset of $K$. For nonempty $F$ its sharp margin interval is $[c-h_F(q),c+h_F(-q)]$. Writing $H_j=M_jH$, $y_j=M_j y$, its support is
+\[
+ h_F(v)=\inf_{z_j}\left\{h_K(v-\textstyle\sum H_j^\top z_j)
+ +\sum_j(y_j^\top z_j+r_j\|z_j\|_2)\right\}.
+\]
+If columns indexed by $U$ vanish for every $H_j$, their exact additive contribution to width is $\sum_{i\in U}|q_i|(u_i-l_i)$. The formula holds under arbitrary selection, including zero inclusion probabilities.
+\end{prop}
+\begin{proof}
+Compactness attains both extrema and convexity fills the interval. For each $t$ subtract $\sum z_j^\top(H_jt-y_j)$ from $v^\top t$ and add $\sum r_j\|z_j\|$. The infimum is $v^\top t$ on $F$ by Cauchy--Schwarz and $z=0$. Off $F$ send a multiplier along a violating residual to infinity. On a product of multiplier balls of radius $m$, finite-dimensional convex minimax (continuous, affine in $t$, convex in $z$, both domains compact convex) interchanges maximum and minimum. The result equals the maximum over $K$ of
+$v^\top t-m\sum_j(\|H_jt-y_j\|-r_j)_+$.
+This decreases to $h_F(v)$ as $m$ grows. Indeed it is bounded below by the feasible maximum, so violations at maximizers vanish and every convergent subsequence has a feasible limit. Expanding the other order gives the stated infimum. Finally $F$ factors as the free box on $U$ times the remaining feasible set. The signed endpoint choices independently attain its width.
+\end{proof}
+
+\clearpage
+\section{Consequences and counterexamples}
+A feasibility check precedes any declaration. The minimum over $K$ of the largest budget violation is positive exactly for incompatibility, by compactness. Tangency does not require a finite optimal multiplier. For a free cell $q_i=0$ implies no ranking cost even if temperature is entirely unidentified. Without a finite box, a two-sided free direction $a$ with $q^\top a\ne0$ makes the interval unbounded. With only $t_1+t_2$ observed exactly and both coordinates in $[0,1]$, a measured sum of one fixes the objective for $q=(1,1)$ but permits the full range $[-1,1]$ for $q=(1,-1)$. Nonzero columns alone do not establish identification. These examples also explain why a coverage percentage does not determine ranking uncertainty.
+
+For a common observed subset with conditional weights and identity responses, Phase 2 gives the two-ball support without a temperature box on that subset. Multiply its endpoints by the observed mass and add the unnormalised free-cell terms. This is sharp by the same product argument. Reweighting accepted days equally changes the estimand. Shared analysis drift cannot be estimated from interproduct spread alone. Replacing $t$ by $t+b$ and each error by $e_j-H_j b$ preserves all observations whenever both descriptions are admissible. In particular two identical proxies may both be wrong.
+
+\section{Sampling and selection}
+Suppose random constraints contain the target simultaneously except on an event of probability at most $\alpha_c$. Suppose a joint moment set covers all required population inputs except with probability $\alpha_m$. Take the union of feasible margin sets over that moment set (or an enclosing interval). The fixed-field construction applies directly when forecasts and weights are fixed. For population losses one needs a valid population constraint, for example the $L^2(P)$ mixture inequality below. On the intersection of the two good events the actual margin belongs to the union. A strict sign decision on a nonempty outer interval therefore has wrong-declaration probability at most $\alpha_c+\alpha_m$ by the union bound, including ties. This controls an unconditional error, not the error conditional on selection. It requires no independent calibration split but does require the asserted marginal guarantees for the target law.
+
+For $Y_s=sY_1+(1-s)Y_2$, expand squares to obtain
+\[
+ \|T-Y_s\|^2\le sr_1^2+(1-s)r_2^2-s(1-s)\|Y_1-Y_2\|^2.
+\]
+Cauchy--Schwarz about $Y_s$ bounds the absolute margin shift by twice the forecast distance times the square root of the right side. Joint marginal bounds on both proxy margins, a lower bound on squared separation and an upper bound on forecast distance suffice for all $s$ at once. This statement cannot turn calendar-year $t$ intervals into valid joint bounds under persistent dependence.
+
+\clearpage
+\section{A finite simulation benchmark}
+\begin{prop}
+For one fixed family of nuisance parameters, let $X$ be a scalar margin estimator with $X=\delta+Z$ in distribution. Use $m$ independent draws of $|Z|$ from the exact null simulator and let $k=\lceil(1-\alpha)(m+1)\rceil$. Set $C$ to order statistic $k$, or infinity if $k>m$. Then $[X-C,X+C]$ covers $\delta$ with probability at least $1-\alpha$ for an independent test path. Strict exclusion of zero controls wrong declarations at this level.
+\end{prop}
+\begin{proof}
+Randomly break ties among all $m+1$ absolute noises. Exchangeability gives each rank probability $1/(m+1)$. Strict exceedance implies rank above $k$, hence has probability at most $\alpha$. A wrong strict declaration misses $\delta$. Dependence within each entire path is unrestricted.
+\end{proof}
+For the simulation, $B=L+\delta+1/4$, $A=L+\delta-1/4$, $T=L+Z_t$ with mean-zero anomalies. A product $Y=T+e$ yields loss difference $\delta-Z_t-e$. The mask is a function of the anomaly, location, error and independent uniforms only, so a sampled mean or a fixed blend translates by $\delta$ on every nonempty path. Empty paths must abstain. Conditional simulation given nonempty support is also valid when the test is conditioned the same way. The rank result averages over calibration. Reusing a reference sample across trials makes conditional success rates random. Binomial intervals then concern the fixed reference rule. A changed error law breaks exchangeability. If calibration noise is zero and test noise is one almost surely, null rejection is certain. Studentization with an arbitrary offset need not preserve translation. A comparison of two equally calibrated statistics isolates efficiency only for the specified simulator.
+
+\paragraph{Scope.} A spatial mean with a missing footprint and a realized complete field have different sampling errors. A finite-field interval is evaluated against the realized target separately from its operating characteristics against the population contrast. The companion CSV files and executable checks report both. No product in this archive supplies independent draws from the latent null.
+\endinput

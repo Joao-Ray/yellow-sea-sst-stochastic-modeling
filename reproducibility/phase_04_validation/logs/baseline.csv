@@ -1,0 +1,410 @@
+path,sha256,bytes,functions_or_dimensions_or_records
+../phase_01_audit/ASSET_INVENTORY.csv,18aaa733c6f1edc20c221fa1ad3143b93867b43c69997cbb87fdd8cc5ece018b,192390,654
+../phase_01_audit/CLAIM_EVIDENCE_MATRIX.csv,a34f35554725daacdb3fdd37156d873bda2ef36c31815c9646a350191b81c634,902225,2828
+../phase_01_audit/DATA_AUDIT_REPORT.md,01380e81b34f4cfa0a3e58e24c6b39771a592c4ec26fb1a00415adce61e38243,6342,
+../phase_01_audit/DATA_MANIFEST.csv,30b4c29e2dee356ec9417076eff9a47825e0f5d8927660215c0f6b8b3d5a6d00,696424,1707
+../phase_01_audit/FIGURE_AUDIT.csv,239344dc55318c28d264e20304f9f6096ca3c591c854f3e7a151f1b8308dbc7a,5697,20
+../phase_01_audit/FINAL_AUDIT_REPORT.pdf,e1ee4fb78a734a25b08928c4a24e000ac4f060cd6354b3252bd2638eb1798df7,655263,5
+../phase_01_audit/ISSUE_TRACKER.csv,501df21a50d4659b08139e107d8e69531fedf065f1df65d8f4f769bacae3a5b4,4458,20
+../phase_01_audit/LEAKAGE_AUDIT_REPORT.md,4787f836f90ec52362dd8a7f8a6b15637866ebb1e28b6c00748cbf51d655a139,5995,
+../phase_01_audit/PHASE_02_PLAN.md,aea440ad9cdcc85da894fd6430cc34d0429ee3603452cf9cb68391571148dbec,4286,
+../phase_01_audit/README.md,721770bca1ac92cc1734cea17d4999173b46c0dd8d83a2792c13da72230da125,1412,
+../phase_01_audit/REPRODUCIBILITY_REPORT.md,7fdd9caf1dccb9d2eef4cc8ea2a94071b77f2c6cf90f166c80101927a679f4b0,7389,
+../phase_01_audit/STATISTICAL_AUDIT_REPORT.md,39eee6c01ed694790a910a0a7dc9ea1821e69b1dd7b09259bda8c973af94afd5,6944,
+../phase_02_theory/EMPIRICAL_PILOT_REPORT.md,6f7043e4e8d6b381280d4e33c111ca259a95c1ec1d87a02183cc6023b50e51ad,5740,
+../phase_02_theory/FINAL_THEORY_REPORT.pdf,fd95456b0daa492057e101e269a397231ef1e083df69e983d452ca1fb9f79b34,777239,5
+../phase_02_theory/IDENTIFIABILITY_REPORT.md,bcd902c33b837ab08f1eaaea30557ecdc8ac3e4337d2c77d30253027c888d15c,3294,
+../phase_02_theory/LITERATURE_MATRIX.csv,89155165334283b2e5b0d0b588175b7b4b9cf6eba7970cee5a7673814ea4259e,8587,26
+../phase_02_theory/LITERATURE_REVIEW.md,158934c3f90f797cce19501033d1ac4afd4a70640d0e80cff90b37a626da7e6e,4862,
+../phase_02_theory/MATHEMATICAL_FRAMEWORK.pdf,ba0aa2013d654ca95e97bcb3dd6db5b12104f336af68a6c395774fd2f8cffc34,306306,7
+../phase_02_theory/MATHEMATICAL_FRAMEWORK.tex,418592235e36a59789dd2a1eea93d67eeadb3312baae2d0a1c3dc352d2d476ff,10963,
+../phase_02_theory/NOVELTY_ASSESSMENT.md,41b923c4a99d2d893b6a25604a0d3d2ce007792e793aa4082a693b8efbc03242,2649,
+../phase_02_theory/PHASE_03_PLAN.md,3e9ab0bc6feae090a45eab3c2586bcfc8295efcd87bbdeb48ed8c30233f360cf,3534,
+../phase_02_theory/README.md,e41c5a7867d0c5ba15887865543d6ebeab786791b9cf125fcaf9d0ec3d2ad226,3672,
+../phase_02_theory/SIMULATION_VALIDATION.csv,e089ef18c6b745b0e26acb4926f722959186440866d028b42f74b1fd5fe25d56,7299,57
+../phase_02_theory/STATISTICAL_ESTIMATION.md,541fa2955ec4459245a19b5483e0b6d2b86e6eab5963868d98da12ca863b47f4,6046,
+../phase_02_theory/THEOREMS_AND_PROOFS.tex,d9937bbec8b86bceee15e32549fd523ddbb1ebb170e285750f2a24b34ccc3ea7,10587,
+../phase_02_theory/THEORY_REVIEW_LOG.md,f20f6d68c8dbb789002acced8665d76a0bff9a88b77435941576082a9b685866,3315,
+../phase_03_empirical/.gitattributes,edfb3322f6ecd358f7450fdee6ee89ac0ed8bdb7f30ebb563b3d23cbb973b7b5,73,
+../phase_03_empirical/CHECKSUMS.sha256,91f76859c493e0381df8dae4b1c7e2e1b975a145a0672b57125deead6ea771a8,14322,
+../phase_03_empirical/DATA_MANIFEST.csv,73fb71410f31e08e16b9e25ddd49d8934e1973d23d441e4babfa29913af37751,1208441,2171
+../phase_03_empirical/DATA_SOURCE_AUDIT.md,7492d9cf1e5615085737c99457db04bba0f1bfb019ca9385308e46542bdb1c64,4543,
+../phase_03_empirical/DELAY_SENSITIVITY_RESULTS.csv,441d1b4ca4bc1fece5b2edb4208a00dec36320e97431fa6e07d8714b989b8f77,121511,840
+../phase_03_empirical/DIRECT_INFERENCE.md,779850835fcc792fbccfb3c99e218af3a0f0d40a24815ad44ffd662aff59bc8b,4930,
+../phase_03_empirical/DIRECT_MODEL_COMPARISON.csv,1fdc1309c46b3bb22f1ebdc50267724641512334484ac1bad10ea9c54d0c3551,18485,66
+../phase_03_empirical/EMPIRICAL_REVIEW_LOG.md,3441688c3d4b8e2be960510878d3fed71fb2b2e6acd82ceab802dbfb818c5483,2311,
+../phase_03_empirical/ENGLISH_RESULTS_DRAFT.md,1a527961cf687cb8f76c8ca05de2ed689b19640eea6a2de0e44690d8dbc614d3,13240,
+../phase_03_empirical/ENVIRONMENTAL_ZONING_REPORT.md,1df7c15c96cf67528b43196a4c938e22fe9418f375beed5ddb727c2301ef16ac,2538,
+../phase_03_empirical/ERROR_BUDGET_REPORT.md,d322f8b7eec51f95509c28910217cb49e3fe271ad4ac3c2db2b11da68969c9ea,3847,
+../phase_03_empirical/EXTREME_EVENT_REPORT.md,4c32a7be9f41a7c86ba8e60a0f3033f399798d5b157d743970a934bc06c492db,2259,
+../phase_03_empirical/FINAL_EMPIRICAL_REPORT.pdf,44a4da3f2d2f70df7c778298503589a1d7ca744bbbd723f0d303a7668992df4a,1403912,6
+../phase_03_empirical/MISSINGNESS_ANALYSIS.md,7b9a982c314fe05705fd337d8e76802a640f429a494fd275b31758462edccc86,1733,
+../phase_03_empirical/MONTHLY_RANKING_RESULTS.csv,6d21a3347d8d853f4abac568bc8b76515537b75b3356bc15f2b76d5cca4c3253,271473,1152
+../phase_03_empirical/PARTIAL_IDENTIFICATION_RESULTS.csv,b90c4b7ae34f1abd5ccea59c2eda4182175187f7fddf5c462735b7406cc8a6ec,327479,624
+../phase_03_empirical/PHASE_01_02_FOLLOWUP.md,a73c5ec0659317768c0197cdab2463dc1209ffb2b0643a09f5944805b19d19b8,4001,
+../phase_03_empirical/PHASE_04_PLAN.md,e0d43036d751b8df8d737e844eb8abab7f7fc4c080bb0cc7ca4d650a89e4c172,2353,
+../phase_03_empirical/PROSPECTIVE_PROTOCOL.json,73fe1dc6ea1f8d91f6e5dfc76088d9e74d204147868c55d3f8312dd166e424cb,2570,
+../phase_03_empirical/PROSPECTIVE_PROTOCOL.sha256,24ac16f59152cdfb30ce359109ce6b8476774eb55eedce8a61d7cdcc11fe9374,92,
+../phase_03_empirical/README.md,ef969a29a809f964c47b3dbec9e71d03822d6b304ab10b390e3711ab94e7d162,1528,
+../phase_03_empirical/REPRODUCIBILITY_REPORT.md,e07f3e37831b822b9ee291f6a511d2f7fe8639850ad727befa42adc122d42d0b,4479,
+../phase_03_empirical/SPATIAL_COVARIANCE_REPORT.md,bd54b5936b0d32ee74058e9dd88319a44768835ba16d1e17715032bf4ca886c4,2733,
+../phase_03_empirical/STATISTICAL_POWER_REPORT.md,856cde1f7821682fa4b75454c87e4afa248fb99fe9fdd87924d2d1ab4fbb3e50,1698,
+../phase_01_audit/figures/annual_external_skill.png,ff66b52ad4023862209bb5a67fb2e75a420260cc538431db367c4397a905c543,365437,"(3600, 1380)"
+../phase_01_audit/figures/anomaly_transfer_controls.png,9cf2e1c4d31befe864d2556c70ec2d9856a213c09b39d4f3300c13a76ba8c7c8,476392,"(3300, 2160)"
+../phase_01_audit/figures/destination_instrument_comparison.png,76bc4744d134e65ca534065a3ae8042622fbb12accb9f9cea90dfaa4ba2019aa,322118,"(3750, 1380)"
+../phase_01_audit/figures/destination_observation_coverage.png,0c95e41bea693b979fa2301bcbc9bdf20f6ba03b4cf75ca738c18b9d8973f5e2,252841,"(3150, 1800)"
+../phase_01_audit/figures/direct_comparison.png,adebae366bac3abab4493703ee9c189721970658878c6467b258c2c17e50ddab,144825,"(1980, 810)"
+../phase_01_audit/figures/evaluation_scales.png,ed58b3aadfd17dbad78b1d20749b5886bb471ef8794403e4ac72903e885bf6b0,531105,"(3300, 2400)"
+../phase_01_audit/figures/expanded_source_selection.png,bdc79821656b2821043bcd3ffca58261f9783f1126e242235652416c64e4f1e9,430014,"(3600, 2040)"
+../phase_01_audit/figures/external_coverage_calendar.png,9cbb6230cd4e3e6e43b63bfc6059c353dfca1d9a96bf8c1735eefbed16e561c6,316623,"(3600, 1650)"
+../phase_01_audit/figures/loss_decomposition.png,949bac05ec344183a95454c32e84575b59547383ea84c58e90675a6738f2b71b,156339,"(3600, 1500)"
+../phase_01_audit/figures/multiyear_sources.png,d6512b52e72502a49d5316a9f4db305c41dc030b49ddbd44f3cefb3b11f118de,598920,"(3450, 2400)"
+../phase_01_audit/figures/past_forcing_ablation.png,1546abe303855d60e091ba6b720f0ba8e6642e315897533318d5127abb97579a,296347,"(3750, 1290)"
+../phase_01_audit/figures/primary_external_intervals.png,ca9b551de16eaff854791b05807e552101b060bdb35941d5be30467beb7dcdb6,182041,"(3450, 1500)"
+../phase_01_audit/figures/process_domains_and_seasonality.png,97b46f250317cb6168b87cf9e0b0255d9a4f60cc9a29e6131ccfe14b02a4b414,482223,"(3750, 1380)"
+../phase_01_audit/figures/product_spatial_diagnostics.png,d1ef6c7b06ead22b57efc96117e9cf7ac6ef5b2c697c62e2f79d7ec6266dadb8,376008,"(3000, 2700)"
+../phase_01_audit/figures/regional_transfer.png,a08db1091be3312878c26e807170433ecbca2963365418369b51ecb5e7b4d321,300207,"(3750, 1290)"
+../phase_01_audit/figures/seasonal_diagnostics.png,d2d17315482c809564d6ec6336d4352a521e09cc52460387ebd4d8651537f123,569814,"(3600, 2100)"
+../phase_01_audit/figures/secondary_inference.png,fedec20113a321ce10c0ddde6fec15035664eab19b96aebaad23dee279b691a4,133522,"(3300, 1440)"
+../phase_01_audit/figures/spatial_modes.png,cdef1bc64bbd6f174f2d29418762c248fe2382831afb042aefbab02e18b1c2f3,228930,"(4200, 1440)"
+../phase_01_audit/figures/synthetic.png,eae364d20946689c9c913f490bc1b3e93546a918ea8e7b7b9a6257bb9a782fe8,133419,"(2040, 629)"
+../phase_01_audit/logs/ED1.csv,2979eb22ffc5ae1258cf80b788ee007f0628c770ffc7dbf8c9745b4d61789dc7,3283,72
+../phase_01_audit/logs/ED2.csv,931fe19e18e4adb48190f9392939667cae0326bd101d27b390d53e8906ad6d6c,25147,250
+../phase_01_audit/logs/ED3.csv,46326f37fc444967b8e86b3b052e767031a081f2badf4ccf602c9af19afed215,1847,24
+../phase_01_audit/logs/afternoon_cells.csv,ae20469426352e8f4e71103c312df4250adc44de932a31e3b6124f024c68eb2f,18485,651
+../phase_01_audit/logs/age.csv,81d1485cd8f8bde2b0842eeb48234b91df360c549bb8e34ca90678f8d3ca2136,13601,90
+../phase_01_audit/logs/alternate/age.csv,81d1485cd8f8bde2b0842eeb48234b91df360c549bb8e34ca90678f8d3ca2136,13601,90
+../phase_01_audit/logs/alternate/chord_buoys.csv,b063d2e3513b456ca60a5dd72013436788de3490e9a7a1a22e059fe1fdaaad8e,12733,120
+../phase_01_audit/logs/alternate/core.txt,8107e56b2c655a6a68add04a8ff2f5b7313e823a131944b6dc0d7cde24d4303c,1212,
+../phase_01_audit/logs/alternate/environment.txt,516bfa30f536c90cc286641abd6af354d5dfd7e0e4aedc8acf1df9c40f437903,415,
+../phase_01_audit/logs/alternate/frozen.csv,85decfa6604d9c62dda6abe20162535458aed8b2e8226feac46fd3893c6df2e6,902,6
+../phase_01_audit/logs/alternate/frozen_ci.csv,5c05acc39006451061b63e4b2c608ffcd0bb4920db95d7d414221d41296a4ce5,512,6
+../phase_01_audit/logs/alternate/grid.csv,9647ed643e2163daa10d3bedd848574caa2e0c7326f9ae4b65b4c45433eba7f2,5650,48
+../phase_01_audit/logs/alternate/refit.csv,cc2b1407f05b4954fdb09ad8e7cacddcb8f224a8da46945505bcbc2db2754b7c,898,6
+../phase_01_audit/logs/alternate/refit_ci.csv,de649aa30184b57a1cf399f66bc779fdb22edd80b320c1ae316b6420a21789cc,514,6
+../phase_01_audit/logs/alternate/regional_secondary.csv,5f82eb367e4d1b0249dad7aa05fb45194a6f432b5d10953a9254d0c1266e66dc,2024,6
+../phase_01_audit/logs/alternate/tests_initial.txt,560482e3778ba3251acd0309101adc26aae191bd0db70c81ba8501e7025aac71,1769,
+../phase_01_audit/logs/alternate/transfer.csv,c0e7041e63f6d2e2f0ea075fc59ea5fab3f91b8a118c54fc375dc8b985d53625,11171,108
+../phase_01_audit/logs/alternate/transfer.txt,89e149aaf471715107813dc9fe50790584de77ae846e7451f3ba27b48cca8eb3,48,
+../phase_01_audit/logs/buoy.txt,201d5f13cc59714ad074af9abee4d976316499ee1a5d521109c619610839846d,1175,
+../phase_01_audit/logs/buoys.csv,da8a8985b5c3ce7d33c3a7358d397532e3bc7397829ef39d62fc7d03bcb6ec0f,12739,120
+../phase_01_audit/logs/checksums.csv,584228407670cbb5de68d6a192001717d14fbfaea10373e7fda2d4c6623a173f,93529,571
+../phase_01_audit/logs/claims.txt,9dd4119bf474c8d0e7a9cd60bf409ae4b61de0a9bd24267060bc5e30b8c5db56,880,
+../phase_01_audit/logs/core.txt,0c701638b5fbac750ed6a25abb1d2b641353cbd300d7278731856bdff610577d,1214,
+../phase_01_audit/logs/coverage2023.csv,0a8671b3b306b82bb43fa54bfd648bbae439f50e698308b40f326c5db6f2db16,219464,4384
+../phase_01_audit/logs/coverage2026.csv,8e8898fce95d762dcc8bc9f35ef3fcaca95cbeb591564104bd7353575392fe48,48677,972
+../phase_01_audit/logs/data.txt,1a823cc47ed490a09ac7e1a9ee04f09e1b94021b1eb8db71e9c3c975269a3d60,2379,
+../phase_01_audit/logs/data_recheck.txt,1a823cc47ed490a09ac7e1a9ee04f09e1b94021b1eb8db71e9c3c975269a3d60,2379,
+../phase_01_audit/logs/decay_reference_intervals.csv,55b60f20efac746a08e70701e01a4b30cbd4a4a5711bb8f6c552010b9089ca32,10307,48
+../phase_01_audit/logs/descriptive_intervals.csv,ff8c3a71a87a2794c990cff77fef1e09f6911b32313bc531d794ab8fb4135c2b,67649,288
+../phase_01_audit/logs/diagnostics.txt,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,
+../phase_01_audit/logs/direct.csv,d89bc13ff602a38448fc5319d034e66cbf4bbb6ea4ebbb29a05c1ea5bd1b6598,515,10
+../phase_01_audit/logs/direct_inference.csv,2b4288c7b404b95b2fc0618a9a2340651dcdd6c80c0a8e42c415cbf48fbcc3b1,1414,4
+../phase_01_audit/logs/downloads.jsonl,6602961d2ba130bde9db411363fa4ad26a79c36da654157bc73db693ac39a704,570797,
+../phase_01_audit/logs/endpoints.txt,5c2633fb8b8cd886f4ba4b807f7d65adcd8a393d6f3c826d4bd620d09560af13,569,
+../phase_01_audit/logs/environment.txt,5fc459c94dbb9c0bd5be044ba6dcd738c482ce3d389a59976db9dc6526181fe3,415,
+../phase_01_audit/logs/eof_selection.csv,5d47c61c544cfed24c4f5af5041709dd30de716ec56c070635d76ab30205129c,897,24
+../phase_01_audit/logs/expanded.txt,0bdd537e52239ec34477e664d12c6ebb77369e8faffe8e75303754349fe1cf74,180,
+../phase_01_audit/logs/expanded_external.txt,18a45d0a9c62c0b9fdda32d4315cb1e37181779030b70b6ab93046c3730b5c98,93,
+../phase_01_audit/logs/external26.txt,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,
+../phase_01_audit/logs/external_decay_intervals.csv,c83cc3092ea4d6bff859e5c214d6cf304bff1468f5796709d11bcd9016c149be,23544,96
+../phase_01_audit/logs/fold_block_sensitivity.csv,712e0651918b23ad9c279b2069781cdf646b2b78123a8ce4e904722e1a554bf2,57986,396
+../phase_01_audit/logs/fold_metrics.csv,78a20330b956b8479272b560cc7c28640779ecb4331dc2e465c534843c898689,73357,216
+../phase_01_audit/logs/fold_yearly_metrics.csv,c9472bf019b94b139f29eff53d281570f9d3d1c1e56e0cd653bf6102931e612f,134757,648
+../phase_01_audit/logs/folds.txt,8a41e48bcb295fe5bdb8adfa3d0fcfcd44df03de1c9de948950ead24fe121246,848,
+../phase_01_audit/logs/forcing.csv,016c6a30a56638da11cd54e22bff27598c60ac0f5487fbdb8e49577f53482abd,23791,72
+../phase_01_audit/logs/forcing.txt,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,
+../phase_01_audit/logs/forcing_files.csv,d6099b943b670957375d7f2f02966a537287a25105758f91c469d62854bb83df,6755,128
+../phase_01_audit/logs/forcing_first.txt,9d52663b76fc17d33d9d7b434d8ad3c359acbdca41ab9973f4234d49cbdbc082,541,
+../phase_01_audit/logs/frozen.csv,85decfa6604d9c62dda6abe20162535458aed8b2e8226feac46fd3893c6df2e6,902,6
+../phase_01_audit/logs/frozen_ci.csv,5c05acc39006451061b63e4b2c608ffcd0bb4920db95d7d414221d41296a4ce5,512,6
+../phase_01_audit/logs/github_releases.json,2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d,5,
+../phase_01_audit/logs/grid.csv,b09f7bf1741e1275dccdaddca55f09682c28de7b36f9efc8190e6de3ec5dbcb0,5649,48
+../phase_01_audit/logs/history.tsv,5f6c2f5817b5baf687452ca4a411222ea2e742eefc4470b4427dad8da7676e58,3645,
+../phase_01_audit/logs/history_tests.txt,42dc1c238aa4b09b30f32497baa0426702c1e313e6b5286dd3d65a250dce5787,592,
+../phase_01_audit/logs/holm.csv,83e2dcc6a65702858d9a7150253b85f140ced293f8f2f2ec4a47f4f177aa2f88,12856,138
+../phase_01_audit/logs/inference.txt,85de176948067aa3825c53f823aa2f0b8e88971e2b915ff218021ee479087582,1084,
+../phase_01_audit/logs/inference2023.csv,9fe8826e2f50519ed4cd8e78f80f12281078e06b5b862558e19be284a485447f,17570,54
+../phase_01_audit/logs/inference2026.csv,9ec1a1b2573125dfc38951652ee453367e6f867d020a7fdbd2c365088af5905e,4469,12
+../phase_01_audit/logs/inference_comparison.csv,09404e523ff6bf1fc9cfbccd7cbd7cc4207c9b553003ea514682caedaad8bde3,531400,3186
+../phase_01_audit/logs/interval_index.csv,fc8ad1fe93858b7e4267d670e8fb2203b4c284ce3cc86919ed68439b203f7ac8,3174,15
+../phase_01_audit/logs/intervals.csv,e2d897555e3e0c23d836f77551ab3177e68da06c5887cf155a12bc2247ca6956,6145,54
+../phase_01_audit/logs/inventory.txt,1337c05e0f9f14e1af904dea44db306f01a30afd779e59bab8066398d0058081,209,
+../phase_01_audit/logs/links.csv,37914a6095afa466bdda351b052245416d15e69c1efa8aff0b7d975c8a41992e,898,12
+../phase_01_audit/logs/main_tests.txt,d5295754ac68f65672cab1f040f5594272c8e8a9ed1922436f6059efdaa21caf,99,
+../phase_01_audit/logs/manifest.txt,efe7c44f75c601e502f2dca1da0db2bda8abb561428060676c4cf2997b90e3ee,781,
+../phase_01_audit/logs/manuscript_index.csv,47569633bd1278fe923138e0d1bb3dc84928f8ca0bf380711071cfc6265a1d46,119331,349
+../phase_01_audit/logs/night_cells.csv,c3de694798677659c9a2cef948ce2c15512b52fc10c85e1d427bdc87575d6d64,18541,651
+../phase_01_audit/logs/night_mse.csv,f0c9f792e7f7ad6e8a7eea6167f81690234fffdfc14b1c09d3639a538f4421c2,235102,1004
+../phase_01_audit/logs/plots.txt,cf98872979206c07e3ae1cd5b00302a4b91adf92cfecac487ffaff22d8a0362f,943,
+../phase_01_audit/logs/plots_first.txt,f6255c70dbe1ab5712789db6eee1d9f35006ec7b8bec9a04f0a6af64a69349e1,3911,
+../phase_01_audit/logs/refit.csv,cc2b1407f05b4954fdb09ad8e7cacddcb8f224a8da46945505bcbc2db2754b7c,898,6
+../phase_01_audit/logs/refit_ci.csv,de649aa30184b57a1cf399f66bc779fdb22edd80b320c1ae316b6420a21789cc,514,6
+../phase_01_audit/logs/regional_secondary.csv,5f82eb367e4d1b0249dad7aa05fb45194a6f432b5d10953a9254d0c1266e66dc,2024,6
+../phase_01_audit/logs/sat2023.csv,168bc16df461a43ce79e00b8f3e90a52095b817297f652b05ba18986bc96d664,19780,120
+../phase_01_audit/logs/sat2026.csv,5c3c556ad3fcfc49f4ac14b7ed3dde40e1f7fe948efc4d2ad98ea788f29dc1e1,19482,120
+../phase_01_audit/logs/sat_intervals.csv,bcd2385e4395a17a59ffcaa3569ce1991a86c92c66e007342a7abacde9e54fa0,2178,24
+../phase_01_audit/logs/satellite.txt,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,
+../phase_01_audit/logs/selection.csv,eca919d3b54c8199317ac1b144a4c1667ca7a4b542ac64b03a6aa45217529e85,1038,18
+../phase_01_audit/logs/selection.txt,667cdcc17a0e814b83c94f10bb5f822510a97e6aacd508b15487d134e5987f0c,80,
+../phase_01_audit/logs/simulation.txt,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,
+../phase_01_audit/logs/spatial_ci.csv,6c771cd4df3c3de2d52b9959d57c2fe2eb003898d17c0ac41a0872f0ce467f07,17562,36
+../phase_01_audit/logs/sst.csv,dea509ecafdc64a8bba67c50efb96fce3b08623fe4821a1300ade31827d80885,29166,200
+../phase_01_audit/logs/strata.csv,ae4898c408885185c75e0701ab33cb2c12bcae9c7305d863050a5891309b2c38,1759,16
+../phase_01_audit/logs/test_combined.txt,733e1996b527cc171519926a732d71e83c0102025b8048dbe35de6fc19cdda8c,2254,
+../phase_01_audit/logs/tests.txt,58dfb760d80bc03e8bd5ed164c6845c3a9d585c54f07385fae30d7ab927e6ded,2014,
+../phase_01_audit/logs/trace.txt,5f295c55e0b102c92be2bda6545a8eb2d2e00ad03f2b446a0f259767373f7f7c,73,
+../phase_01_audit/logs/transfer.csv,a8380bf8b967eeb598dbaf63f867d63a51f083f7381378b150c26e2912eadd37,11171,108
+../phase_01_audit/logs/transfer.txt,89e149aaf471715107813dc9fe50790584de77ae846e7451f3ba27b48cca8eb3,48,
+../phase_01_audit/scripts/buoys.py,b20f7eb10d08cfcc7870541a3616760ba39a779b67a8cd4768bcc295cc9060de,1212,download
+../phase_01_audit/scripts/catalog.py,60ce439b2f32e3da7ad2ecaf7c5e6e143411f457eef8e5d935f78c808526f129,6403,add
+../phase_01_audit/scripts/check_manifest.py,08eaefc77c899f6e43e9e9d4e594151395587a84862c643a2e0ce598bd2bb43e,1815,
+../phase_01_audit/scripts/claims.py,684284445d8294b4acc6e093ee8af86f592585fd7def5e02225e8376153abbf7,18230,load add table first sat skill reg tab1 tab2 tab3 tab4 tab5 tab6 v tab7 tab8 tab9 g g
+../phase_01_audit/scripts/core.py,7d422176336a770a9c35863215d5b23b305edb12fc6d5a30e9d5ed3dff6fd72a,6716,cube regional spatial weights
+../phase_01_audit/scripts/data_checks.py,c05898db1348918637ec3bf5c21f145e384e2cee4fdc259dd50803203cc1ad5b,4576,
+../phase_01_audit/scripts/diagnostics.py,136a6630ed62411e4177425cb072e4189a6d6e5cd8d0b5ce1e0e2062c94c4b13,5607,loss loss
+../phase_01_audit/scripts/endpoints.py,f503b86c8b1f4a4e885b3be0e78fc20473a8c5c68caaa62eb29f16a60a0d87ff,1137,
+../phase_01_audit/scripts/env.py,7784e748a955392febb6fa4b3777a980aa164b47f28078bc28b9466118e71eb8,541,
+../phase_01_audit/scripts/expanded.py,03dd54ca0bf2fb3ad940fd3c73977b428560cdc864d3d26fb731cb669769fade,5984,generate frequencies calculate loss loss
+../phase_01_audit/scripts/external.py,1e8c5986685f1d283453958d19659374d86b86564194446dede1500f2a6e1a6f,12706,xyz nearest east support buoy satellite
+../phase_01_audit/scripts/finish.sh,efe409f8a3d84f0d81e9f00dc28c1f2380ae862ef273dd4d584c993249e916f9,359,
+../phase_01_audit/scripts/folds.py,66c2ad57fc47cfa89ddda4ead9256608ebf3a0ef7189a27c99193f6de0d2b1a8,2531,
+../phase_01_audit/scripts/forcing.py,34bcd2869d13be17483869b801d0e266caf370d563ce00aaab2978010c6dcded,3527,
+../phase_01_audit/scripts/inference.py,cd24f450b9e943cba513c9182552bfb3f20bc974cea191f84d82fce675ff46b6,4143,load old compare
+../phase_01_audit/scripts/inventory.py,a124b1b9999f7cc48704027ca2a9b76b62e63fc4063c14e33cc8d2bc70ca229f,6076,git
+../phase_01_audit/scripts/plots.py,c05dc0fab7adb44ac81bad8da3dffcd679ecac23730a7ca690ef61410d589871,3815,
+../phase_01_audit/scripts/rank.py,5601463c2e2017476d81ea88ffae6ad22bfdc0248d5afbcd2e50195f799a94ee,2899,
+../phase_01_audit/scripts/report.py,14143c04b417650ab1d5059d9e2023fe55cb6a666a54395e05b0818e0d5f3e82,9879,read table page
+../phase_01_audit/scripts/requirements.txt,ae72a5ad5e70124e3deae117c788e4164d9444d1814ad3d6438876a77c05b42d,292,
+../phase_01_audit/scripts/robustness.py,b3ca44465fb68b3dd83b04ce957481831758dc7eead751af3e48a37bfdd6d295,1217,check
+../phase_01_audit/scripts/rss.py,1256e846d63eb78cda46eae8648edab0bd669291c7b3048b62a61e8db9343479,1300,crop
+../phase_01_audit/scripts/selection.py,95b9205a03e771ee424f69ceb7352dc99aba3ad911a4ced5469e2890e7af7326,816,
+../phase_01_audit/scripts/simulate.py,4434d0b8c1eefc51f88ec481ad3949dbebdf7865412608adc109c49183c5ecfd,4531,draw
+../phase_01_audit/scripts/sources.py,33053aaaf36b8dc7ecf029c089c0c5f103daef7b6758eafe35b0838a1aed7217,5138,read add fetch
+../phase_01_audit/scripts/test_audit.py,09bc48c947e8a6f7cb1b28d19ee8dd12d748cc1aa56435d3db5a86903e642d2b,6370,test_calendar test_integrity test_coordinates test_calibration_test_isolation test_eof_training_and_selection test_no_future test_training_scaler_and_seed test_metrics_and_identity test_blocks test_figures test_issue_vintage test_original_pdf test_historical_and_direct_calendar_alignment test_interval_against_calibration test_age_duplicate_information fit
+../phase_01_audit/scripts/test_offline.py,509fe5bf006123965d61d3900ac7dcc88442979ee402b89cf8a5aa57f75fe6b2,2290,holm test_historical_adjustments test_calendar_bootstrap
+../phase_01_audit/scripts/trace.py,57d04f89e59992a731585e38153a94ad58c8cfb023cb9af54afe0f4e462fdb66,2079,
+../phase_01_audit/scripts/transfer.py,88dabccd791e3c5b2d9544be21b32f232596ff03eb73ab83f07a490ff4f5a8c1,3883,score
+../phase_02_theory/figures/ranks.png,87ca56914a6d3ffe3b509911acd17429745eb2818a536005be10cfe76392bccc,86868,"(2023, 803)"
+../phase_02_theory/figures/structure.png,7833ff74c5b7d02279a9969b5e7a6be030747189db0ab09b83b3c719a9f5d8a3,172312,"(2023, 743)"
+../phase_02_theory/figures/threshold.png,1de7889bc4c5bc3affc876c4f25f4affb479472c7e19c6fd3e517ebc22e1e98a,142842,"(2023, 743)"
+../phase_02_theory/logs/abstract_check.csv,442a615bc87b31112086d4f295186ef359649e35a90424fa327937e33236c51d,2420,17
+../phase_02_theory/logs/cells_DJF.csv,d372b02b9f21b1f3a5d59fcabb76f58fd5b424e1fb65bc04d5989ffd94b218d0,11721,651
+../phase_02_theory/logs/cells_JJA.csv,08184ce7d5f41fcb2a4b9d737fc0b2c0d08206a5d0e36c02eec1c8cd4e9ed44a,11721,651
+../phase_02_theory/logs/certificate.txt,5c8348c1ac8f1559b2e33cb1aeb98f109ae5a05041c40ee84a06277656ec13db,1044,
+../phase_02_theory/logs/check.txt,e64b2fc623278e3cc4f38bc266ac7932ca7fd1b4aab2d263f27b900f466ac167,298,
+../phase_02_theory/logs/concordance.csv,df5c6d71684db42d738b4d79e11115ec9ac00fbe1ba39caedcd07b4acad73f2f,298,6
+../phase_02_theory/logs/counts_DJF.csv.gz,930baced99d7c7aa432940095ed40fb8c43671bd90874f2c6bdc8c314a54af29,1010368,
+../phase_02_theory/logs/counts_JJA.csv.gz,9d1a742649908bb642ccae456c3376c2bf09bd4716eddce40f3fc0dff2ad1bd9,1009846,
+../phase_02_theory/logs/daily.csv,fd311e8dfd9acc97b228bd7e055fbe6779f30bdadbb87b8c8f9d45ea4ef8476e,3144154,4017
+../phase_02_theory/logs/environment.txt,22497ef2aa71a0cf654e53a63b4be639aefc1f6123d66de3563d58c637b1e838,407,
+../phase_02_theory/logs/focused.csv,fd4091a422bcca92add8a561734b4a4102846199253182f73eb84af5136300af,15486,72
+../phase_02_theory/logs/fulltext.csv,1b6929dc31607ed076ce6658668629e00d354ce13deec35677c59607e61dad30,895,7
+../phase_02_theory/logs/inputs.csv,38d3d8c3cd01cad10b87c50740b7eddbea5276f320a6974d04eb76765da07a3d,6899,63
+../phase_02_theory/logs/intervals.csv,e13cd43dc55a8fa7fad5714044e9a15ea7250457686fb02340372021fcb2b6ce,50436,432
+../phase_02_theory/logs/joint.csv,d97e00d1c190fe1588470ea7b3d52748481c425240934be7b5755631cdd162d3,40910,504
+../phase_02_theory/logs/lag.csv,0aee420af05ab87ae811b09ecc9a7106db4630475fa654522bedaeb620363b50,5044,120
+../phase_02_theory/logs/lens.csv,0cdd411467c197ef828b0f0e464e330c046c021e190b629f5a924a2bc7baee22,15606,126
+../phase_02_theory/logs/matrix.csv,09e8caf6fb81ecb0c893cb6caf3accca77855d92871eead8329a78fc46fbcfa7,19091,252
+../phase_02_theory/logs/offline.txt,69222fc4aa1d1560ae6e14c01218a2ee58f56042701af4f067cb84527896ed1e,606,
+../phase_02_theory/logs/outer.csv,3ebd286b6d54dd6df853d8f179f247f481d327d77f189a270b2b974756eaab1a,42543,288
+../phase_02_theory/logs/pairs.csv,2028f3aa88898f1b34addcace879bfeed1ec44488b85c5f3e61ef46396d6b613,32546,90
+../phase_02_theory/logs/pilot.txt,59dd6f166f1dcd76901eb2b5a12ac7aeaa192d87563b35c17f3a5601d66fc0b7,115,
+../phase_02_theory/logs/prepare.txt,d2d4ab18cc60ef8dc048183da9e46e8b34ff9aef1cc9a2edfa8ea7ccf68e8cf3,452,
+../phase_02_theory/logs/rank.csv,2448adaa665e69af2cf5992a2c4fd51992bc62f3bca72cec1bd6845dc9e829af,32319,168
+../phase_02_theory/logs/requirements.txt,6f29314cdc9badbca63f8cb459171e21d95acb8809d67bfd967693b9eb082e40,259,
+../phase_02_theory/logs/search.csv,eedee98254dc425189d04625c464e23f2622fbd671c85affd50e9a4040999c3c,89955,420
+../phase_02_theory/logs/seasonal.csv,cf6357c4b385d0017d8f43fcd758f23217d616fb728ffe572e857a6c1c6288a6,4732,24
+../phase_02_theory/logs/seasonal.txt,ea769c6e12d725b4b21e45fc81c028da0588e5d8eda2bbdee1e0f3a12150df77,1143,
+../phase_02_theory/logs/simulation.txt,4464facec4e71a97a7a93cc13c01f88c8b330875b9f2cadb6ca252b4c7aa7a5c,1110,
+../phase_02_theory/logs/spatial.txt,2eb5e208ec0113fb994ea552bb95ad7cee89d6f4a734ae26abb8a4988145105d,1988,
+../phase_02_theory/logs/spatial_fit.csv,dcbb9d20ac76b16b22e30055a82e718a9de6a36c28a05b2daaa38c68c48bdc8b,11115,48
+../phase_02_theory/logs/support.csv,d3fed799d55f0e07b84c491bbb9fc333f0cf082ce5e8c04e4caa22b86db21bf8,189,4
+../phase_02_theory/logs/tests.txt,a5057b75e1cb52a03a2f17c92fb0641e26e95d605902026aa1decbfed71307cf,4496,
+../phase_02_theory/logs/tests_initial.txt,e7075279843ba1c708f5c1a557b13b67879f25aa19ca2d593a602843c99ed806,99,
+../phase_02_theory/logs/uncertainty.csv,41432d9efa78ad24755b1d9d0774ce7a6ab0b466b200d6ccf30371da423c4cf1,13191,108
+../phase_02_theory/logs/variogram.csv,362769bd98af0cf1eb60f6b7b2fd46d1c97eb24db73212f951d25b72257f3ca0,242410,2876
+../phase_02_theory/scripts/abstracts.py,6821ba60d733b15c21934564cb184655125aa8c9ac156d9c195afbeec5fd98de,1553,
+../phase_02_theory/scripts/certificate.py,6261e017563a75ca41759be8dfe4af9b1fdecf0837bef3a5aa91b283b08fd689,2400,
+../phase_02_theory/scripts/check.py,eee3f691aec100fd644ef09ab93c0a3263cb5c190cb9894a27bf4c8723db260d,2085,read
+../phase_02_theory/scripts/figures.py,71b55b925342fc3945e2fe266773d0dbd1d694edeeb80772a5b7bc15510a38f4,4150,read export
+../phase_02_theory/scripts/focused.py,abdd9604f6febc226bda145313aee315ae66dbafa4887a566580c9e29ad896ef,2636,
+../phase_02_theory/scripts/literature.py,806d6c658db42d75e9e22e4bd824ddb99a65ca226d1c689a94a1103621c9daa5,5745,
+../phase_02_theory/scripts/pilot.py,3d90e0e5ee39d5be711ad6998192fe4f1e3018dc9a213f2c50332405c4815f70,8710,
+../phase_02_theory/scripts/prepare.py,f7e86edab102d1b6cc36eba8e2925d1a6d7a0daabfd0307961f88ea6ee789ef5,6525,avg
+../phase_02_theory/scripts/report.py,63750bc171fd987d23dcc981daf96a4218964f4b436129a6e2f0eed0f8fe933e,9214,read table page
+../phase_02_theory/scripts/search.py,ffdee24bf09716cd3d4af8b23fc0d64968f796cf6c468d6616fb8b4c2e548668,4175,
+../phase_02_theory/scripts/seasons.py,43c3b51b01212593e170989e0965085aa6f0ab9f847c53c0598478fdcfb94a53,2291,
+../phase_02_theory/scripts/simulate.py,ba9cbca61ada51e915fac17b043c8d0a19f9d85e6fbaf075ca8b7352082f99b3,6838,save mc
+../phase_02_theory/scripts/spatial.py,4c41658480cae975feba857fb1ddb1e40dbee4b16c229cd83adf1023df179f48,6966,model error
+../phase_03_empirical/configs/HYPOTHESES.md,ac04bc10684c97c70f7cbca7b202e054c57988f2b9d79eca1ab7fa135393cce1,2466,
+../phase_03_empirical/configs/HYPOTHESES.sha256,3ddb936f65446f50caf963b154094b54aab9d34a63d9ff04b8865bd1234bc97a,88,
+../phase_03_empirical/configs/catalog.csv,1d66aa84a21b6cafd0352994c6598ead84843c51c77ec6ef7d4a1d1204ed96e9,2725,19
+../phase_03_empirical/configs/depth.json,2b1ee5c3a126f34f75dc040690ee67a45d098c28bf94aff84e603b642bb1320c,1547,
+../phase_03_empirical/configs/extra.json,a670b2b526524566b0161d0d2bd25374b6f8c455d57d5e438c44f651b24242c2,1111,
+../phase_03_empirical/configs/marine.json,e120df1b0db73a23ca67fcbbab0afb3b0a77042c3ee341e38b428c603c15b6b1,13175,
+../phase_03_empirical/configs/more.json,450ad018a7fea40fb911cea6f2c25be490d09be78c577b4e32172f8818317671,6869,
+../phase_03_empirical/configs/requirements.txt,ebf7a8a9fae6ea27bab418a7d42c5db2ec0df9f5bbb16ad817fb75131f3170e6,227,
+../phase_03_empirical/configs/sources.json,0b4bf98f6452214bb5b62a147ae3449effd9f1b321aee3864cb14383092cb95d,2593,
+../phase_03_empirical/configs/stations.json,5695a29d7be2cbe65eaeefff96d4904e9e2b1fcd2847e7c3345335e535924aa6,1852,
+../phase_03_empirical/configs/zarr.json,a67ac585b19173c7b12d0e94e5371e6bba5ddebaa4886f3df29fa6713c3e0b80,24727,
+../phase_03_empirical/figures/01.pdf,19f80627058a9ffb24ef53b51a353ecf1b0cc147e219ace87db639dda7073464,82385,1
+../phase_03_empirical/figures/01.png,c0a2ffdfaba796f2a2e46495dc65e159e4bcf1c4dd18abcc9e14990fbcad0e5e,172055,"(3200, 1440)"
+../phase_03_empirical/figures/01.svg,7a3e59fbfe8aae99737acc33b89c51c457fefbc9c7cdd2aa25f55ed1ed896c5f,713672,
+../phase_03_empirical/figures/02.pdf,e76a427caae782f76fcd5495c721054bc2bab4c6fe1195b9648be5618f95e39a,90143,1
+../phase_03_empirical/figures/02.png,bac8cec96a6bd6a4f4ddb7aa712b314ae032f0054906247baccd979212191bd9,446848,"(3200, 2560)"
+../phase_03_empirical/figures/02.svg,8f7b1637d59ab8cbf1792430865dfd27d1fee8d267a8ac33797050bf67c59f77,190442,
+../phase_03_empirical/figures/03.pdf,edf2f34cebb5b21129d43d24b4b6763d2188c87d190d40a2eea5f12df2e32066,41823,1
+../phase_03_empirical/figures/03.png,dee757754c085a3d53829261cee11f2df5dc2d9b2ad0f7df0d3d90af143deb4e,326229,"(3200, 2560)"
+../phase_03_empirical/figures/03.svg,30c2cdb8c800f27714d128b0bd3fee602e87921497fc572dc5a045fc7b2dc0ba,176190,
+../phase_03_empirical/figures/04.pdf,5024433be651703d761b196b81f4ef16dad00725dd91295fa937b24656f98034,174942,1
+../phase_03_empirical/figures/04.png,3907da74b47fa3f6f340fdc633289d7b613120152b04b49723a5aaee13e2263e,182616,"(3200, 2240)"
+../phase_03_empirical/figures/04.svg,f85acb9ac1e3ed67bae0f4aeb6b3994d69d65dec5c359f8661bab5784af5315b,1823950,
+../phase_03_empirical/figures/05.pdf,a64f6762b16f3d3b8559cc1c5a5538f28082c651d53df18ba8717c07ca910805,88058,1
+../phase_03_empirical/figures/05.png,f2a2543c5721ca6b84451076c686e4bf9c4e0f2107bddcb0d7831d2764617460,129934,"(3200, 1376)"
+../phase_03_empirical/figures/05.svg,a7fd3ffdcdfa18aac68c379891bce314bcfdc1c52d643e2d670bd5efeefa0a72,711408,
+../phase_03_empirical/figures/06.pdf,155f0130c92bcb9948141ef724b2d40eaf277acacee3d4179af3110541bf18eb,26234,1
+../phase_03_empirical/figures/06.png,83d73eaba75f95c1dde61804b5254aea80aa4381369a6144b85f1cc7380419de,109912,"(3200, 1216)"
+../phase_03_empirical/figures/06.svg,62551cbc6ade32b791c2c99d68f54a879f90f4723a82cbea7f1537f829e3fb58,53624,
+../phase_03_empirical/figures/07.pdf,8d91ac2f439cd5478051dce9ba79bb90d68e5fe5baa6ca2c6c97ca70d6ca71a6,28850,1
+../phase_03_empirical/figures/07.png,e8eae142a88c32ae47f1cfacbc8e091640433d6f800c6434c772ef61d4b22aaf,252958,"(3200, 1216)"
+../phase_03_empirical/figures/07.svg,e92215235602287201d1fa5f942d864734417782f3461431781093adc007b96b,66478,
+../phase_03_empirical/figures/08.pdf,96eefd76e00eb704a1bbe185edeffbced9ea397c5fa099b4075339b5e370c142,83019,1
+../phase_03_empirical/figures/08.png,011beb4a1b3d54050d771a57b66bbb31b92aad1bfd159ff3e58a4c982a61a308,143044,"(3200, 1344)"
+../phase_03_empirical/figures/08.svg,9cef2e139084be7bc13e2b226065f1e74457a31fdb143f484f4eb93fb5e6f654,711843,
+../phase_03_empirical/figures/09.pdf,ea1a2b252b238be3acd5baa5b49d3e8f7a18d186ee979b9b0cb5248355c2ab27,26090,1
+../phase_03_empirical/figures/09.png,21f2b5a00a5b1dfe9b6e12b42c5c559550f515fc30bdbb6a6144605e8ab8fa6a,168758,"(3200, 1216)"
+../phase_03_empirical/figures/09.svg,e6904d4605507dcb90f893746ee63952196532b18744cd572499252a26c750e0,62237,
+../phase_03_empirical/figures/10.pdf,4da5c4cf41ba7ed2640332da4f6767fc114479b23446ea7e2815f422ffa20afc,37107,1
+../phase_03_empirical/figures/10.png,8a23b53d5167de822f4c1a15509d12840e24726b74f57105da1e4a497e2d39aa,379634,"(3200, 1216)"
+../phase_03_empirical/figures/10.svg,2c5d9957e8d360df4bcc490ddff73af01bec17f97ab59a9ad64cdf51c7ff3281,94431,
+../phase_03_empirical/figures/11.pdf,58f53f51ff3664f0051aaf684fd91042bedb2e8fb315f9a2fcea58034fdd8419,36679,1
+../phase_03_empirical/figures/11.png,5585fd49194e704368ba046c2db217a65b5625057c6df2832ff4f72766f2f97a,258666,"(3200, 1216)"
+../phase_03_empirical/figures/11.svg,8f061bf211232c5b3ef84d7c9462ab0b0edc713c4cc3562ce573040bdcbe313d,89508,
+../phase_03_empirical/figures/12.pdf,f82aaf895149557e9af88b16b9b1239f3df756b32df1b8663c0297c7a2230779,23681,1
+../phase_03_empirical/figures/12.png,8ed9fe5a98c4922d1425f2c8f42cc752987c4185ef7ce7c6c1d2e27ad2320563,102715,"(3200, 1216)"
+../phase_03_empirical/figures/12.svg,968608f4bac96db32793ea523b15af5b14186479313f2428e4429fb38b7d0974,45353,
+../phase_03_empirical/figures/13.pdf,3c1b25b3735c64e268fcf92a7b281260e53c35b00704ba1fc30e0467fc985252,27024,1
+../phase_03_empirical/figures/13.png,80f846703fda174cc0b897296840449466884ebd68f45f6756438cf77e424059,148929,"(3200, 1216)"
+../phase_03_empirical/figures/13.svg,ee1b6c468b82ad4d2c5856b1354df96b4697b7407193fe5a1aad817e049c3f66,64389,
+../phase_03_empirical/figures/14.pdf,430df04866a11720c9100ff20f7afb3d1f2dca92abfa5a82a04c9e8ae985c12a,26870,1
+../phase_03_empirical/figures/14.png,2d109d0a2bfc8173e14667dc6eb1f1d3e47d935623906f04c71727cc18f5c45c,124558,"(3200, 1216)"
+../phase_03_empirical/figures/14.svg,98a3cac23f15649c611831f3fedb689775b36a96ea8d0856fde73ce76f2bae8a,58923,
+../phase_03_empirical/figures/15.pdf,79fc03917a37bdf5606207bc5f30b3e597db7c03ff5efcc660ae5148a49e123b,27613,1
+../phase_03_empirical/figures/15.png,97599a3e234a17e6048416b526dfdf276e17f0aa31f64690c14c5372d83df6a4,149279,"(3200, 1216)"
+../phase_03_empirical/figures/15.svg,a871a0591bb1297da7a679858e35f5e8d5b5bbaa9124e7ec019651ff3747c7e2,60113,
+../phase_03_empirical/figures/16.pdf,9e73d9462e62fc3d809ddda5d113c83562ff0972bd6139d049af1542e0f29208,33047,1
+../phase_03_empirical/figures/16.png,32baf5bc4562670f0aaa86cd39dd8d1f6983e2dfa6e4aa5d06ab296859d98577,403772,"(3200, 1216)"
+../phase_03_empirical/figures/16.svg,3817f2f78df137f03d91d626f493bdd31799c605c8b2acabf5b484584bc8d956,86358,
+../phase_03_empirical/figures/17.pdf,e2d41fb9b0b3a3abd52c06a780c1a047819f4192d32edad46d3ff27255630273,26267,1
+../phase_03_empirical/figures/17.png,fa81e3adb82ad5e73e97ca05c7f99c45c13bf8bb97e3ae030238a14a1d0cc4a0,239157,"(3200, 1216)"
+../phase_03_empirical/figures/17.svg,e13ca1ccfb7fa83330c1a75e6ba35223ce8634d94289f41948e04ebacf900cdd,54420,
+../phase_03_empirical/figures/18.pdf,2591462be8c3b3b52eeaec8bdfaa06cfa893022c38c679f1d076fe30fd13fe04,41534,1
+../phase_03_empirical/figures/18.png,d2e6ac7807528752b6f967895976d33e10c3d0bb5364d8e6872f87ad56f55cbe,309878,"(3200, 2560)"
+../phase_03_empirical/figures/18.svg,65b0d99f58212c435e645c6737b3ce1192791026b8c1e4e133aac289c866e919,172376,
+../phase_03_empirical/figures/19.pdf,d3737ee7224bcdc9cf46c462c516153695407aa7f37523fab6cb6cbd95e7c59a,27142,1
+../phase_03_empirical/figures/19.png,998576ea5a64d80672c244ac5390e255d3b3396b077c0829d339fe24bafe069f,85584,"(3200, 960)"
+../phase_03_empirical/figures/19.svg,baca29196badcf47744fb65bea8c2f5a5b935401e7ea70738e556e7cbce28eb6,54396,
+../phase_03_empirical/figures/captions.csv,9cc55c783bff6f33e1f58707d465737fb1f0d3923cf89d50283e16719d84b1e9,3670,19
+../phase_03_empirical/logs/acf.csv,52cfbcc080a4d9e7f65bbd68e87374a9b1cb1b5fd06f27f0fbc453f27529d2ae,2675,72
+../phase_03_empirical/logs/anchor.csv,32c73284055350d3b7d851ba7c0fbf12f6a5d5c0138db76ab466c847d0f2a48c,4551,36
+../phase_03_empirical/logs/anchor.txt,f4983ec5e97e0c3025b1896e92dab14df7f219fdd5441b958f5c019a34bb6d94,2108,
+../phase_03_empirical/logs/anchor_acf.csv,7ac361166b042c081a3ca5f8414cc2216565cac395297776be4013ec2dd81c54,6690,120
+../phase_03_empirical/logs/anchor_season.csv,aa766c9afd62db6ac1123bf97e802c797fe6a482daf6d223f4d41d940e880f5e,981,16
+../phase_03_empirical/logs/area.csv,2821326ff89d8d9f76192552c829b56c3d01065a248fd47d7ae09368917cb102,1163,16
+../phase_03_empirical/logs/availability.csv,723473d0a222f46502b70e109353c6a6e4c6e065e3205e6d472c720b8791e29c,3479,75
+../phase_03_empirical/logs/budgets.txt,b719a4f8c94429aa3ef68dc0ebc811e1c160617018d5584d18e6941f93072c26,553,
+../phase_03_empirical/logs/calibration.csv,9875e751cefaee36c78b403ab674c77c750d6278829424489f8eae85ccbca39e,70572,576
+../phase_03_empirical/logs/decisions.csv,cd574c3189714a90e6ae1c528c4cb6241340a084e2bacf4d9d013969f4cabc54,2055,48
+../phase_03_empirical/logs/delay.txt,dcae83cc56feacbaf5250d3bb28389968da50be57ec4cd79c15e32466cc86c70,375,
+../phase_03_empirical/logs/delay_daily.csv.gz,0cc438f6a6b8fcc0bfece33c724c34d3ddc4bff25ab6b89316c466a81442f73f,2798142,
+../phase_03_empirical/logs/density.csv,a28c6261c648e488e83b254508894c6b5148675f1a3b3ef659781f3da57c9d1a,1172465,14400
+../phase_03_empirical/logs/direct.txt,0bf4404ef36bd6ec6f4f85a17bcd192b691ba07ccb7643bd44b14dc4d188a736,480,
+../phase_03_empirical/logs/downloads.jsonl,2d2b6193e6488320fad6acc491bab1bc0dfa947534f439514a7f5914ce97c22c,168976,
+../phase_03_empirical/logs/earlier.csv,9e8968af39acff87e38c2a5950a37761fa7b37ca002071f431f1987f2ed52604,2625,67
+../phase_03_empirical/logs/environment.txt,8fd72333bd06668e422fe898136f16459d7f9740eb3c3eba22484be40b83e369,1086,
+../phase_03_empirical/logs/era5_sample.csv,2ceedb93ba1e8b834ce3f4b39228fc2d12ae1f4c53c72e10b28c5357861888c9,318,12
+../phase_03_empirical/logs/events.csv,03598e1cebcd27704ad6b471e146b2df2171b8ee3f044b9302dbe67a4e916a7e,21446,216
+../phase_03_empirical/logs/extremes.txt,94313ffd717aad3965f73b444fc31e78a2c83826040e06f2f536f8f6e90779a2,91,
+../phase_03_empirical/logs/figures.txt,36a825209fad471edc9158f461b35b2a5e6f3ff52d2e3136565bdec43abef6c2,57,
+../phase_03_empirical/logs/geography.csv,c1562db074e81c3fb4d2d072e2825b8236fbb8043995dcd5d1faa842486d2fe0,61539,651
+../phase_03_empirical/logs/grid_scores.csv,9fc2d41f7b2564b095aea163aac49cf50c758f5bf1a67dc30f806c93038cf43f,2838165,62496
+../phase_03_empirical/logs/hypotheses.csv,7c0e22699c1944660dd06993188070928bc9e0796760b06c2dcabeed7df8b67e,420,5
+../phase_03_empirical/logs/inherit.csv,97c00b2b0c199b3defd35d2119cfaf029eedf2f46c3ce0342e31d2211288f550,32383,251
+../phase_03_empirical/logs/inherit.txt,490d36c0418311462db4dee72c9080e7e9179558644a9731b937bbda3a50b550,2249,
+../phase_03_empirical/logs/kernels.csv,a40b95edd0b8789826ef7d3743c475aa6696efc5422f77a89a5b5742c97dcfe1,45587,360
+../phase_03_empirical/logs/monthly.txt,72c7593ff32146b5471883281d9ee576f63a0984cf36af2361309867f17acc1d,59,
+../phase_03_empirical/logs/parameter_spread.csv,157486ca40c4421615146da0d9c45ece58598028c11e1332822b076c471a37ab,36443,122
+../phase_03_empirical/logs/power.csv,36c407dd4e649698e51c3aec0f59a4f166969991f72dfcc23c013482f3d4694a,737,16
+../phase_03_empirical/logs/product.csv,876fb5c37e2c4ba036c90f0d45ffab0889cffd4198d671a8586bdec6e258ed26,16040,192
+../phase_03_empirical/logs/radii.csv,27ba8e9953f3a069fb56ad0729fc864d2ad175cb81a80c13b5639519676b37c0,38753,335
+../phase_03_empirical/logs/regression.csv,af383a6102090c7c61776c1dc77d42e58bc1d5046d5ce8b592e4a607ad8de3cc,3673,35
+../phase_03_empirical/logs/replay.txt,16b4334432f024df04c390b2a0d1431b87ccd052a3fd0bf9bb251fe06a1b235c,25,
+../phase_03_empirical/logs/report.txt,1f7a2809a86482daa2f6138686c87fc545d37dcc7a47f33523d3ada8ae5400d2,410,
+../phase_03_empirical/logs/residuals.csv,43b50a4834aaf5a4fd70e6b527df34507a7004aa90ca5019d29290889cb1f9df,12780,72
+../phase_03_empirical/logs/reversal.csv,38b8a670fe4f0ceb0c3f53cb6c75e195552c661d9664c3beb6b3431962b6cdae,1905,6
+../phase_03_empirical/logs/review.txt,11d21d03b580ae95386d3215cfca38b51aa2de783ae7f6a0d0ba5641dcf0ac72,405,
+../phase_03_empirical/logs/sensitivity.txt,5c0753a91e21eba8ac61d713a2184de1f397b03cdce3d2e02e0b996032f404d4,825,
+../phase_03_empirical/logs/spatial.txt,4a5c25f958683088da5922d43617e4f20c4b2a6efb6636ab6b47ea4410a2469c,112,
+../phase_03_empirical/logs/spatial_cv.csv,6682db8b2c804c30ef9553bb90a5ffa60e58a4bc8c66569186f9f98dd7eb3b6b,61576,1080
+../phase_03_empirical/logs/summary.txt,7ffb3a3f154447f72a5aa64d018ba786548c068899c483dc078d11f114d6e5db,273,
+../phase_03_empirical/logs/tail_map.csv,17305a36d35b26e5cf0dd046b4fe3b3a66caac32a1e73a68b551c3ead6af357b,1943783,46872
+../phase_03_empirical/logs/tests.txt,c29a0ad7854787ae541dc980998ba1faee641e853b2379b5f4e21076eae886db,5514,
+../phase_03_empirical/logs/three.csv,032d24e813d8d97d2d215daac6e4f53ee898d59e8b5f5f5fd3463d2b0d35eb4a,1891,6
+../phase_03_empirical/logs/training.csv,8a10b6314f5dc66b6113d44aafc0b0ecc31b05b50c571d8de2491613f87cefc4,1275,14
+../phase_03_empirical/logs/variogram.csv,45482f772aaa8bdc77419759864781a01bf5597f31e61b115bf2f7a758f4cfb3,5461742,20690
+../phase_03_empirical/logs/weather.csv,8085b3ec89efd52e3734a1f686db516fde946101725d1c10bbc887180d602464,111387,1339
+../phase_03_empirical/logs/zones.csv,ce0d4faf2ddf7a4c60aea192fad3160faa6baaba6f23a0ca8e39288b5fd21969,22852,47
+../phase_03_empirical/logs/zones.txt,d433127b85d2e8452445cc9f547c2f437703a22fb58ed8e06f38817c5034ff3f,508,
+../phase_03_empirical/scripts/anchors.py,e6a70e3cff72f63c53ca01364ded25f9ef3462844fbca0743935d92c808e4e75,5977,
+../phase_03_empirical/scripts/base.py,c6c4c870fe25e90e5baf108cd3cf061a108045ddf773719a39585d0b020e6710,1317,forecasts save digest read daily
+../phase_03_empirical/scripts/budgets.py,2ad07899e8b98846d4661c35d8b759f6924398bf94cf53b80394804dac4ef1b0,5743,verdict mse E
+../phase_03_empirical/scripts/delay.py,6a1dd8149ca5b07a39146687e8b92baf5124b9deb6b2ee18948a421546a443f9,7780,agg
+../phase_03_empirical/scripts/direct.py,d2d746c7f5a911c5ffb934ac73ed90388592f63ad49fc3ca2ec651793d2c1c3f,7668,arr summary est contrast reduction avg blocks boot
+../phase_03_empirical/scripts/download.py,ed4351f22cdd263e740866ae434ab6b5b0760b37dfd5b2dd4b529215385fda76,1669,fetch
+../phase_03_empirical/scripts/environment.py,03f6aae207499808f2bbb3cc9f96f956c9a3be658a29a6108b3a28bd44fd2f4f,6179,decode field read_era coord
+../phase_03_empirical/scripts/extremes.py,8f8d63cbdcf1994a3ea46ad23f15654cfb6ac7d4cf6bd0909a1069237b373708,7563,doy runs events extreme_labels quantile main
+../phase_03_empirical/scripts/figures.py,c9eb544301f10b5c3179c5b266da99034b5d1ae34dde4b032f6bf6f5e060f279,13911,get panel emit mapit whisker
+../phase_03_empirical/scripts/freeze.py,c6f1b744ab149a0bfe690aa78d121ca57c0a6a7e51316a841670522e49aa2ab7,2674,
+../phase_03_empirical/scripts/history.py,3fa6fbb8b7866b20b83a4a5b9c2b63ff5e024e66858ed949e0b211e7348d5d32,1518,sample
+../phase_03_empirical/scripts/inherit.py,9d43a57dc977eef0c0d6ceedaba0584291af2ad5b6decc17567f44022e9f9686,4010,git label
+../phase_03_empirical/scripts/monthly.py,847e08c1907f66b0333d123f5db1f7df24f054cee2be9eeab2dc232efba76098,4078,per_month
+../phase_03_empirical/scripts/prospective.py,f23c4314b05acfd3699bd5f50bb3e9433d405e952e374460ab6dfb21bda0c16b,4696,sha key protocol prepare predict receipt live_window issue
+../phase_03_empirical/scripts/replay.py,86875f75ce6b2a5553cfdbb53a0b833b73c63a09137ece08128613ec2217df8b,557,
+../phase_03_empirical/scripts/report.py,0c9b6291d90156b4289002cf11e4810ea5e3999d2fd6967750cc430ff355d45c,9551,table chart page read
+../phase_03_empirical/scripts/review.py,3129e5d2fa68f41d121178e538e32af3e9d28bd05ac9fe8fee2ce5da0ae58d38,2598,load note
+../phase_03_empirical/scripts/sensitivity.py,71cbb027a076e7f487c2360ebca7993c4e70ef617ad8e5faebb09f2ff8e3e9a0,5150,select metrics
+../phase_03_empirical/scripts/spatial.py,0afe41e330605f33b19c46205033db15123666b4848afd362b3a67a732f10c90,6720,binning predict pair agg ratio
+../phase_03_empirical/scripts/summary_tables.py,c1ab64df2508754ae1f31a40348ffbbf3ab2978f884d15c9b716cc30c50b151b,1295,
+../phase_03_empirical/scripts/targets.py,6576092af842d9dbfc72fecf2cfe34d2ae245009ed7d333920221d2f5e6bc265,2138,
+../phase_03_empirical/scripts/test_empirical.py,07be4fbc4997786310930bca3b14c5d24055f66cd868e69c66e75c4c5e502b16,5888,test_study_windows test_input_after_cutoff test_exploratory_gate test_dates_masks test_months test_bounds test_third_center test_duplicate_limit test_fits test_direct test_artifacts
+../phase_03_empirical/scripts/zones.py,628807158a080b62a3d0d4304ff6c22d80a922cad151652bf3fe1c463a14e0b3,6111,field fit day
+../phase_03_empirical/scripts/zurls.py,ea153ee7e7a9f57cbaeab77bd44316021696f9770e631d15e3800ae683f001f5,1313,add
+../../src/__init__.py,644f6800c9be6164bf8432b869974ccfe96045a346f603176c574739a2636682,59,
+../../src/data/__init__.py,5685144d3cc64b49ab7678ebca695699147b7e00a323ed94db7dae1e8a21484a,42,
+../../src/data/download_oisst.py,023b4e946f61d859801bdd4c55e7221caa91cc9f6f67ffc9fd5d5b0c7a5ae164,5282,parse_date iter_dates build_url build_session download_file download_range build_parser main
+../../src/data/preprocess.py,5752bbe0f5b55760e2c9d8429dc629b54979f7385583128b2e15d2536d6b4d1a,9541,Region _longitude_for_dataset select_region area_weighted_mean_sst regularize_and_fill calculate_climatology build_anomaly_table load_regional_sst find_input_files build_parser main validate _preprocess
+../../src/evaluation/__init__.py,569f99277de84864036de34fee3a8ee9a21fec25fc392d45bbc395ebf335a4e4,28,
+../../src/evaluation/metrics.py,84770ad83df5f7401ff96e8843f3b9b330d3964f2883919afb682c536b42270b,944,regression_metrics
+../../src/models/__init__.py,31e6c1f18d8fa0ef009c6b8f45f299387326fed2b286f00789280301809fb57e,37,
+../../src/models/persistence.py,226219af456670cc227ffb0b2306b70977600714d24687682f7d1d54f9e53a6a,3439,persistence_predictions evaluate_persistence build_parser main
+../../src/statistics/__init__.py,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,0,
+../../src/statistics/bootstrap_inference.py,e51ee346cc66bd625997d90ac57ac194097316f6c4cf3df602b804f07d437036,1674,draws means hac
+../../src/statistics/covariance_models.py,cde258a62bcb6638cf80a13e4068fecabcff817e065781c7c6cd011cc0658327,1475,check_psd kernel space_time
+../../src/statistics/hypothesis_tests.py,891f91bfeb885c988d8c0850c68c2997e96e8a029c4bb358b589558db52d6ae2,892,bands rank_set
+../../src/statistics/loss_decomposition.py,cd1d1e421d40a790ef2c800c4447757aa15a89b8e14be0be234c88e2a665baaa,901,contrast weight_change
+../../src/statistics/multi_model_ranking.py,9fced7774468fcc07ec1d4fedb641a7c3507a150823700f2f208b38eaa1628b3,1318,ranks flips concordance
+../../src/statistics/observation_model.py,d080cb9330079bdbcb54a9b7992f03cba5d8ddb4f26ea2c0cb01d92a96c462e7,790,observe weights
+../../src/statistics/partial_identification.py,ed1cc2d01065d079812b1f36418e9ee091efb4dfc94269fc1c13ee873124c7dd,4560,lens tie_radius expected_bounds dual_budget outer_interval sup
+../../src/statistics/ranking_bounds.py,4f121665cdf5251905f0073385112da5da703384977fee7cfab8a84cc74c7499,587,ellipsoid cantelli
+../../src/statistics/ranking_reversal.py,c7e4150c9aa00cac63317e0787128d92f4e785f636dfdcbefdadeee0b503d38f,1971,reversal f
+../../src/statistics/ranking_stability.py,43447ef044688c0aa5db5281eb4ed3baead6316ad2f6d5df5326a95f105400ae,484,sensitivity crossing
+../../tests/statistics/test_covariance.py,dba8f3a3f9cf63c4b61beca65f859cfb3510287ecbe452b725318aaadbfe0e0e,620,test_mix
+../../tests/statistics/test_loss_decomposition.py,35456881cf08136453dee6e73cc0dcbd6335f4d985703d72fe53eb261b878737,1205,test_operator_mask test_reversal test_weight_change test_random
+../../tests/statistics/test_multi_model_ranking.py,af7dfa452086d67ace6d5bf5ef4733a76ef7cc6eb623853194742507f167e21b,1176,test_ties test_blocks test_family
+../../tests/statistics/test_partial_identification.py,0dbfc4922f7e09d9eec54a82914747c3a77ab92fccc4ced1657a6e542696352a,2033,test_touch test_projection test_critical_budget test_dual test_three
+../../tests/statistics/test_ranking_bounds.py,1e05fba4e82f93f62cb5f2e2e5be0c5211813ef17a0b34e9f213766b0694587b,339,test_null_space test_moment
+../../tests/statistics/test_reversal_probability.py,75fdf785ed988225c3c98293b377b9de43b71fff6ca1fa196ac6a1093d291aec,652,test_arccos test_degenerate
+../../tests/test_download_oisst.py,31f4172b0c31a42418fa3cf613ce800ed85845e18d75ae05e34fb78f311eec90,673,test_build_url_points_to_final_daily_file test_iter_dates_is_inclusive test_iter_dates_rejects_dates_before_record
+../../tests/test_persistence.py,424a2170695a04f712c4a48aea82aaf8d50bd6ef02b5377c4497256172fcd3e1,1254,test_persistence_uses_previous_calendar_day test_metrics_filter_nonfinite_pairs test_persistence_evaluation_uses_final_chronological_segment
+../../tests/test_preprocess.py,bc9c09717f5184b28dd8316c8538c5c265d8b1a4b2cfd25b63e7adf723da2ce0,2780,test_select_region_handles_descending_latitude test_area_weighted_mean_masks_days_with_low_coverage test_regularize_and_fill_marks_only_short_internal_gap test_monthly_climatology_uses_only_reference_period test_build_anomaly_table_subtracts_calendar_day_cycle

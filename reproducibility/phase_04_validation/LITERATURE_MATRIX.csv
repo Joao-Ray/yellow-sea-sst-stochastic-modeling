@@ -1,0 +1,16 @@
+topic,prior,source,access,here,increment,equivalence
+Biased proxies,Buccheri Reno Vocalelli 2025,https://doi.org/10.1016/j.jeconom.2025.106068,abstract and author record,conditional set of margins,nonselection and missing support,probability target differs but formula equivalence unresolved
+Measurement error,Hoga Dimitriadis,https://arxiv.org/abs/2106.11104,abstract and Phase 2 text audit,adversarial signed projection,no conditional unbiasedness claimed,distinct assumptions
+Proxy efficiency,Holzmann Klar,https://doi.org/10.1214/22-AOAS1716,Phase 2 text audit,RMS budgets,no proxy precision optimality,no priority
+Volatility,Patton,https://doi.org/10.1016/j.jeconom.2010.03.034,Phase 2 abstract,quadratic loss,none,identity classical
+MNAR,Manski,https://www.sciencedirect.com/science/article/pii/S0888613X04001124,abstract,bounded uncovered contribution,compute cellwise signed width,standard support bounds
+Set inference,Imbens Manski,https://scholar.harvard.edu/files/imbens/files/confidence_intervals_for_partially_identified_parameters.pdf,text excerpt,outer interval,distinguish point and set coverage,no new principle
+DRO,Mohajerin Esfahani Kuhn,https://arxiv.org/abs/1505.05116,abstract,finite field residual budgets,no distribution ball,different ambiguity object
+MCS,Hansen Lunde Nason,https://www.kevinsheppard.com/files/teaching/mfe/advanced-econometrics/Hansen_Lunde_Nason.pdf,text excerpt,two model equal loss elimination,compare latent errors,proxy EPA only
+Ranks,Mogstad Romano Shaikh Wilhelm,https://home.uchicago.edu/~amshaikh/webfiles/rankingsconf.pdf,text excerpt,pair intervals,no new simultaneous ranks,related projection
+Spatial inference,Zhang 2004,https://www.stat.purdue.edu/~zhanghao/Paper/JASA2004.pdf,abstract,held year and geography,parameter instability,fixed domain result not a diagnosis here
+Weighted one center,Megiddo,https://doi.org/10.1287/moor.8.4.498,abstract,scale to first feasibility,none,weighted minimax distance
+Enclosing ball,Megiddo,https://theory.stanford.edu/~megiddo/pdf/ball.pdf,text excerpt,restrict center to tie plane,none,constrained enclosure
+Ball intersections,Beck 2007,https://www.tau.ac.il/~becka/16.pdf,text excerpt,linear support over intersection,none,different enclosing objective
+Convex duality,Boyd Vandenberghe,https://web.stanford.edu/~boyd/cvxbook/,standard textbook,box plus joint response,implement rank objective,standard support dual
+Dependent blocks,Yu 1994,https://www.personal.soton.ac.uk/cz1y20/Reading_Group/mlts-2022/week1/Yu_1994.pdf,text excerpt,dependent snapshots,no block independence guarantee,dependence cost remains

@@ -1,0 +1,14 @@
+null 5000 0.28
+serial 5000 0.28
+biased 5000 0.27
+lost 5000 0.31
+zero 5000 0.29
+good 5000 0.29
+weak 5000 0.28
+shift 5000 0.29
+heavy 5000 0.31
+sparse 5000 0.3
+decade 5000 0.51
+long 5000 1.22
+control 5000 0.28
+zero_full 5000 0.29

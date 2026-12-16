@@ -8,7 +8,7 @@ def get(item):
  d=dict(key=k,url=url,utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
  try:
   if not p.exists():
-   with requests.get(url,stream=True,timeout=35) as r:
+   with requests.get(url,stream=True,timeout=105) as r:
     d.update(status=r.status_code,modified=r.headers.get('Last-Modified'),mime=r.headers.get('Content-Type'))
     r.raise_for_status()
     buf=bytearray()

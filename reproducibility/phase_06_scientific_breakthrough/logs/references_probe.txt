@@ -1,0 +1,6 @@
+correct_extended 200 23082
+correct_correlated 404 None
+OSSE 200 12610
+sst_errors 200 18733
+fixed_domain 200 27683
+thermocline 200 18899

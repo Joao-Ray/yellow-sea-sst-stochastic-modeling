@@ -1,0 +1,5 @@
+...............ss...                                                     [100%]
+=========================== short test summary info ============================
+SKIPPED [1] scripts/test_audit.py:143: Historical release snapshots absent
+SKIPPED [1] scripts/test_audit.py:149: Original PDF absent
+18 passed, 2 skipped in 4.64s

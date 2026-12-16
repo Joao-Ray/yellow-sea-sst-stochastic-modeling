@@ -1,0 +1,7 @@
+mild fixed-b calibrated critical 2.7711049154401683 undefined space resamples 0
+persistent fixed-b calibrated critical 3.0652012664182826 undefined space resamples 0
+common_bias fixed-b calibrated critical 3.026458753270528 undefined space resamples 0
+mnar fixed-b calibrated critical 3.1454782560418337 undefined space resamples 5040
+inference 128
+mcs 16
+power 24

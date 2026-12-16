@@ -1,0 +1,13 @@
+retry_search_Nature.json 200 15768
+retry_search_Science.json 200 17973
+retry_search_Nature_Communications.json 429 None
+retry_search_JPO.json 200 186
+retry_search_JGR_Oceans.json 200 60940
+retry_search_Ocean_Modelling.json 200 105091
+retry_search_Journal_of_Econometrics.json 429 None
+retry_search_JASA.json 200 186
+tao_catalog 200 19824
+ooi_catalog 200 20540
+kma_docs 404 None
+cmems_platforms 200 9776067
+cora_inventory 200 353

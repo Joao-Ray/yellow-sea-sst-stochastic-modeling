@@ -1,0 +1,91 @@
+doi_buccheri.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1016/j.jeconom.2025.106068
+doi_patton.json 200 15438
+doi_hoga.json 200 9466
+doi_collocation.json 200 6286
+doi_extended.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1002/2015JD024254
+doi_collocation_gnss.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1002/2016JD026001
+doi_heat.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1002/2014JC010021
+doi_ybcw.json 200 10487
+doi_heatwaves.json 200 29611
+doi_oisst.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1175/JCLI-D-20-0166.1
+doi_ostia.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1016/j.rse.2010.10.017
+doi_mcs.json 200 1881
+doi_fixedb.json 200 5369
+doi_stationary.json 200 4489
+doi_gp_design.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1145/1102351.1102385
+doi_scores.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1198/016214506000001437
+doi_mhw_nature.json 200 29605
+doi_mhw_nc.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1038/s41467-018-03732-9
+doi_manski.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1016/j.ijar.2004.10.006
+search_Nature.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/0028-0836/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+search_Science.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/0036-8075/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+search_Nature_Geoscience.json 200 134081
+search_Nature_Communications.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/2041-1723/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+search_JPO.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/0022-3670/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+search_JGR_Oceans.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/2169-9291/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+search_Ocean_Modelling.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/1463-5003/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+search_Journal_of_Econometrics.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/0304-4076/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+search_JASA.json 429 None 429 Client Error: Too Many Requests for url: https://api.crossref.org/journals/0162-1459/works?query.bibliographic=ocean+temperature+observation+uncertainty+forecast+ranking+heat+budgets+sampling&rows=8
+art None None HTTPSConnectionPool(host='www.sciencedirect.com', port=443): Max retries exceeded with url: /science/article/pii/S0304407625001228 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+buc_ssrn 200 49319
+buc_verona 200 46902
+iquam 200 20664
+icoads 200 117714
+argo 200 5532
+kma 200 230597
+khoa 404 None 404 Client Error: Not Found for url: https://www.khoa.go.kr/oceangrid/khoa/takepart/openapi/openApiObs.do
+cop_insitu 200 32702
+cop_multi 200 10626
+oceansites 503 None 503 Server Error: Service Unavailable for url: https://www.oceansites.org/data/index.html
+oceansites_index 404 None 404 Client Error: Not Found for url: https://www.ncei.noaa.gov/data/oceansites/access/oceansites_index.txt
+cchdo 200 17944
+ndbc 403 None 403 Client Error: Forbidden for url: https://www.ndbc.noaa.gov/data/historical/stdmet/22101h2025.txt.gz
+tao 200 33384
+era5 200 435042
+soda None None HTTPSConnectionPool(host='www.fes2014.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+Kuroshio2019.nc 200 63787
+Kuroshio2020.nc 200 62958
+Kuroshio2021.nc 200 62307
+Kuroshio2022.nc 200 60209
+Kuroshio2023.nc 200 58570
+Kuroshio2024.nc 200 60684
+Kuroshio2025.nc 200 59946
+Mediterranean2019.nc 200 61298
+Mediterranean2020.nc 200 61199
+Mediterranean2021.nc 200 60993
+Mediterranean2022.nc 200 60294
+Mediterranean2023.nc 200 60313
+Mediterranean2024.nc 200 60650
+Mediterranean2025.nc 200 59798
+clim1991.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1992.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1993.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1994.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1995.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1996.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1997.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1998.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim1999.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2000.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2001.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2002.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2003.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2004.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2005.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2006.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2007.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2008.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+clim2009.nc None None HTTPSConnectionPool(host='psl.noaa.gov', port=443): Read timed out. (read timeout=45)
+ost_5.156.411 200 415888
+ost_5.156.412 200 417474
+ost_5.157.411 200 423531
+ost_5.157.412 200 420265
+ost_5.155.242 200 405637
+ost_5.155.243 200 403367
+ost_5.155.244 200 406775
+ost_5.156.242 200 405248
+ost_5.156.243 200 407386
+ost_5.156.244 200 410271
+ost_5.157.242 200 410980
+ost_5.157.243 200 413512
+ost_5.157.244 200 409829

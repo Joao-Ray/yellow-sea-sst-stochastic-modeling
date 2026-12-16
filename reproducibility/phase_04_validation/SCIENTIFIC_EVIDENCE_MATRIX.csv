@@ -1,0 +1,24 @@
+claim,grade,data,formula_or_design,evidence,limitation
+Sharp missing width,E1,finite box,Proposition 1,THEOREMS_AND_PROOFS.tex,free columns only
+Null simulation rank bound,E1,exchangeable paths,Proposition 2,THEOREMS_AND_PROOFS.tex,requires exact nuisance law
+Finite width numerical check,E2,60 seven-cell boxes,vertex enumeration,tests/test_phase4.py,no physical bound
+Original forecast contrast,E3,locked and RSS,Bartlett 59 lags,logs/replay.json,development
+Transplant of proxy radii,F,iQuam held platforms,triangle inequality,logs/matching.csv,platform and year change
+Stratification as remedy,F,iQuam,shrunken second moments,logs/folds.csv,no validated upper limit
+No robust winner on old grid,E3,Phase 3 moments,two-ball support,PARTIAL_IDENTIFICATION_VALIDATION.csv,original outer intervals
+Dependence stress,E2,serial simulation,paired and joint,MONTE_CARLO_RESULTS.csv,known generator
+Nominal control for naive rule,F,serial simulation,paired,MONTE_CARLO_RESULTS.csv,79.58 percent false declarations
+Budget failure stress,E2,shift versus control,unequal lens,MONTE_CARLO_RESULTS.csv,independent simulation streams
+Three-region power,H,Phase 3 long run SD,equicorrelation,logs/power.csv,unverified covariance
+Direct transfer North Sea,E4,OISST 36 cells,pre-score protocol Holm,CROSS_REGION_RESULTS.csv,geographic holdout only
+Direct transfer Pacific,E4,OISST 49 cells,pre-score protocol Holm,CROSS_REGION_RESULTS.csv,geographic holdout only
+Rescaling and refits,E3,OISST and OSTIA,secondary comparisons,CROSS_REGION_RESULTS.csv,shared sources
+East China historical AR,E3,RSS 230 cells,AR source minus local,logs/east.csv,previously inspected
+Full-domain sign,F,RSS mask,free box,logs/missing.csv,assumes exact observed values
+MLD response,E3,GLORYS12 and OISST,monthly split,logs/physics.csv,confounding
+Stronger fronts increase gap,F,GLORYS12 and RSS,monthly split,logs/physics.csv,observed direction opposite
+Cold water mass attribution,H,GLORYS12 T S,density contrast,figures/F.pdf,no independent transect
+Covariance fit performance,E3,Phase 3 folds,paired errors,logs/cv.csv,no parameter identification
+Cold-event recalibration,F,1991-2020 and 2023-25,empirical quantiles,logs/events.csv,undercoverage
+Real-time ranking,H,final OISST,issue-day availability,INFORMATION_AVAILABILITY_REPORT.md,no vintage chain
+Mathematical priority,H,scoping review,comparison,LITERATURE_MATRIX.csv,closest full text not retrieved

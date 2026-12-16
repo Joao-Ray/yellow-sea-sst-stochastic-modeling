@@ -1,18 +1,17 @@
-# Phase 6 editorial candidate, round 1
+# Phase 6 editorial package: current review copy
 
-This candidate branches from the reproducible Phase 5 release at `ba630a241d99b8f7f957c55e20f1ac1d786bb85d`. It changes the structure, interpretation and visual presentation, not any fit, hypothesis test or data. It does not claim that prospective Phase 6 experiments were completed.
+[10-page manuscript PDF](Phase6_Editorial_R5.pdf) · [Editable Word](Phase6_Editorial_R5.docx) · [Manuscript source](MANUSCRIPT_R4.md) · [Display-item inventory](R4_DISPLAY_ITEMS.md) · [Next evidence needed](VALIDATION_HANDOFF_R5.md)
 
-- [Manuscript source](MANUSCRIPT.md). Generate PDF and Word with the rebuild commands below.
-- [New Figure 4 (vector PDF)](figures/Figure_4.pdf) · [SVG](figures/Figure_4.svg)
-- [Review and remaining blockers](REVIEW_R1.md)
-- Figure 4 redraws the former Figure 5 central comparison using the existing [anchor-transport table](../phase_05_manuscript/results/anchor_transport.csv). No new data were added. The original source-coverage map remains available in the Phase 5 archive.
-- Main plate order uses the original plates 1, 3, 4, 5 (redrawn), 6 and 8. Original plates 2, 7 and 9 are Extended Data 1–3. The other plates are unmodified. The [Phase 5 Supplement](../phase_05_manuscript/Supplement.pdf) remains the companion evidence archive, not a revised supplement.
+The PDF contains four main figures and was checked for text extraction and vector figure contents. Figure 2 originated in the pinned cloud manuscript; the other three are editorial vector redraws, including verified paired and risk-calibration diagnostics. The Word uses figure previews for editing; the vector source versions remain linked in the display inventory. The cloud manuscript and supplement remain unchanged; this package is not submitted or endorsed by a journal.
 
-To rebuild from this checkout, install Python dependencies NumPy, Matplotlib, Pillow and python-docx, a TrueType Liberation Sans or DejaVu Sans font, and either Tectonic or LibreOffice with PyMuPDF. Run:
+Internal Nature-style screening remains **68/100**. At the end of the current editing pass, the central limitations require new evidence rather than more length or another visualization: an independent target-compatible reference, and a frozen external evaluation. An isolated branch records [the paired comparison](REVIEW_R2.md), [the calibration stress test](REVIEW_R3.md) and their integration. The R1 manuscript under MANUSCRIPT.md is a historical candidate; it is not the latest source.
 
+## Rebuild
+
+Obtain the original science-release directory at `f0816e4539be1eae88c6238bd9d94d1cbc862bf3` (it contains `figures/Figure_2.pdf`). With Python PyMuPDF, Pandoc, Inkscape and LibreOffice installed, run:
 ```bash
-python reproducibility/phase_06_editorial/redraw_anchor.py
-python reproducibility/phase_06_editorial/build_candidate.py
+python build_r5.py /path/to/phase_06_scientific_breakthrough /path/to/output
 ```
-
-The two scripts use existing versioned source files only. On a read-only home, point `MPLCONFIGDIR` and `TEXMFVAR`/`TEXMFCONFIG` at writable directories.
+This produces a fresh render; metadata and object ordering can vary by software version. Release artifact SHA-256:
+- PDF: `d45dd0e0c1937becf6b280f7e7d88f3700b0a2b7b01a14389935f74aa3ffc71c`
+- DOCX: `fe91d25bbb9bd66ae121bfa36e7586f5ed12a602c0a7129a85fb851c77c66e0f`

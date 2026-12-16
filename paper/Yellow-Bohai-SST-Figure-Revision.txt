@@ -847,7 +847,7 @@ d   30-day calibrated AR intervals in summer, 2023–2025                       
 
 Figure 4. Regional errors and seasonal interval performance. a, Seasonal regional OISST RMSE for the frozen model, the
 regional anomaly-persistence baseline and EOF–AR. January–February 2026 lacks December. b, c, Coverage and interval score
-for 7-day regional AR and raw persistence in 2026. The dashed line denotes nominal 95% coverage. d, A separate archived
+for 7-day regional AR and anomaly persistence in 2026. The dashed line denotes nominal 95% coverage. d, A separate archived
 check of 30-day regional AR intervals calibrated on 2022 absolute residuals and evaluated over 2023–2025. Each tile is a date. All
 41 misses among 1,096 dates occurred in summer. Of these, 36 observations lay above and five below the interval. The longest
 run spans 14–27 August 2024.

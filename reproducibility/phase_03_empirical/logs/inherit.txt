@@ -1,0 +1,18 @@
+inherit 251
+history candidates 3 target SHA matches 0
+release list []
+local public PDF matches 0
+NDBC active in box 5
+availability 75
+       count       mean       std  ...        50%        75%        max
+pre                                ...
+False   58.0  17.363865  3.454420  ...  15.698958  16.791667  29.640278
+True    17.0   1.605025  0.000304  ...   1.604861   1.604861   1.605556
+
+[2 rows x 8 columns]
+preliminary date_created b'2026-12-02T14:32:00Z'
+DATA_MANIFEST 2171
+new attempts / responses 464 426
+Argo downloads 139 139
+failed [{'name': 'era', 'http': 404.0}, {'name': 'gebco', 'http': 404.0}, {'name': 'gebcoB', 'http': 404.0}, {'name': 'art', 'http': nan}, {'name': 'hycom', 'http': 404.0}, {'name': 'korea', 'http': 404.0}, {'name': 'woa', 'http': 502.0}, {'name': 'lit1', 'http': 429.0}, {'name': 'oDoc', 'http': 404.0}, {'name': 'mld', 'http': 404.0}, {'name': 'lit4', 'http': 429.0}, {'name': 'woa8', 'http': 200.0}, {'name': 'buc2', 'http': nan}, {'name': 'lit7', 'http': 429.0}, {'name': 'NDBC', 'http': 403.0}, {'name': 'buc4', 'http': nan}, {'name': 'cmp_thetao_5.17.22.55', 'http': 403.0}, {'name': 'gebcoterms', 'http': 404.0}, {'name': 'ndbc_22101h2024.txt.gz', 'http': 403.0}, {'name': 'ndbc_22101', 'http': 403.0}, {'name': 'ndbc_22101h2025.txt.gz', 'http': 403.0}, {'name': 'ndbc_22101h2023.txt.gz', 'http': 403.0}, {'name': 'ndbc_22102h2024.txt.gz', 'http': 403.0}, {'name': 'ndbc_22102h2023.txt.gz', 'http': 403.0}, {'name': 'ndbc_22102', 'http': 403.0}, {'name': 'ndbc_22102h2025.txt.gz', 'http': 403.0}, {'name': 'ndbc_22103', 'http': 403.0}, {'name': 'ndbc_22103h2023.txt.gz', 'http': 403.0}, {'name': 'ndbc_22103h2024.txt.gz', 'http': 403.0}, {'name': 'ndbc_22103h2025.txt.gz', 'http': 403.0}, {'name': 'ndbc_22107h2023.txt.gz', 'http': 403.0}, {'name': 'ndbc_22107h2025.txt.gz', 'http': 403.0}, {'name': 'ndbc_22107', 'http': 403.0}, {'name': 'ndbc_22107h2024.txt.gz', 'http': 403.0}, {'name': 'ndbc_22108h2025.txt.gz', 'http': 403.0}, {'name': 'ndbc_22108h2023.txt.gz', 'http': 403.0}, {'name': 'ndbc_22108', 'http': 403.0}, {'name': 'ndbc_22108h2024.txt.gz', 'http': 403.0}]
+SSRN responses [('ssrn', '8c7ed64593', b'\n\n\t\n'), ('buc.pdf', '281fc81450', b'\n\n\t\n'), ('ssrn_pdf', 'cb9d5e6117', b'\n\n\t\n')]

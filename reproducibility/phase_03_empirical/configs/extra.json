@@ -1,0 +1,13 @@
+{
+  "cmp": "https://stac.marine.copernicus.eu/metadata/GLOBAL_MULTIYEAR_PHY_001_030/product.stac.json",
+  "ost": "https://stac.marine.copernicus.eu/metadata/SST_GLO_SST_L4_REP_OBSERVATIONS_010_011/product.stac.json",
+  "buc.pdf": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4628161&mirid=1",
+  "era5": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/10m_u_component_of_wind/.zarray",
+  "gebco26": "https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2026-grid",
+  "mld": "https://www.ifremer.fr/cerweb/deboyer/mld/Surface_Mixed_Layer_Depth.php",
+  "arca": "https://mixedlayer.ucsd.edu/",
+  "oisst": "https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/202612/",
+  "oDoc": "https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/doc/",
+  "woa8": "https://www.ncei.noaa.gov/data/oceans/woa/WOA23/DATA/temperature/netcdf/decav91C0/0.25/woa23_decav91C0_t08_04.nc",
+  "ostdoc": "https://data.marine.copernicus.eu/product/SST_GLO_SST_L4_REP_OBSERVATIONS_010_011/description"
+}

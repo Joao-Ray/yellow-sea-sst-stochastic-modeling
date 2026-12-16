@@ -1,0 +1,3 @@
+MONTHLY_RANKING_RESULTS 1152
+product 192
+grid_scores 62496

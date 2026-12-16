@@ -1,0 +1,8 @@
+1 checked 251 baseline files and correction
+2 checked 2171 attempts and inherited entries, zero strict Argo records
+3 checked {'unresolved': 546, 'incompatible': 78}
+4 checked historical p intact 0.0178893674478809
+5 checked 840 delayed results ['Tree 651 0.0', 'EOF 651 0.0']
+6 checked monthly rankings and summer subsurface screen
+7 checked 360 fits, intervals 576
+8 checked PDF checks, captions, tests

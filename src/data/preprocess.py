@@ -85,7 +85,7 @@ def area_weighted_mean_sst(
 
 
 def regularize_and_fill(
-    series: pd.Series, *, max_gap_days: int = 3
+    series: pd.Series, *, max_gap_days: int = 0
 ) -> pd.DataFrame:
     """Reindex daily and interpolate only short, internal gaps."""
     if max_gap_days < 0:
@@ -147,12 +147,15 @@ def calculate_climatology(
 def build_anomaly_table(
     regional_sst: pd.Series,
     *,
-    max_gap_days: int = 3,
+    max_gap_days: int = 0,
+    exploratory_interpolation: bool = False,
     climatology: ClimatologyFrequency = "dayofyear",
     reference_start: str = "1991-01-01",
     reference_end: str = "2020-12-31",
 ) -> pd.DataFrame:
     """Build the auditable SST, climatology, and anomaly output table."""
+    if max_gap_days and not exploratory_interpolation:
+        raise ValueError("Two-sided interpolation requires exploratory_interpolation=True")
     output = regularize_and_fill(regional_sst, max_gap_days=max_gap_days)
     mapped, _ = calculate_climatology(
         output["sst_celsius"],
@@ -217,7 +220,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--lat-max", type=float, default=39.0)
     parser.add_argument("--lon-min", type=float, default=117.0)
     parser.add_argument("--lon-max", type=float, default=127.0)
-    parser.add_argument("--max-gap-days", type=int, default=3)
+    parser.add_argument("--max-gap-days", type=int, default=0)
+    parser.add_argument("--exploratory-interpolation", action="store_true")
     parser.add_argument("--min-valid-fraction", type=float, default=0.8)
     parser.add_argument(
         "--climatology", choices=("dayofyear", "month"), default="dayofyear"
@@ -239,6 +243,7 @@ def main() -> None:
     output = build_anomaly_table(
         regional_sst,
         max_gap_days=args.max_gap_days,
+        exploratory_interpolation=args.exploratory_interpolation,
         climatology=args.climatology,
         reference_start=args.climatology_start,
         reference_end=args.climatology_end,

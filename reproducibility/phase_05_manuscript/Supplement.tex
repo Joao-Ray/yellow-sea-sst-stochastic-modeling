@@ -1,0 +1,344 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[OT1]{fontenc}
+\renewcommand{\rmdefault}{cmr}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}{\LARGE\bfseries Supplementary Information}\end{center}
+
+When Can We Trust Ocean Forecast Rankings?
+
+\section*{Note 1. Exact finite-field intervals and transport of anchor limits}
+
+Fix a finite vector T of cell-day temperatures in a real Hilbert space with positive area-calendar weights. Drop zero-weight coordinates for norms, but preserve them when an observation operator uses those coordinates. Let w\ensuremath{_i} \ensuremath{\ge} 0 sum to one, q\ensuremath{_i} = 2w\ensuremath{_i}(B\ensuremath{_i} \ensuremath{-} A\ensuremath{_i}) and c = \ensuremath{\sum}w\ensuremath{_i}(B\ensuremath{_i}\ensuremath{^2} \ensuremath{-} A\ensuremath{_i}\ensuremath{^2}). Squared loss satisfies the following identity by cancellation of T\ensuremath{_i}\ensuremath{^2}.
+
+\[D(T)=\sum_i w_i\big[(B_i-T_i)^2-(A_i-T_i)^2\big]=c-q^\top T .\]
+
+The sign convention is positive for forecast A. On common support D(S) \ensuremath{-} D(O) = 2\ensuremath{\sum}w\ensuremath{_i}(B\ensuremath{_i} \ensuremath{-} A\ensuremath{_i})(O\ensuremath{_i} \ensuremath{-} S\ensuremath{_i}). This identity is deterministic and remains valid under correlated observation errors.
+
+\subsection*{Proposition 1. Rank bounds with missing footprints}
+
+Suppose T lies in a finite compact box K. For products y\ensuremath{_j}, known observation maps H\ensuremath{_j}, and residual linear transformations M\ensuremath{_j}, define F as the set of all t in K satisfying \ensuremath{\Vert}M\ensuremath{_j}(H\ensuremath{_j}t \ensuremath{-} y\ensuremath{_j})\ensuremath{\Vert}\ensuremath{_2} \ensuremath{\le} r\ensuremath{_j}. Joint residual restrictions can use a stacked operator. A positive semidefinite covariance matrix alone gives no deterministic residual radius. Any scaling or whitening matrix must be paired with an independently justified radius and any required support restriction in singular directions.
+
+If F is nonempty, its exact contrast interval is [c \ensuremath{-} hF(q), c + hF(\ensuremath{-}q)], where hF(v) = sup over F of v\ensuremath{^{\top}}t. For coordinates U with zero columns in every transformed map, the exact additive contribution to width is \ensuremath{\sum} over U of |q\ensuremath{_i}|(u\ensuremath{_i} \ensuremath{-} l\ensuremath{_i}). The formula allows state-dependent masks and changing support, as long as the realized maps, weights and box are specified independently of the unknown feasible value in the calculation. It does not identify those quantities from observed temperatures.
+
+Proof. Each residual ball constraint is closed and convex, hence F is compact and convex. A linear functional attains both extrema. The line segment between the maximizing and minimizing points attains each intermediate value. When the columns vanish, feasibility depends only on U's complement. The free box on U and the constrained coordinates form a Cartesian product. A linear functional separates into a sum over the two factors. Each free coordinate contributes its endpoint range regardless of the sign, because changing sign interchanges extrema. Summing gives the claimed exact width. A free coordinate with q\ensuremath{_i} = 0 has no cost for this contrast. Empty F yields an incompatibility report. The special case of a nonzero unrestricted direction v with q\ensuremath{^{\top}}v \ensuremath{\ne} 0 gives both an infinite upper and infinite lower endpoint if t + av is feasible for every real a. If the proxy constrains only T\ensuremath{_1} + T\ensuremath{_2}, a contrast with q = (1, \ensuremath{-}1) remains unidentified even though both columns are present. Linear-programming checks in results/geometry\_checks.csv test the width for three masks. The inherited Yellow--Bohai sensitivity calculation shows the associated interval enlargement on real fixed weights.
+
+\subsection*{Equal-radius compatibility and tie thresholds}
+
+Use a common positive weighted norm and two product vectors y\ensuremath{_1} and y\ensuremath{_2}. Without a temperature box on shared support, two balls of radii r\ensuremath{_1} and r\ensuremath{_2} intersect if and only if R = \ensuremath{\Vert}y\ensuremath{_1} \ensuremath{-} y\ensuremath{_2}\ensuremath{\Vert} \ensuremath{\le} r\ensuremath{_1} + r\ensuremath{_2}. Necessity follows by the triangle inequality. For R > 0, choose a point on the segment whose distance to y\ensuremath{_1} is between max(0,R \ensuremath{-} r\ensuremath{_2}) and min(R,r\ensuremath{_1}). That interval is nonempty exactly under the same inequality. For R = 0 the common centre belongs to both. Equal radii first permit intersection at R/2. Adding D(t) = 0 is a minimax distance problem with a hyperplane constraint. For q = 0 and c = 0 every feasible value is tied. With q nonzero the hyperplane is nonempty. Decompose into the part normal to the tie plane and the part along the projected segment joining the centres. The projected component orthogonal to the segment increases both distances and never helps. Minimizing the larger of the two resulting one-dimensional squared distances along the segment gives the threshold reported by tie\_radius. For coincident projected centres the maximum normal distance suffices. With a physical box the unconstrained thresholds are lower bounds for the additional constrained problem. Phase 2 and Phase 4 give the endpoint derivation and 624-case replay. These calculations specialize standard convex geometry.
+
+\subsection*{Proposition 2. A calibration transport and falsification condition}
+
+Let P be the calibration distribution and Q a target distribution for a covariate X and anchor discrepancy \ensuremath{\Delta}\ensuremath{_j} = Y\ensuremath{_j} \ensuremath{-} B\ensuremath{_0}. The same support, target temperature definition and weighting convention must be used for both products when testing geometric compatibility. Assume QX is absolutely continuous with respect to PX, the covariate density ratio is bounded by \ensuremath{\kappa}, and E[\ensuremath{\Delta}\ensuremath{_j}\ensuremath{^2} | X] under Q is at most its P counterpart almost surely. Suppose \ensuremath{\Vert}\ensuremath{\Delta}\ensuremath{_j}\ensuremath{\Vert} under P is at most u\ensuremath{_j} on a joint calibration event. If the anchor-to-temperature discrepancy under Q has RMS at most \ensuremath{\tau} on that same target support, a valid conservative target radius is \ensuremath{\surd}\ensuremath{\kappa}u\ensuremath{_j} + \ensuremath{\tau}.
+
+Proof. Apply conditional expectation under Q to the nonnegative squared discrepancy. Use the assumed conditional bound and the Radon--Nikodym derivative to integrate against PX, obtaining E\_Q \ensuremath{\Delta}\ensuremath{_j}\ensuremath{^2} \ensuremath{\le} \ensuremath{\kappa} E\_P \ensuremath{\Delta}\ensuremath{_j}\ensuremath{^2}. Taking roots and using Minkowski on Y\ensuremath{_j} \ensuremath{-} T = (Y\ensuremath{_j} \ensuremath{-} B\ensuremath{_0}) + (B\ensuremath{_0} \ensuremath{-} T) gives the result. Consequently R\_Q > \ensuremath{\surd}\ensuremath{\kappa}(u\ensuremath{_1}+u\ensuremath{_2}) + 2\ensuremath{\tau} contradicts the postulated bounds. Dependence across products and the anchor does not affect either inequality. For \ensuremath{\tau} = 0 and u\ensuremath{_1}+u\ensuremath{_2} > 0, [R\_Q/(u\ensuremath{_1}+u\ensuremath{_2})]\ensuremath{^2} is a necessary lower threshold for \ensuremath{\kappa} if common scaling is the only adjustment. Here \ensuremath{\kappa} cannot be below one for normalized probabilities. When both radii and \ensuremath{\tau} vanish, any positive R\_Q refutes them. If R\_Q = 0, the check gives no constraint on common bias.
+
+A sharp example for the transport multiplier places all squared discrepancy on a set with Q probability \ensuremath{\kappa} times its P probability. If Y\ensuremath{_j} \ensuremath{-} B\ensuremath{_0} and B\ensuremath{_0} \ensuremath{-} T align, Minkowski can also attain equality. If the held site has positive Q mass outside calibration support, no finite \ensuremath{\kappa} exists. Even \ensuremath{\kappa} = 1 gives no bound if the conditional observation response changes. For example, with identical X distributions, let a derived proxy equal the anchor during calibration and differ by a fixed large bias on holdout. Small product separation also leaves unconstrained common drift. These counterexamples rule out estimating absolute uncertainty from overlap alone.
+
+Application. The held-platform primary values are 3.0660 \ensuremath{^\circ}C and summed limits 2.4015 \ensuremath{^\circ}C. The implied compatibility scale is 1.2767 before any anchor allowance. No new site sample establishes invariance, \ensuremath{\kappa} or \ensuremath{\tau}. The numbers are compatibility requirements, not fitted error multipliers. The calculation uses observed held distances, and finite-sample inference for population distances would require a joint sampling error analysis. Results for all nine gates, including sparse two-platform cases, are provided in the machine-readable table.
+
+\section*{Note 2. Population contrasts, dependence and directional claims}
+
+Suppose the vector of proxy contrasts X has mean \ensuremath{\mu}1 + b, where \ensuremath{\mu} is the latent population contrast with common support. Let b belong to a specified set B and the full covariance of X be dominated in positive-semidefinite order by V. X may consist of weighted sample means from dependent time series. For a fixed combination a with a\ensuremath{^{\top}}1 = 1, set bias radius b(a) = sup over B of |a\ensuremath{^{\top}}b|. A conservative two-sided interval around a\ensuremath{^{\top}}X has half-width
+
+\[b(a)+\sqrt{a^\top V a/\alpha}.\]
+
+Proof. The absolute difference between a\ensuremath{^{\top}}E[X] and \ensuremath{\mu} is bounded by b(a). The variance of a\ensuremath{^{\top}}X is at most a\ensuremath{^{\top}}Va by the matrix domination. Chebyshev's inequality gives tail probability \ensuremath{\le} \ensuremath{\alpha} beyond the square-root term, so the total interval misses \ensuremath{\mu} with probability at most \ensuremath{\alpha}. For a\ensuremath{^{\top}}Va = 0 the centered random term vanishes almost surely. The sign rule declares a direction only when the entire interval is strictly on one side of zero. A wrong sign or declaration at a tie implies noncoverage. If a calibration event holds with probability at least 1 \ensuremath{-} \ensuremath{\delta}, with a justified simultaneous bound on the random term, union control yields at least 1 \ensuremath{-} \ensuremath{\alpha} \ensuremath{-} \ensuremath{\delta}. When the variance proxy is estimated from the evaluation sample, inserting a random variance estimate into the fixed-bound proof needs an extra argument.
+
+Simultaneous version. If V is positive definite and deterministic under the relevant sampling law, let Z = X \ensuremath{-} E[X]. Then E[Z\ensuremath{^{\top}}V\ensuremath{{}^{-}}\ensuremath{^1}Z] = tr(V\ensuremath{{}^{-}}\ensuremath{^1} Cov(X)) \ensuremath{\le} k, the dimension. Markov's inequality bounds this single random quadratic by k/\ensuremath{\alpha} with probability at least 1 \ensuremath{-} \ensuremath{\alpha}. Cauchy--Schwarz then bounds |a\ensuremath{^{\top}}Z| by \ensuremath{\surd}(k a\ensuremath{^{\top}}Va/\ensuremath{\alpha}) simultaneously for every a. This allows post-sample choice of a over a fixed admissible class. For singular V, Cov(X) is zero outside its range and a pseudoinverse with rank(V) replaces the inverse and k. If a joint deterministic box is used for uncovered domain temperatures, the resulting additive contrast interval can be Minkowski-summed with the observed-support interval after putting both on full-domain weights. Under bias bounds and support weights held jointly on an event, interval and sign validity follow as above. A support selection model alone provides no bound on missing temperatures.
+
+Boundary and counterexample. Product errors may be perfectly correlated. For two identical proxies with centered noise variance \ensuremath{\sigma}\ensuremath{^2}, an equal blend has variance \ensuremath{\sigma}\ensuremath{^2}, not \ensuremath{\sigma}\ensuremath{^2}/2. As a separate example, if X\_t equals a single common mean-zero variable for all t, Var(mean X) = Var(X\ensuremath{_1}). An independent-day standard error shrinks like n\ensuremath{{}^{-}}\ensuremath{^1}/\ensuremath{^2} and can announce an arbitrary sign with high probability under a true tie. An observation mask depending on the latent innovation can create nonzero conditional bias without any marginal sensor bias. Overlap correction and covariance control cannot correct an unbounded change of expectation.
+
+The envelope uses classical moment inequalities. A fixed, zero-bias, positive-definite covariance case minimizes the variance term with inverse-covariance weights normalized to sum to one. If one instead minimizes expected squared error with a fixed bias vector, the same derivation replaces V by V + bb\ensuremath{^{\top}}. This is the shared quadratic structure in Buccheri et al.'s normalized inverse formula (up to sample-size conventions and their specific decomposition). A worst-case bias support function, missing-domain width and compatibility check lead to a different problem. No priority claim is made for inverse covariance weighting or convex projection.
+
+\section*{Note 3. Daily generator and validation}
+
+For each cell, the anomaly recursion and the 30-day conditional mean are
+
+\[U_t=\phi U_{t-1}+\varepsilon_t,\qquad \widehat U_t=\phi^{30}U_{t-30}.\]
+
+Innovations have variance 1 \ensuremath{-} \ensuremath{\phi}\ensuremath{^2} and exponential spatial correlation with range 100 km. The conditional mean uses independent, centered innovations. Add a common deterministic seasonal field to both forecasts and truth. For a contrast setting \ensuremath{\delta}, forecasts are the conditional-mean predictor + \ensuremath{\delta} + 0.25 and the conditional-mean predictor + \ensuremath{\delta} \ensuremath{-} 0.25 in Celsius. The resulting squared-error difference is numerically \ensuremath{\delta} minus the innovation error in the 30-day prediction. Its population mean is \ensuremath{\delta} in \ensuremath{^\circ}C\ensuremath{^2}, with numerical units fixed by the 0.5 \ensuremath{^\circ}C model separation. The seasonal field cancels in the contrast, so code simulates the anomalies only. The two verification errors have distinct offsets and variance scales, correlated through a shared process. Independent reference paths use the same nuisance law and zero contrast. Six synthetic cells are equally weighted and incomplete-sample scores use the intersection of the two masks.
+
+Under the stationary covariance upper bound, the normalized 30-day forecast innovation has the following lag covariance. It vanishes for k \ensuremath{\ge} 30.
+
+\[C_R(k)=\phi^k(1-\phi^{2(30-k)}),\qquad 0\leq k<30.\]
+
+ This follows by multiplying the overlapping shared innovations in the two forecast errors, then summing their geometric series. The independent first-proxy error adds 0.16 times \ensuremath{\psi} to the power k. Write c for the sum of the forecast and first-proxy lag covariances, and let S be the spatial correlation matrix across G synthetic cells. The variance bound for the unweighted complete space-time mean is
+
+\[V_N=\frac{\sum_{i,j=1}^{G}S_{ij}}{G^2}\,\frac{Nc_0+2\sum_{k=1}^{N-1}(N-k)c_k}{N^2}.\]
+
+ Initialization is at zero and spin-in is 600 days. The stationary formula is an upper bound obtained by adding independent prehistory to the finite-start process. The bias radius uses the known absolute first-proxy bias. Calculations do not estimate the oracle terms from the observations.
+
+The null reference uses the ceil[0.95(m + 1)] order statistic of the absolute contrast over m = 1,600 independent zero-effect paths. For iid reference paths and a new independent path under the same nuisance law those absolute errors are exchangeable. Under a location shift by \ensuremath{\delta} and mask invariant to \ensuremath{\delta}, the probability that the new |X \ensuremath{-} \ensuremath{\delta}| strictly exceeds the chosen threshold is at most 80/1601. Ties yield conservative behavior. Empirical rates at one realized threshold remain conditional on it. Reference-law mismatch breaks exchangeability. Batch intervals use 12 blocks of 91 days and omit the final four days from variance estimation only. The center still uses all 1,096 days. HAC windows are Bartlett. These design choices are fully specified for reproduction. The finite-field realized contrast is scored in addition to \ensuremath{\mu}. Clustered dependence across neighbouring cells does not make the 1,600 generated paths dependent.
+
+\section*{Note 4. Originality audit against the 2025 published article}
+
+The accessible publisher HTML includes the main paper, the Ni\~{n}o 3.4 application and appendices. The request-based PDF endpoint did not return an article, so equation anchors below refer to the indexed publisher HTML (doi:10.1016/j.jeconom.2025.106068). No manuscript material from that source is reproduced verbatim.
+
+Buccheri et al. equations (1)--(3) define the expected loss differential, robustness of ordering under proxies and the robust loss class. Their square-loss example is affine in verification temperature after differencing, as ours is. Our finite-dimensional domain includes explicit unobserved coordinates and fixed physical weights. Their equations (4)--(8) develop linear proxy combinations and the forecast-loss discrepancy resulting from conditional bias and centered errors. This is the same starting identity after setting their loss to squared error and matching sign and normalization. Their assumptions include an information filtration, integrability and specific mean, dependence or asymptotic conditions.
+
+Equations (9)--(10) minimize the expected squared discrepancy between proxy and latent contrasts. The matrix contains a conditional-error variance component, a serial term for bias projections and a scaled outer product of mean projected bias. Proposition 3.2 and equations (11)--(12) establish an asymptotic bias result under additional conditions. We do not assume that an estimable combination cancels directional bias. We report the entire sign range for admissible fields and test a necessary condition for transporting the admissibility radii. A zero-bias scalar covariance certificate and their quadratic optimization share normalized inverse-covariance algebra under the stated special case.
+
+Equations (18)--(20) introduce reliability via stochastic dominance of the absolute discrepancy and maximize a fixed-threshold small-discrepancy probability. Equations (24)--(25) relate the small-bias asymptotic approximation back to the quadratic weight. This reliability criterion need not equal the actual probability of sign agreement for random latent margins. For instance a smaller perturbation with the adverse sign may reverse a near-zero margin while a larger perturbation with the favourable sign preserves it. Their Section 3.3 concerns equal predictive ability. Its approximations should not be attributed to our deterministic radii or 2025 coverage results. Our Section 3 compares interval performance and reports abstention for an explicitly simulated latent truth.
+
+Section 5.3 analyses monthly NOAA Ni\~{n}o 3.4 temperatures over 1982--2025, treating Ni\~{n}o 3.4 as the primary proxy and nearby Ni\~{n}o 3 and Ni\~{n}o 4 temperatures as a biased proxy. Their model set includes AR, ARMA, SARMA, local-level and unobserved-components models, for a one-month horizon. Our study uses daily 30-day cell fields with imperfect observational supports, previously audited Yellow--Bohai forecast archives and paired Ridge--ExtraTrees transfer. Neither SST verification with multiple proxies nor an equatorial Pacific experiment is a first. The specific scientific contribution here is to quantify the observational and sampling evidence required to justify a directional conclusion and record concrete calibration and transfer failures. The audit is focused and cannot establish comprehensive mathematical priority.
+
+\section*{Note 5. Legacy and physical evidence}
+
+The Phase 1 audit documented incompletely recovered artifacts and the distinction between original and refitted trees. Phase 2 derived the two-ball identities and support constraints. Phase 3 completed the 624-case study and 360 spatial covariance fits. Phase 4 authenticated the original archive, completed 70,000 monthly synthetic paths, compared two transfer tiles and obtained native fields. These phases each retain their original evidence, endpoint definitions and negative results. Phase 4's preliminary three-region power scenario at assumed equicorrelation 0.3 gave about 13.58\% power at 0.10 \ensuremath{^\circ}C\ensuremath{^2} with no variance reduction. It does not establish actual three-region power. The Northern East China Sea historical 230-cell case yielded \ensuremath{-}0.06778 \ensuremath{^\circ}C\ensuremath{^2} against OISST and \ensuremath{-}0.05166 against RSS on 896 paired days under a different source/local AR comparison.
+
+Mixed-layer heat transport would use a time-dependent layer average of T and the full advective flux across the layer boundaries. Here we have centered near-surface storage and monthly product of near-surface velocity and gradient, sampled on 34 center months. We calculate Q* = \ensuremath{\rho}CpH(\ensuremath{\partial}T/\ensuremath{\partial}t \ensuremath{-} A), with A = \ensuremath{-}u\textperiodcentered{}\ensuremath{\nabla}T, \ensuremath{\rho} = 1,025 kg m\ensuremath{{}^{-}}\ensuremath{^3} and Cp = 3,990 J kg\ensuremath{{}^{-}}\ensuremath{^1} K\ensuremath{{}^{-}}\ensuremath{^1}, converting \ensuremath{^\circ}C day\ensuremath{{}^{-}}\ensuremath{^1} to K s\ensuremath{{}^{-}}\ensuremath{^1}. Q* is an effective flux residual from a simplified equation. It is neither measured net surface heat flux nor a residual with vertical exchange isolated. The 33.5--38.5\ensuremath{^\circ}N, 120--125.5\ensuremath{^\circ}E cold-stratified mask requires valid near-surface and 29.44 m temperature and salinity, valid bottom temperature, 10 \ensuremath{^\circ}C bottom cutoff and 1 kg m\ensuremath{{}^{-}}\ensuremath{^3} density contrast. Changing that cutoff or the regional mask can change cell counts. A water-mass census would require independent depth-resolved observations and seasonal persistence. Failed observational and validation endpoints remain in DATA\_MANIFEST.csv.
+
+\section*{Note 6. Reproduction and source files}
+
+Start from the release base and run in an isolated environment from the Phase 5 folder. Use Python 3.12 and the dependency versions in ENVIRONMENT.txt. Set W to a dedicated data cache, DATA to the local Phase 4 archive and PYTHONPATH to the repository root. Reproduce Phase 4 fields and other caches using its reproducibility guide. Phase 5 uses that cache, including 0.05\ensuremath{^\circ} OSTIA tiles, the ETOPO subset, 30 baseline years, the original forecasts and masks, GLORYS12 fields and the Natural Earth archive. Run scripts/daily.py, scripts/empirical.py, scripts/figures.py and scripts/audit.py in that order. Access logging is a separate optional operation in scripts/probe.py. Rebuild PDF and Word with scripts/build\_docs.py, then compile Manuscript.tex and Supplement.tex using Tectonic. Rebuildability of the historical frozen bytes is limited by archive access and provider terms.
+
+The repository includes per-figure NPZ arrays in source\_data, complete Phase 5 experiment CSVs and links to full Phase 3--4 tables. Appendix tables display selected columns rounded for reading. In the NPZ files, panel indices start at zero. The files preserve the coordinates, masks and precision used in the figures. The source\_data README specifies array layouts, SHA-256 checksums and provider attribution. The full analysis still requires provider inputs and the historical forecast archive. The preceding phases retain their results and the frozen prospective protocol.
+
+\section*{Appendix tables}
+
+The following tables report all daily test rows, all common-protocol contrasts and all interval evaluation rows. Complete CSVs retain uncertainty limits, radii, product-support metrics and evaluation counts. Supplemental monthly-physics and platform results are included after the contrast tables.
+\clearpage
+\subsection*{Daily simulation (1--24 of 52)}
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Scenario & Method & Cover. & Wrong & Correct & Abstain & Width \\
+\midrule
+weak null & Naive & 0.4356 & 0.5644 & 0.0000 & 0.4356 & 0.0925 \\
+weak null & HAC29 & 0.9100 & 0.0900 & 0.0000 & 0.9100 & 0.2666 \\
+weak null & HAC59 & 0.9181 & 0.0819 & 0.0000 & 0.9181 & 0.2764 \\
+weak null & Batch91 & 0.9400 & 0.0600 & 0.0000 & 0.9400 & 0.3188 \\
+weak null & Null ref & 0.9563 & 0.0437 & 0.0000 & 0.9563 & 0.3021 \\
+weak null & Null blend & 0.9550 & 0.0450 & 0.0000 & 0.9550 & 0.3032 \\
+weak null & Variance + bias & 1.0000 & 0.0000 & 0.0000 & 1.0000 & 0.6916 \\
+persistent null & Naive & 0.2469 & 0.7531 & 0.0000 & 0.2469 & 0.0785 \\
+persistent null & HAC29 & 0.8438 & 0.1562 & 0.0000 & 0.8438 & 0.3463 \\
+persistent null & HAC59 & 0.8788 & 0.1212 & 0.0000 & 0.8788 & 0.3889 \\
+persistent null & Batch91 & 0.9375 & 0.0625 & 0.0000 & 0.9375 & 0.4695 \\
+persistent null & Null ref & 0.9613 & 0.0387 & 0.0000 & 0.9613 & 0.4833 \\
+persistent null & Null blend & 0.9537 & 0.0462 & 0.0000 & 0.9537 & 0.4884 \\
+persistent null & Variance + bias & 1.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0885 \\
+persistent signal & Naive & 0.2456 & 0.1194 & 0.6775 & 0.2031 & 0.0787 \\
+persistent signal & HAC29 & 0.8506 & 0.0094 & 0.2594 & 0.7312 & 0.3473 \\
+persistent signal & HAC59 & 0.8850 & 0.0050 & 0.2131 & 0.7819 & 0.3900 \\
+persistent signal & Batch91 & 0.9325 & 0.0031 & 0.1550 & 0.8419 & 0.4707 \\
+persistent signal & Null ref & 0.9587 & 0.0019 & 0.1237 & 0.8744 & 0.4802 \\
+persistent signal & Null blend & 0.9537 & 0.0031 & 0.1175 & 0.8794 & 0.4951 \\
+persistent signal & Variance + bias & 1.0000 & 0.0000 & 0.0000 & 1.0000 & 1.0885 \\
+shared bias & Naive & 0.0512 & 0.7569 & 0.0762 & 0.1669 & 0.0878 \\
+shared bias & HAC29 & 0.3600 & 0.3044 & 0.0056 & 0.6900 & 0.3610 \\
+shared bias & HAC59 & 0.4088 & 0.2606 & 0.0037 & 0.7356 & 0.3931 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{Daily simulation (25--48 of 52)}
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Scenario & Method & Cover. & Wrong & Correct & Abstain & Width \\
+\midrule
+shared bias & Batch91 & 0.5312 & 0.1906 & 0.0013 & 0.8081 & 0.4643 \\
+shared bias & Null ref & 0.9500 & 0.0075 & 0.0000 & 0.9925 & 0.8167 \\
+shared bias & Null blend & 0.9450 & 0.0081 & 0.0000 & 0.9919 & 0.7299 \\
+shared bias & Variance + bias & 1.0000 & 0.0000 & 0.0000 & 1.0000 & 1.4692 \\
+sparse mcar & Naive & 0.3456 & 0.0813 & 0.6587 & 0.2600 & 0.1066 \\
+sparse mcar & HAC29 & 0.8756 & 0.0063 & 0.2562 & 0.7375 & 0.3608 \\
+sparse mcar & HAC59 & 0.8994 & 0.0044 & 0.2194 & 0.7762 & 0.3918 \\
+sparse mcar & Batch91 & 0.9425 & 0.0025 & 0.1569 & 0.8406 & 0.4636 \\
+sparse mcar & Null ref & 0.9463 & 0.0006 & 0.1500 & 0.8494 & 0.4415 \\
+sparse mcar & Null blend & 0.9456 & 0.0000 & 0.1531 & 0.8469 & 0.4407 \\
+mnar & Naive & 0.0019 & 0.9513 & 0.0019 & 0.0469 & 0.0967 \\
+mnar & HAC29 & 0.0688 & 0.6950 & 0.0006 & 0.3044 & 0.3261 \\
+mnar & HAC59 & 0.0894 & 0.6550 & 0.0000 & 0.3450 & 0.3514 \\
+mnar & Batch91 & 0.1519 & 0.5425 & 0.0000 & 0.4575 & 0.4109 \\
+mnar & Null ref & 0.9431 & 0.0031 & 0.0000 & 0.9969 & 0.9392 \\
+mnar & Null blend & 0.9469 & 0.0031 & 0.0000 & 0.9969 & 0.9201 \\
+structural zero & Naive & 0.2575 & 0.0138 & 0.9387 & 0.0475 & 0.1211 \\
+structural zero & HAC29 & 0.8006 & 0.0000 & 0.6100 & 0.3900 & 0.4917 \\
+structural zero & HAC59 & 0.8369 & 0.0000 & 0.5625 & 0.4375 & 0.5340 \\
+structural zero & Batch91 & 0.8881 & 0.0000 & 0.4587 & 0.5413 & 0.6288 \\
+structural zero & Null ref & 0.9444 & 0.0000 & 0.3563 & 0.6438 & 0.7128 \\
+structural zero & Null blend & 0.9513 & 0.0000 & 0.3312 & 0.6687 & 0.6851 \\
+heavy tail & Naive & 0.0650 & 0.9350 & 0.0000 & 0.0650 & 0.0996 \\
+heavy tail & HAC29 & 0.3681 & 0.6319 & 0.0000 & 0.3681 & 0.3297 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{Daily simulation (49--52 of 52)}
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Scenario & Method & Cover. & Wrong & Correct & Abstain & Width \\
+\midrule
+heavy tail & HAC59 & 0.4062 & 0.5938 & 0.0000 & 0.4062 & 0.3550 \\
+heavy tail & Batch91 & 0.5206 & 0.4794 & 0.0000 & 0.5206 & 0.4160 \\
+heavy tail & Null ref & 0.9531 & 0.0469 & 0.0000 & 0.9531 & 0.7227 \\
+heavy tail & Null blend & 0.9463 & 0.0537 & 0.0000 & 0.9463 & 0.7412 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{Geographic comparisons (1--22 of 42)}
+\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+Region & Mode & Age & Support & D & Alt. D & Lo. & Hi. & p \\
+\midrule
+Yellow--Bohai & direct & 0 & OISST & 0.2046 & 0.2046 & -0.1310 & 0.5329 & 0.2370 \\
+Yellow--Bohai & direct & 0 & OSTIA-common & 0.2000 & 0.0948 & -0.1396 & 0.5289 & 0.2558 \\
+Yellow--Bohai & direct & 0 & RSS-common & 0.3018 & 0.1866 & -0.1641 & 0.7253 & 0.1890 \\
+Yellow--Bohai & scaled & 0 & OISST & 0.0247 & 0.0247 & -0.3268 & 0.3197 & 0.8822 \\
+Yellow--Bohai & scaled & 0 & OSTIA-common & 0.0142 & -0.1196 & -0.3450 & 0.3114 & 0.9378 \\
+Yellow--Bohai & scaled & 0 & RSS-common & -0.1006 & -0.3028 & -0.5110 & 0.2523 & 0.5980 \\
+Yellow--Bohai & local & 0 & OISST & 0.0247 & 0.0247 & -0.3268 & 0.3197 & 0.8822 \\
+Yellow--Bohai & local & 0 & OSTIA-common & 0.0142 & -0.1196 & -0.3450 & 0.3114 & 0.9378 \\
+Yellow--Bohai & local & 0 & RSS-common & -0.1006 & -0.3028 & -0.5110 & 0.2523 & 0.5980 \\
+NorthSea & direct & 0 & OISST & -3.6197 & -3.6197 & -5.8645 & -1.6223 & 0.0016 \\
+NorthSea & direct & 0 & OSTIA-common & -3.6197 & -3.2977 & -5.8645 & -1.6223 & 0.0016 \\
+NorthSea & scaled & 0 & OISST & 0.1445 & 0.1445 & 0.0320 & 0.2619 & 0.0146 \\
+NorthSea & scaled & 0 & OSTIA-common & 0.1445 & 0.1517 & 0.0320 & 0.2619 & 0.0146 \\
+NorthSea & local & 0 & OISST & 0.2469 & 0.2469 & 0.0190 & 0.4936 & 0.0416 \\
+NorthSea & local & 0 & OSTIA-common & 0.2469 & 0.2675 & 0.0190 & 0.4936 & 0.0416 \\
+Pacific & direct & 0 & OISST & -21.7403 & -21.7403 & -31.6348 & -12.4644 & 0.0002 \\
+Pacific & direct & 0 & OSTIA-common & -21.7403 & -21.9315 & -31.6348 & -12.4644 & 0.0002 \\
+Pacific & scaled & 0 & OISST & 0.2676 & 0.2676 & 0.0438 & 0.5466 & 0.0382 \\
+Pacific & scaled & 0 & OSTIA-common & 0.2676 & 0.3098 & 0.0438 & 0.5466 & 0.0382 \\
+Pacific & local & 0 & OISST & -0.1872 & -0.1872 & -0.4216 & -0.0167 & 0.0638 \\
+Pacific & local & 0 & OSTIA-common & -0.1872 & -0.2125 & -0.4216 & -0.0167 & 0.0638 \\
+Yellow--Bohai & direct & 16 & OISST & 0.5618 & 0.5618 & 0.2199 & 0.9203 & 0.0016 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{Geographic comparisons (23--42 of 42)}
+\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+Region & Mode & Age & Support & D & Alt. D & Lo. & Hi. & p \\
+\midrule
+Yellow--Bohai & direct & 16 & OSTIA-common & 0.5524 & 0.2868 & 0.2115 & 0.9129 & 0.0018 \\
+Yellow--Bohai & direct & 16 & RSS-common & 0.6920 & 0.5030 & 0.2430 & 1.1291 & 0.0014 \\
+Yellow--Bohai & scaled & 16 & OISST & 0.2474 & 0.2474 & -0.0073 & 0.5120 & 0.0614 \\
+Yellow--Bohai & scaled & 16 & OSTIA-common & 0.2363 & 0.0357 & -0.0216 & 0.5022 & 0.0788 \\
+Yellow--Bohai & scaled & 16 & RSS-common & 0.0419 & -0.1755 & -0.2799 & 0.3539 & 0.7888 \\
+Yellow--Bohai & local & 16 & OISST & 0.2474 & 0.2474 & -0.0073 & 0.5120 & 0.0614 \\
+Yellow--Bohai & local & 16 & OSTIA-common & 0.2363 & 0.0357 & -0.0216 & 0.5022 & 0.0788 \\
+Yellow--Bohai & local & 16 & RSS-common & 0.0419 & -0.1755 & -0.2799 & 0.3539 & 0.7888 \\
+NorthSea & direct & 16 & OISST & -11.4777 & -11.4777 & -18.2985 & -5.4039 & 0.0010 \\
+NorthSea & direct & 16 & OSTIA-common & -11.4777 & -11.0561 & -18.2985 & -5.4039 & 0.0010 \\
+NorthSea & scaled & 16 & OISST & 0.0899 & 0.0899 & -0.0548 & 0.2351 & 0.2176 \\
+NorthSea & scaled & 16 & OSTIA-common & 0.0899 & 0.1133 & -0.0548 & 0.2351 & 0.2176 \\
+NorthSea & local & 16 & OISST & 0.3917 & 0.3917 & 0.1332 & 0.6972 & 0.0070 \\
+NorthSea & local & 16 & OSTIA-common & 0.3917 & 0.3905 & 0.1332 & 0.6972 & 0.0070 \\
+Pacific & direct & 16 & OISST & -40.4664 & -40.4664 & -61.6157 & -20.7941 & 0.0002 \\
+Pacific & direct & 16 & OSTIA-common & -40.4664 & -40.8968 & -61.6157 & -20.7941 & 0.0002 \\
+Pacific & scaled & 16 & OISST & 0.1461 & 0.1461 & -0.0061 & 0.3177 & 0.0740 \\
+Pacific & scaled & 16 & OSTIA-common & 0.1461 & 0.1719 & -0.0061 & 0.3177 & 0.0740 \\
+Pacific & local & 16 & OISST & -0.0386 & -0.0386 & -0.1894 & 0.1075 & 0.6194 \\
+Pacific & local & 16 & OSTIA-common & -0.0386 & -0.0339 & -0.1894 & 0.1075 & 0.6194 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{2025 prediction intervals (1--12 of 12)}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Method & Event & Cell-days & Cover. & Width & IS \\
+\midrule
+fixed & all & 237615 & 0.9726 & 5.2208 & 5.7173 \\
+fixed & summer & 59892 & 0.9512 & 5.2208 & 6.1457 \\
+fixed & cold & 3987 & 0.8131 & 5.6317 & 11.7832 \\
+fixed & warm & 90746 & 0.9651 & 5.2181 & 5.8553 \\
+seasonal & all & 237615 & 0.9538 & 4.6826 & 5.4673 \\
+seasonal & summer & 59892 & 0.9767 & 6.5300 & 7.0571 \\
+seasonal & cold & 3987 & 0.6092 & 4.8624 & 14.0775 \\
+seasonal & warm & 90746 & 0.9673 & 5.0344 & 5.6323 \\
+adaptive & all & 237615 & 0.9679 & 4.8411 & 5.3514 \\
+adaptive & summer & 59892 & 0.9641 & 5.5048 & 6.1160 \\
+adaptive & cold & 3987 & 0.6739 & 4.9005 & 13.2119 \\
+adaptive & warm & 90746 & 0.9699 & 5.0587 & 5.5396 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{Calibration transport (1--9 of 9)}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+km & h & Budget & Held RMS & Min. scale & Days \\
+\midrule
+10 & 0.5000 & 2.0846 & 3.3192 & 1.5922 & 156 \\
+10 & 1.0000 & 2.0657 & 3.2780 & 1.5868 & 160 \\
+10 & 3.0000 & 2.0051 & 3.2598 & 1.6257 & 162 \\
+20 & 0.5000 & 2.4038 & 3.1095 & 1.2936 & 162 \\
+20 & 1.0000 & 2.4164 & 3.0737 & 1.2720 & 166 \\
+20 & 3.0000 & 2.4015 & 3.0660 & 1.2767 & 167 \\
+30 & 0.5000 & 2.4036 & 3.1109 & 1.2943 & 162 \\
+30 & 1.0000 & 2.4164 & 3.0737 & 1.2720 & 166 \\
+30 & 3.0000 & 2.4009 & 3.0657 & 1.2769 & 167 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{Monthly heat diagnostics (1--19 of 34)}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Month & Valid & Cold/strat. & Storage & Advection & Eff. flux \\
+\midrule
+2023-02-15 & 2443 & 11 & -0.0135 & -0.0444 & 10.2104 \\
+2023-03-15 & 2443 & 150 & 0.0523 & -0.0201 & 46.3258 \\
+2023-04-15 & 2443 & 229 & 0.1092 & 0.0066 & 58.3823 \\
+2023-05-15 & 2443 & 640 & 0.1658 & 0.0234 & 78.4986 \\
+2023-06-15 & 2443 & 505 & 0.1699 & 0.0166 & 80.7446 \\
+2023-07-15 & 2443 & 394 & 0.1158 & 0.0296 & 46.2223 \\
+2023-08-15 & 2443 & 245 & 0.0055 & -0.0052 & 4.1679 \\
+2023-09-15 & 2443 & 137 & -0.1067 & -0.0004 & -57.8263 \\
+2023-10-15 & 2443 & 31 & -0.1413 & 0.0013 & -103.4263 \\
+2023-11-15 & 2443 & 0 & -0.1523 & -0.0205 & -140.3396 \\
+2023-12-15 & 2443 & 8 & -0.1233 & -0.0373 & -131.7446 \\
+2024-01-15 & 2443 & 24 & -0.0630 & -0.0372 & -74.9084 \\
+2024-02-15 & 2443 & 10 & -0.0194 & -0.0268 & -15.0654 \\
+2024-03-15 & 2443 & 137 & 0.0554 & -0.0272 & 59.7174 \\
+2024-04-15 & 2443 & 565 & 0.1205 & 0.0032 & 57.8176 \\
+2024-05-15 & 2443 & 974 & 0.1626 & 0.0076 & 81.9541 \\
+2024-06-15 & 2443 & 559 & 0.1420 & 0.0142 & 64.3628 \\
+2024-07-15 & 2443 & 415 & 0.1203 & 0.0434 & 40.8691 \\
+2024-08-15 & 2443 & 306 & 0.0448 & 0.0175 & 17.7329 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\clearpage
+\subsection*{Monthly heat diagnostics (20--34 of 34)}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Month & Valid & Cold/strat. & Storage & Advection & Eff. flux \\
+\midrule
+2024-09-15 & 2443 & 237 & -0.1166 & 0.0022 & -63.3148 \\
+2024-10-15 & 2443 & 175 & -0.1567 & -0.0083 & -114.1394 \\
+2024-11-15 & 2443 & 34 & -0.1507 & -0.0236 & -133.3566 \\
+2024-12-15 & 2443 & 0 & -0.1318 & -0.0499 & -150.8796 \\
+2025-01-15 & 2443 & 16 & -0.0649 & -0.0564 & -69.7359 \\
+2025-02-15 & 2443 & 32 & -0.0224 & -0.0669 & 12.6489 \\
+2025-03-15 & 2443 & 112 & 0.0360 & -0.0260 & 42.9230 \\
+2025-04-15 & 2443 & 303 & 0.1058 & 0.0026 & 55.9423 \\
+2025-05-15 & 2443 & 415 & 0.1649 & 0.0245 & 76.0572 \\
+2025-06-15 & 2443 & 547 & 0.1957 & 0.0340 & 88.4693 \\
+2025-07-15 & 2443 & 393 & 0.1291 & 0.0231 & 57.6375 \\
+2025-08-15 & 2443 & 298 & 0.0001 & 0.0096 & -1.9029 \\
+2025-09-15 & 2443 & 212 & -0.1073 & 0.0020 & -59.1386 \\
+2025-10-15 & 2443 & 112 & -0.1661 & -0.0168 & -113.4363 \\
+2025-11-15 & 2443 & 0 & -0.1552 & -0.0191 & -139.0198 \\
+\bottomrule
+\end{tabular}
+\normalsize\end{document}

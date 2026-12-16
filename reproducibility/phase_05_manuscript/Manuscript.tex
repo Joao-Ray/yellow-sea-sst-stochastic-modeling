@@ -1,0 +1,179 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[OT1]{fontenc}
+\renewcommand{\rmdefault}{cmr}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\begin{center}{\LARGE\bfseries When Can We Trust Ocean Forecast Rankings?}\end{center}
+
+Evidence from Multi-source Observations, Statistical Dependence and Geographic Transfer
+
+Research manuscript \textperiodcentered{} 17 December 2026
+
+\section*{Abstract}
+
+Ocean forecasts are commonly ranked against gridded sea surface temperature (SST) products. Shared inputs, imperfect measurement and uneven observation coverage can change that ranking. We study when the sign of a paired squared-error contrast remains identified under explicit observational restrictions. We combine finite-field partial identification with tests of whether station-based error limits transfer to a new sample. Over 1,002 eligible Yellow--Bohai nights in 2023--2025, archived ExtraTrees forecasts reduced 30-day root mean squared error by 0.262\% relative to EOF--AR (paired HAC p = 0.902). On held stations and days, the two validation products differed by 3.066 \ensuremath{^\circ}C RMS, exceeding the sum of their calibration limits (2.401 \ensuremath{^\circ}C). Under a daily simulation with 30-day overlapping forecast innovations and persistent observational errors, a nominal 95\% naive interval declared a winner in 75.31\% of null trials, compared with 6.25\% for a 91-day batch interval. With a common Ridge--ExtraTrees protocol, local standardization reversed both North Sea and equatorial Pacific point rankings relative to direct transfer. Observation products also changed the point ranking within the Yellow--Bohai Sea. These results provide a criterion for withholding a ranking when observational assumptions fail or when admissible contrasts include both signs.
+
+\section*{Introduction}
+
+An SST forecast is often evaluated against a single analysis or satellite product. That practice conflates two questions: which forecast has lower loss against the selected product and which has lower loss against the temperature field of interest. For coastal seas, the distinction matters. Infrared and microwave retrievals encounter different masks and sensing depths. An analysis can cover cloudy or nearshore waters by drawing on other observations and interpolation. A spatially complete product can therefore share information with both the forecast input and another verification product.
+
+Forecast evaluation with noisy proxies has long distinguished sampling imprecision from bias in the expected loss differential [1--4]. Buccheri, Ren\`{o} and Vocalelli [4] further optimize a possibly biased multi-proxy combination. They use nearby Ni\~{n}o-region temperatures to improve finite-sample comparison of one-month Ni\~{n}o 3.4 forecasts. We ask which ranking signs are compatible with a specified class of temperature fields and what would invalidate that class. Both approaches exploit the affine dependence of paired squared loss on the target. Their commitments differ when directional bias, covariance or temperature on a missing footprint cannot be estimated.
+
+We use three forms of evidence. First, we reconstruct the provenance of a historical Yellow--Bohai experiment, then check whether jointly held platforms and dates are compatible with error limits estimated elsewhere. Second, we evaluate inference against known truth under serially dependent daily simulations. Third, we apply a common model pair to three geographic settings and examine how training and verification choices interact. Figure 1 situates the analysis in the Yellow--Bohai Sea using native SST and ocean fields. Its fine-scale structure motivates explicit treatment of observation support and distance.
+
+\section*{Theoretical Framework}
+
+Let T denote a vector of latent cell-day temperatures on a fixed evaluation domain. Let B and A be two forecasts and let w be nonnegative full-calendar area weights that sum to one. The contrast D(T) is loss for B minus loss for A. Expanding squared loss gives D(T) = c \ensuremath{-} q\ensuremath{^{\top}}T, with q\ensuremath{_i} = 2w\ensuremath{_i}(B\ensuremath{_i} \ensuremath{-} A\ensuremath{_i}) and c the weighted difference of forecast squares. Positive D favours A. The same identity quantifies a product switch by projecting the product difference onto forecast disagreement. Large product discrepancies at places where the predictions agree have little direct influence on the ranking.
+
+Define a feasible set F by a temperature box and one or more residual constraints on linear observation operators. Operators may omit rows, average within a footprint or share residual directions. The exact attainable interval is the image of F under the affine contrast. When a set of cells is unmeasured by every operator, its contribution to interval width is exactly the sum of |q\ensuremath{_i}| times the allowed temperature range. No missing-at-random assumption enters this statement. The box and the fixed physical domain remain substantive assumptions. Zero inclusion probability rules out recovery by weighting alone when those cells carry nonzero q.
+
+For two products on common support, let R be their RMS separation. Two admissibility balls intersect only if their radius sum is at least R. For equal radii the first feasible radius is R/2. The first radius permitting equality of forecast loss measures a separate threshold (Supplementary Note 1). Small separation cannot rule out common bias because both products may shift together. The calibration transport calculation makes the assumption explicit. A bound on the sampling density ratio inflates a training RMS limit by the square root of that bound, subject to an invariant conditional discrepancy distribution. A measured anchor with station error then adds a representativeness allowance by the triangle inequality. This delivers a necessary compatibility check and separates model-dependent sign information from calibration feasibility.
+
+For population inference, suppose the proxy contrast equals the target contrast plus bounded bias and a centered random term. A justified upper bound on the full variance of the weighted mean, including cross-date and cross-product covariance, gives a conservative uncertainty interval by Chebyshev's inequality. A simultaneous vector bound permits data-dependent proxy combinations. Marginal finite-sample coverage of separately chosen radii or weights does not grant simultaneous coverage. Both this certificate and the finite-field interval use standard inequalities and convex geometry. We use their combination to diagnose which assumptions, if certified, would be sufficient for a directional claim.
+
+\section*{Results}
+
+\subsection*{Frozen comparisons yield a small product-specific contrast}
+
+The archived predictions and serialized tree file match the earlier freeze digests. We read predictions directly and verified the tree file by hash. Figure 2 shows OISST and the archived forecasts for a calendar-selected date with a common scale. On 1,002 eligible nights the archived contrast was +0.01975 \ensuremath{^\circ}C\ensuremath{^2} (HAC standard error 0.16061 \ensuremath{^\circ}C\ensuremath{^2}). The earlier reconstruction yielded a 0.237\% RMSE reduction, compared with 0.262\% for the archive. Agreement of the point directions does not establish equivalence. The winter-minus-summer contrast was 1.2834 \ensuremath{^\circ}C\ensuremath{^2} in the archive and 1.2945 \ensuremath{^\circ}C\ensuremath{^2} in the reconstruction. Source differences and relative loss changes are spatially heterogeneous (Fig. 3).
+
+\subsection*{Error budgets fail before a robust ranking can be tested}
+
+The station replay yielded 17,483 strict matches under the historical 20 km and three-hour rule. Calibration used 519 eligible days from nine platforms and holdout used 167 days from four other platforms in a later period. The summed calibration limits were 2.4015 \ensuremath{^\circ}C. The RMS separation of held products was 3.0660 \ensuremath{^\circ}C. A common latent field cannot fall in the two original balls on held support. Across nine distance and time gates, the required common multiplier for feasibility ranged from 1.272 to 1.626. At the primary gate the corresponding density-ratio lower threshold for scaling alone is 1.630. Neither quantity estimates a shift parameter or validates an enlarged budget (Fig. 5). Portals for Korean instruments were accessible, but yielded no new analysis-ready sequence with independently verified depth, clock, quality control and assimilation status.
+
+In the Phase 3 sensitivity grid, 78 of 624 scenarios were infeasible and all 546 compatible sampling envelopes contained zero. On individual cells, the gap between the feasible radius and the smallest radius allowing a tie varies across the shelf (Fig. 4). An admissibility radius tied mechanically to inter-product RMS is a scenario assumption. It does not calibrate measurement error.
+
+\subsection*{Unobserved cells change the target of inference}
+
+Of 651 cells, 288 contributed no valid night under the scoring rule during 2023--2025. Their fixed area weight was 43.72\%. This is an empirical coverage statement for the archive. Even with exact temperatures on valid observations, constraining missing temperatures only to [\ensuremath{-}3, 35] \ensuremath{^\circ}C gives a full-calendar loss contrast of [\ensuremath{-}17.44, 12.06] \ensuremath{^\circ}C\ensuremath{^2}. The never-scored cells alone account for 18.75 \ensuremath{^\circ}C\ensuremath{^2} of interval width. A smaller box of [\ensuremath{-}2, 32] \ensuremath{^\circ}C still crosses zero. These sensitivities describe leverage of the missing footprint, without identifying either a physical range or the true full-domain ranking.
+
+\subsection*{Overlap and shared errors change daily operating characteristics}
+
+Eight synthetic scenarios each used 1,600 evaluation paths and 1,600 independent null reference paths (Fig. 6). In the persistent null scenario the latent daily autoregression was 0.98, the proxy error autoregression was 0.97 and the two proxy errors had contemporaneous correlation 0.75. Naive intervals declared a winner in 75.31\% of paths. A 29-lag HAC interval reduced this to 15.62\%, a 59-lag interval to 12.12\%, and 91-day batches to 6.25\%. The latter covered in 93.75\% of simulated repeats. The known covariance upper bound withheld a decision in all 1,600 paths. The simulator-calibrated single proxy rule yielded 3.88\% false declarations conditional on the reference draws. Neither the simulator nor its oracle inputs is available for the real archive.
+
+State-dependent observation further changed the contrast. In the specified missing-not-at-random scenario, a 59-lag interval falsely selected the wrong direction in 65.50\% of draws. This is a combined effect of masked support, observation bias and residual sampling error. The Phase 4 monthly simulations give a complementary failure: calibration under a quieter error law drove unequal-radius interval coverage down to 4.20\%, from 85.62\% in the corresponding unshifted case.
+
+\subsection*{A common model pair changes rank across transfer rules}
+
+We fit paired Ridge and ExtraTrees models on the same lagged and seasonal predictors and scored 1,096 OISST target dates in all three regions. The Yellow--Bohai domain has 651 cells. The North Sea and central equatorial Pacific rectangles have 36 and 49 cells, respectively (Fig. 8). On the 30-day nominal horizon, direct-transfer Ridge-minus-tree MSE was +0.205, \ensuremath{-}3.620 and \ensuremath{-}21.740 \ensuremath{^\circ}C\ensuremath{^2} in Yellow--Bohai, North Sea and the Pacific tile. With local historical standardization it was +0.025, +0.144 and +0.268 \ensuremath{^\circ}C\ensuremath{^2}. Local fitting yielded +0.025, +0.247 and \ensuremath{-}0.187 \ensuremath{^\circ}C\ensuremath{^2}. Standardized transfer and local fit coincide in the source region by design.
+
+The common OISST--OSTIA footprint covered 98.16\% of Yellow--Bohai cell-days and all of the two small tiles. On that footprint the standardized Yellow--Bohai comparison moved from +0.014 against OISST to \ensuremath{-}0.120 \ensuremath{^\circ}C\ensuremath{^2} against OSTIA. Both new tiles retained their pooled signs under the product switch for all three transfer rules. Ageing inputs by an additional 16 days and fitting again moved the two direct-transfer contrasts to \ensuremath{-}11.478 and \ensuremath{-}40.466 \ensuremath{^\circ}C\ensuremath{^2}. Large relative differences can accompany substantial absolute error. Across the tiles these are comparisons of archived products during the same three years, with a common modelling protocol and descriptive uncertainty.
+
+\subsection*{Extremes expose a trade-off in interval calibration}
+
+Past-climate-relative monthly anomalies are spatially structured, as is the sign of archived model differences (Fig. 7). On 2025 OISST cell-days, the forecast-anomaly-adaptive interval covered 96.79\% overall at mean width 4.84 \ensuremath{^\circ}C. The fixed comparator covered 97.26\% at 5.22 \ensuremath{^\circ}C. The adaptive mean interval score was 5.35 versus 5.72 for fixed widths. Cold-event coverage dropped from 81.31\% under the fixed interval to 67.39\% under the adaptive interval, and the cold-event interval score worsened from 11.78 to 13.21. Season-only calibration reached 60.92\% during cold events. The gap between all-day and cold-event performance is spatially heterogeneous (Fig. 9). These figures are retrospective conditional scores under OISST labels.
+
+\subsection*{Surface diagnostics constrain physical interpretation}
+
+Near-surface temperature gradients, currents and mixed-layer depth vary substantially across the shelf. In a Yellow Sea subdomain, 306 of 2,443 cells with joint bottom-temperature and density values in August 2024 met a working threshold of bottom temperature \ensuremath{\le}10 \ensuremath{^\circ}C and upper-column density contrast \ensuremath{\ge}1 kg m\ensuremath{{}^{-}}\ensuremath{^3}. The corresponding September count was 237. In August 2024 the subdomain mean centered surface tendency was +0.0448 \ensuremath{^\circ}C d\ensuremath{{}^{-}}\ensuremath{^1} and monthly mean-product horizontal transport was +0.0175 \ensuremath{^\circ}C d\ensuremath{{}^{-}}\ensuremath{^1}. The terms constrain the direction and magnitude of surface changes only. The difference includes vertical exchange, surface flux, unresolved eddy transport, analysis increments and the difference between surface and mixed-layer temperatures.
+
+\section*{Discussion}
+
+Three features decide how to interpret a claimed winner. Product uncertainty must be small in the direction of forecast disagreement. The relevant observations must represent the intended support. Finally, sample variability must be evaluated under dependence appropriate to the lead time and error persistence. The Yellow--Bohai archive illustrates failures at each step. The proxy RMS limits do not pass a necessary holdout check. Missing cells give a large admissible interval. In a daily synthetic experiment, correcting only the nominal forecast-overlap lag does not handle persistent measurement errors.
+
+Standardized feature transfer changed both out-of-domain point rankings, while changing the verification product moved a small within-domain contrast through zero. The former contrasts are larger, but standardized transfer uses local history and the source and target comparison periods overlap. These are small fixed geographic tiles and we examined earlier Phase 4 results in both. The analysis also lacks a station-based test of absolute calibration outside Yellow--Bohai. Region-level product differences can reflect physical differences, coverage and the analysis systems themselves.
+
+A limitation of this framework is that physical limits and observational residual constraints carry the scientific burden. A common-mode temperature error can remain invisible even with complete overlap and tiny product differences. A flexible forecast-anomaly interval improved aggregate score while worsening cold-event reliability. Thickness and near-surface stratification are reanalysis diagnostics. Covariance uncertainty likewise remains substantial: 71 of 72 historical mixed-kernel fits hit parameter bounds even though held-fold prediction errors were lower on average. A phase-appropriate result is a conditional ranking, qualified by the calibration, target support and information that can be established.
+
+\section*{Methods}
+
+\subsection*{Observations and historical forecasts}
+
+We used NOAA daily 0.25\ensuremath{^\circ} OISST v2.1 [5], RSS AMSR2 v8.2 descending-night retrievals, 0.05\ensuremath{^\circ} OSTIA REP foundation SST [6], and NOAA iQuam v2.10 platform observations. The phase-specific manifest records versions, time coordinates, sources, byte hashes and failed acquisitions. The Yellow--Bohai footprint and historical screen were inherited: valid night temperature and time, exclusion flags for ice, coast, land and no observations, and at least 20 cells per score day. Calendar-day means use normalized cosine-latitude weights over the valid cells. Dates carry equal weight. Full-domain sensitivity instead fixes all day-cell weights before observing the masks. Area renormalization on available cells changes the estimand.
+
+The frozen historical archive contains 30-day ExtraTrees, EOF--AR and VAR predictions. We matched the archive to the historical SHA-256 records. The documented reconstruction trained in 2010--2019, selected in 2020--2021 and calibrated in 2022. We recovered three byte-matched historical objects, including a tree file and a separate East China Sea archive. Previously explored East China Sea AR results are reported in the supplement for context and use a different model pair.
+
+\subsection*{Platform matching and ranking inference}
+
+Strict iQuam matching uses valid night records, level-five quality flags, the historical platform-type filter and spherical distance. We average within platform-day, then within day and across dates. The spatial and time sensitivity grid spans 10, 20 and 30 km and 0.5, 1 and 3 hours. Stage 4 calibration used 30-day circular blocks, 1,999 replicates and a one-sided 98.75th-percentile limit per product. Joint external transport is an assumption. Figure 5 separately displays sample calibration and holdout distances. The archive paired p-value uses a Bartlett HAC standard error with 59 lags. Region-level descriptive intervals use 4,999 circular 60-day block resamples with seed 51731. No cellwise multiplicity-adjusted claim is attached to the maps.
+
+\subsection*{Daily generator and comparisons}
+
+The simulation uses 1,096 dates and six equal-weight cells at 40 km spacing. The spatial innovation correlation is exponential with 100 km scale. Latent anomalies are AR(1), and predictions use only the latent state 30 days earlier and a shared known seasonal component. Two offsets around the common predictor yield an exact population squared-error differential. The two errors combine persistent shared and independent innovations. Several scenarios impose bias, Student t shocks, state-dependent selection or a permanent coverage gap. The same support is used for the two simulated products and the empirical contrast. Full-domain truth remains available for scoring. Wilson binomial intervals quantify Monte Carlo uncertainty conditional on each reused null-reference threshold. Supplementary Note 3 gives the finite-sample variance expression and the null-reference assumptions.
+
+\subsection*{Common transfer protocol}
+
+For each region we train on 2019--2021 and use 2023--2025 as evaluation years. The target predictors are three OISST lagged fields (30, 37 and 60 days) and sine and cosine of calendar phase. The 16-day ageing arm shifts all three lags. Source and local models subsample at most 20,000 ordered cell-day feature rows after a common 76-day initial exclusion. Ridge penalty is 1, and ExtraTrees uses 64 trees, minimum leaf size 20 and seed 41602. Direct transfer uses source raw temperatures and target lag inputs. Scaled transfer uses source-standardized fitted models and target means and standard deviations estimated from the target's training years. Local fits estimate both models in each region. Both products are sampled at matching cells for paired product-switch contrasts.
+
+\subsection*{Intervals, climatology and ocean dynamics}
+
+Day-of-year SST thresholds use an 11-day pool and 31-day circular smoothing over 1991--2020 [7]. Episodes comprise at least five days beyond the 10th or 90th percentile, with gaps up to two days merged between qualifying runs. OISST is used for event labels. Forecast-anomaly scaling uses only 2023 to estimate per-cell absolute error scale and season-by-forecast-anomaly factors. The 2024 absolute residual rank sets interval radii, then 2025 provides the follow-up evaluation. Width and the 95\% interval score [8] are reported jointly with coverage. Serial dependence and dataset reuse limit formal coverage interpretation.
+
+GLORYS12V1 monthly potential temperature, salinity and currents [9] give a near-surface gradient and \ensuremath{-}u\textperiodcentered{}\ensuremath{\nabla}T on the native 1/12\ensuremath{^\circ} grid. The application uses decoded depth coordinates at approximately 0.49 and 29.44 m. Density contrast is TEOS-10 sigma\ensuremath{_0}, deep minus shallow. The centered storage proxy uses adjacent monthly fields and actual day spacing. Bathymetry uses a two-arcminute sample of ETOPO1. Masked cells are retained. A residual-equivalent flux is shown in the supplement only and uses fixed density and heat capacity times monthly mixed-layer depth. It has no independent surface-flux measurement.
+
+\subsection*{Availability at issue time}
+
+Training and scoring were conducted on archives. File dates describe nominal analyses rather than first access. Historical OISST preliminary and final runs have distinct schedules. Final bias correction may use subsequent observations, and an inherited snapshot found final file modification lags from 15.64 to 29.64 days. Ageing is a sensitivity analysis with no claim of lead-time integrity. Establishing operational performance requires issue-time file vintages, recorded input receipts and independent forecast timestamps.
+
+\section*{Conclusions}
+
+A forecast ranking becomes defensible when calibrated observation constraints are compatible on the intended support and the resulting uncertainty interval lies on one side of zero. The historical Yellow--Bohai comparison does not cross that evidentiary threshold. Daily simulations show why overlap and shared observational errors can produce decisive yet wrong tests. Geographic experiments show that training domain and standardization change the direction of comparative skill even under a fixed model family. The results support publishing the contrast, the observation support, the calibration check and the conditions under which a directional claim is possible.
+
+\section*{Data and Code Availability}
+
+Source product versions, GDAC and portal attempts, data hashes and acquisition endpoints are recorded in the data manifest and the previous phase's catalog. The analysis, generated summaries, simulation configurations, manuscript and figure scripts are in the research/phase-05-manuscript branch of github.com/Joao-Ray/yellow-sea-sst-stochastic-modeling. The figure source arrays and final formats accompany the delivery package. Historical byte-matched forecast and model objects were accessed from the research archive. Independent public regeneration of those exact original bytes requires access to that archive. Use provider terms for RSS, Copernicus Marine and other source products. A preservation DOI and independent release-vintage archive are still pending.
+
+\clearpage
+
+\section*{References}
+
+1. Diebold, F. X. \& Mariano, R. S. Comparing predictive accuracy. Journal of Business \& Economic Statistics 13, 253--263 (1995). doi:10.1080/07350015.1995.10524599.
+
+2. Patton, A. J. Volatility forecast comparison using imperfect volatility proxies. Journal of Econometrics 160, 246--256 (2011). doi:10.1016/j.jeconom.2010.03.034.
+
+3. Hoga, Y. \& Dimitriadis, T. On testing equal conditional predictive ability under measurement error. Journal of Business \& Economic Statistics 41, 364--376 (2023). doi:10.1080/07350015.2021.2021923.
+
+4. Buccheri, G., Ren\`{o}, R. \& Vocalelli, G. Taking advantage of biased proxies for forecast evaluation. Journal of Econometrics 251, 106068 (2025). doi:10.1016/j.jeconom.2025.106068.
+
+5. Huang, B. et al. Improvements of the Daily Optimum Interpolation Sea Surface Temperature (DOISST) Version 2.1. Journal of Climate 34, 2923--2939 (2021). doi:10.1175/JCLI-D-20-0166.1.
+
+6. Donlon, C. J. et al. The Operational Sea Surface Temperature and Sea Ice Analysis (OSTIA) system. Remote Sensing of Environment 116, 140--158 (2012). doi:10.1016/j.rse.2010.10.017.
+
+7. Hobday, A. J. et al. A hierarchical approach to defining marine heatwaves. Progress in Oceanography 141, 227--238 (2016). doi:10.1016/j.pocean.2015.12.014.
+
+8. Gneiting, T. \& Raftery, A. E. Strictly proper scoring rules, prediction, and estimation. Journal of the American Statistical Association 102, 359--378 (2007). doi:10.1198/016214506000001437.
+
+9. Copernicus Marine Service. Global Ocean Physics Reanalysis. GLORYS12V1. doi:10.48670/moi-00021. OSTIA REP. doi:10.48670/moi-00168.
+
+10. Manski, C. F. Partial identification with missing data: concepts and findings. International Journal of Approximate Reasoning 39, 151--165 (2005). doi:10.1016/j.ijar.2004.10.006.
+\clearpage
+\section*{Figure 1}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_1.pdf}\end{center}
+{\small Native observational and reanalysis fields for August 2024. a, OSTIA foundation SST on 15 August, 0.05\ensuremath{^\circ}. b, ETOPO1 elevation transformed to water depth, sampled every two arcminutes. c--f, native GLORYS12 monthly fields, 1/12\ensuremath{^\circ}. Arrows show 0.49 m currents and contours mark selected isotherms, isobaths, mixed-layer depths and density contrasts. Missing tiles remain grey.}
+\clearpage
+\section*{Figure 2}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_2.pdf}\end{center}
+{\small Historical predictions for 15 August 2024 on the original quarter-degree mesh. a, OISST. b--d, frozen 30-day EOF--AR, ExtraTrees and VAR. e--g, corresponding departures from the analysis. h, ExtraTrees minus EOF--AR. The date was fixed by a calendar rule in Phase 4.}
+\clearpage
+\section*{Figure 3}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_3.pdf}\end{center}
+{\small Product-dependent verification on triple support. a--c, mean OISST, RSS AMSR2 descending-night and nearest OSTIA temperatures for common cell-days, 2023--2025. d--e, mean paired product differences. f, change in EOF--AR minus ExtraTrees MSE from OISST to RSS, evaluated only where all three are present. Cells with fewer than 30 common days are masked.}
+\clearpage
+\section*{Figure 4}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_4.pdf}\end{center}
+{\small Cellwise partial-identification thresholds on night support. a, minimum common radius allowing simultaneous fit; b, minimum radius permitting a tie; c, their difference; d--f, conditional endpoints and width at radius 0.55 of local inter-product RMS. This radius is an explicit sensitivity value. It was not estimated from the station data. The maps omit sampling uncertainty.}
+\clearpage
+\section*{Figure 5}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_5.pdf}\end{center}
+{\small Station-proxy discrepancy and coverage. a, fraction of eligible days for each fixed cell. b, calibration and held-out RMS discrepancies, with the two one-sided calibration limits. c, comparison between their sum and the measured product distance on the holdout. Platform and year change together in the split.}
+\clearpage
+\section*{Figure 6}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_6.pdf}\end{center}
+{\small Daily Monte Carlo operating characteristics. Panels show population coverage, false declarations, correct declarations and abstention, in percent. Means use 1,600 independent test paths per scenario. The two null-reference methods use independent threshold paths and known generators. The variance-plus-bias option requires complete support and known population bounds. Dots indicate inapplicable combinations.}
+\clearpage
+\section*{Figure 7}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_7.pdf}\end{center}
+{\small Calendar-month mean OISST anomalies during 2023--2025 relative to 1991--2020. Thin contours trace zero archived EOF--AR minus ExtraTrees MSE contrast on the 0.25\ensuremath{^\circ} mask. Panel labels give the fixed area fraction with lower ExtraTrees MSE. These signs are descriptive.}
+\clearpage
+\section*{Figure 8}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_8.pdf}\end{center}
+{\small Common comparison under geographic transfer. Rows show the Yellow--Bohai source and North Sea and equatorial Pacific tiles. Columns give direct raw transfer, source fits using local training-history scaling, and local refits. The direct column uses a wider symmetric display range. Positive MSE contrast favours ExtraTrees. All maps use 0.25\ensuremath{^\circ} centres.}
+\clearpage
+\section*{Figure 9}
+\begin{center}\includegraphics[width=\textwidth,height=.70\textheight,keepaspectratio]{figures/Figure_9.pdf}\end{center}
+{\small Extremes and interval performance during 2025. a--b, fractions of days in OISST cold or warm events. c, mean width for forecast-anomaly-adaptive intervals. d--f, empirical cold-event coverage under the fixed, seasonal and adaptive intervals. At least five cold days are required for the conditional coverage maps.}\end{document}

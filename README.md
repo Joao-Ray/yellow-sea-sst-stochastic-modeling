@@ -1,22 +1,35 @@
 # Yellow Sea SST Stochastic Modeling
 
-A reproducible research project for studying Yellow Sea sea-surface-temperature
-(SST) anomalies with stochastic-process and statistical-learning methods.
+This project studies daily sea surface temperature (SST) forecasts in the Yellow–Bohai Sea and asks when a ranking is supported under observation error, incomplete spatial coverage and temporal dependence.
 
-## Latest manuscript
+## Latest manuscript and results
 
-[December 16, 2026 figure-revision draft](paper/README.md) — extracted text available; original PDF and figures not included in this commit.
+*When Can We Trust Ocean Forecast Rankings? Evidence from Multi-source Observations, Statistical Dependence and Geographic Transfer*
 
-## Research question
+[Manuscript PDF](reproducibility/phase_05_manuscript/Manuscript.pdf) · [Editable Word](reproducibility/phase_05_manuscript/Manuscript.docx) · [Supplement](reproducibility/phase_05_manuscript/Supplement.pdf) · [中文总结](reproducibility/phase_05_manuscript/SUMMARY_ZH.md)
 
-How predictable are daily Yellow Sea SST anomalies from their own temporal
-history, and which stochastic or statistical models describe their persistence,
-variability, and forecast uncertainty without overstating the available
-evidence?
+[Results and code](reproducibility/phase_05_manuscript/) · [Figures in PDF, SVG and 600 dpi PNG](reproducibility/phase_05_manuscript/figures/) · [Figure arrays and credits](reproducibility/phase_05_manuscript/source_data/) · [Evidence matrix](reproducibility/phase_05_manuscript/EVIDENCE_MATRIX.csv)
 
-The original Phase 1 implementation establishes the data pipeline, exploratory workflow and persistence baseline. A December 2026 research draft is now available in text form; its broader experiments are not yet reproducible from the Phase 1 code.
+The Phase 5 experiments are retrospective. On 1,002 common nighttime dates, the archived ExtraTrees forecasts reduced RMSE against nighttime AMSR2 by 0.262% relative to EOF–AR, with paired HAC p = 0.902. On the held-platform sample, the 3.066 °C inter-product RMS distance exceeded the sum of the two error limits, 2.401 °C. The report also records the effects of daily dependence, geographic transfer and interval recalibration, including failures and abstentions.
 
-## Data source
+## Research record
+
+| Phase | Research record |
+| --- | --- |
+| [1 · Asset audit](reproducibility/phase_01_audit/) | Historical inputs and forecasts, replay checks and limitations |
+| [2 · Theory](reproducibility/phase_02_theory/) | Partial-identification geometry, proofs, and exploratory tests |
+| [3 · Empirical analysis](reproducibility/phase_03_empirical/) | Station holdouts, multivariate error limits, missing support and the frozen prospective protocol |
+| [4 · Validation](reproducibility/phase_04_validation/) | Frozen forecast validation, monthly simulations, native-grid diagnostics and two geographic case studies |
+| [5 · Manuscript](reproducibility/phase_05_manuscript/) | Daily simulations, common regional comparisons, statistical proof appendix, nine figures and twelve internal review passes |
+| [6 · Plan](reproducibility/phase_05_manuscript/PHASE_06_PLAN.md) | Prospective forecast vintages, independent reference measurements and further validation |
+
+The [historical December 2026 draft transcription](paper/README.md) is available for provenance. The [Phase 5 supplement](reproducibility/phase_05_manuscript/Supplement.pdf) records the unresolved limits on station calibration, historical issue times, and mixed-layer budget closure.
+
+## Data and reproduction
+
+The [Phase 5 inventory](reproducibility/phase_05_manuscript/DATA_MANIFEST.csv) records source endpoints and hashes. The [figure-data guide](reproducibility/phase_05_manuscript/source_data/README.md) describes the published plotting arrays, their checksums, and provider attribution. Full reconstruction also requires provider inputs and access to the historical forecast archive. The [Phase 4 reproducibility report](reproducibility/phase_04_validation/REPRODUCIBILITY_REPORT.md) describes the required inputs.
+
+### NOAA OISST source
 
 The project uses the NOAA/NCEI 1/4-degree Daily Optimum Interpolation Sea
 Surface Temperature (OISST), Version 2.1, AVHRR-only product. NOAA describes it
@@ -31,8 +44,7 @@ near-real-time preliminary files after NOAA's production delay.
 - Banzon et al. (2016), [A long-term record of blended satellite and in situ sea-surface temperature for climate monitoring, modeling and environmental studies](https://doi.org/10.5194/essd-8-165-2016)
 - Huang et al. (2021), [Improvements of the Daily Optimum Interpolation Sea Surface Temperature (DOISST) Version 2.1](https://doi.org/10.1175/JCLI-D-20-0166.1)
 
-Downloaded NOAA files and all derived data are excluded from version control.
-Users must comply with NOAA's terms and cite the dataset in resulting work.
+Raw provider downloads and serialized models are excluded from version control. Reuse the published plotting data under the [applicable provider terms](reproducibility/phase_05_manuscript/source_data/README.md).
 
 ## Project structure
 
@@ -43,10 +55,11 @@ src/models/              Forecast baselines (Phase 1: persistence only)
 src/evaluation/          Forecast metrics
 notebooks/               Reproducible exploration notebooks
 tests/                   Unit tests for core transformations
-paper/                   Research draft and manuscript notes
+paper/                   Historical manuscript and provenance notes
+reproducibility/         Research phases, reports, results and figure data
 ```
 
-## Reproduction
+## Original persistence baseline
 
 Python 3.11 is recommended. Commands below are run from the repository root.
 
@@ -97,9 +110,3 @@ Run the test suite without downloading NOAA data:
 ```bash
 python -m pytest
 ```
-
-## Current status
-
-**Code: Phase 1; manuscript: December 2026 research draft.** Repository scaffolding, NOAA download tooling, preprocessing,
-exploratory analysis, a persistence baseline, and unit tests are included.
-No observational datasets, fitted AR/OU/XGBoost models or corresponding experiment outputs are committed with this update. The draft reports retrospective comparisons; operational forecasts and independent reproducibility are not established by the current repository.

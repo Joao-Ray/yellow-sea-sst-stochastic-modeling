@@ -1,0 +1,2 @@
+/Users/jr/Documents/Codex/2026-12-16/files-pasted-by-the-user-phase/outputs/yellow-sea-sst-stochastic-modeling/reproducibility/phase_05_manuscript/scripts/empirical.py:104: RuntimeWarning: Mean of empty slice
+  maps[key.replace("/","_")+"_"+nm] = v if nm in {"lat","lon"} else np.nanmean(v,0)

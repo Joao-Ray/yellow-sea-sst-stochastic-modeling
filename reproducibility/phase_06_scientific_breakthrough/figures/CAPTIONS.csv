@@ -1,0 +1,9 @@
+figure,source,caption
+1,anchor_holdouts.csv; empirical_diagram.csv,Nighttime iQuam-matched samples and reconstructed Yellow–Bohai 30-day contrasts. The radii are required thresholds for a common field. The right panel uses only observed support.
+2,state_prediction.csv; state_daily.csv,Predicted daily change in the Tree–EOF margin when changing from OISST to nighttime AMSR2. Training 2023–24. Testing 333 common nights in 2025 or respective geographic subsets. Physical fields are retrospective.
+3,latent_models.csv; synthetic_budget.csv,"Synthetic latent truth, 1,200 fields per law. No ocean estimate of latent truth is plotted. Anchors in this experiment have simulated, independent and known error."
+4,phase_diagram.csv,"Synthetic design slices, 1,000 Gaussian draws per condition. Other fixed settings are 180 km spatial scale, 0.75 cross-product error correlation and the specified stratified bias. Text labels report correct declarations. Budget feasibility uses the separate temperature-scale scenario described in the manuscript."
+5,heat_budget.csv,34 months. GLORYS surface change and transport plus NCEP/NCAR regional flux divided by GLORYS mixed-layer thickness. Shading varies flux by ±20 W m⁻² and thickness by ±20%. No vertical closure.
+6,cross_region.csv; region_daily.csv,"Two geographic holdouts, 36 cells and 1,096 matched calendar days per tile. Test intervals are retrospective individual intervals from 60-day circular blocks. The primary two-tile Holm-adjusted p values are reported in the source table."
+7,extreme_intervals.csv; extreme_daily.csv,"Archived, 46-day input age. Event climatology and cold-cell counts are recorded in the source table. Calendar block percentile intervals include whole spatial fields."
+8,network.csv; network_layout.csv,"Synthetic network comparison. Every layout costs 30 observation units. Random averages 30 layouts. Process shifts combine slower decay, greater shared error and an offset."

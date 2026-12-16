@@ -1,0 +1,2 @@
+station,public_wmo,latitude,longitude,depth_m,rows,valid_temperature,qc_1_or_2,minimum_temp,maximum_temp,time_start,time_end,assimilation_exclusion,license
+0n140w,51311,0.0,220.0,1,1096,451,451,23.260988,28.082369,2023-01-01T12:00:00Z,2025-12-31T12:00:00Z,unknown,NOAA PMEL acknowledgement requested

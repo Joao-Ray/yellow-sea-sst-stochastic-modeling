@@ -1,0 +1,6 @@
+state_prediction 12
+state_daily 1095
+Calendar minus state MSE 60d interval [0.00894971 0.07770029]
+Anchor columns: ['km', 'h', 'split', 'records', 'days', 'platforms', 'O', 'A', 'R', 'upperO', 'upperA']
+heat_budget 92
+heat budget median |residual| 0.14098825564200668 Spearman raw 0.4814362108479755 season-centred -0.1981665393430099

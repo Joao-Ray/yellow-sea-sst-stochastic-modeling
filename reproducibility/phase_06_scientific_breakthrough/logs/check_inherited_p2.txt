@@ -1,0 +1,5 @@
+18 paired contrasts, identities, tie radii and counts OK
+24 rank distributions doubly stochastic
+rho 0.99999999 numeric 4.501581594595905e-05 analytic 4.5015815958465306e-05
+rho -0.99999999 numeric 0.9999549841840539 analytic 0.9999549841840416
+covariance counts, PSD checks and figure decoding OK

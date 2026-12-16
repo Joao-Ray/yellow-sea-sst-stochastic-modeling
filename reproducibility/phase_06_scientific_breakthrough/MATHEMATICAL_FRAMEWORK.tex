@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\title{Physical state, observation support and directional SST uncertainty}
+\author{Supplement to the Phase 6 research manuscript}
+\date{}
+\begin{document}
+\maketitle
+\paragraph{Target.}
+Use weights $w_i$ on a fixed domain of cell-days, with $\sum_i w_i=1$.
+The target $T$ is a specified near-surface temperature. A distinguishable mixed-layer mean $T_m$ appears in the energy budget. The observation operator $H_j$ changes depth, space, time and support.
+Let $g=B-A$ for forecasts $A$ and $B$. Their finite weighted paired margin is
+\[
+ D(T)=\|B-T\|_w^2-\|A-T\|_w^2
+      =c-2\langle g,T\rangle_w.
+\]
+A positive value favours $A$. On fixed common support $D(Y_2)-D(Y_1)=2\langle g,Y_1-Y_2\rangle_w$. Scoring at different masks changes the support and weights. Independence of products is unnecessary for the identity.
+\paragraph{State and observation layer.}
+For known state $Z$ and target space, represent
+\[
+ Y_j=H_jT+b_j(Z)+a_j(Z,S_j)+d_j(Z,z_j)+\tau_j(Z,t_j)+L_j U+\epsilon_j.
+\]
+Here $b$ is calibration offset, $a$ spatial representativeness error, $d$ a depth term, $\tau$ time mismatch, $U$ a shared input error and $\epsilon$ a product-specific residual. A separate mask process can depend on $Z,T$ and $\epsilon$. The terms depend on how $H_j$ is defined. Do not count a depth conversion both in $H_j$ and $d_j$. The observational likelihood is invariant to moving any vector $h$ from the bias into $T$ via $T\mapsto T+h$, $b_j\mapsto b_j-H_jh$. Without independent constraints the issue is structural. GP or state-space regularisation and priors can select a member of this equivalence class.
+\paragraph{State conditioning and signs.}
+Partition observed support into disjoint states $k$, of fixed masses $p_k$, with conditional norm $\|\cdot\|_k$ on each. Write $G_k=\|g\|_k$, $R_k=\|Y_1-Y_2\|_k$, and $d_{jk}=D_k(Y_j)$. Independent restrictions across states permit Minkowski summation of state intervals. Covariance between scores in states may matter for inference even when deterministic sets factor. A joint temperature dynamics constraint or a common budget can couple the optimization. General intervals may then be found by second-order cone optimization.
+\paragraph{Dimensionless quantities.}
+For one state with $G,R>0$, use $d_j/(2GR)$, $r_j/R$ and $r_{tie}/R$. Compatibility is $r_1/R+r_2/R\ge1$ on common support. For comparison across regimes, a signed contrast divided by a justified projected error plus sampling radius gives a signal-to-uncertainty ratio, whose magnitude above one clears zero for that specified interval. Neither $R$ nor that ratio calibrates error. If $R=0$, divide by a physical scale or leave the ratio undefined. For independent product errors of equal variance, pooling reduces variance by two. With correlation $\rho$, the relative variance is $(1+\rho)/2$, reaching one as $\rho\to1$. Shared bias remains.
+\paragraph{Heat budget.}
+A slab approximation with $H>0$ uses
+\[
+ \partial_t T_m+\bar{\mathbf u}_m\cdot\nabla T_m
+ = \frac{Q_{net}-Q_{sw}(-H)}{\rho C_p H}
+ +\frac{w_e}{H}(T_b-T_m)+\mathcal V+\mathcal R ,
+\]
+where $Q_{sw}(-H)$ is penetrative radiation below the layer, $w_e$ entrainment velocity for the chosen moving layer convention, $T_b$ temperature below the layer, $\mathcal V$ unresolved mixing/flux and $\mathcal R$ further transport, discretization and analysis increments. The available diagnostics use monthly surface storage, surface velocity and area-mean flux. These are proxies for only some terms. Free boundary and flux signs require a documented depth convention. $\overline{u\nabla T}$ and $\bar{u}\nabla\bar T$ can differ. The data do not close this equation.
+\paragraph{Implementations.}
+The empirical application preserves the previous physical model pair and reports observed support. A Gaussian illustrative design uses a separable or nonstationary covariance and an explicitly shared residual. It checks recovery against generated truth. A sampling phase diagram varies coverage, temporal persistence, spatial length, cross-product correlation, effect size and a state-dependent bias. Regime labels refer to the simulated bounds. No assumption in this file turns a retrospective product margin into a latent observational confirmation.
+\end{document}

@@ -1,0 +1,23 @@
+{
+ "version":1,"seed":41602,"batch":100,"cells":8,"spacing_km":40,
+ "time":"12 monthly verification snapshots per year; monthly AR; horizon sets signal SD only",
+ "target":"unconditional full-domain D(B)-D(A); equal space-time, model separation g=0.5. Auxiliary realized full D. Under null any declaration is wrong.",
+ "budgets":"independent 36-snapshot calibration. RMS squared plus 2.24 naive SE; joint row uses calendar-year t bounds for margins and lower distance plus same estimated budgets, approximate. Failed calibration multiplies errors on calibration sample by 0.35. Full MNAR row adds missing uncertainty from bounded anomaly, only on tanh runs.",
+ "rates":"Wilson 95, MCSE; incompatibility separate. Compare same-size two-sided tests via separate 2000 null paths per scenario with conservative order statistic and identical nuisance, not available empirically. Report all outcomes. No certification from MC.",
+ "columns":["id","years","phi","km","corr","sigma","cover","mask","noise","delta","h","bias","cal","reps"],
+ "scenarios":[
+ ["null",3,0,10,0,0.1,1,"MCAR","normal",0,1,0,1,5000],
+ ["serial",3,0.95,300,0.8,0.5,1,"MCAR","normal",0,30,0,1,5000],
+ ["biased",3,0.6,100,0.8,0.3,0.7,"MAR","normal",0,7,0.2,1,5000],
+ ["lost",3,0.85,600,-0.8,1,0.3,"MNAR","bounded",0,30,0.1,1,5000],
+ ["zero",3,0.3,30,0.3,0.3,0.5,"zero","bounded",0.1,7,0,1,5000],
+ ["good",3,0.3,30,-0.8,0.1,1,"MCAR","normal",0.3,1,0,1,5000],
+ ["weak",3,0.6,100,0,0.5,0.5,"MCAR","normal",0.1,30,0,1,5000],
+ ["shift",3,0.6,100,0.8,0.3,0.7,"MAR","normal",0.1,7,0.35,0.35,5000],
+ ["heavy",3,0.85,100,-0.8,1,0.3,"MNAR","t5",-0.1,7,-0.1,1,5000],
+ ["sparse",3,0.95,600,0.8,2,0.1,"MCAR","mixture",-0.3,30,0.2,1,5000],
+ ["decade",10,0.95,300,0.8,0.5,1,"MCAR","normal",0,30,0,1,5000],
+ ["long",30,0.95,300,0.8,0.5,1,"MCAR","normal",0,30,0,1,5000],
+ ["control",3,0.6,100,0.8,0.3,0.7,"MAR","normal",0.1,7,0.35,1,5000],
+ ["zero_full",3,0.3,30,0.3,0.3,1,"MCAR","bounded",0.1,7,0,1,5000]
+ ]}

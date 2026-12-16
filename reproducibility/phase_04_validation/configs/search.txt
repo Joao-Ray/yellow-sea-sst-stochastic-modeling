@@ -1,0 +1,19 @@
+2026-12-16 single-reader web scoping supplement to ../phase_02_theory/logs/search.csv
+"Taking advantage of biased proxies" Buccheri pdf Renò SST working paper
+"Taking advantage of biased proxies" filetype:pdf sea surface temperature vocalelli 2025
+"Taking advantage of biased proxies" site:hal.science OR site:arxiv.org OR site:researchgate.net
+forecast comparison proxy robustness Patton Hoga Dimitriadis measurement error forecast loss robust ranking
+model confidence set Hansen Lunde Nason simultaneous inference rankings Mogstad
+intersection of balls support function trust region ball optimization smallest enclosing ball weighted Euclidean 1 center
+Manski missing data partial identification bounds Imbens confidence intervals moment inequalities
+spatio temporal covariance Zhang Matern inconsistent estimation fixed domain
+DRO Wasserstein robust optimization forecasting Esfahani Kuhn
+weighted Euclidean 1-center smallest enclosing ball constrained center hyperplane optimization Megiddo
+linear optimization over intersection of balls ellipsoids convex optimization duality minimum enclosing ball constrained center hyperplane
+concentration dependent beta mixing independent blocks Yu 1994
+"10.1029/2025MS005424" Figure 1
+site:ncei.noaa.gov OISST preliminary final 15 days centered bias 7 day
+site:podaac.jpl.nasa.gov GHRSST VIIRS L2P 750 SST 0.75
+"marine heatwaves" climatology day-of-year 11 31 window Hobday definition 5 days 2 day gaps
+ocean mixed layer budget advection entrainment heat flux residual horizontal SST depth journal
+Yellow Sea cold water mass 10 C bottom summer stratification

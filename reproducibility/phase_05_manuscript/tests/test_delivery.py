@@ -59,9 +59,9 @@ def test_plate_formats_and_figure_arrays():
             assert abs(img.info["dpi"][0] - 600) < 0.2
             img.verify()
         src = Path(f"source_data/Figure_{i}.npz")
-        if src.exists():
-            with np.load(src, allow_pickle=False) as arrays:
-                assert len(arrays.files) > 0
+        with np.load(src, allow_pickle=False) as arrays:
+            assert arrays.files
+            assert all(arrays[key].dtype.kind in "biufc" for key in arrays.files)
 
 
 def test_evidence_paths():

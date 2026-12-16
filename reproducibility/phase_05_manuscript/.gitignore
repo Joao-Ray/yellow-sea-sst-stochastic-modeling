@@ -1,3 +1,4 @@
 /source_data/*.npz
+!/source_data/Figure_[1-9].npz
 /Manuscript.log
 /Supplement.log

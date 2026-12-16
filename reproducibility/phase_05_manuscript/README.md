@@ -2,13 +2,13 @@
 
 [Manuscript](Manuscript.pdf) · [Editable Word](Manuscript.docx) · [Supplement](Supplement.pdf) · [Protocol](PROTOCOL.md) · [Evidence matrix](EVIDENCE_MATRIX.csv) · [中文总结](SUMMARY_ZH.md)
 
-Phase 5 follows Phase 4 GitHub commit 6b52237397ad11e11087a8dc74cfabe4e554c7ba. The published branch is rooted in that commit. The local checkout inherited the corresponding identical Phase 4 tree under the local commit metadata.
+Phase 5 follows [Phase 4](../phase_04_validation/) at commit `6b52237397ad11e11087a8dc74cfabe4e554c7ba`. Earlier phases and the [frozen prospective protocol](../phase_03_empirical/PROSPECTIVE_PROTOCOL.json) are retained in the research record.
 
 | Directory or file | Contents |
 |---|---|
-| results/ | All calculated Phase 5 summaries and design |
-| figures/ | Nine map and statistical plates in three formats |
-| source_data/ | Numeric plotting arrays in the local delivery |
+| [results/](results/) | Phase 5 summaries and simulation design |
+| [figures/](figures/) | Nine map and statistical plates in PDF, SVG and 600 dpi PNG |
+| [source_data/](source_data/) | Nine numeric plotting arrays, SHA-256 checksums and provider attribution |
 | DATA_MANIFEST.csv | Online source log and byte hashes. See Phase 4 and Phase 3 for the historical archive |
 | SCIENTIFIC_AUDIT.md | Boundaries of the empirical and mathematical claims |
 | REVIEW_LOG.md | Twelve internal review passes |

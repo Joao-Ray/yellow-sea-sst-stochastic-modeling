@@ -1,0 +1,13 @@
+status
+undecided    270
+conflict      18
+Name: count, dtype: int64 3.1308289294429414e-14
+ era  h               pair  block    r  critical    r_min    r_tie  dual_gap     lower    upper    status
+2026 30 SelectedRegionalAP     30 0.80  2.413758 1.044664 1.050285       0.0       NaN      NaN  conflict
+2026 30 SelectedRegionalAP     30 0.90  2.413758 1.044664 1.050285       0.0 -0.849866 0.657516 undecided
+2026 30 SelectedRegionalAP     30 1.00  2.413758 1.044664 1.050285       0.0 -1.086647 0.890730 undecided
+2026 30 SelectedRegionalAP     30 1.05  2.413758 1.044664 1.050285       0.0 -1.182738 0.985375 undecided
+2026 30 SelectedRegionalAP     30 1.10  2.413758 1.044664 1.050285       0.0 -1.271338 1.072641 undecided
+2026 30 SelectedRegionalAP     30 1.20  2.413758 1.044664 1.050285       0.0 -1.434126 1.232977 undecided
+2026 30 SelectedRegionalAP     30 1.50  2.413758 1.044664 1.050285       0.0 -1.864171 1.656546 undecided
+2026 30 SelectedRegionalAP     30 2.00  2.413758 1.044664 1.050285       0.0 -2.504441 2.287174 undecided

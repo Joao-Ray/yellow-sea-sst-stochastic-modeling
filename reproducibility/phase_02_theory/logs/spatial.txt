@@ -1,0 +1,18 @@
+  season   part       n    zero  less30  median  maximum
+0    JJA  cells     651     304     338    13.0    173.0
+1    JJA  pairs  211575  153887  163058     0.0    165.0
+2    DJF  cells     651     294     336    15.0    189.0
+3    DJF  pairs  211575  151624  162934     0.0    186.0
+season field   kernel  mixed  train   year   east  variance  nugget    scale    phi   sill   scale2   phi2  sill2  edge  min_eigen
+   JJA   O-A      exp  False 0.0798 0.1187 0.0881    2.2449  0.7859 295.3890 0.2530 1.4589      NaN    NaN    NaN False     0.8368
+   JJA   O-A      exp   True 0.0542 0.0839 0.0851    2.2449  0.5564 988.7560 0.9477 0.3618 157.0317 0.0000 1.3267  True     0.6471
+   JJA   O-A    gauss  False 0.0857 0.1208 0.0940    2.2449  1.1917 417.3417 0.2630 1.0532      NaN    NaN    NaN False     1.1917
+   JJA   O-A    gauss   True 0.0722 0.1069 0.0845    2.2449  0.8620  87.3092 0.9330 0.5746 529.0575 0.1274 0.8083 False     0.8620
+   JJA   O-A matern32  False 0.0831 0.1203 0.0906    2.2449  1.0561 292.9363 0.2567 1.1888      NaN    NaN    NaN False     1.0563
+   JJA   O-A matern32   True 0.0562 0.0824 0.0846    2.2449  0.7530 773.9679 0.9437 0.3511 131.5436 0.0000 1.1408  True     0.7548
+   DJF   O-A      exp  False 0.0577 0.4371 0.1928    1.8459  0.1259  86.2001 0.0731 1.7200      NaN    NaN    NaN False     0.3305
+   DJF   O-A      exp   True 0.0551 0.4391 0.1910    1.8459  0.0000  55.6649 0.0509 1.6452 391.6328 0.1319 0.2699  True     0.3083
+   DJF   O-A    gauss  False 0.0619 0.4402 0.1977    1.8459  0.4836  94.1751 0.0706 1.3623      NaN    NaN    NaN False     0.4836
+   DJF   O-A    gauss   True 0.0537 0.4371 0.1898    1.8459  0.2824  62.4844 0.0430 1.2400 349.2703 0.1419 0.3235 False     0.2824
+   DJF   O-A matern32  False 0.0595 0.4380 0.1946    1.8459  0.4527  81.8653 0.0754 1.3932      NaN    NaN    NaN False     0.4615
+   DJF   O-A matern32   True 0.0540 0.4381 0.1900    1.8459  0.0000  42.2429 0.0441 1.5217 284.7796 0.1303 0.3311  True     0.0639

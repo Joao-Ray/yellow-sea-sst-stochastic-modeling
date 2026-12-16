@@ -1,0 +1,9 @@
+pairs 90
+uncertainty 108
+rank 168
+matrix 252
+concordance 6
+intervals 432
+lens 126
+joint 504
+seed 260216 draws 1999

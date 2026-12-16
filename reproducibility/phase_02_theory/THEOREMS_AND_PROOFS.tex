@@ -1,0 +1,95 @@
+% Included by MATHEMATICAL_FRAMEWORK.tex
+\section{Deterministic comparisons}
+
+\begin{prop}[Matched support and a change of support]
+Let $s=d_1-d_0$. Then $s=2\ip{g}{O-S}$. A strict reversal occurs exactly when $d_0\ne0$ and $\operatorname{sign}(d_0)s<-|d_0|$. For $G>0$ the distance from $O$ to a tie is $|d_0|/(2G)$. A closed ball of that radius excludes strict reversal but touches a tie.
+\end{prop}
+\begin{proof}
+Expand the two squares. The terms in $y^2$ cancel. Subtraction yields the stated sign. Multiplying the inequality $d_0(d_0+s)<0$ by $1/|d_0|$ proves the criterion. Cauchy--Schwarz bounds $|s|$ by $2GR$ with equality for aligned differences. Setting $y=O+d_0g/(2G^2)$ attains the tie. If $G=0$ all margins vanish. A discrepancy orthogonal to $g$ of arbitrary size leaves the margin unchanged. Arbitrarily small discrepancies can reverse sufficiently small nonzero margins. A blend $O+t(S-O)$ ties at $t=-d_0/s$ when the endpoints strictly disagree.
+\end{proof}
+
+If weights change from $w$ to $v$, put $\ell_i(y)=(B_i-y_i)^2-(A_i-y_i)^2$. Add and subtract $D_v(O)$ to obtain
+\[
+ D_v(S)-D_w(O)=2\ip{g}{O-S}_v+(v-w)^\top\ell(O).
+\]
+The second term is bounded in absolute value by $\frac12\norm{v-w}_1(\max\ell-\min\ell)$ since the positive and negative masses balance. This path requires $O$ on both supports. Swapping the path may be impossible under nonrandom missingness. On a domain with observed fraction $p$ and unobserved mean contrast in $[a,b]$, the sharp interval with no further restrictions is $pD_{\rm obs}+(1-p)[a,b]$ by linearity. With varying fractions, average these endpoints using the target day weights. Missing days require bounds as well.
+
+For additive perturbations $K^{1/2}u$, $\norm{u}_2\le r$, the maximum absolute shift is $r\sqrt{q^\top K q}$, $q=2Wg$, by Euclidean Cauchy--Schwarz and alignment with $K^{1/2}q$. A PSD singular $K$ restricts perturbations to its range. A covariance matrix alone does not imply this hard constraint. For a proxy with error $e=Y-T$, $D(T)=D(Y)+q^\top e$. If the conditional mean of $e$ belongs to the box $b\pm h$, fixed $q$ gives the sharp mean correction $q^\top b\pm |q|^\top h$ by selecting coordinate endpoints. With random $q$ take the expectation of conditional endpoints. Marginally zero error means do not imply orthogonality.
+
+\begin{prop}[Failure of identification]
+Without restrictions linking product errors to the latent field, any latent margin in $\R$ is compatible with fixed products whenever $G>0$.
+\end{prop}
+\begin{proof}
+Take $T=M-ag/(2G^2)$ and $e_k=Y_k-T$ to obtain $D(T)=a$. For fixed general responses set $b_k=Y_k-H_k[T]$ on the realized support. With unrestricted random fields the same construction uses conditional means and centered residuals. Observed values and masks need not change. A third dependent product adds another unrestricted error. For a non-tied proxy, randomizing between opposite latent signs can attain any disagreement probability. Physical restrictions can narrow this construction and must be stated explicitly.
+\end{proof}
+
+\section{Common RMS constraints}
+In the following results $T$ ranges over the entire positive-weight Hilbert space. Physical constraints on temperature or a prescribed forward operator may shrink the sets. Let $Y_1,\ldots,Y_K$ have distances $R_{jk}=\norm{Y_j-Y_k}$ and margins $d_j$. For $\lambda$ in the probability simplex set
+\[
+ Y_\lambda=\sum_j\lambda_jY_j,\quad
+ V_\lambda=\tfrac12\sum_{jk}\lambda_j\lambda_k R_{jk}^2,\quad
+ d_\lambda=\sum_j\lambda_j d_j .
+\]
+
+\begin{theorem}[Common budget for a tie]
+The minimum common radius allowing any target is $r_{\min}$. The minimum allowing a tie is $r_{=}$, where for $G>0$
+\[
+ r_{\min}^2=\max_{\lambda}V_\lambda,\qquad
+ r_{=}^2=\max_{\lambda}\{ V_\lambda+d_\lambda^2/(4G^2)\}.
+\]
+For $G=0$ the two coincide. Radii below $r_{\min}$ contradict the constraints. For $r_{\min}\le r<r_{=}$ all admissible targets give the same strict ordering. For $r>r_{=}$ and $G>0$ both orderings occur. At equality a tie is attainable, and the interval endpoints determine any additional signs.
+\end{theorem}
+\begin{proof}
+Minimize $u$ subject to $\norm{T-Y_j}^2\le u$ over all $T$ or the tie hyperplane. Orthogonal projection onto the finite span of products and $g$ preserves the margin and weakly decreases distances. A minimizer exists by coercivity. A sufficiently large $u$ is strictly feasible in either affine space. Lagrange multipliers are nonnegative and must sum to one for minimization over $u$ to be finite. Strong duality follows from convexity and strict feasibility. The identity
+\[
+ \sum_j\lambda_j\norm{T-Y_j}^2=\norm{T-Y_\lambda}^2+V_\lambda
+\]
+follows by expansion. Its infimum over the tie plane adds the squared distance in Proposition 1. This proves the formulas. The maximand is concave on the simplex as the infimum of affine functions of $\lambda$. Thus its tangent gives a computable upper bound, while any feasible dual value gives a lower bound. Convexity of the ball intersection and continuity of $D$ preclude opposite signs without a tie. Above the critical radius perturb a minimizing tie by small multiples of $\pm g$.
+\end{proof}
+
+For two centers $O,S$, let $a=d_0/(2G)$ and $b=d_1/(2G)$ be signed distances to the plane. Their projections are separated by $L=\sqrt{R^2-(a-b)^2}$. The closest common tie minimizes the larger of $a^2+x^2$ and $b^2+(L-x)^2$ on $[0,L]$. Projection onto the segment cannot increase either distance. One expression increases and the other decreases, so the solution clips $(L^2+b^2-a^2)/(2L)$ to the segment. For $L=0$ the radius is $\max(|a|,|b|)$. Here $r_{\min}=R/2$. These formulas use observable paired moments. They do not identify the actual radius.
+
+\begin{theorem}[Sharp two-product endpoints]
+Allow unequal nonnegative radii $r_0,r_1$. The set is empty iff $R>r_0+r_1$. For $G,R>0$ put $u=-g/G$, $v=(S-O)/R$ so that $\ip{u}{v}=c$. To maximize $\eta D(T)$ for $\eta\in\{-1,1\}$, first test $O+\eta r_0 u$ and $S+\eta r_1u$. If either lies in both balls it is optimal. Otherwise put
+\[
+ x=(r_0^2-r_1^2+R^2)/(2R),\quad h=\sqrt{r_0^2-x^2}.
+\]
+The maximum equals $\eta(d_0+(d_1-d_0)x/R)+2G h\sqrt{1-c^2}$. Negate the maximum for $\eta=-1$ to obtain the lower endpoint. If $R=0$ use the smaller ball.
+\end{theorem}
+\begin{proof}
+Feasibility follows by the triangle inequality and a point on the segment. A feasible individual support point attains a global upper bound. If only one constraint binds at a maximizer, moving toward its individual support point improves the objective while preserving feasibility locally unless it was already optimal. Otherwise both bind. Subtracting the squared distances fixes the coordinate along $v$ at $x$. The remaining vector has norm $h$ and optimally aligns with the signed component of $u$ perpendicular to $v$. When this component vanishes any such vector gives the same objective. In one dimension a feasible endpoint already passes the individual test. Convexity fills the interval.
+\end{proof}
+
+\clearpage
+\begin{prop}[Moment projection]
+Suppose joint intervals cover $(d_0,d_1,G^2,R^2)$ with probability at least $1-\alpha$. Denote their endpoints by $l,u$ in that order, indexed from zero. For each $t\in[0,1]$ set
+\[
+ H_t=t r_0^2+(1-t)r_1^2-t(1-t)\max(0,l_3),\quad
+ B_t=2\sqrt{u_2 H_t}.
+\]
+For compatible budgets all feasible population margins are simultaneously in the intersection, over any grid of $t$, of
+\[
+ [t l_0+(1-t)l_1-B_t,\quad t u_0+(1-t)u_1+B_t]
+\]
+with at least the same coverage. A negative $H_t$, negative upper squared moment or empty interval signals incompatibility on the coverage event.
+\end{prop}
+\begin{proof}
+On the joint event use the weighted variance identity with $\lambda=(t,1-t)$ to upper bound $\norm{T-Y_\lambda}^2$ by $H_t$. Apply Proposition 1 around $Y_\lambda$ and use $D(Y_\lambda)=d_\lambda$. No union bound over grid points is needed. This is an outer set. Its crossing zero is inconclusive. The probability statement depends on valid input intervals and admissible budgets. The bootstrap below supplies only an approximation.
+\end{proof}
+
+\subsection*{What changes when data are missing?}
+Let $I_t$ indicate that the daily support passes a fixed gate. For an accepted day let $Z_t$ contain the two margins and both squared distances computed with weights normalized within that day. Use zero for the product $I_t Z_t$ when $I_t=0$. Define
+\[
+ \theta=\frac{\E[I_tZ_t]}{\pi},\quad \pi=\E I_t>0,\qquad
+ \widehat\theta=\frac{\sum_{t=1}^n I_t Z_t}{\sum_{t=1}^n I_t}.
+\]
+For this estimand one may construct a probability measure by drawing an accepted day and then drawing a cell with its normalized area weight. The four moments are exactly the two linear margins and two squared norms in its $L^2$ space. Thus the geometry survives arbitrary dependence of the gate on temperature. Its interpretation remains restricted to this selected distribution. It does not identify the moments for a uniformly sampled day and cell.
+
+\begin{prop}[Conditional asymptotic justification]
+Assume the stationary sequence $(I_t Z_t,I_t)$ obeys a joint central limit theorem with finite long-run covariance. Assume also a law of large numbers for $I_t$ and that a joint blocks procedure consistently approximates the centered scaled vector of sample means. If all four asymptotic marginal variances after ratio transformation are positive, the marginal scale estimates are consistent, and the limiting maximum has a unique continuous critical quantile, the projected outer intervals have simultaneous asymptotic coverage at least $1-\alpha$ for the admissible margins within this family.
+\end{prop}
+\begin{proof}
+The map $(v,p)\mapsto v/p$ is differentiable near $(\pi\theta,\pi)$, with derivative $(h-\theta k)/\pi$ in direction $(h,k)$. The influence sequence is therefore $I_t(Z_t-\theta)/\pi$. The ordinary and bootstrap delta methods give the same limiting law for the scaled ratio fluctuations. Consistent standardization and continuity of the absolute maximum give convergence of the critical value. Applying Proposition 3 on the resulting simultaneous event proves the lower coverage claim. No differentiability of the critical radius or of the winner indicator is used.
+\end{proof}
+
+This result assumes a consistent joint resampling procedure. It does not prove one for a nonstationary sea. A fixed block length and a fixed number of replicates do not define a consistent asymptotic regime in general. Block growth, adequate seasonal replication and increasing Monte Carlo effort require separate justification. The simulation explicitly probes undercoverage.

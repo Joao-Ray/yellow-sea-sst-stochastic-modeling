@@ -1,0 +1,24 @@
+case                           result
+CBB_coverage_common_draws      DESCRIPTIVE    6
+Cantelli_excess                PASS           4
+Gaussian                       PASS           9
+HAC_coverage                   DESCRIPTIVE    6
+Student                        PASS           3
+best3                          PASS           1
+correlated_sign                PASS           6
+iid_approx                     DESCRIPTIVE    6
+normal_misspecification        DESCRIPTIVE    4
+orthogonal                     PASS           1
+orthogonal_bound_violation     PASS           1
+rank_columns                   PASS           1
+rank_rows                      PASS           1
+same_forecast                  PASS           1
+same_forecast_bound_violation  PASS           1
+same_product                   PASS           1
+same_product_bound_violation   PASS           1
+symmetry                       PASS           1
+tiny_margin                    PASS           1
+two_ball_extrema_and_tie       PASS           1
+units                          PASS           1
+dtype: int64
+seed 260217 SLSQP max error 4.5803638659691615e-10

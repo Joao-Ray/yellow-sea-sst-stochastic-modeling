@@ -1,0 +1,9 @@
+{
+ "version":1,"new":{"NorthSea":[2.4,4.0,56.4,58.0],"Pacific":[209.6,211.2,-0.4,1.2]},
+ "rationale":"Temperate North Sea shelf and equatorial central Pacific within Nino3.4; compact open-water tiles aligned to OSTIA blocks to bound transfer. Neither represents an entire sea. No target scores inspected.",
+ "support":"all OISST quarter-degree centres inside each box, fixed ocean by first analysis valid SST. No changes after scoring. All 651 source centres. Northern East China Sea historical validation separate.",
+ "dates":"2019-2021 fit, 2022 reserved for diagnostics, 2023-2025 evaluation. If annual file is missing try monthly/public mirrors. No imputation. Require at least 2 full training and one full evaluation year, otherwise descriptive fragments only.",
+ "task":"30-day archived, no product aging. Pooled grid ridge versus ExtraTrees. Features raw or standardized T at t-30,t-37,t-60 and target annual sin/cos. Ridge alpha 1. Trees 64 leaf 20 max_features 1.0 seed 41602. Deterministic training subsample up to 20000 in row order with evenly spaced indices. No tuning.",
+ "modes":"direct uses raw source model and target lags only; scaled uses source z-score model and target cell training mean and SD; local uses target cell z-score and refits. Source Yellow Bohai.",
+ "test":"primary direct, equal day cosine-normalized MSE(ridge)-MSE(tree), OISST, two-sided centered 60 day circular calendar blocks 4999 draws seed 41602, Holm two new sites, alpha .05. Secondary OSTIA REP nearest on same support and seasons exploratory. Annual coverage and signed shifts. No latent winner. Equal radii 0.55 times product distance for sensitivity only. No threshold fit."
+}

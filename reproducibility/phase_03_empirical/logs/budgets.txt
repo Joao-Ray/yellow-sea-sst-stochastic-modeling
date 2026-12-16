@@ -1,0 +1,23 @@
+PARTIAL_IDENTIFICATION_RESULTS 624
+three 6
+ratio  lens
+0.450  incompatible    78
+0.500  first           44
+       second          34
+0.501  first           38
+       second          30
+       unresolved      10
+0.510  unresolved      57
+       first           14
+       second           7
+0.550  unresolved      75
+       second           2
+       first            1
+0.600  unresolved      78
+0.750  unresolved      78
+1.000  unresolved      78
+Name: count, dtype: int64 outer
+unresolved      546
+incompatible     78
+Name: count, dtype: int64
+radii 335

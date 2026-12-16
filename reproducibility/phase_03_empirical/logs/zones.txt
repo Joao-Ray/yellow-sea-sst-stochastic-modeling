@@ -1,0 +1,7 @@
+area 16
+zones 47
+/workspace/sst/reproducibility/phase_03_empirical/scripts/zones.py:55: RuntimeWarning: Mean of empty slice
+  save(pd.DataFrame(dict(lat=lat,lon=lon,depth=depth,coast=coast,coverage=raw[dev].mean(0),mean_mld=np.nanmean(mld[dev],0),cold_days=(eligible&cold&dev[:,None]).sum(0),bias=np.nanmean((O-S)[dev],0),eligible=(eligible&dev[:,None]).sum(0))),'geography')
+geography 651
+never raw, never scored 288 288 0.29507243208090866 flags [0.07066052 0.11889485 0.         0.19809922]
+regression 35

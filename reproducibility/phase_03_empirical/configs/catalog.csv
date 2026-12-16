@@ -1,0 +1,20 @@
+product,version,documentation,space_time,depth,missing_or_scope,processing,rights,release
+OISST,v2.1,10.25921/RE9P-PT57,0.25deg daily,analysis SST,0 on fixed grid,°C daily,NOAA citation,see availability.csv snapshot
+NCEI,v2.1,10.25921/RE9P-PT57,0.25deg daily,analysis SST,single check,same cell,NOAA citation,unknown first time
+AMSR2,RSS v8.2,10.56236/RSS-bq,0.25deg twice daily,microwave SST subskin,dev 70.49% cell-days QC missing,pass 2 flags and 20 cells,RSS terms verify before reuse,unknown
+iQuam,2.10,https://www.star.nesdis.noaa.gov/socd/sst/iquam/,point monthly files,unknown per reading,1036 of 1096 days,quality 5 nearest 20 km,NOAA and supplier terms,unknown
+R1,NCEP NCAR 1,https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html,Gaussian 94x192 daily,10 m wind and surface flux,not used 2026,weighted nearest,NOAA PSL citation,archive only
+4302,IHO,10.14284/323,polygon,NA,230 selected,grid centre,Marine Regions attribution,static
+4303,IHO,10.14284/323,polygon,NA,651 selected,grid centre,Marine Regions attribution,static
+ICOADS,ICOADS-D,https://icoads.noaa.gov/,point,platform dependent,single probe,time matching,provider terms apply,unknown
+GLORYS,GLORYS12V1 202311,10.48670/moi-00021,1/12deg monthly,surface bottom 29.44m MLD,MLD 0.77% sub 44.09% ice 95.64%,nearest and month,Copernicus Marine proprietary STAC - cite DOI and check terms,archive only
+OSTIA,L4 REP 202003,10.48670/moi-00168,0.05deg daily,foundation SST,4.78% through Aug 2026,K to °C nearest,Copernicus Marine proprietary STAC - cite DOI and check terms,through 2026-06
+ERA5,ARCO ERA5 v3,10.24381/cds.adbb2d47,0.25deg hourly,10m wind,12 snapshots only,monthly first hour 2023,Copernicus CDS terms,archive only
+Argo,GDAC snapshot,10.17882/42182,profile irregular,PRES dbar,87 shallow zero 3h,adjusted QC 1,Argo citation and data terms,profile dependent
+Holte,Argo MLD,https://mixedlayer.ucsd.edu/,monthly climatology,MLD,logs/environment.txt,nearest diagnostic only,verify with provider,archive only
+WOA,WOA23 1991-2020,https://www.ncei.noaa.gov/products/world-ocean-atlas,1deg August,30m,365 finite grid samples,nearest diagnostic only,NOAA citation,archive only
+ETOPO,ETOPO1,10.7289/V5C8276M,1 arcmin sampled every third,altitude,12 nonmarine centres,linear depth and nearest land,NOAA citation,static
+GEBCO,2026,https://www.gebco.net/,15 arcsec target,bathymetry,no grid,documentation only,GEBCO terms,static
+NDBC,active stations,https://www.ndbc.noaa.gov/,point,unknown,inventory only,box filter,NOAA and supplier terms,snapshot
+KHOA,unconfirmed,https://www.khoa.go.kr/,station,unknown,unavailable,no data,unconfirmed,unknown
+documentation,mixed,see url,NA,NA,see status,metadata and literature only,no redistribution,see modified

@@ -1,0 +1,13 @@
+{
+  "cmp_thetao_5.17.22.56": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.17.22.56",
+  "cmp_thetao_5.17.21.57": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.17.21.57",
+  "cmp_thetao_5.17.22.55": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.17.22.55",
+  "cmp_thetao_5.17.21.56": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.17.21.56",
+  "cmp_thetao_5.17.22.57": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.17.22.57",
+  "remote_doc": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+  "hob": "https://api.crossref.org/works/10.1016/j.pocean.2015.12.014",
+  "literature": "https://api.crossref.org/works?query.bibliographic=partial+identification+ranking+uncertainty+ranks&rows=8",
+  "gebcoterms": "https://www.gebco.net/data-products/gridded-bathymetry-data/terms-use",
+  "oisst2": "https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/202407/",
+  "ssrn_pdf": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4628161&mirid=1&type=2"
+}

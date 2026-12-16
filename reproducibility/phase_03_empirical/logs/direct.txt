@@ -1,0 +1,12 @@
+DIRECT_MODEL_COMPARISON 66
+earlier 67
+max daily departure from spatial constant approximation 1.1588433406206633e-06
+reversal 6
+           D        lo        hi       p  reps    holm
+H1  0.228170  0.041995  0.402790  0.0110  1999  0.0330
+H2  0.441311  0.393847  0.478812  0.0005  1999  0.0025
+H3  1.294452  0.595896  2.090072  0.0020  1999  0.0080
+H4  0.017889 -0.281071  0.323187  0.9200  1999  0.9200
+H5 -0.302894 -0.640813 -0.022451  0.0535  1999  0.1070
+hypotheses 5
+power 16

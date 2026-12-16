@@ -1,0 +1,11 @@
+gap DJF
+gap MAM
+gap JJA
+gap SON
+tree DJF
+tree MAM
+tree JJA
+tree SON
+variogram 20690
+kernels 360
+spatial_cv 1080

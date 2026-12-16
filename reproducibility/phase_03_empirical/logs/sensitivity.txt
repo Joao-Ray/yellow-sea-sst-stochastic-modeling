@@ -1,0 +1,13 @@
+H1 independently resampled development and follow-up [0.02389492 0.44412564] finite 1999
+absolute shift shrinkage [-0.01705042  0.4296359 ]
+standardized O_Selected -0.2657672388000003 [-0.5101054 -0.0622692]
+standardized A_Selected 0.0808016931541828 [-0.21369434  0.45001426]
+standardized shift_SelectedRegionalAP 0.34656893195418326 [0.07209067 0.63239345]
+UTC hour quantiles [17.00637054 17.43132496 17.72925377 18.04039764 18.66844368]
+anchor_season 16
+proxy only O cal upper 0.7038631662398162 held RMS 0.8558577176513467
+proxy only A cal upper 1.69760278278622 held RMS 2.9352600145119117
+anchor_acf 120
+held proxy geometry {'O': 0.7324924328633723, 'A': 8.615751352792467, 'R': 9.400561161276297, 'G': 0.30271473211397276, 'dO': 0.048813954005666245, 'dA': -0.9939015670235404}
+held proxy geometry incompatible
+acf 72

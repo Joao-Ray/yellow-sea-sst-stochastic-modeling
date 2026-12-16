@@ -1,0 +1,20 @@
+id,title,source,caption
+01,Environmental strata and sampling   /   2023–25,geography,"Dashed geographic cuts. ETOPO1 depth, summer GLORYS screen counts and raw RSS valid fraction. Zero counts include unassessable cells. White denotes absent values or outside grid."
+02,RMSE skill against anomaly persistence (%),MONTHLY_RANKING_RESULTS,2023–25 point estimates by target month. Colour saturates at scale limits. Positive skill favours the model. Positive rank change indicates a worse rank.
+03,Rank change from matched OISST to night AMSR2,MONTHLY_RANKING_RESULTS,2023–25 point estimates by target month. Colour saturates at scale limits. Positive skill favours the model. Positive rank change indicates a worse rank.
+04,Night AMSR2   /   30 d RMSE by model (°C),grid_scores,At least 30 observed days per cell during 2023–25. Scale saturates at 5°C. White cells excluded.
+05,EOF-AR minus ExtraTrees   /   30 d MSE (°C²),radii,Matched 2023–25 cells with ≥30 days. Blue favours Tree in first two panels. Colour clips at ±1.
+06,Does the sign persist across verification products?,DIRECT_MODEL_COMPARISON,"Tree versus EOF-AR at 30 d. Positive favours Tree. Paired calendar bootstrap percentile 95% intervals, circular 60 d. Periods differ in seasonal support."
+07,Identification depends on the assumed radius,PARTIAL_IDENTIFICATION_RESULTS,"Tree vs EOF, matched OISST and AMSR2, 30 d, 2023–25. At half the gap the balls touch. Outer interval incorporates four-moment uncertainty."
+08,Radii for matched products   /   30 d,radii,"Separate colour scales. Observed cells with ≥30 days, Tree vs EOF, 2023–25. Radii are sensitivity thresholds."
+09,Winter product gap   /   held-out 2025,variogram,OISST minus AMSR2. Predominantly east–west bins at zero lag. Curves use fits trained in 2023–24. No instrument interpretation.
+10,Night AMSR2 residuals   /   30 d,density,Cell-days in 2023–25. Histograms display ±10°C. QQ probabilities run from 0.001 to 0.999.
+11,Archive sensitivity   /   night AMSR2,DELAY_SENSITIVITY_RESULTS,2023–25. Input age equals lead plus additional delay. Climatology is date-only. Curves connect measured settings.
+12,Sign disagreement within depth strata,zones,"Tree vs EOF, 30 d in 2023–25. Daily spatial mean MSE differences against OISST and AMSR2, paired only. Day sets vary."
+13,Thermal extremes   /   night AMSR2,events,"2023–25, 30 d. Events selected using OISST against a short 2010–19 seasonal baseline. Only 88 days with cold matches."
+14,Interval calibration   /   ExtraTrees at 30 d,calibration,"OISST grid, 16 Feb 2023 through 2025. Dotted line at 95%. Block maxima target a different joint event."
+15,Paired loss uncertainty   /   night AMSR2,DIRECT_MODEL_COMPARISON,"Tree vs EOF, 30 d, 2023–25. Pointwise 95% percentile intervals by bootstrap method and block length, then 60 d circular resampling by subset."
+16,Annual cycle   /   ExtraTrees relative to EOF-AR,MONTHLY_RANKING_RESULTS,2023–25. O_full covers the whole region. O_match and A share support. OSTIA uses available paired cells.
+17,Figure 4b–c correction   /   regional seven-day intervals,../phase_01_audit/logs/intervals,January–August 2026. DJF excludes December. The stored persistence series is anomaly persistence.
+18,Monthly RMSE ranks   /   2023–25,MONTHLY_RANKING_RESULTS,"Rank 1 indicates lowest RMSE on available shared night support. Descriptive, with marginal bootstrap ranges in the data table."
+19,Monthly point reversals   /   matched OISST to night AMSR2,MONTHLY_RANKING_RESULTS,2023–25. Colours identify the preferred model after a sign change. White denotes unchanged sign. No test of a population reversal.

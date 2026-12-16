@@ -1,0 +1,12 @@
+             min     median        max
+pre
+False  15.636806  15.698958  29.640278
+True    1.604861   1.604861   1.605556
+point_O         624
+point_A         624
+CS                0
+intersection      2
+lens            170
+outer             0
+dtype: int64
+minimum draws 1908

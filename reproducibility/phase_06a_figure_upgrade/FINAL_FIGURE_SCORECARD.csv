@@ -1,0 +1,13 @@
+figure,closest_comparator,comparator_mean,scientific_value,physical_oceanography,visual_design,panel_logic,fidelity_and_provenance,spatial_expression,uncertainty,color_and_type,print_readability,reproducibility,final_mean,delta_to_comparator,remaining_gap
+Figure_1,P5 F1,74.7,86,91,91,90,96,94,68,94,91,96,89.7,15.0,"Measured shelf context readably locates the native section, with real depth and current vectors. Monthly model flow remains descriptive."
+Figure_2,P5 F3,77.8,91,86,89,88,96,92,63,92,90,96,88.3,10.5,A common projection and range make the three fields comparable. Fine-scale significance and pointwise observation error remain undetermined.
+Figure_3,P6 F1,77.5,94,78,94,94,96,84,93,93,93,96,91.5,14.0,Exact conditional geometry and moment-propagated sampling intervals visibly diverge. Radius remains a sensitivity parameter.
+Figure_4,R5 F1,82.3,96,87,91,93,97,93,85,93,89,97,92.1,9.8,The seventeen public Argo profiles supply location context only. The plotted gap checks budget geometry and leaves independent calibration unresolved.
+Figure_5,R5 F4,83.1,91,73,92,91,96,79,94,94,91,96,89.7,6.6,"Wilson sampling bands, threshold and matched power are explicit. Both panels remain conditional on known synthetic generators."
+Figure_6,R5 F3,85.5,94,84,92,94,96,93,92,93,91,96,92.5,7.0,"The plot distinguishes three rules, direct controls and paired differences. Geographic markers are tile centres; remaining inferential limits arise from retrospective samples."
+Extended_Data_1,P5 F7,71.5,88,85,88,91,95,92,69,92,87,94,88.1,16.6,Calendar sign maps and geographic state holdouts expose the failed folds. Fold-level RMSE standard errors are unavailable.
+Extended_Data_2,P6 F5,76.2,91,93,92,94,97,93,77,94,91,97,91.9,15.7,Two native-depth sections and a same-range tendency budget carry distinct physical messages. There is no closed or directly observed heat budget.
+Extended_Data_3,P6 F3,73.0,86,72,91,94,95,77,90,94,92,95,88.6,15.6,Known-truth inclusion and compatibility are on aligned scales. The panel is conditional on specified synthetic truths and anchor error.
+Extended_Data_4,P6 F4,71.8,88,74,91,94,96,83,90,94,92,96,89.8,18.0,Discrete equal-spaced cells and normal power are clearly labelled. No universal phase boundary or global marine power claim is supported.
+Extended_Data_5,P6 F8,73.2,87,76,91,92,96,87,83,93,91,96,89.2,16.0,Equal-cost network locations make the design interpretable. Means cannot establish generalization under a new physical law.
+Extended_Data_6,P6 F7,77.2,91,83,92,93,96,81,92,94,90,96,90.8,13.6,"Cold coverage, widths and interval scores are paired visually. There is no timestamped cold forecast test or trajectory-by-event validation."

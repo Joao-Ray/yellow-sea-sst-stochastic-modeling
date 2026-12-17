@@ -1,0 +1,247 @@
+{
+  "science": {
+    "joint_holdout_excess_deg_c": 0.664567508272873,
+    "matched_mediterranean_change_deg_c_squared": -0.1422723979,
+    "phase_6a_argo_objects_hash_matched": 24,
+    "phase_6a_argo_map_positions": 17,
+    "glorys_valid_temperature_cells_per_month": 1213,
+    "glorys_surface_minus_29m_deg_c_at_123e": {
+      "2024-02": 0.008789,
+      "2024-08": 13.501877
+    }
+  },
+  "artwork": [
+    {
+      "item": "Extended_Data_1",
+      "width_mm": 183.0,
+      "height_mm": 120.0,
+      "min_text_pt": 5.4,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": 500.0
+    },
+    {
+      "item": "Extended_Data_2",
+      "width_mm": 183.0,
+      "height_mm": 136.0,
+      "min_text_pt": 6.0,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": 500.0
+    },
+    {
+      "item": "Extended_Data_3",
+      "width_mm": 183.0,
+      "height_mm": 82.0,
+      "min_text_pt": 6.0,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": null
+    },
+    {
+      "item": "Extended_Data_4",
+      "width_mm": 183.0,
+      "height_mm": 119.0,
+      "min_text_pt": 6.0,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": 500.0
+    },
+    {
+      "item": "Extended_Data_5",
+      "width_mm": 183.0,
+      "height_mm": 112.0,
+      "min_text_pt": 6.0,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": null
+    },
+    {
+      "item": "Extended_Data_6",
+      "width_mm": 183.0,
+      "height_mm": 111.0,
+      "min_text_pt": 6.0,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": null
+    },
+    {
+      "item": "Figure_1",
+      "width_mm": 183.0,
+      "height_mm": 81.0,
+      "min_text_pt": 5.0,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": 500.0
+    },
+    {
+      "item": "Figure_2",
+      "width_mm": 183.0,
+      "height_mm": 149.0,
+      "min_text_pt": 5.4,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": 500.0
+    },
+    {
+      "item": "Figure_3",
+      "width_mm": 183.0,
+      "height_mm": 88.0,
+      "min_text_pt": 5.5,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": null
+    },
+    {
+      "item": "Figure_4",
+      "width_mm": 183.0,
+      "height_mm": 112.0,
+      "min_text_pt": 5.4,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": 500.0
+    },
+    {
+      "item": "Figure_5",
+      "width_mm": 183.0,
+      "height_mm": 88.0,
+      "min_text_pt": 5.4,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": null
+    },
+    {
+      "item": "Figure_6",
+      "width_mm": 183.0,
+      "height_mm": 114.0,
+      "min_text_pt": 5.7,
+      "max_text_pt": 8.0,
+      "editable_svg_text": true,
+      "panel_labels": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "pdf_embedded_fonts": [
+        "CWKGXT+ArialMT",
+        "CWKGXT+Arial-BoldMT"
+      ],
+      "min_raster_dpi": null
+    }
+  ],
+  "manuscript": {
+    "MANUSCRIPT.pdf": {
+      "pages": 15,
+      "searchable_text": true
+    },
+    "SUPPLEMENT.pdf": {
+      "pages": 2,
+      "searchable_text": true
+    }
+  }
+}

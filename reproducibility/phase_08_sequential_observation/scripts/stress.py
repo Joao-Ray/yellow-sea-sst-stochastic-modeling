@@ -1,4 +1,5 @@
 """Equal-cost policy stress tests on finite shelf-switching states with known score."""
+import argparse
 import json
 from pathlib import Path
 from itertools import product
@@ -90,13 +91,16 @@ def campaign(policy, tape, present, priorities, candidate):
     return np.asarray(result,float)
 
 
-def run():
+def run(common_state=False):
     N=CFG["n_trials_per_law"]
     lenses={"random":states([0.],True),"uniform":states([0.],True),
             "proxy_disagreement":states([0.],True),"loss_leverage":states([0.],True),
             "adaptive_directional":states([0.],True),
             "robust_directional":states([-.4,0.,.4],False),
             "physical_directional":states([-.4,0.,.4],True)}
+    if common_state:
+        common=states([-.4,0.,.4],True)
+        lenses={key:common for key in DESIGNS}
     rows=[]
     trials=[]
     for law in CFG["controls"]:
@@ -151,9 +155,12 @@ def run():
                                max_budget=int(BUDGETS[-1]),nominal_noise_sigma=SIGMA,costs="1/2/3/7",
                                simulated_overlap=True))
         print("checked",law,N,"matched per policy",flush=True)
-    pd.DataFrame(rows).to_csv(PHASE/"results/stochastic_operating.csv",index=False)
-    pd.DataFrame(trials).to_csv(PHASE/"results/stochastic_tapes.csv",index=False)
+    stem="stochastic_common_state" if common_state else "stochastic"
+    pd.DataFrame(rows).to_csv(PHASE/f"results/{stem}_operating.csv",index=False)
+    pd.DataFrame(trials).to_csv(PHASE/f"results/{stem}_tapes.csv",index=False)
 
 
 if __name__=="__main__":
-    run()
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--common-state",action="store_true")
+    run(cli.parse_args().common_state)

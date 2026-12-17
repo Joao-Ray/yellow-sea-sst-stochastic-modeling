@@ -1,0 +1,10 @@
+{
+  "scene_date": "2024-07-15",
+  "verification_date": "2024-08-15",
+  "url": "https://data.remss.com/amsr2/ocean/L3/v08.2/daily/2024/RSS_AMSR2_ocean_L3_daily_2024-07-15_v08.2.nc",
+  "sha256": "edc31443b93391c8fbd7322d717c653b56c32cfb99c3e88d27c4cc14400d0138",
+  "audited_valid_cells": 143,
+  "fallback": false,
+  "first_available_release_record": "unknown",
+  "criterion": "Fixed month-before scene; validate descending pass and four flags, SST and UTC limits"
+}

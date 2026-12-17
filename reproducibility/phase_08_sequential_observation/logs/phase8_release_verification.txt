@@ -1,0 +1,4 @@
+MANUSCRIPT.pdf 8 pages
+MATHEMATICAL_SUPPLEMENT.pdf 7 pages
+EXTENDED_DATA_ATLAS.pdf 17 pages
+Verified five NOAA and 24 Argo file digests, figure gates, exact history, and declared numbers.

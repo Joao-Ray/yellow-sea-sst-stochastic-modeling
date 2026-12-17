@@ -1,0 +1,202 @@
+[
+  {
+    "kind": "search",
+    "key": 0,
+    "url": "https://api.crossref.org/works?query.bibliographic=confidence%20sequences%20adaptive%20sampling%20optional%20stopping%20Howard%20Ramdas&rows=5",
+    "status": 200,
+    "bytes": 35634,
+    "sha": "1414b0ac5ce4bac28e6bcdffd03ef6c986bade3236737bf8e4dd891472b827b9"
+  },
+  {
+    "kind": "search",
+    "key": 1,
+    "url": "https://api.crossref.org/works?query.bibliographic=Donoho%20statistical%20estimation%20optimal%20recovery%20modulus%20of%20continuity&rows=5",
+    "status": 429,
+    "bytes": 0,
+    "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "kind": "search",
+    "key": 2,
+    "url": "https://api.crossref.org/works?query.bibliographic=fixed%20confidence%20best%20arm%20identification%20optimal%20sample%20complexity%20Garivier%20Kaufmann&rows=5",
+    "status": 200,
+    "bytes": 21471,
+    "sha": "448fe42f2500754d3527cd4b680e49285061c85fda3f988856dd7f87664fa93a"
+  },
+  {
+    "kind": "search",
+    "key": 3,
+    "url": "https://api.crossref.org/works?query.bibliographic=optimal%20adaptive%20nonadaptive%20information%20linear%20functional%20convex%20uncertainty&rows=5",
+    "status": 429,
+    "bytes": 0,
+    "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "kind": "search",
+    "key": 4,
+    "url": "https://api.crossref.org/works?query.bibliographic=ocean%20observing%20system%20simulation%20experiments%20optimal%20observation%20network%20physical%20oceanography&rows=5",
+    "status": 200,
+    "bytes": 41755,
+    "sha": "892f8545af708dbb4d14ab415932a2d1b91c6ef54f88043d1435b02ec633c884"
+  },
+  {
+    "kind": "search",
+    "key": 5,
+    "url": "https://api.crossref.org/works?query.bibliographic=sensor%20selection%20nonuniform%20cost%20adaptive%20submodularity%20Golovin%20Krause&rows=5",
+    "status": 429,
+    "bytes": 0,
+    "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "kind": "search",
+    "key": 6,
+    "url": "https://api.crossref.org/works?query.bibliographic=multicalibration%20joint%20intersection%20groups%20Hebert%20Johnson&rows=5",
+    "status": 429,
+    "bytes": 0,
+    "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "kind": "search",
+    "key": 7,
+    "url": "https://api.crossref.org/works?query.bibliographic=partially%20identified%20parameters%20Tamer%20review%20partial%20identification%20econometrics&rows=5",
+    "status": 429,
+    "bytes": 0,
+    "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "kind": "pdf",
+    "key": "howard",
+    "url": "https://arxiv.org/pdf/1810.08240",
+    "status": 200,
+    "bytes": 1156387,
+    "sha": "af405f91fa3fde0e40e29751d012bfae916a05788b4895baf1361367c3df4133"
+  },
+  {
+    "kind": "pdf",
+    "key": "garivier",
+    "url": "https://arxiv.org/pdf/1602.04589",
+    "status": 200,
+    "bytes": 302286,
+    "sha": "e88857f4a46b70ea0f6d76b0e510c5e1ab12290b737dccbf22b377266ebf48ce"
+  },
+  {
+    "kind": "pdf",
+    "key": "kaufmann",
+    "url": "https://arxiv.org/pdf/1407.4443",
+    "status": 200,
+    "bytes": 823247,
+    "sha": "d6f06647161e63108693678696fbdd370ad27d75296b29c80c2b15d19c89a9a8"
+  },
+  {
+    "kind": "pdf",
+    "key": "golovin",
+    "url": "https://arxiv.org/pdf/1003.3967",
+    "status": 200,
+    "bytes": 1190363,
+    "sha": "330a6317fcab216c33ab261871a4af47081bc48b077ef508e39153c0ccd6190c"
+  },
+  {
+    "kind": "pdf",
+    "key": "abbasi",
+    "url": "https://arxiv.org/pdf/1102.2670",
+    "status": 200,
+    "bytes": 233759,
+    "sha": "64333d497159dbc0f554fbe93b4e9dc2db4866b03c54c166b94e1b05aacf718a"
+  },
+  {
+    "kind": "pdf",
+    "key": "multi",
+    "url": "https://arxiv.org/pdf/1711.08513",
+    "status": 200,
+    "bytes": 416550,
+    "sha": "4291c49860bce2899e6922fee282be85baa862a3bc948eb002751a270b29c6a3"
+  },
+  {
+    "kind": "pdf",
+    "key": "ally",
+    "url": "https://arxiv.org/pdf/2008.04267",
+    "status": 200,
+    "bytes": 23694527,
+    "sha": "f4317ad5e587be6cede05608bcba91162030f787a91b194ebe7a7784f8b37700"
+  },
+  {
+    "kind": "abs",
+    "key": "howard",
+    "url": "https://arxiv.org/abs/1810.08240",
+    "status": 200,
+    "bytes": 43529,
+    "sha": "1e487e281c78a4642815c67087460553c0127bc1ca32642fcec14cef4da2c509"
+  },
+  {
+    "kind": "abs",
+    "key": "garivier",
+    "url": "https://arxiv.org/abs/1602.04589",
+    "status": 200,
+    "bytes": 38719,
+    "sha": "2ea652e13df44aa88d46ea0dff1b68164c79491fc61ed8202edc2b84609f396a"
+  },
+  {
+    "kind": "abs",
+    "key": "kaufmann",
+    "url": "https://arxiv.org/abs/1407.4443",
+    "status": 200,
+    "bytes": 42856,
+    "sha": "7c0e088ab76338fcb4dcaa10eb9bd10466272268b6a2baef1d368edfe6cb2a19"
+  },
+  {
+    "kind": "abs",
+    "key": "golovin",
+    "url": "https://arxiv.org/abs/1003.3967",
+    "status": 200,
+    "bytes": 43085,
+    "sha": "fed390823683141b22bceebf3a97947e18d4b044973c944963cb28f6bb7a2c0e"
+  },
+  {
+    "kind": "abs",
+    "key": "abbasi",
+    "url": "https://arxiv.org/abs/1102.2670",
+    "status": 200,
+    "bytes": 41855,
+    "sha": "e5af358fd9fb988e9608067d75cd6af1436d635a10fbbe694e5bc20dea3ac055"
+  },
+  {
+    "kind": "abs",
+    "key": "multi",
+    "url": "https://arxiv.org/abs/1711.08513",
+    "status": 200,
+    "bytes": 43388,
+    "sha": "54f61cc2df1616c4019ba4a3f887a05ff70be920c4d4ec2a9428fab59fe17f3d"
+  },
+  {
+    "kind": "abs",
+    "key": "ally",
+    "url": "https://arxiv.org/abs/2008.04267",
+    "status": 200,
+    "bytes": 43292,
+    "sha": "f16d38a54e4e3add40faa7daea09b187461ac027719974eba9c31f8e12664647"
+  },
+  {
+    "kind": "pdf",
+    "key": "donoho",
+    "url": "https://projecteuclid.org/journals/annals-of-statistics/volume-22/issue-1/Statistical-Estimation-and-Optimal-Recovery/10.1214/aos/1176325367.pdf",
+    "status": 200,
+    "bytes": 1157,
+    "sha": "d057a7e975b1ef22be6849fe9048118fc1351c28c1c91c1668d26ca0bfd44c37"
+  },
+  {
+    "kind": "pdf",
+    "key": "ooi",
+    "url": "https://os.copernicus.org/articles/15/701/2019/os-15-701-2019.pdf",
+    "status": 404,
+    "bytes": 72995,
+    "sha": "a2cd3516561a3f21c8fb082d5ccbf9a1f6a6e24e8fe80f027546aac42865c808"
+  },
+  {
+    "kind": "abs",
+    "key": "natureguide",
+    "url": "https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/",
+    "status": 200,
+    "bytes": 28684,
+    "sha": "c5695036b282db8bda05eb11cbe113d85c0d4d3a9c355cda2aab7e1e7e33e6d8"
+  }
+]

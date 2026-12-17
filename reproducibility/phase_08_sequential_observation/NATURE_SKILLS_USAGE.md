@@ -1,0 +1,16 @@
+# Nature Skills use and execution
+
+The project already held 24 task skills and one shared support package. The installed source is pinned at `53cecc0d65c9a0113bd34e00e1e0567c8c38f60e`. Phase 8 rechecked the 25 on-disk entries and consulted the versioned workflow manifests. The 83 routing, static and shared files opened for this turn have SHA-256 and named section anchors in [skill_sources.tsv](logs/skill_sources.tsv). [Installation and Codex discovery](../phase_08_nature_skills/README.md)
+
+| Workflow | Version | Input and actual use | Reproducible output |
+| --- | --- | --- | --- |
+| nature-reviewer | No independent manifest version at the pinned commit | Same immutable baseline given to five isolated contexts with editorial, statistics, physical, observation and graphical lenses. Reports frozen before synthesis. | [Baseline packet and reviewer reports](review/) · [Review synthesis](NATURE_REVIEW_REPORT.md) |
+| nature-figure | 2.8.0 | Python backend, predefined evidence contracts, native geography, 183-mm glyph and collision gates, three visual viewing modes for mains. | [Contracts](../phase_08a_nature_figure/FIGURE_CONTRACTS.md) · [23 audits](../phase_08a_nature_figure/FIGURE_AUDIT.csv) |
+| nature-data | 2.2.0 | Original Phase 7 annual-cache hashes, re-probed official sources, QC-filtered GDAC and two native masks, explicit association versus independence. | [Independent observation report](INDEPENDENT_OBSERVATION_REPORT.md) · [Data inventory](source_data/README.md) |
+| nature-academic-search | 2.0.0 | Ran installed OpenAlex fallback on three query families; all returned 429. Continued with Crossref and direct arXiv source retrieval. | [Search and retrieval receipt](logs/literature_retrieval.json) · [Comparison matrix](references/ORIGINALITY_MATRIX.md) |
+| nature-reader | 2.1.0 | Source-linked HTML/PDF reading of seven methods papers and figure/caption plus method inspection of 22 ocean articles, revisiting the archived source figures. | [Figure-reading record](references/FIGURE_READER.md) · [Originality comparison](references/ORIGINALITY_MATRIX.md) |
+| nature-writing | 1.5.0 | Flagship research manuscript; condensed inherited results to establish the verification question and integrated the archived, proxy and known-truth results. | [Revised English manuscript](MANUSCRIPT.md) |
+| nature-citation | 2.1.0 | Ran the installed Nature-scope DOI verifier and exported metadata for four articles; tied relevant figure and method claims to checked source sections. | [RIS export](references/NATURE_FIGURE_REFERENCES.ris) |
+| nature-response | 1.7.0 | Internal drafting and action mapping from stable review IDs, with open items classified as needing independent data or a mathematical priority check. | [Response to reviewers](RESPONSE_TO_REVIEWERS.md) |
+| nature-polishing | 6.6.0 | Paragraph comparison and wording checks across Results, Discussion and captions. Separated the one-day proxy outcome from the 49 instrument readings, and corrected the effective percent precision and clipped labels. | [Revised PDF](MANUSCRIPT.pdf) · [Figure revisions](../phase_08a_nature_figure/FIGURE_REVIEW_ROUNDS.md) |
+| nature-shared | 1.6.0 | Applied source hierarchy, terminology and core manuscript structure for the workflows that reference those files. | [Usage log](logs/skill_sources.tsv) |

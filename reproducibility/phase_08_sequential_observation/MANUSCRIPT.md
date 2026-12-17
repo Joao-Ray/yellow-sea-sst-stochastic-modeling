@@ -1,0 +1,74 @@
+# When does another ocean observation resolve a forecast ranking?
+
+## Summary
+
+Two sea-surface temperature forecasts can be compared on the same verification grid and still change rank when the verification product changes. We investigate how that ambiguity limits a decision to acquire more observations. In a historical Yellow–Bohai Sea replay, 49 real readings drawn by loss leverage produced an average feasible score width of 6.66 °C² across four held platforms, compared with 10.705 °C² under random selection, without resolving any independent reference direction. We derive conditions under which coupled temperature and sensor constraints support a time-uniform decision, and exhibit a switching design whose exact adaptive cost is four units compared with six for a fixed design. A retrospective native-grid test shows that coupling can sharply narrow a selected daily score interval while the same gradient constraint fails on 383 of 731 shelf test dates. The results identify a practical bottleneck for reliable rankings: verification must constrain the forecast-disagreement-weighted temperature field on the intended support, with error limits that survive changes in observation conditions.
+
+## A compatible temperature field is a prerequisite
+
+The difference between two fixed forecasts’ paired squared losses is affine in the verification field. Its weights are proportional to forecast disagreement, so a small product-wide temperature error can change a ranking if it projects along those weights. Agreement between products also leaves their common error unobserved. This issue is material on the Yellow–Bohai shelf, where daily blended OISST, nighttime microwave AMSR2 and an in-water platform report encode different depths, times and spatial footprints. Of 651 fixed sea cells, 288 had no accepted nighttime retrievals under the inherited rules. The winter and summer GLORYS12 sections describe the sampled setting and do not certify either product as a common physical target (Fig. 1).
+
+![Observational support and shelf context](../phase_08a_nature_figure/figures/Figure_1.png)
+
+The observed OISST–AMSR2 root-mean-square separation of 3.0660 °C exceeds the transported sum of calibration radii of 2.4015 °C on the joint platform–year holdout. Fourteen overlapping single-axis holdouts pass. This rules out those two transported budgets for one field on the realized matched support. It neither attributes the failure to a specific platform–state interaction nor estimates the score-specific bias in °C². In the two-state illustration, landscapes with fixed separate occurrence frequencies but changing joint occupancy shift a squared-error budget if the conditional moments interact. A projected interval accounts for this ambiguity only when its joint constraints are specified (Fig. 2).
+
+## When observations narrow a score
+
+Write \(d(x)=c+q^\top T\) for the frozen forecast contrast, with state \(x=(T,b)\) including temperature and shared sensor offset. In a compact admissible state set \(K\), a sensor block with matrix \(H\) and error set \(E\) has worst residual score width equal to the largest contrast between two states with \(H(x_+-x_-)\in E-E\). This is an optimal-recovery modulus. It gives a concrete certificate: worst residual width falls strictly exactly when the highest- and lowest-score faces cannot produce a common observation. Measuring the sum of two coupled cells can leave their difference entirely unresolved. Measuring their difference can contract the interval up to the resolution limit of that sensor.
+
+![Conditional mathematics and observed budget incompatibility](../phase_08a_nature_figure/figures/Figure_2.png)
+
+For predictable adaptive acquisition, valid time-uniform observation slabs keep the true state in the feasible set at every update. A strict directional declaration from the projected set therefore controls the risk of ever giving a false direction under the model. Shared offsets must be modeled explicitly. If a measurement is disproportionately reported when noise has a particular sign, the centered residual guarantee after observation can fail. The proof uses classical time-uniform concentration and optimal recovery; the supplement gives the graph-constrained formulation, the exact finite decision recursion and counterexamples. A change-of-measure bound requires a minimum correct declaration probability, so the decision problem cannot be solved merely by never declaring.
+
+In a finite switching example one sensor identifies the relevant transport branch and a second measures its score direction. Exhaustive comparison gives worst cost four units for an adaptive rule and six for any fixed layout. When the regime sensor always fails, the minimum rises to seven, the price of measuring the score directly. These results are for specified action costs and noiseless response sets. The example makes a testable distinction between measurements that reduce a field error and those that reduce the cost of deciding a ranking.
+
+## The 49-reading result and its reproducibility boundary
+
+The frozen equal-observation study reveals actual iQuam platform readings on 209 QC-qualified platform-days in 2025. It allocates at most 16 observations per platform at the 49-reading budget, giving 16, 1, 16 and 16 reveals. Across four held platform-years, mean feasible widths are 10.705 °C² for random allocation, 10.35 °C² for product disagreement and 6.66 °C² for loss leverage. The loss-leverage reduction versus random is about 38%. At that budget one additional platform interval excludes zero relative to product disagreement. The same day-block stability criterion used with the full observations leaves all four reference directions unresolved. Thus the true denominator for estimating independent correct or wrong declarations is zero. The original archive validation and file digests are preserved (Fig. 3).
+
+![In situ budget results and a separate masked proxy comparison](../phase_08a_nature_figure/figures/Figure_3.png)
+
+A separate masking replay reveals previously archived OISST values at a single forecast verification date, 15 August 2024. All seven strategies share the 651-cell target and equal disclosure costs. At 49 reveals the open-box loss-leverage width is 22.89 °C² and the empirical gradient-constrained width is 3.43 °C². The latter interval still spans zero, as do all seven intervals by 96 reveals. The fully revealed OISST contrast is −0.473 °C². This exercise assesses geometry on one product field, and its observation count is distinct from the 49 actual instrument readings.
+
+## Native-grid constraints can fail despite small local violation rates
+
+We computed horizontal neighboring-cell contrast caps from 2019–2021 OISST maxima plus 0.25 °C, without test-year tuning. On the Yellow–Bohai mask, 2,112 of 873,545 eligible edge-days violate their caps in 2024–2025, about 0.24%. Yet those violations affect 383 of 731 test days, or 52.4%. A hard coupled constraint applies to all included edges at once. The contrast between local and whole-field checks explains why a small marginal violation rate does not turn the much narrower one-day interval into a generally certified score interval. The Kuroshio Extension fails the same within-region calibration on 493 of 731 days, and the central Mediterranean on 296 of 731.
+
+![Physical model checks and vertical profile evidence](../phase_08a_nature_figure/figures/Figure_4.png)
+
+A fixed daily graph relaxation with diffusion fraction 0.12 slightly worsens mean absolute prediction error relative to persistence on the shelf in both winters and summers. The diagnostic omits resolved advection, vertical exchange and explicit tidal forcing. It cannot attribute a cold water mass or close a heat budget. Public GDAC delayed-mode reports provide a separate hydrographic plausibility check. Nine within-domain profiles have all required pressure, temperature and salinity quality flags in both registered bands. Eight summer profiles come from one float and have median shallower-minus-deeper temperature 13.54 °C and deeper-minus-shallower density anomaly 3.70 kg/m³. There is no eligible winter pair in these convenience profiles, and their use in the products has not been excluded. Phase 7's residual association of +0.481 changes to −0.197 after leave-year-out calendar adjustment and to −0.309 after additionally conditioning on mixed-layer depth. These results leave the sign of an underlying mechanism unresolved.
+
+## Equal budget does not ensure equal risk
+
+In 1,000 synthetic campaigns per law, at cost 36 the coupled rule made correct declarations in 47.4% of nominal trials, wrong declarations in 0%, and abstained in 52.6%. The directional adaptive rule made 62.8% correct and 1.4% wrong decisions. Under offsets outside the specified nuisance support, the coupled rule gave 15.8% wrong decisions and the adaptive rule gave 23.0%. An unaffected direct sensor is available at higher per-read cost, which explains why the loss-leverage baseline can outperform policies that rely on modeled shared sensors under this stress. Heavy tails, informative missingness and regime reweighting are reported separately. These rates combine the assigned action heuristics and ambiguity sets, and do not estimate empirical ocean error control (Fig. 5).
+
+![Known-truth sequential risk, abstention and planning power](../phase_08a_nature_figure/figures/Figure_5.png)
+
+The Phase 7 calendar power calculation gives about 9.5% for a 0.10 °C² effect over 1,095 days under an inherited long-run variance and a two-sided point-null test. It does not give the power of a practical interval exclusion test or the stopped score certificate. The four primary direct-transfer tests over 4,510 native wet cells in the Kuroshio Extension and central Mediterranean remain inconclusive after Holm adjustment. The archival cold-event comparison retains the opposing changes in coverage and interval score. The April 2023 survey workbook remains inaccessible through the provider endpoint despite a working catalogue. The water-column convenience sample does not substitute for a campaign with source-independence records (Fig. 6).
+
+![Geographic transfer, validation gates and cold extremes](../phase_08a_nature_figure/figures/Figure_6.png)
+
+## Discussion
+
+Additional ocean observations resolve a ranking only if they eliminate physically and observationally admissible fields that reverse it. The strongest real-data limitations here are the joint error-budget failure, unresolved independent reference directions at the historical budget, and failure of a simple hard gradient envelope to transport across days. The finite design example shows why information on the dynamical regime can be valuable, but the observed gradient failures caution against assigning such a regime model a hard guarantee without a valid discrepancy budget.
+
+A next test requires temperature and platform metadata that match the forecast operators, across enough seasons and independent platforms to establish reference directions. For a mechanism claim, measurements or a validated model would need to constrain mixed-layer heat flux, advection, entrainment, vertical mixing and unresolved errors on the same time and depth support. The independent timestamped Phase 7 rehearsal verifies historical bytes and model execution. Formal prospective forecasts under the original protocol remain pending.
+
+## Methods and availability
+
+We construct a score interval by minimizing and maximizing the affine contrast over the surviving temperature and nuisance set. In the real OISST replay the shared-offset policy uses a ±0.50 °C common offset with an individual 0.25 °C envelope. The coupled policy uses exact proxy reveals and the registered undirected native wet-cell graph, with no interpolation. At every budget all methods see only the observed prefix; complete target arrays check coverage afterwards. The numerical LP uses strict feasible interval comparisons. Random allocation uses eight fixed seed policies on this proxy date. In known-truth simulations all policies use matched replicate tapes, action costs of 1, 2, 3 or 7 units, a maximum cost of 36, an error-spending time-uniform rule and a 0.20 °C² practical margin. Independently interpreted Monte Carlo Wilson intervals are pointwise. Detailed equations, full test results, limits and source manifests accompany the PDF.
+
+The original twenty-four public Argo profiles and five annual native NOAA subsets are deposited with exact file hashes. The complete iQuam–forecast archive used by the separate original 49-reading study is referenced by historical hashes and is not redistributed by its publisher branch. Its aggregate output, frozen design and original replay verification are available in the inherited Git history. The current analysis with the new OISST and profile assets can be regenerated from the full repository. See the [Phase 8 evidence package](https://github.com/Joao-Ray/yellow-sea-sst-stochastic-modeling/tree/research/phase-08-sequential-observation/reproducibility/phase_08_sequential_observation).
+
+## Selected references
+
+1. Howard, S. R., Ramdas, A., McAuliffe, J. & Sekhon, J. Time-uniform, nonparametric, nonasymptotic confidence sequences. *Ann. Stat.* (2021). [DOI](https://doi.org/10.1214/20-AOS1991)
+2. Donoho, D. L. Statistical estimation and optimal recovery. *Ann. Stat.* (1994). [DOI](https://doi.org/10.1214/aos/1176325367)
+3. Garivier, A. & Kaufmann, E. Optimal best arm identification with fixed confidence. *Proc. Mach. Learn. Res.* (2016). [Article](https://proceedings.mlr.press/v49/garivier16a.html)
+4. Golovin, D. & Krause, A. Adaptive submodularity: theory and applications in active learning and stochastic optimization. *J. Artif. Intell. Res.* (2011). [DOI](https://doi.org/10.1613/jair.3278)
+5. Buccheri, G., Renò, R. & Vocalelli, G. Taking advantage of biased proxies for forecast evaluation. *J. Econometrics* (2025). [DOI](https://doi.org/10.1016/j.jeconom.2025.106068)
+6. Huang, B. et al. NOAA 0.25-degree Daily Optimum Interpolation Sea Surface Temperature, version 2.1. NOAA NCEI (2020). [DOI](https://doi.org/10.25921/RE9P-PT57)
+7. Lellouche, J.-M. et al. The Copernicus Global 1/12° Oceanic and Sea Ice GLORYS12 Reanalysis. *Front. Earth Sci.* (2021). [DOI](https://doi.org/10.3389/feart.2021.698876)
+8. Fei, Y. et al. The sandwich structure of the Southern Yellow Sea Cold Water Mass and Yellow Sea Warm Current. *Front. Mar. Sci.* (2022). [DOI](https://doi.org/10.3389/fmars.2021.767850)
+9. Jacox, M. G. et al. Global seasonal forecasts of marine heatwaves. *Nature* (2022). [DOI](https://doi.org/10.1038/s41586-022-04573-9)
+10. Wang, Z. & Li, X. Seawater chemical parameters in April 2023 in the Bohai and Yellow Seas. Mendeley Data (2024). [DOI](https://doi.org/10.17632/nnr7xnfybc.1)

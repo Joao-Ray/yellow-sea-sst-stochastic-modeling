@@ -1,0 +1,102 @@
+[
+  {
+    "item": "datacite",
+    "url": "https://api.datacite.org/dois/10.17632/nnr7xnfybc.1",
+    "request_utc": "2026-12-17T07:35:52.161615+00:00",
+    "status": 200,
+    "media": "application/json; charset=utf-8",
+    "bytes": 10788,
+    "body_sha256": "0991a228251b8ad1879ebdcea4f87cdb2a8161c5e22d0293fa9cf01d8df909af",
+    "curl_exit": 0
+  },
+  {
+    "item": "mendeley_listing",
+    "url": "https://data.mendeley.com/public-api/datasets/nnr7xnfybc/files?folder_id=root&version=1",
+    "request_utc": "2026-12-17T07:35:52.162168+00:00",
+    "status": 200,
+    "media": "application/json; charset=utf-8",
+    "bytes": 755,
+    "body_sha256": "a839bf5d89a675e92106b05f700a926b6098578a0dfb01b0ca99290c23438483",
+    "curl_exit": 0
+  },
+  {
+    "item": "workbook",
+    "url": "https://data.mendeley.com/public-files/datasets/nnr7xnfybc/files/02774a75-fa2c-4432-8973-f5e349d6b3ab/file_downloaded",
+    "request_utc": "2026-12-17T07:35:52.166587+00:00",
+    "status": 403,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 6158,
+    "body_sha256": "ae52c2723bc303759e6200d60590c37c22fc0cd6ecad3a414bce9899505d2105",
+    "curl_exit": 0
+  },
+  {
+    "item": "KMA",
+    "url": "https://apihub.kma.go.kr/apiList.do?seqApi=3",
+    "request_utc": "2026-12-17T07:35:52.168331+00:00",
+    "status": 200,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 215308,
+    "body_sha256": "98adeb894002a210652778ebfb5a1b9434efbe72b03ad7a6c882c848892a1e41",
+    "curl_exit": 0
+  },
+  {
+    "item": "KHOA",
+    "url": "https://www.data.go.kr/en/data/15155516/openapi.do",
+    "request_utc": "2026-12-17T07:35:52.382897+00:00",
+    "status": 200,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 95004,
+    "body_sha256": "048f10ddd16ea3808988a89eb0df9b6fdb8531790f395352726d8bcb83ec3ec2",
+    "curl_exit": 0
+  },
+  {
+    "item": "ICOADS",
+    "url": "https://icoads.noaa.gov/",
+    "request_utc": "2026-12-17T07:35:52.686228+00:00",
+    "status": 200,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 117723,
+    "body_sha256": "6aa7177340e54ea21e4282e34680a1964ad8bc4f6c1fd34990f3892b8170bed0",
+    "curl_exit": 0
+  },
+  {
+    "item": "Argo",
+    "url": "https://data-argo.ifremer.fr/",
+    "request_utc": "2026-12-17T07:35:54.034048+00:00",
+    "status": 200,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 5532,
+    "body_sha256": "deb5aa6c7f33ee357fc2730c00e45489b9638ae3c06d1491043f5f46954d80f6",
+    "curl_exit": 0
+  },
+  {
+    "item": "iQuam",
+    "url": "https://www.star.nesdis.noaa.gov/socd/sst/iquam/",
+    "request_utc": "2026-12-17T07:35:54.163089+00:00",
+    "status": 200,
+    "media": "text/html",
+    "bytes": 20664,
+    "body_sha256": "dfd4ea911600f901bd870a506c7de2d96f2a892e9e3e205d9a399ca7779bd6a0",
+    "curl_exit": 0
+  },
+  {
+    "item": "Copernicus",
+    "url": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHY_TS_DISCRETE_MY_013_001/description",
+    "request_utc": "2026-12-17T07:35:54.461093+00:00",
+    "status": 200,
+    "media": "text/html; charset=utf-8",
+    "bytes": 96516,
+    "body_sha256": "de0d8994842c405544c4a3a1a23f43172a215efd9e803e44a40793f44dbe0cc7",
+    "curl_exit": 0
+  },
+  {
+    "item": "preflight_final_20261201",
+    "url": "https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/202612/oisst-avhrr-v02r01.20261201.nc",
+    "request_utc": "2026-12-17T07:35:55.224220+00:00",
+    "status": 404,
+    "media": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "body_sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+    "curl_exit": 0
+  }
+]

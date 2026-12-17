@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\section{Known margins and unknown coupling}
+Let \(P\) be an indicator for a held platform class and \(S\) one for a
+held calendar/state class. The latter can include season, stratification
+and bathymetric regime if its definition is frozen. Suppose the
+conditional second moment \(m_{ij}=E[e^2\mid P=i,S=j]\) is invariant
+over the transport considered. Hold fixed \(p=\Pr(P=1)\) and
+\(s=\Pr(S=1)\), with unknown \(\pi=\Pr(P=1,S=1)\). Then
+\[
+ E[e^2]=m_{00}+p(m_{10}-m_{00})+s(m_{01}-m_{00})+
+ \pi\gamma,\quad \gamma=m_{11}-m_{10}-m_{01}+m_{00}.
+\]
+Necessity of \(\max(0,p+s-1)\le\pi\le\min(p,s)\) follows from
+nonnegativity of the four joint probabilities
+\(1-p-s+\pi,s-\pi,p-\pi,\pi\). These probabilities also construct
+a valid joint law for every point of the interval. The expectation's
+two extrema are the expression at its endpoints, ordered according
+to the sign of \(\gamma\). Thus the \emph{sharp} width is
+\(|\gamma|[\min(p,s)-\max(0,p+s-1)]\). The expectation is invariant to
+unknown coupling precisely when \(\gamma=0\) or the margins force a
+single coupling. This characterizes the role of interaction under the
+stated invariant-cell model, using the classical Fr\'echet bounds.
+
+If a candidate calibration coupling is \(\pi_0\), transport inflation
+at the target margins is at most
+\(\max\{\gamma(\pi_{\min}-\pi_0),\gamma(\pi_{\max}-\pi_0)\}\).
+For changed margins add the signed additive terms and replace the
+Fr\'echet endpoints with those at the target margins, with the same
+reference \(m_{ij}\). If each conditional moment itself changes within
+a bound \(\eta_{ij}\), the added upper contribution is at most
+\(\max_\pi\sum_{ij}p_{ij}(\pi)\eta_{ij}\). Sharper bounds come from
+maximizing the sum of the two affine terms together. For rectangular cell
+confidence bounds \(m_{ij}\in[\ell_{ij},u_{ij}]\), positivity of weights
+implies that the sharp combined upper expectation uses \(u_{ij}\) and
+then the extreme coupling; the lower uses \(\ell_{ij}\). If the
+envelopes are statistical, simultaneous validity over cells is needed.
+Support gaps require physical bounds or more measurements.
+
+\section{Witness and empirical test}
+For \(m=\bigl(\begin{smallmatrix}1&1\\1&9\end{smallmatrix}\bigr)\),
+\(p=s=1/2\), both products' axis margins can stay fixed while changing
+from disjoint classes to complete coincidence. The joint expected
+squared error ranges from 1 to 5 and RMS from 1 to \(\sqrt5\).
+A calibration with a strict test budget between these RMS values can
+pass every applicable axis-only screen and fail under coupling shift.
+More strongly, an experimental layout lacking the \((1,1)\) cell
+cannot separate \(m_{11}=1\) from \(m_{11}=9\), regardless of the other
+three samples. With \((1,1)\) target weight \(>0\), these observations
+do not identify target risk. The witness is constructive, and does not
+establish what caused the Phase 6 field failure.
+
+On the same observed support and with a common weighted RMS metric, if
+\(\lVert O-T\rVert\le r_O\) and \(\lVert A-T\rVert\le r_A\) then
+\(\lVert O-A\rVert\le r_O+r_A\), so the held distance can falsify a
+transported budget. Satisfaction alone cannot certify coverage. To
+distinguish marginal shifts, coupling shifts, and conditional shifts
+empirically, one needs joint support with matched residuals by platform,
+year, sensor type, regime and depth plus an audit of sensor reuse.
+The fourteen released one-axis summaries and the joint summary overlap
+and do not identify that table. Estimating the interaction from them
+would be an ecological inference.
+\end{document}

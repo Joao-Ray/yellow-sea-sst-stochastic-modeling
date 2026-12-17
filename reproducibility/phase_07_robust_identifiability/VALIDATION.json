@@ -1,0 +1,69 @@
+{
+  "science": {
+    "regional_archives_verified": 17,
+    "regional_primary_tests": 4,
+    "regional_directional_passes": 0,
+    "extreme_replays": 36,
+    "network_method_budget_law_cases": 180
+  },
+  "artwork": {
+    "plates": [
+      {
+        "figure": "Figure_A",
+        "width_mm": 183,
+        "fonts": [
+          "CWKGXT+ArialMT",
+          "CWKGXT+Arial-BoldMT"
+        ],
+        "raster_dpi": [
+          499.99999327213897,
+          499.99992982265866
+        ]
+      },
+      {
+        "figure": "Figure_B",
+        "width_mm": 183,
+        "fonts": [
+          "CWKGXT+ArialMT",
+          "CWKGXT+Arial-BoldMT"
+        ],
+        "raster_dpi": [
+          499.9999911696824,
+          499.999975309404,
+          499.9999827751137
+        ]
+      },
+      {
+        "figure": "Figure_C",
+        "width_mm": 183,
+        "fonts": [
+          "CWKGXT+ArialMT",
+          "CWKGXT+Arial-BoldMT"
+        ],
+        "raster_dpi": []
+      },
+      {
+        "figure": "Figure_D",
+        "width_mm": 183,
+        "fonts": [
+          "CWKGXT+ArialMT",
+          "CWKGXT+Arial-BoldMT"
+        ],
+        "raster_dpi": []
+      },
+      {
+        "figure": "Figure_E",
+        "width_mm": 183,
+        "fonts": [
+          "CWKGXT+ArialMT",
+          "CWKGXT+Arial-BoldMT"
+        ],
+        "raster_dpi": []
+      }
+    ],
+    "pages": {
+      "MANUSCRIPT.pdf": 7,
+      "SUPPLEMENT.pdf": 4
+    }
+  }
+}

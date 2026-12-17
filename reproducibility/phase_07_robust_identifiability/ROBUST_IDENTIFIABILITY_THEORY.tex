@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\begin{document}
+\section{Target and ambiguity class}
+On a frozen weighted ocean grid, let \(q\) denote the negative twice forecast
+difference. The loss contrast is \(D(T)=c+\langle q,T\rangle\).
+The sensor model is \(Y=H_sT+G_sb+\epsilon\), with state \(s\) including
+depth, season and footprint. The shared term \(b\) is a nuisance. In the
+noiseless linear case the contrast is identifiable exactly when
+\((q,0)\) belongs to the row space of \([H_s,G_s]\). Indeed any two
+states in one fibre differ by an element of its null space. A linear
+functional vanishes there exactly when it is in the row space. Unknown
+temperature offsets can lie in this null space even for coincident products.
+
+For a finite-data score \(X\) and population contrast \(d\), suppose every
+admissible law satisfies \(|E X-d|\le B\) and \(\mathrm{Var}(X)\le V\).
+\(B\) can bound represented sensor bias, operator errors and the correction
+for missing target support. \(V\) must bound the variance of the actual
+weighted statistic, including cross-time and cross-product terms. For
+example, if a valid covariance upper envelope is \(\Sigma_\star\) in the
+positive semidefinite order, then \(V=w^\top\Sigma_\star w\) is valid for
+a fixed linear score with weight vector \(w\). A fitted standard error
+alone supplies no such certificate. If certificates can fail with
+unconditional probability \(\delta\), uniform application on a separately
+certified evaluation distribution costs up to \(\delta\) extra error by
+a union bound; arbitrary conditioning on a data-dependent certificate can
+invalidate the moment model.
+
+\section{Sharp moment frontier for symmetric rules}
+\begin{theorem}
+Declare the direction of \(X\) when \(|X|>t\), and abstain otherwise. For
+\(t>B\), the maximum wrong-direction risk over \(d\in\mathbb R\) and all
+moment-admissible laws, counting any declaration at \(d=0\) as false, is
+the supremum
+\[
+ r(t;B,V)=
+ \begin{cases}
+ \min\{1,(V+B^2)/t^2\},& V\ge B(t-B),\\
+ V/[V+(t-B)^2],& V<B(t-B).
+ \end{cases}
+\]
+For a specified nonzero \(d\), the sharp lower probability of correct
+declaration is zero if \(|d|-B\le t\), and equals
+\((|d|-B-t)^2/[V+(|d|-B-t)^2]\) otherwise.
+\end{theorem}
+\begin{proof}
+At a tie write \(m=|E X|\le B\). For the non-strict tail \(|X|\ge t\),
+Markov bounds risk by \(\min(1,(V+m^2)/t^2)\). If \(V+m^2\le t^2\),
+the masses at \(t,-t,0\) can realize this bound with
+\(p_\pm=(V+m^2)/(2t^2)\pm m/(2t)\). These are nonnegative exactly
+when \(V\ge m(t-m)\). If \(V+m^2\ge t^2\), a two-point law at
+\(\pm t\) with mean \(m\) uses variance \(t^2-m^2\le V\).
+If \(V<m(t-m)\), set \(a=m-V/(t-m)>0\). The quadratic
+\((x-a)^2/(t-a)^2\) majorizes the indicator of either tail, since
+\(a\ge0\). Its expectation equals \(V/[V+(t-m)^2]\) for variance
+\(V\), attained by the two-point law on \(a,t\) with the same mean.
+For the strict test, use the same constructions at \(t+\varepsilon\)
+and take the limit. The pieces join continuously and each is
+nondecreasing in \(m\); the largest value occurs at \(B\).
+
+For \(d>0\) a false declaration needs \(X<-t\), whereas \(E X\ge d-B\).
+Cantelli bounds its probability by \(V/[V+(t+d-B)^2]\). The supremum
+over positive \(d\) is bounded by the tie risk: the same one-sided
+extremal law at mean \(-B\) is a feasible tie law. Reflection treats
+negative \(d\). This proves the uniform worst-case formula.
+
+For \(d>0\) the least possible mean is \(m=d-B\). If \(m\le t\), the
+point mass at \(m\) gives zero correct declarations. Otherwise Cantelli
+bounds \(P(X\le t)\) by \(V/[V+(m-t)^2]\), attained with mass at \(t\)
+and at \(m+V/(m-t)\). For \(V=0\) use the point mass at \(m\).
+Reflection treats negative \(d\).
+\end{proof}
+The minimum safe symmetric cutoff solves \(r(t;B,V)\le\alpha\).
+For \(B=0\) this yields the Chebyshev cutoff, and for \(V=0\) the cutoff
+is \(B\) with strict declarations. A Gaussian quantile does not provide
+moment-only control. The bound is optimal only within this deterministic
+symmetric-threshold class. We do not assert optimality over general
+decision rules. The quadratic majorants, Chebyshev and Cantelli extremals
+are classical moment-problem methods. Their conjunction is used here
+to quantify the risks of declaring an ocean forecast winner.
+
+\section{Missing support and physical restrictions}
+With observed coordinates fixed and unobserved coordinates independently
+bounded by credible \(L_i\le T_i\le U_i\), the sharp missing contribution is
+\[
+ [\sum_{i\in M}\min(q_iL_i,q_iU_i),\ \sum_{i\in M}\max(q_iL_i,q_iU_i)].
+\]
+The extrema use opposite endpoints when \(q_i\) changes sign. No missing
+at random assumption is needed for this finite realized field. Partial
+observational restrictions or coupled conservation constraints further
+restrict this box. The box interval then is an outer enclosure, not
+necessarily sharp. With two missing cells in \([-1,1]\), weights one
+and a constraint \(T_1+T_2=0\), the box width is four but the physical
+width is zero. Empty intersections signal incompatible assumptions.
+If the missing directions are unbounded and a \(q_i\) there is nonzero,
+the sign may be unidentifiable even for noiseless observed cells.
+\end{document}

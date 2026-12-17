@@ -1,0 +1,2 @@
+Initial numerical inversion underflowed at the next float above zero. Closed-form branch inversion removed that endpoint failure.
+25 coupling LP pairs, 16 sharp risk/correct-declaration witnesses, and missing-cell vertices verified

@@ -1,0 +1,138 @@
+[
+  {
+    "region": "yellow_bohai",
+    "year": 2019,
+    "file": "yellow_bohai_2019.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2019.nc?var=sst&north=40.75&south=33.25&west=117.25&east=126.25&time_start=2019-01-01T00%3A00%3A00Z&time_end=2019-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 662796,
+    "sha256": "7630db6c58273d3d0fab61fd000f1edaa91a04703ba59de88c27c74fc1995748"
+  },
+  {
+    "region": "yellow_bohai",
+    "year": 2020,
+    "file": "yellow_bohai_2020.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2020.nc?var=sst&north=40.75&south=33.25&west=117.25&east=126.25&time_start=2020-01-01T00%3A00%3A00Z&time_end=2020-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 659783,
+    "sha256": "0334b85635a738d1d1af2eef54382999129642f7784545230f85dd355696be8e"
+  },
+  {
+    "region": "yellow_bohai",
+    "year": 2021,
+    "file": "yellow_bohai_2021.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2021.nc?var=sst&north=40.75&south=33.25&west=117.25&east=126.25&time_start=2021-01-01T00%3A00%3A00Z&time_end=2021-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 657763,
+    "sha256": "4095fc70cf763589930c64ac0bc7a7dba5df749a2e21670fdc050b0fbc6f43ac"
+  },
+  {
+    "region": "kuroshio_extension",
+    "year": 2019,
+    "file": "kuroshio_extension_2019.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2019.nc?var=sst&north=41&south=30&west=141&east=158&time_start=2019-01-01T00%3A00%3A00Z&time_end=2019-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 2206749,
+    "sha256": "f3153b6b60dc00737ab1cbd9eaeadd62ec8cff70a5a97806b599d0b4290b627a"
+  },
+  {
+    "region": "kuroshio_extension",
+    "year": 2020,
+    "file": "kuroshio_extension_2020.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2020.nc?var=sst&north=41&south=30&west=141&east=158&time_start=2020-01-01T00%3A00%3A00Z&time_end=2020-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 2171296,
+    "sha256": "9381c5504ffa15ef8edbbc0eccfd2739ae83eeebfd7a6c548c4e83f1b2161c96"
+  },
+  {
+    "region": "kuroshio_extension",
+    "year": 2021,
+    "file": "kuroshio_extension_2021.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2021.nc?var=sst&north=41&south=30&west=141&east=158&time_start=2021-01-01T00%3A00%3A00Z&time_end=2021-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 2157003,
+    "sha256": "91bbddfa3e05b7ed54af53d6e87a7650b265427699aaf940bf64a8684f35859c"
+  },
+  {
+    "region": "kuroshio_extension",
+    "year": 2022,
+    "file": "kuroshio_extension_2022.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2022.nc?var=sst&north=41&south=30&west=141&east=158&time_start=2022-01-01T00%3A00%3A00Z&time_end=2022-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 2116171,
+    "sha256": "8e6e094ea4f55e6f6c443524f9ffced8fe664a03ae54f3fd4a9cf62c6f6ea509"
+  },
+  {
+    "region": "kuroshio_extension",
+    "year": 2023,
+    "file": "kuroshio_extension_2023.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2023.nc?var=sst&north=41&south=30&west=141&east=158&time_start=2023-01-01T00%3A00%3A00Z&time_end=2023-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 2104764,
+    "sha256": "3e896368e894aab249290819f56b4dd64a4759409aa5939606486215aec1fd39"
+  },
+  {
+    "region": "kuroshio_extension",
+    "year": 2024,
+    "file": "kuroshio_extension_2024.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2024.nc?var=sst&north=41&south=30&west=141&east=158&time_start=2024-01-01T00%3A00%3A00Z&time_end=2024-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 2108063,
+    "sha256": "a63eda9589aadda2d6c790c611bb8c468387c4b2de7f22a7e4f68d70529dfac9"
+  },
+  {
+    "region": "kuroshio_extension",
+    "year": 2025,
+    "file": "kuroshio_extension_2025.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2025.nc?var=sst&north=41&south=30&west=141&east=158&time_start=2025-01-01T00%3A00%3A00Z&time_end=2025-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 2112981,
+    "sha256": "37a95d3921720b3dc25db32f1b15736a571ec4538aec40ef34fe386eaf3ffeb6"
+  },
+  {
+    "region": "central_mediterranean",
+    "year": 2019,
+    "file": "central_mediterranean_2019.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2019.nc?var=sst&north=44&south=33&west=8&east=20&time_start=2019-01-01T00%3A00%3A00Z&time_end=2019-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 1246725,
+    "sha256": "9a02b604de117c00b5f4139d1e8ac3827f4a9dfb1bf51842c9d82291b9e48bb7"
+  },
+  {
+    "region": "central_mediterranean",
+    "year": 2020,
+    "file": "central_mediterranean_2020.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2020.nc?var=sst&north=44&south=33&west=8&east=20&time_start=2020-01-01T00%3A00%3A00Z&time_end=2020-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 1241437,
+    "sha256": "a44644bb586ecd513cdd9b0c8132bbbc10e10c62be6eba27085b1a5fa7c4462f"
+  },
+  {
+    "region": "central_mediterranean",
+    "year": 2021,
+    "file": "central_mediterranean_2021.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2021.nc?var=sst&north=44&south=33&west=8&east=20&time_start=2021-01-01T00%3A00%3A00Z&time_end=2021-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 1241557,
+    "sha256": "f00efc560d9850fb4c891cba226ab06118cddb902dc6096696d82f46b212897c"
+  },
+  {
+    "region": "central_mediterranean",
+    "year": 2022,
+    "file": "central_mediterranean_2022.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2022.nc?var=sst&north=44&south=33&west=8&east=20&time_start=2022-01-01T00%3A00%3A00Z&time_end=2022-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 1229853,
+    "sha256": "7c23b6a75b27efd9266704bd5ccaaeedba8f75385d566eed111d6b19ea4c3b41"
+  },
+  {
+    "region": "central_mediterranean",
+    "year": 2023,
+    "file": "central_mediterranean_2023.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2023.nc?var=sst&north=44&south=33&west=8&east=20&time_start=2023-01-01T00%3A00%3A00Z&time_end=2023-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 1229711,
+    "sha256": "bf22bbe263d258777c625ce10352fb79be05fff7b9372e97c4aa9562bf8d7da4"
+  },
+  {
+    "region": "central_mediterranean",
+    "year": 2024,
+    "file": "central_mediterranean_2024.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2024.nc?var=sst&north=44&south=33&west=8&east=20&time_start=2024-01-01T00%3A00%3A00Z&time_end=2024-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 1233844,
+    "sha256": "02efd8ac3c66ecf7b2fa85b3827c28f5ef83e133513524b67f51a93e14fbbd9b"
+  },
+  {
+    "region": "central_mediterranean",
+    "year": 2025,
+    "file": "central_mediterranean_2025.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2025.nc?var=sst&north=44&south=33&west=8&east=20&time_start=2025-01-01T00%3A00%3A00Z&time_end=2025-12-31T00%3A00%3A00Z&accept=netcdf4&addLatLon=true&disableProjSubset=on",
+    "bytes": 1224347,
+    "sha256": "de3fbc4d0cc6a58e2f480a5fe13c9b79dbc5e6db18a71a3e50c38ed59e29fda0"
+  }
+]

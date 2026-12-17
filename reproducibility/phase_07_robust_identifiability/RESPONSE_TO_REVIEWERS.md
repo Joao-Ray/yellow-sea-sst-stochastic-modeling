@@ -1,0 +1,9 @@
+# Responses to the four internal reviews
+
+**Statistics.** The final theorem states the mistake convention at a tie and differentiates uniform risk, a sharp correct-probability lower bound, and simulated frequencies. The proof uses explicit extremal distributions and a quadratic majorant. The joint-platform/calendar argument supplies a counterexample and a transport bound, not a reconstruction of unobserved conditional residuals. [Proofs and conditional upper and lower bounds](SUPPLEMENT.pdf)
+
+**Ocean physics.** The physical panel now uses original salinity and potential temperature in TEOS-10. The leave-year-out climatology and MLD rank adjustment resist a simple seasonal artifact. Monthly flux, transport and tendency remain scale-mismatched. The report lists missing shortwave penetration, entrainment, vertical exchange, high-frequency tide covariance and assimilation increments. [Physical review](OCEAN_PHYSICAL_MECHANISM_REPORT.md)
+
+**Observations.** The 46-station target was pursued through the repository's public file link. The server denial and file metadata were archived. The new OISST experiments publish their exact masks and NOAA bytes and are framed as retrospective product-only. The prospective path is described in terms of actual hash and timestamp checks, with no eligibility claim. [Survey access](INDEPENDENT_OBSERVATION_REPORT.md) · [Frozen regional outcomes](CROSS_REGION_VALIDATION.md) · [Staging](PROSPECTIVE_READINESS.md)
+
+**Editor.** Five panels support a single evidential sequence: joint-budget failure, conditional identifiability, seasonal confounding, cost of robust declarations, and geographic limits. The scientific text preserves the absence of clear cold-event dominance and the local exploratory effect. Figure reproduction and the complete English PDF are linked at the release root. [Figure review](FIGURE_BEFORE_AFTER_REPORT.md) · [English manuscript](MANUSCRIPT.pdf)

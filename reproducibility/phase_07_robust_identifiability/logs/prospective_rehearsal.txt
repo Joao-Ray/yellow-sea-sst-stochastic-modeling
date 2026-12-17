@@ -1,0 +1,15 @@
+Genuine archived final NOAA input 7cd1854adca141e962d7e6b75fae3c1982575e58894bb975fa6da0d77cd2242a (1, 651)
+-queryfile Verification: OK
+-data Verification: OK
+Time stamp: Dec 17 07:24:02.933 2026 GMT
+Protocol SHA 73fe1dc6ea1f8d91f6e5dfc76088d9e74d204147868c55d3f8312dd166e424cb
+Missing exact final file: offline intake failed closed
+Training digest 04a0871e4302829ec3a03950241eec7f11fe501ab7dafab829fb9b71a4729d0e
+Frozen training digest 04a0871e4302829ec3a03950241eec7f11fe501ab7dafab829fb9b71a4729d0e
+Training digest match True
+Training authenticity gate verified. Receipt binds historical input only, not a forecast.
+Staging cutoff row matches exact NOAA final file e6255fe783873fb298bd56355426a529375bb8c24a8108658c79e0ea9ce2f2c7
+Pinned numerical runtime 2.1.3 1.7.2
+In-memory stage archive round-tripped with stage-only flag and verified forecast hashes
+Two finite 651-cell arrays evaluated in memory. Staging manifest only reproducibility/phase_07_robust_identifiability/source_data/rehearsal/STAGE_MANIFEST.json
+No live issue function called. Window tests used supplied fixtures; receipt is the external staging token.

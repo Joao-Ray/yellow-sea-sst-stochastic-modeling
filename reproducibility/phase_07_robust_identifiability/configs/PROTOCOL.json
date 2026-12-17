@@ -1,0 +1,51 @@
+{
+  "scope": "Phase 7 follow-up from previously inspected Phase 6 results. Freeze before opening newly acquired regional or station temperatures and before new simulations. Released Phase 6 tables remain retrospective development data.",
+  "parents": {
+    "science": "f0816e4539be1eae88c6238bd9d94d1cbc862bf3",
+    "editorial": "c946598855b670bb2f02254873be0176eb5189a4",
+    "artwork": "d395a45f3bcc0c6f23b38b7a063f2d65acb80931"
+  },
+  "anchor": {
+    "record": "10.17632/nnr7xnfybc.1",
+    "target": "Nighttime sea-water temperature for a common Yellow–Bohai grid-cell and date. Report sensor pressure, depth and UTC separately. No inferred UTC or geolocation.",
+    "match": {"max_km": 20, "max_overpass_gap_hours": 3, "depth_m_max": 5, "min_test_platforms": 3, "min_test_dates": 30},
+    "assignment": "Use intact cruise-platform groups. Order groups by SHA256 of the provider project ID plus exact immutable platform identifier, reserve every third group starting with first for test, and never split a cruise/platform across calibration and test. If a single cruise supplies the only platform it remains a descriptive survey, without directional validation.",
+    "eligibility": "Document native flags, calibration, exact UTC, depth and platform; require exact version- and period-specific independently auditable absence from product assimilation, bias adjustment and training for the primary anchor.",
+    "result": "Report compatibility prior to testing. Two-sided 95% calendar-block intervals with 60-day blocks for paired loss, minimum relevant effect 0.10 degC^2. Without minimum support or documented independence only descriptive checks."
+  },
+  "shift": {
+    "alpha": 0.05,
+    "interaction": "Two-by-two platform/calendar contrast with both target margins preserved. Test necessity and sharpness on small finite tables using exhaustive endpoints or linear programming. Inherited aggregate folds do not supply joint residual cells.",
+    "risk": {"paths_per_condition": 12000, "seed": 731904, "effects": [0, 0.1, 0.3, 0.6], "bias_levels": [0, 0.1, 0.2, 0.3], "sd_levels": [0.08, 0.16, 0.32], "calendar_days": 1095},
+    "acceptance": "Separate exact worst-case analytic risk, conditional moment bound, and scenario Monte Carlo. Any worst-case bound depends on membership and certified variance/bias bounds."
+  },
+  "network": {
+    "seed": 731908,
+    "paths_per_law": 6000,
+    "budgets": [2, 4, 6, 8, 10],
+    "primary_budget": 6,
+    "methods": ["random", "uniform", "field", "directional", "robust", "state"],
+    "laws": ["nominal", "correlated_shift", "heavy_tail", "nonstationary", "shared_bias", "mnar"],
+    "acceptance": "Compare equal costs. Report nominal and shifted coverage, correct and false signs, abstention and width. An improvement claim requires retained coverage and useful declarations. Leave MNAR stress outside the stated assumptions unless a valid completion interval is provided."
+  },
+  "physics": {
+    "period": "2023-02 through 2025-11",
+    "hypothesis": "A reproducible positive association after month adjustment and out-of-year removal would be compatible with a meteorological contribution. Require persistence across leave-year-out runs and independent sections before support for mechanism. Reanalysis-only gradient and heat-budget differences are diagnostic.",
+    "climatology": "Leave each row year out when calculating calendar-month means. Compare raw and paired monthly rank, conditioning separately on mixed-layer depth; report n, leave-year-out range and phase-preserving circular-shift sensitivity. Do not remove missing months by interpolation."
+  },
+  "extremes": {
+    "primary_data": "Inherited Phase 6 daily evaluation tables, retrospective only. No refits to already published 2025 or 2026.",
+    "candidates": ["fixed", "anomaly_scaled", "state_quantile", "state_split", "block14max", "gpd_tail"],
+    "primary_comparator": "fixed",
+    "pairs": "Synchronously resample 30-day circular blocks stratified by year, 3999 draws and seed 731907; preserve whole days. Compute cell-day coverage and both area-weighted daily interval-score differences and a two-to-one miss penalty for cold events. Report costs and widths from original fits.",
+    "acceptance": "A future independent test needs a positive lower bound for cold coverage change, cold coverage at least 0.90, and an upper bound no larger than zero for cold interval-score change. Report warm and all conditions and width even when acceptance fails."
+  },
+  "regions": {
+    "boxes_lon_lat": {"yellow_bohai": [117.25, 126.25, 33.25, 40.75], "kuroshio_extension": [141, 158, 30, 41], "central_mediterranean": [8, 20, 33, 44]},
+    "source": "NOAA daily 0.25 degree OISST v2.1, original time and native grid. Complete days required. Read retrospective only.",
+    "training": "2019–2021 Yellow–Bohai; no 2022 training. Test 2024 and 2025 as separate full calendar periods, for both destination boxes. Local fits, if reported, use destination 2019–2021 only.",
+    "pair": "Ridge(alpha=1) vs ExtraTrees(64 estimators, leaf 20, max_features 1.0, seed 41602). Reference Phase 6 features at lags 30,37,60 with annual sine and cosine. At most 20,000 deterministic uniform training rows. Primary contrast Ridge minus ExtraTrees MSE, cosine latitude wet area weighting.",
+    "test": "4999 circular 60-day calendar blocks, seed 731925, Holm across both destination domains and both years. Require magnitude 0.10 degC^2 and interval wholly beyond that threshold for a directional claim. Alternate products only as labeled exploratory comparisons with identical support."
+  },
+  "prospective": "Inherited Phase 3 and Editorial R6. Use frozen hash, genuine final inputs, isolated rehearsal, authentic external receipt and immutable prospective ledger. Earliest eligible UTC window is in 2027. Record misses; no time modification, historical backfill, dummy receipt or start before full acceptance."
+}

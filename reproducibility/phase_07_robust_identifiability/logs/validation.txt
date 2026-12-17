@@ -1,0 +1,5 @@
+Validated 5 figure triplets, complete PDFs, 17 input byte hashes and scientific regression invariants.
+
+Inherited Phase 6 regression suite: 11 passed (one pytest import warning).
+
+Final PDF proof: manuscript 7 pages, supplement 4 pages; rendered at review size.

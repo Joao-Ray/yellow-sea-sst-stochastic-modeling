@@ -1,0 +1,1 @@
+{'score': np.float64(-0.4728070715248496), 'PSL_score': np.float64(-0.4728070715248496), 'product_version_max_cell_difference': 0.0, 'cap_violating_edges': 0, 'edges': 1195, 'proxy_climatology_cells': 335}

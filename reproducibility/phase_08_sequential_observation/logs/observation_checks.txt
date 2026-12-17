@@ -1,0 +1,5 @@
+        profiles  platforms  delta_C_median  sigma0_median
+season
+JJA            8          1       13.538805       3.698955
+other          1          1        7.065115       2.226421
+[('datacite', 200), ('mendeley_listing', 200), ('workbook', 403), ('KMA', 200), ('KHOA', 200), ('ICOADS', 200), ('Argo', 200), ('iQuam', 200), ('Copernicus', 200), ('preflight_final_20261201', 404), ('NOAA_OISST', 200), ('NOAA_iQuam_official_months', 200)]

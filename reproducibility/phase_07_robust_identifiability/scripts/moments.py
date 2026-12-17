@@ -1,7 +1,6 @@
 """Deterministic bounds for the frozen Phase 7 ambiguity model."""
 
 import numpy as np
-from scipy.optimize import brentq
 
 
 def tie_risk(threshold, bias, variance):
@@ -9,7 +8,8 @@ def tie_risk(threshold, bias, variance):
     if min(threshold, bias, variance) < 0 or threshold <= bias:
         raise ValueError("Require threshold > bias >= 0 and variance >= 0")
     if variance >= bias * (threshold - bias):
-        return min(1.0, (variance + bias**2) / threshold**2)
+        second = variance + bias**2
+        return 1.0 if threshold**2 <= second else second / threshold**2
     return variance / (variance + (threshold - bias)**2)
 
 
@@ -19,11 +19,10 @@ def decision_threshold(alpha, bias, variance):
         raise ValueError("Invalid moment or risk cap")
     if variance == 0:
         return float(bias)
-    hi = bias + np.sqrt(variance / alpha)
-    if tie_risk(hi, bias, variance) >= alpha:
-        return hi
-    return brentq(lambda t: tie_risk(t, bias, variance)-alpha,
-                  np.nextafter(float(bias), np.inf), hi, xtol=1e-13)
+    second_moment_cutoff = np.sqrt((variance + bias**2) / alpha)
+    if variance >= bias * (second_moment_cutoff - bias):
+        return float(second_moment_cutoff)
+    return float(bias + np.sqrt(variance * (1-alpha) / alpha))
 
 
 def guaranteed_correct(effect, threshold, bias, variance):

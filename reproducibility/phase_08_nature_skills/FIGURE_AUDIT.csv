@@ -1,0 +1,18 @@
+figure,evidence_question,layout_change,baseline_collisions,alignment,collisions,min_text_pt,width_mm,height_mm,png_dpi
+Figure_1,"Shelf bathymetry, SST and flow share the study geography",Repositioned map-label gutters and velocity key; retained local current and depth geometry,FIX BEFORE DELIVERY,PASS,PASS,5.4,183.0,81.0,500
+Figure_2,Reference products and target errors compared on stated grid support,Aligned projected map rows and separated common and panel-specific scale bars,FIX BEFORE DELIVERY,PASS,PASS,5.4,183.0,149.0,500
+Figure_3,Compatibility and sign identification have distinct thresholds,Matched interval and sensitivity plot widths and title anchors,PASS,PASS,PASS,5.5,183.0,88.0,500
+Figure_4,Nighttime support and held-out compatibility restrict interpretation,Shared forest axes alignment and moved RMS budget excess label clear of marker,FIX BEFORE DELIVERY,PASS,PASS,5.4,183.0,112.0,500
+Figure_5,Dependence-aware decisions trade correct calls against false calls,Sized three comparison panels equally and put path counts in clear title rows,REVIEW REQUIRED,PASS,PASS,5.4,183.0,88.0,500
+Figure_6,Regional score changes depend on product and transfer mode,Replaced crossing geographic callouts with keyed symbols and widened paired-effect display,FIX BEFORE DELIVERY,PASS,PASS,6.0,183.0,114.0,500
+Extended_Data_1,Seasonal spatial structure does not establish operational ranking,Aligned four seasonal map panels and moved coordinates into dedicated gutters,FIX BEFORE DELIVERY,PASS,PASS,5.4,183.0,120.0,500
+Extended_Data_2,Seasonal stratification and unresolved tendency are contextual,Repeated section coordinates and moved heat-budget legends outside data,FIX BEFORE DELIVERY,PASS,PASS,5.4,183.0,136.0,500
+Extended_Data_3,Simulated coverage separates budget compatibility and true inclusion,Matched contrast-panel width and labeled inclusion geometry distinctly,PASS,PASS,PASS,6.0,183.0,82.0,500
+Extended_Data_4,Operating power depends on persistence and sampled support,Equalized simulation-panel size and separated power curve from matrix axes,PASS,PASS,PASS,6.0,183.0,119.0,500
+Extended_Data_5,Synthetic targeted designs lose coverage after shifts,Aligned matched process-shift panels and separated site and coverage displays,PASS,PASS,PASS,6.0,183.0,112.0,500
+Extended_Data_6,Cold-event coverage gains have interval width and score costs,Assigned independent letters to both year score panels and moved marker key,PASS,PASS,PASS,6.0,183.0,111.0,500
+Figure_A,Budget incompatibility and conditional power are separate tests,Matched diagnostic and theory-panel widths; maintained distinct units,PASS,PASS,PASS,6.0,183.0,94.0,500
+Figure_B,Density sections and season-adjusted residual association are complementary,Aligned section and scatter pairs; distinguished raw and season-adjusted estimands,PASS,PASS,PASS,6.0,183.0,131.0,500
+Figure_C,"Wrong-direction risk, refusal and planning power answer different questions","Equalized three axes, exposed full risk support and moved legends below the marks",FIX BEFORE DELIVERY,PASS,PASS,5.5,183.0,96.0,500
+Figure_D,Equal-cost simulation exposes the decision and coverage trade-off,Aligned three fixed-cost axes and distinguished correct declarations in the title,PASS,PASS,PASS,6.0,183.0,96.0,500
+Figure_E,Expanded regional verification against OISST leaves rankings inconclusive,Matched regional forest-panel widths and used consistent scale labels,PASS,PASS,PASS,6.0,183.0,100.0,500

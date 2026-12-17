@@ -1,0 +1,160 @@
+{
+  "codex_version": "codex-cli 0.172.0-alpha.2",
+  "method": "skills/list forceReload",
+  "discovered": {
+    "nature-academic-search": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-academic-search/SKILL.md",
+      "path_matches": true
+    },
+    "nature-citation": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-citation/SKILL.md",
+      "path_matches": true
+    },
+    "nature-data": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-data/SKILL.md",
+      "path_matches": true
+    },
+    "nature-downloader": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-downloader/SKILL.md",
+      "path_matches": true
+    },
+    "nature-experiment-log": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-experiment-log/SKILL.md",
+      "path_matches": true
+    },
+    "nature-figure": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-figure/SKILL.md",
+      "path_matches": true
+    },
+    "nature-image2ppt": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-image2ppt/SKILL.md",
+      "path_matches": true
+    },
+    "nature-literature-pipeline": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-literature-pipeline/SKILL.md",
+      "path_matches": true
+    },
+    "nature-paper-card": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-paper-card/SKILL.md",
+      "path_matches": true
+    },
+    "nature-paper-to-patent": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-paper-to-patent/SKILL.md",
+      "path_matches": true
+    },
+    "nature-paper-trans": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-paper-trans/SKILL.md",
+      "path_matches": true
+    },
+    "nature-paper-xray": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-paper-xray/SKILL.md",
+      "path_matches": true
+    },
+    "nature-paper2ppt": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-paper2ppt/SKILL.md",
+      "path_matches": true
+    },
+    "nature-paper2word": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-paper2word/SKILL.md",
+      "path_matches": true
+    },
+    "nature-polishing": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-polishing/SKILL.md",
+      "path_matches": true
+    },
+    "nature-reader": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-reader/SKILL.md",
+      "path_matches": true
+    },
+    "nature-ref-verifier": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-ref-verifier/SKILL.md",
+      "path_matches": true
+    },
+    "nature-response": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-response/SKILL.md",
+      "path_matches": true
+    },
+    "nature-reviewer": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-reviewer/SKILL.md",
+      "path_matches": true
+    },
+    "nature-rockmech": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-rockmech/SKILL.md",
+      "path_matches": true
+    },
+    "nature-shared": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-shared/SKILL.md",
+      "path_matches": true
+    },
+    "nature-social-science": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-social-science/SKILL.md",
+      "path_matches": true
+    },
+    "nature-statistics": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-statistics/SKILL.md",
+      "path_matches": true
+    },
+    "nature-writing": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-writing/SKILL.md",
+      "path_matches": true
+    },
+    "researchwrite": {
+      "enabled": true,
+      "scope": "repo",
+      "path": ".agents/skills/nature-proposal-writer/SKILL.md",
+      "path_matches": true
+    }
+  },
+  "missing": [],
+  "invalid": [],
+  "duplicates": {},
+  "scanner_errors": []
+}

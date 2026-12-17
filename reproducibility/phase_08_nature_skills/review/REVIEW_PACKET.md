@@ -1,0 +1,7 @@
+# Common review packet for Phase 8
+
+Review the unchanged Phase 7 research manuscript at Git commit 0e686ff98751e06ed1f74c9bb97fe9e93f6df0d6, under reproducibility/phase_07_robust_identifiability/. Shared evidence includes MANUSCRIPT.md, CAPTIONS.md, SUPPLEMENT.md, the two theorem TeX files, the registered configs, the structured results, the source data provenance and the five figure plates. Use `git show` for that revision or read those unchanged paths. No Phase 8 revisions are inside the assessment.
+
+Apply Nature-style criteria of originality, importance, broad readership, technical soundness and nonspecialist readability. The applicable local skill source is /workspace/work/phase8/upstream/skills/nature-reviewer/ with its review axes, technical concern taxonomy, domain gates and report structure. Treat external validity as assessable only where supported by the immutable packet. Avoid unsupported speculation and provide manuscript and proof/code/data anchors.
+
+Each report needs an overall assessment, readership, strengths, major concerns and minor comments, technical failings, five criteria and recommendation posture. Every major item needs an ID with reviewer prefix, severity, blocking Yes or No, criterion, claim pointer, evidence pointer and scientific consequence. Use matched actual evidence. Do not look at the other reviewers or at any existing prior-phase or current review notes, summaries or reviewer tracker. No manuscript edits.

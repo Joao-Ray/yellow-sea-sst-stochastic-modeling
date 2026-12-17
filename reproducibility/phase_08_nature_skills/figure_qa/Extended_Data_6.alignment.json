@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
+  "backend": "python-matplotlib",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "comparisons": 2,
+    "exemptions": 0
+  },
+  "tolerances": {
+    "alignment_pt": 1.5,
+    "gutter_pt": 1.5
+  },
+  "layout": {
+    "schema_version": 1,
+    "backend": "python-matplotlib",
+    "figure": {
+      "width_pt": 518.740157480315,
+      "height_pt": 314.6456692913386
+    },
+    "panels": [
+      {
+        "id": "a",
+        "bbox_pt": [
+          45.35433070866142,
+          164.40944881889766,
+          235.27559055118112,
+          274.96062992125985
+        ],
+        "panel_label": "a",
+        "panel_label_anchor_pt": [
+          45.354330708661415,
+          284.9606299212598
+        ]
+      },
+      {
+        "id": "b",
+        "bbox_pt": [
+          303.3070866141733,
+          164.40944881889766,
+          493.2283464566929,
+          274.96062992125985
+        ],
+        "panel_label": "b",
+        "panel_label_anchor_pt": [
+          303.3070866141732,
+          284.9606299212598
+        ]
+      },
+      {
+        "id": "c",
+        "bbox_pt": [
+          85.03937007874016,
+          31.181102362204726,
+          235.2755905511811,
+          110.55118110236221
+        ],
+        "panel_label": "c",
+        "panel_label_anchor_pt": [
+          85.03937007874015,
+          120.5511811023622
+        ]
+      },
+      {
+        "id": "d",
+        "bbox_pt": [
+          342.99212598425197,
+          31.181102362204726,
+          493.2283464566929,
+          110.55118110236221
+        ],
+        "panel_label": "d",
+        "panel_label_anchor_pt": [
+          342.9921259842519,
+          120.5511811023622
+        ]
+      }
+    ],
+    "row_groups": [
+      {
+        "id": "row-1",
+        "panels": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "row-2",
+        "panels": [
+          "c",
+          "d"
+        ]
+      }
+    ],
+    "column_groups": [],
+    "boundary_groups": [],
+    "exemptions": []
+  },
+  "findings": []
+}

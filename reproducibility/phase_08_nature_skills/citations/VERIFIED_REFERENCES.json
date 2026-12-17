@@ -1,0 +1,144 @@
+[
+  {
+    "key": "moment",
+    "type": "JOUR",
+    "title": "Optimal Inequalities in Probability Theory: A Convex Optimization Approach",
+    "authors": [
+      "Bertsimas, Dimitris",
+      "Popescu, Ioana"
+    ],
+    "year": 2005,
+    "venue": "SIAM Journal on Optimization",
+    "doi": "10.1137/s1052623401399903",
+    "evidence_url": "https://api.crossref.org/works/10.1137%2FS1052623401399903"
+  },
+  {
+    "key": "covariate",
+    "type": "UNPB",
+    "title": "Conformal Prediction Under Covariate Shift",
+    "authors": [
+      "Tibshirani, Ryan J.",
+      "Barber, Rina Foygel",
+      "Candes, Emmanuel J.",
+      "Ramdas, Aaditya"
+    ],
+    "year": 2019,
+    "venue": "arXiv",
+    "doi": "10.48550/arXiv.1904.06019",
+    "evidence_url": "https://arxiv.org/abs/1904.06019"
+  },
+  {
+    "key": "robust-validation",
+    "type": "UNPB",
+    "title": "Robust Validation: Confident Predictions Even When Distributions Shift",
+    "authors": [
+      "Cauchois, Maxime",
+      "Gupta, Suyash",
+      "Ali, Alnur",
+      "Duchi, John C."
+    ],
+    "year": 2020,
+    "venue": "arXiv",
+    "doi": "10.48550/arXiv.2008.04267",
+    "evidence_url": "https://arxiv.org/abs/2008.04267"
+  },
+  {
+    "key": "online",
+    "type": "UNPB",
+    "title": "Adaptive Conformal Inference Under Distribution Shift",
+    "authors": [
+      "Gibbs, Isaac",
+      "Candès, Emmanuel"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "doi": "10.48550/arXiv.2106.00170",
+    "evidence_url": "https://arxiv.org/abs/2106.00170"
+  },
+  {
+    "key": "biased-proxies",
+    "type": "JOUR",
+    "title": "Taking advantage of biased proxies for forecast evaluation",
+    "authors": [
+      "Buccheri, Giuseppe",
+      "Renò, Roberto",
+      "Vocalelli, Giorgio"
+    ],
+    "year": 2025,
+    "venue": "Journal of Econometrics",
+    "doi": "10.1016/j.jeconom.2025.106068",
+    "evidence_url": "https://api.crossref.org/works/10.1016/j.jeconom.2025.106068"
+  },
+  {
+    "key": "oisst",
+    "type": "DATA",
+    "title": "NOAA 0.25-degree Daily Optimum Interpolation Sea Surface Temperature (OISST), Version 2.1",
+    "authors": [
+      "Huang, Boyin",
+      "Liu, Chunying",
+      "Banzon, Viva F.",
+      "Freeman, Eric",
+      "Graham, Garrett",
+      "Hankins, William",
+      "Smith, Thomas M.",
+      "Zhang, Huai-Min"
+    ],
+    "year": 2020,
+    "venue": "NOAA National Centers for Environmental Information",
+    "doi": "10.25921/re9p-pt57",
+    "evidence_url": "https://api.datacite.org/dois/10.25921/RE9P-PT57"
+  },
+  {
+    "key": "glorys-methods",
+    "type": "JOUR",
+    "title": "The Copernicus Global 1/12° Oceanic and Sea Ice GLORYS12 Reanalysis",
+    "authors": [
+      "Jean-Michel, Lellouche",
+      "Eric, Greiner",
+      "Romain, Bourdallé-Badie",
+      "Gilles, Garric",
+      "Angélique, Melet",
+      "Marie, Drévillon",
+      "Clément, Bricaud",
+      "Mathieu, Hamon",
+      "Olivier, Le Galloudec",
+      "Charly, Regnier",
+      "Tony, Candela",
+      "Charles-Emmanuel, Testut",
+      "Florent, Gasparin",
+      "Giovanni, Ruggiero",
+      "Mounir, Benkiran",
+      "Yann, Drillet",
+      "Pierre-Yves, Le Traon"
+    ],
+    "year": 2021,
+    "venue": "Frontiers in Earth Science",
+    "doi": "10.3389/feart.2021.698876",
+    "evidence_url": "https://api.crossref.org/works/10.3389/feart.2021.698876"
+  },
+  {
+    "key": "teos",
+    "type": "RPRT",
+    "title": "The International thermodynamic equation of seawater – 2010: calculation and use of thermodynamic properties. [includes corrections up to 31st October 2015]",
+    "authors": [
+      "Intergovernmental Oceanographic Commission; Scientific Committee on Oceanic Research; International Association for the Physical Sciences of the Oceans"
+    ],
+    "year": 2015,
+    "venue": "UNESCO",
+    "doi": "10.25607/obp-1338",
+    "evidence_url": "https://api.datacite.org/dois/10.25607/OBP-1338"
+  },
+  {
+    "key": "cruise-record",
+    "type": "DATA",
+    "title": "Seawater chemical parameters in April 2023 in the Bohai and Yellow Seas",
+    "authors": [
+      "Wang, Zhibo",
+      "Li, Xuegang"
+    ],
+    "year": 2024,
+    "venue": "Mendeley Data",
+    "doi": "10.17632/nnr7xnfybc.1",
+    "evidence_url": "https://api.datacite.org/dois/10.17632/nnr7xnfybc.1"
+  }
+]

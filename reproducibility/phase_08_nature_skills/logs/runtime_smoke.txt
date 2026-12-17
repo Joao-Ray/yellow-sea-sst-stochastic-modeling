@@ -1,0 +1,23 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+3.12.14 central_mediterranean_2023.nc first mapped-day spatial SST mean 17.688772201538086
+Matplotlib 3.11.2
+Cartopy 0.26.0
+Xarray 2026.12.0
+SciPy 1.18.1
+cmocean 4.0.3
+numpy 2.5.5
+pandas 3.1.2
+PyMuPDF 1.28.2
+Pillow 13.0.0
+PyProj 3.8.0
+Shapely 2.2.0
+netCDF4 1.7.5.1.post1
+h5netcdf 1.9.0
+h5py 3.16.0
+Dask 2026.11.0
+gsw 3.6.23
+seaborn 0.13.2
+playwright 1.66.0
+mcp 1.30.0
+pdfplumber 0.11.11
+python-pptx 1.0.2

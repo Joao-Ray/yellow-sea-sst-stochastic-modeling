@@ -1,0 +1,246 @@
+{
+  "upstream": "https://github.com/Yuan1z0825/nature-skills.git",
+  "commit": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+  "skills_tree_object": "bc9b9e46ac0bd8cc75e27220be86078e44fc945e",
+  "plugin_version": "0.1.0",
+  "destination": ".agents/skills",
+  "preexisting_user_skills": [
+    ".system/create-statusline",
+    ".system/imagegen",
+    ".system/openai-docs",
+    ".system/review-agent",
+    ".system/skill-creator",
+    ".system/skill-installer",
+    "builtins/documents",
+    "builtins/pdf",
+    "builtins/presentations",
+    "builtins/spreadsheets"
+  ],
+  "skills": [
+    {
+      "directory": "nature-academic-search",
+      "codex_name": "nature-academic-search",
+      "kind": "skill",
+      "manifest_version": "2.0.0",
+      "files": 55,
+      "content": "MATCH",
+      "tree_object": "e91b872f2636f20a844726a858edc99dd2aac928"
+    },
+    {
+      "directory": "nature-citation",
+      "codex_name": "nature-citation",
+      "kind": "skill",
+      "manifest_version": "2.1.0",
+      "files": 17,
+      "content": "MATCH",
+      "tree_object": "104ac8ab666a907afec7377a712cd4d7df96627c"
+    },
+    {
+      "directory": "nature-data",
+      "codex_name": "nature-data",
+      "kind": "skill",
+      "manifest_version": "2.2.0",
+      "files": 15,
+      "content": "MATCH",
+      "tree_object": "68ec0a065ec861dcd146880a22e1413fd1315906"
+    },
+    {
+      "directory": "nature-downloader",
+      "codex_name": "nature-downloader",
+      "kind": "skill",
+      "manifest_version": "2.1.0",
+      "files": 71,
+      "content": "MATCH",
+      "tree_object": "0bd2490c9109b73635d0f7d40b313ca962966580"
+    },
+    {
+      "directory": "nature-experiment-log",
+      "codex_name": "nature-experiment-log",
+      "kind": "skill",
+      "manifest_version": "1.0.2",
+      "files": 11,
+      "content": "MATCH",
+      "tree_object": "0f33f75d289819c28b0b1e4ba88f9d143da23e9d"
+    },
+    {
+      "directory": "nature-figure",
+      "codex_name": "nature-figure",
+      "kind": "skill",
+      "manifest_version": "2.8.0",
+      "files": 130,
+      "content": "MATCH",
+      "tree_object": "1391d27d795e6282e1452be6d15245ba7e18bb45"
+    },
+    {
+      "directory": "nature-image2ppt",
+      "codex_name": "nature-image2ppt",
+      "kind": "skill",
+      "manifest_version": "1.1.0",
+      "files": 91,
+      "content": "MATCH",
+      "tree_object": "ee49c4461f5b356610d4fca714443999f44fb0d4"
+    },
+    {
+      "directory": "nature-literature-pipeline",
+      "codex_name": "nature-literature-pipeline",
+      "kind": "skill",
+      "manifest_version": "1.0.1",
+      "files": 12,
+      "content": "MATCH",
+      "tree_object": "8daac5e475a456919c24b301453b5c997132eb21"
+    },
+    {
+      "directory": "nature-paper-card",
+      "codex_name": "nature-paper-card",
+      "kind": "skill",
+      "manifest_version": "1.2.0",
+      "files": 22,
+      "content": "MATCH",
+      "tree_object": "d460fa745d210115205a56a1cb7896388a5b23fb"
+    },
+    {
+      "directory": "nature-paper-to-patent",
+      "codex_name": "nature-paper-to-patent",
+      "kind": "skill",
+      "manifest_version": "1.0.0",
+      "files": 69,
+      "content": "MATCH",
+      "tree_object": "23a9a9ce4327ca7b6716bb23993565ef27558047"
+    },
+    {
+      "directory": "nature-paper-trans",
+      "codex_name": "nature-paper-trans",
+      "kind": "skill",
+      "manifest_version": null,
+      "files": 13,
+      "content": "MATCH",
+      "tree_object": "572fde44212e1311886aa340e8f6f79361ce05b4"
+    },
+    {
+      "directory": "nature-paper-xray",
+      "codex_name": "nature-paper-xray",
+      "kind": "skill",
+      "manifest_version": "1.0.0",
+      "files": 7,
+      "content": "MATCH",
+      "tree_object": "431ec9be3c844a5e18d2fd77b7afb0e0024862f9"
+    },
+    {
+      "directory": "nature-paper2ppt",
+      "codex_name": "nature-paper2ppt",
+      "kind": "skill",
+      "manifest_version": "2.0.0",
+      "files": 19,
+      "content": "MATCH",
+      "tree_object": "71dee0b04984a2ff2181a10fd1a743e50ceb6b53"
+    },
+    {
+      "directory": "nature-paper2word",
+      "codex_name": "nature-paper2word",
+      "kind": "skill",
+      "manifest_version": null,
+      "files": 10,
+      "content": "MATCH",
+      "tree_object": "439b9e5f3b3b9707eb666b41d1a1548c13c75537"
+    },
+    {
+      "directory": "nature-polishing",
+      "codex_name": "nature-polishing",
+      "kind": "skill",
+      "manifest_version": "6.6.0",
+      "files": 33,
+      "content": "MATCH",
+      "tree_object": "8fa324de5b88ade25f016357e7fb72212ab6f4e5"
+    },
+    {
+      "directory": "nature-proposal-writer",
+      "codex_name": "researchwrite",
+      "kind": "skill",
+      "manifest_version": "1.1.1",
+      "files": 36,
+      "content": "MATCH",
+      "tree_object": "a52fbe70392790a205c06dd9503892bd582b2102"
+    },
+    {
+      "directory": "nature-reader",
+      "codex_name": "nature-reader",
+      "kind": "skill",
+      "manifest_version": "2.1.0",
+      "files": 20,
+      "content": "MATCH",
+      "tree_object": "9d369ece51ad135ac1386c5a33fdf2129f756717"
+    },
+    {
+      "directory": "nature-ref-verifier",
+      "codex_name": "nature-ref-verifier",
+      "kind": "skill",
+      "manifest_version": "1.0.1",
+      "files": 6,
+      "content": "MATCH",
+      "tree_object": "eb66dd3ffe619ef2d3c9c32af87b44d8a54b897b"
+    },
+    {
+      "directory": "nature-response",
+      "codex_name": "nature-response",
+      "kind": "skill",
+      "manifest_version": "1.7.0",
+      "files": 38,
+      "content": "MATCH",
+      "tree_object": "e96877429c7626d9aac2b426c1abdeb3feeaf198"
+    },
+    {
+      "directory": "nature-reviewer",
+      "codex_name": "nature-reviewer",
+      "kind": "skill",
+      "manifest_version": "1.5.0",
+      "files": 21,
+      "content": "MATCH",
+      "tree_object": "7b9057c8ba0a112088923f5cdcfaf4d1fbb239cd"
+    },
+    {
+      "directory": "nature-rockmech",
+      "codex_name": "nature-rockmech",
+      "kind": "skill",
+      "manifest_version": "0.1.0",
+      "files": 21,
+      "content": "MATCH",
+      "tree_object": "fc94edb1365c323f2e290f04982f7e645cdb13bd"
+    },
+    {
+      "directory": "nature-shared",
+      "codex_name": "nature-shared",
+      "kind": "shared",
+      "manifest_version": "1.6.0",
+      "files": 21,
+      "content": "MATCH",
+      "tree_object": "3d42a198b72809a026e1460ce7155f10a149cc53"
+    },
+    {
+      "directory": "nature-social-science",
+      "codex_name": "nature-social-science",
+      "kind": "skill",
+      "manifest_version": "1.0.0",
+      "files": 14,
+      "content": "MATCH",
+      "tree_object": "4185e2a587fa66faa8810bebaefce6c2dc206326"
+    },
+    {
+      "directory": "nature-statistics",
+      "codex_name": "nature-statistics",
+      "kind": "skill",
+      "manifest_version": "1.3.0",
+      "files": 11,
+      "content": "MATCH",
+      "tree_object": "a06c4450e7ee90d5a74915fc733c632433358867"
+    },
+    {
+      "directory": "nature-writing",
+      "codex_name": "nature-writing",
+      "kind": "skill",
+      "manifest_version": "1.5.0",
+      "files": 77,
+      "content": "MATCH",
+      "tree_object": "ac10ae2ef28db950ecff18f690653540860ec4ab"
+    }
+  ]
+}

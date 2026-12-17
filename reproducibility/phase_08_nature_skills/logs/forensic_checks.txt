@@ -1,0 +1,11 @@
+Six-unit shared layout [(0, 'surface'), (1, 'surface'), (3, 'surface'), (4, 'surface'), (5, 'surface'), (6, 'surface')]
+     method  coverage  correct    width
+directional    0.8195 0.824000 0.286303
+     robust    1.0000 0.472333 0.933277
+Month counts {1: 2, 2: 3, 3: 3, 4: 3, 5: 3, 6: 3, 7: 3, 8: 3, 9: 3, 10: 3, 11: 3, 12: 2}
+Recomputed climatology after deleting 2023: rho=-0.2648, n=22
+Recomputed climatology after deleting 2024: rho=-0.3083, n=20
+Recomputed climatology after deleting 2025: rho=+0.0491, n=22
+Original manifest SHA-256 5532a4897a4a3b51da882981eb8f0a17847f1a3d3e89944d18a6a352aa59eb71 TSA Verification: OK
+Unsigned parsed view SHA-256 319492adf3f6ea1e2ec73b2aa0440a0b3e82d82846bfafce325dedfff0cc0b42 TSA rejects changed bytes
+Phase 6A and Phase 7 files are byte-preserved relative to the pinned Git parent

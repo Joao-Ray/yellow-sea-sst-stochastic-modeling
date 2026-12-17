@@ -1,0 +1,13 @@
+               region         mode  year  cells  days  ridge_rmse  tree_rmse  estimate        lo       hi  p_value  p_holm  passes_directional_gate
+   kuroshio_extension       direct  2024   2963   366    2.561115   2.868252 -1.667560 -5.117676 1.061097   0.3132     1.0                    False
+   kuroshio_extension       direct  2025   2963   365    2.408275   2.595026 -0.934375 -3.503078 1.478268   0.4692     1.0                    False
+   kuroshio_extension       scaled  2024   2963   366    1.695760   1.658222  0.125899 -0.631417 0.777787   0.7320     NaN                    False
+   kuroshio_extension       scaled  2025   2963   365    1.401668   1.385304  0.045605 -0.275617 0.342926   0.7794     NaN                    False
+   kuroshio_extension local_scaled  2024   2963   366    1.595918   1.562913  0.104257 -0.311373 0.542322   0.6464     NaN                    False
+   kuroshio_extension local_scaled  2025   2963   365    1.360966   1.348456  0.033893 -0.223420 0.254888   0.7812     NaN                    False
+central_mediterranean       direct  2024   1547   366    2.276607   2.232046  0.200907 -1.698472 2.465402   0.8660     1.0                    False
+central_mediterranean       direct  2025   1547   365    2.260399   2.117808  0.624294 -1.436042 3.045790   0.6024     1.0                    False
+central_mediterranean       scaled  2024   1547   366    1.206558   1.173053  0.079728 -0.119214 0.286333   0.4512     NaN                    False
+central_mediterranean       scaled  2025   1547   365    1.200285   1.157315  0.101304 -0.030235 0.266686   0.1832     NaN                    False
+central_mediterranean local_scaled  2024   1547   366    1.241554   1.108599  0.312465 -0.084559 0.730649   0.1368     NaN                    False
+central_mediterranean local_scaled  2025   1547   365    1.279815   1.009578  0.618679  0.159720 1.127885   0.0108     NaN                    False

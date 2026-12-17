@@ -6,7 +6,7 @@
 
 [Art and methods](../phase_08a_nature_figure/) · [Extended Data atlas](../phase_08a_nature_figure/EXTENDED_DATA_ATLAS.pdf) · [Before/after plates](../phase_08a_nature_figure/FIGURE_BEFORE_AFTER.pdf)
 
-The historical manuscript, registered in situ archive, and Phase 7 verification are incorporated through the actual Git ancestry. Initial and ancillary protocols remain frozen. Post-review comparisons are documented separately. The public NOAA/Argo archives used in the new calculations are served with hashes and exact provenance. The original record-level iQuam and forecast archive needs the frozen historical bytes.
+The historical manuscript, registered in situ archive, and Phase 7 verification are incorporated through the actual Git ancestry. Initial and ancillary protocols remain frozen. Post-review comparisons are documented separately. The public NOAA/Argo archives used in the new calculations are served with hashes and exact provenance. The original record-level iQuam and forecast archive needs the frozen historical bytes. The [later Korean anchor screen](../phase_06_editorial/ANCHOR_SCREEN_KOREA.md) is indexed as a candidate-source update.
 
 ## Recreate the outputs
 

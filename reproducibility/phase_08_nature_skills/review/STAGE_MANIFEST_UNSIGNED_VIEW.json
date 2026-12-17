@@ -1,0 +1,90 @@
+{
+  "kind": "PHASE7 STAGING ONLY; no live issue and no prospective cohort start",
+  "created_utc": "2026-12-17T07:36:32.621967+00:00",
+  "historical_final_input_cutoff": "2026-11-28",
+  "model_worktree": "99aaaec4fee5c34b41f60ef784875830dbf44a1a",
+  "protocol_sha256": "73fe1dc6ea1f8d91f6e5dfc76088d9e74d204147868c55d3f8312dd166e424cb",
+  "input_files": [
+    {
+      "file": "frozen_shelf_2010.nc",
+      "sha256": "f282c3e6a39ad7f43ed1f5b5f75c555146b20d5ab0fccb2e853d6c34cb7e2df1"
+    },
+    {
+      "file": "frozen_shelf_2011.nc",
+      "sha256": "740c0c7d57a326797e50ca07190db63968a27fb84c623782c5be9e19b7ddcca4"
+    },
+    {
+      "file": "frozen_shelf_2012.nc",
+      "sha256": "48a0aac0b69e188f3c43b41635c5043208eddb07028da31abdca883cae0395eb"
+    },
+    {
+      "file": "frozen_shelf_2013.nc",
+      "sha256": "de4c215cf5483d3e8917db06b31509bedb2a622f344be256125cb68435a53ec3"
+    },
+    {
+      "file": "frozen_shelf_2014.nc",
+      "sha256": "614825e693cc5c9273118b8337109d0166e0a7337c62a9bf66852fe715155122"
+    },
+    {
+      "file": "frozen_shelf_2015.nc",
+      "sha256": "26eae585db40a50928adf101d518a3558e7a7d0344e47e1796207ca93b085017"
+    },
+    {
+      "file": "frozen_shelf_2016.nc",
+      "sha256": "b68dc986d2ce8c5b6f522f789efb43876962f397f4bbdd1326d0a8c73d99512b"
+    },
+    {
+      "file": "frozen_shelf_2017.nc",
+      "sha256": "a7aac5bcd5c70c3aa48191402ddd2674f567dec54117120feb03bb108c58612c"
+    },
+    {
+      "file": "frozen_shelf_2018.nc",
+      "sha256": "9eefaa08a712d77ca3366851699f9ed4a1e7f0c2a935b244cdc2c064831469f1"
+    },
+    {
+      "file": "frozen_shelf_2019.nc",
+      "sha256": "ff018553e384002e299ea02ec93249c5acbf101e7163fec208ab86b0eb756352"
+    },
+    {
+      "file": "frozen_shelf_2020.nc",
+      "sha256": "ab67ab6c4c527c6c059c5312ac56e69cc2892a4e23474d153f8250ddecd67169"
+    },
+    {
+      "file": "frozen_shelf_2021.nc",
+      "sha256": "cda94ece3569b396af7c3412b7973a83160e33ce5025a6b293bfb5274009f651"
+    },
+    {
+      "file": "frozen_shelf_2022.nc",
+      "sha256": "4600d79ed54f8068fda9274695b1e3793b8cbe3f9da3e926b408173e6593a720"
+    },
+    {
+      "file": "frozen_shelf_2023.nc",
+      "sha256": "b918a386ad07051b36d6e7da531babb7f61f0c8bbb3984fa0b54841392965bc4"
+    },
+    {
+      "file": "frozen_shelf_2024.nc",
+      "sha256": "3321257c8f326856a1518fd39e47220c8a23356bafb9a780ee1acabd1bc21413"
+    },
+    {
+      "file": "frozen_shelf_2025.nc",
+      "sha256": "7c8d7f81cd86b4e759299aa7b50af9c6ff68fe3c5d32a187acee40dafbcc581e"
+    },
+    {
+      "file": "frozen_shelf_2026.nc",
+      "sha256": "5c728c5010a9a01d2dc133fd75dca210983bca2081e78b0167001a74351053c6"
+    }
+  ],
+  "sha256_grid_lat": "03884938f07cb501637e0e3ed810c94aeed4e4eddc5c2106660f3dc037b1f2e6",
+  "sha256_grid_lon": "0bb94dc33fbd71c3afd2ca7b92fe2ce61f34f60f05cf37602b26f11066f9ef9d",
+  "sha256_state_values": "1698937c1aa643a2f34f1da400c50ff96393477b6a14fb40de16c1c7811ab84f",
+  "cells": 651,
+  "model_array_sha256": {
+    "ExtraTrees": "4d002406d24a2dd9f95170bc90593971d2b98d722ce88c5c7bd687b1340a73cb",
+    "EOF-AR": "d08a04cf2543b96eb97198dc356c8f7fab060042a593bb67b6f4039b3216e7ab"
+  },
+  "runtime": {
+    "numpy": "2.1.3",
+    "scikit_learn": "1.7.2"
+  },
+  "stage_archive_sha256_in_memory": "38a03ec7bda8a814eece887543837778219ecb7c383450700d0ca89a0445306b"
+}

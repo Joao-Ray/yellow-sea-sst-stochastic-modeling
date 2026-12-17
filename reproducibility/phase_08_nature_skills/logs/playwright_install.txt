@@ -1,0 +1,3 @@
+Playwright 1.66.0 provisioned Chromium 160.0.8195.19, Chromium headless shell and FFmpeg.
+Local offline launch and page-title smoke test passed with Chromium 160.0.8195.19.
+CNIPA credentials and live retrieval were outside this figure workflow.

@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
+  "backend": "python-matplotlib",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "comparisons": 7,
+    "exemptions": 0
+  },
+  "tolerances": {
+    "alignment_pt": 1.5,
+    "gutter_pt": 1.5
+  },
+  "layout": {
+    "schema_version": 1,
+    "backend": "python-matplotlib",
+    "figure": {
+      "width_pt": 518.740157480315,
+      "height_pt": 422.3622047244095
+    },
+    "panels": [
+      {
+        "id": "a",
+        "bbox_pt": [
+          40.59680061064738,
+          257.9527559055118,
+          169.16697891691172,
+          382.6771653543307
+        ],
+        "panel_label": "a",
+        "panel_label_anchor_pt": [
+          40.59680061064738,
+          392.6771653543308
+        ]
+      },
+      {
+        "id": "b",
+        "bbox_pt": [
+          202.17160376025367,
+          257.9527559055118,
+          330.74178206651806,
+          382.6771653543307
+        ],
+        "panel_label": "b",
+        "panel_label_anchor_pt": [
+          202.17160376025367,
+          392.6771653543308
+        ]
+      },
+      {
+        "id": "c",
+        "bbox_pt": [
+          363.74640690985996,
+          257.9527559055118,
+          492.31658521612434,
+          382.6771653543307
+        ],
+        "panel_label": "c",
+        "panel_label_anchor_pt": [
+          363.74640690985996,
+          392.6771653543308
+        ]
+      },
+      {
+        "id": "d",
+        "bbox_pt": [
+          40.59680061064738,
+          65.19685039370079,
+          169.16697891691172,
+          189.9212598425197
+        ],
+        "panel_label": "d",
+        "panel_label_anchor_pt": [
+          40.59680061064738,
+          199.9212598425197
+        ]
+      },
+      {
+        "id": "e",
+        "bbox_pt": [
+          202.17160376025367,
+          65.19685039370079,
+          330.74178206651806,
+          189.9212598425197
+        ],
+        "panel_label": "e",
+        "panel_label_anchor_pt": [
+          202.17160376025367,
+          199.9212598425197
+        ]
+      },
+      {
+        "id": "f",
+        "bbox_pt": [
+          363.74640690985996,
+          65.19685039370079,
+          492.31658521612434,
+          189.9212598425197
+        ],
+        "panel_label": "f",
+        "panel_label_anchor_pt": [
+          363.74640690985996,
+          199.9212598425197
+        ]
+      }
+    ],
+    "row_groups": [
+      {
+        "id": "row-1",
+        "panels": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "id": "row-2",
+        "panels": [
+          "d",
+          "e",
+          "f"
+        ]
+      }
+    ],
+    "column_groups": [
+      {
+        "id": "column-1",
+        "panels": [
+          "a",
+          "d"
+        ]
+      },
+      {
+        "id": "column-2",
+        "panels": [
+          "b",
+          "e"
+        ]
+      },
+      {
+        "id": "column-3",
+        "panels": [
+          "c",
+          "f"
+        ]
+      }
+    ],
+    "boundary_groups": [],
+    "exemptions": []
+  },
+  "findings": []
+}

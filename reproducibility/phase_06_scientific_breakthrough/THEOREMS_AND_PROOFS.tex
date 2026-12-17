@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\title{Conditional identification and observational design propositions}
+\date{}
+\begin{document}\maketitle
+\begin{proposition}[State intervals]
+Let each state $k$ have a nonempty compact convex admissible temperature set $F_k$ on the positive-weight coordinates. Suppose $F=\prod_k F_k$ and state masses $p_k$ are fixed. The sharp attainable interval of $D=\sum_k p_kD_k$ is $[\sum_k p_k\inf_{F_k}D_k,\sum_k p_k\sup_{F_k}D_k]$. For a single closed weighted RMS ball centred at $Y_k$ its endpoints are $D_k(Y_k)\pm2r_kG_k$.
+\end{proposition}
+\begin{proof}
+A linear image of a nonempty compact convex set in $\mathbb R$ is a closed interval. The product set allows each extremum to be attained simultaneously, including states with zero mass. For a radius $r_k$ and $G_k>0$, Cauchy--Schwarz is attained by adding $\pm r_kg_k/G_k$ to the centre. If $G_k=0$, the contrast is zero. For two balls the same argument begins with their intersection, whose feasibility is equivalent to $r_1+r_2\ge R$ by the triangle inequality and the segment between centres. Its projection may be strictly smaller than the intersection of both projections.
+\end{proof}
+With coupled states, the sum of state extrema remains an outer bound. For example, constrain two scalar deviations to sum to zero and give their contrasts identical slopes. The independent product bound has positive width while the pooled width is zero.
+\begin{proposition}[Linear visibility of the ranking]
+For an exactly observed linear operator $L$ with a feasible unconstrained vector $T$, the affine contrast with gradient $q$ is uniquely identified over $\{U:LU=LT\}$ if and only if $q\in\operatorname{row}(L)$. With calibrated bias modes and unknown nuisance coefficients, replace $L$ by the operator on the concatenated field and nuisance parameters and replace $q$ by $(q,0)$.
+\end{proposition}
+\begin{proof}
+The identified affine space has direction $\ker L$. Its restriction to the target contrast is constant exactly when the contrast direction annihilates $\ker L$, whose orthogonal complement is the row space. If it fails, adding arbitrary scalar multiples of a null vector leaves observations unchanged and moves the contrast through zero. Bounded boxes limit the shift and may restore a sign without point identification. Shared bias in every product gives a null direction if no anchor rules it out. Product agreement can therefore coexist with opposite admissible rankings.
+\end{proof}
+\begin{proposition}[A sufficient sign criterion and reversal under a Gaussian state]
+Suppose a reference centre $m$ differs from the target margin by additive projected bias bounded in absolute value by $b$, unresolved footprint contribution bounded by $u$, and centred sampling noise with standard deviation at most $s$. For all such biases, Chebyshev gives at least $1-\alpha$ coverage with radius $b+u+s/\sqrt{\alpha}$. In a Gaussian model with known variance, replace $1/\sqrt{\alpha}$ by $z_{1-\alpha/2}$. Where this interval excludes zero it makes a uniform sign statement under the assumptions.
+For two jointly Gaussian projected margins with means $\mu_1,\mu_2$, positive marginal scales $\sigma_1,\sigma_2$ and correlation $\rho$, set $a_j=-\mu_j/\sigma_j$. The probability of a product sign switch is
+\[
+ \Phi(a_1)+\Phi(a_2)-2\Phi_2(a_1,a_2;\rho).
+\]
+\end{proposition}
+\begin{proof}
+The absolute observational offsets are bounded by the triangle inequality, then apply the tail bound for the centred term. Product switches are the disjoint events where exactly one margin is negative. Marginal and joint tail probabilities below zero give the stated formula. Zero scales require a deterministic-sign convention and zero margins can be labelled ties. For nonstationary or non-Gaussian processes the Gaussian formula need not apply.
+\end{proof}
+When $\mu_1=\mu_2=0$, the switch probability equals $\arccos(\rho)/\pi$ by rotational symmetry of the independent Gaussian coordinates underlying the two margins. High correlation then reduces switch frequency even when shared error dominates the latent error. Small switch frequency is not evidence of frequent correct rankings.
+\begin{proposition}[Value of an extra scalar observation]
+Let $T$ have finite jointly Gaussian conditional covariance $K$ after existing observations. The new linear observation $h^\top T+e$ has independent Gaussian noise with variance $\sigma^2>0$. The decrease in posterior variance of target direction $q^\top T$ is
+\[
+ \Delta V=\frac{(q^\top Kh)^2}{h^\top Kh+\sigma^2}.
+\]
+If $V=q^\top Kq$ and $V-\Delta V>0$, the conditional information gain is $\tfrac12\log[V/(V-\Delta V)]$.
+\end{proposition}
+\begin{proof}
+Conditional covariance of the Gaussian block is the Schur complement. Quadratic forms give the variance drop and the difference in Gaussian scalar entropies gives information gain. If noise is shared with earlier observations, condition on it jointly or retain a nuisance state. A high temperature variance can coexist with zero value when $q^\top Kh=0$. For example take $K=\operatorname{diag}(10,1)$ and $q=(0,1)^\top$. Measuring the first coordinate cannot reduce target uncertainty.
+\end{proof}
+These are standard support-function, linear-algebra, probability and Gaussian conditioning consequences. Their use here links observed physical states to explicit ranking and sampling diagnostics. Dependence between state weights and the outcomes requires joint estimation for population inference.
+\end{document}

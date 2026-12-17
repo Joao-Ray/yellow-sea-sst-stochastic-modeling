@@ -1,0 +1,3 @@
+GPD threshold, shape, scale 1.4236280795021448 -0.012130501912547423 0.41162646540645237
+extreme_intervals 72
+extreme_daily 21888

@@ -1,0 +1,5 @@
+empirical_diagram 13
+Season product-reference intervals 0.5 (np.float64(-0.8011439404822167), np.float64(1.303706995926365))
+Season product-reference intervals 0.55 (np.float64(-0.9063864873026457), np.float64(1.408949542746794))
+Season product-reference intervals 0.75 (np.float64(-1.327356674584362), np.float64(1.8299197300285102))
+Season product-reference intervals 1 (np.float64(-1.8535694086865075), np.float64(2.356132464130656))

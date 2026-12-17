@@ -1,0 +1,75 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_10a_figure_reconstruction/figures/F5.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 108,
+  "text_trace_count": 122,
+  "stroke_path_count": 125,
+  "filled_region_count": 87,
+  "image_region_count": 5,
+  "summary": {
+    "fail": 2,
+    "warn": 0,
+    "contained_fill_overlays": 15,
+    "contained_image_overlays": 3
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 4 stroked path(s)",
+      "text": "0",
+      "text_bbox": [
+        30.0617618560791,
+        364.0115966796875,
+        33.39867401123047,
+        370.0115966796875
+      ],
+      "other_text": null,
+      "other_bbox": [
+        30.032325744628906,
+        249.85040283203125,
+        163.130126953125,
+        366.68975830078125
+      ],
+      "object_count": 4,
+      "object_indexes": [
+        85,
+        86,
+        87,
+        88
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "100",
+      "text_bbox": [
+        371.20318603515625,
+        247.17222595214844,
+        381.22576904296875,
+        253.17222595214844
+      ],
+      "other_text": null,
+      "other_bbox": [
+        214.7917938232422,
+        249.91123962402344,
+        463.24102783203125,
+        299.39013671875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        109
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Figure design references
+
+The publisher marked **10.1029/2025MS005424**, *Statistical Inversion of Sea Surface Temperature to Predict Submesoscale Near-Surface Ocean Currents*, as open access in metadata. Publisher HTML/XML and PDF and the University of Western Australia publication landing page returned HTTP 403 here. Crossref, OpenAlex and the public author repository were readable. I inspected the actual graphics osse_instance_fully_observed.png and osse_spatial_time_step_1h.png in the author's companion source, at Git commit eecf0922b7e12e692eb3ac33235b094e469bd40b. The first places temperature, gradients, vector velocity and credible ellipses in a common coordinate frame. The second compares model and inferred velocity and keeps both component variances on the same common scale. They informed Phase 10A F1 and F4. The archive does not map those filenames to final figure numbers, so the published Figure 1 remains unverified. [Paper](https://doi.org/10.1029/2025MS005424) · [Author's archived source](https://doi.org/10.5281/zenodo.19059604)
+
+The following published graphics and captions were checked against the publisher material retained in the Phase 6A reading workflow. Their design structures were inspected again for this reconstruction. None of their graphical assets or results is reproduced in the manuscript figures.
+
+| Verified DOI | Figure | Visual observation and scope |
+|---|---:|---|
+| [10.1038/s41586-022-04573-9](https://doi.org/10.1038/s41586-022-04573-9) | 1 | Fixed map scale and geographic domain across forecasts grouped by verification lead. Applied to comparisons within F2 and F4. |
+| [10.1038/s41586-024-08051-2](https://doi.org/10.1038/s41586-024-08051-2) | 1 | Large station locator linked to date-specific maps, series and time–depth panels. Used for the distinction between context and virtual sampling in F4 and F7. |
+| [10.1038/s41467-023-42219-0](https://doi.org/10.1038/s41467-023-42219-0) | 1 | Site-located profiles repeat a depth axis and use a common sign reference. Applied to the seasonal vertical context in F7. |
+| [10.1038/s41561-023-01325-w](https://doi.org/10.1038/s41561-023-01325-w) | 2 | Temperature-event depth statistics from different reanalyses remain separately identifiable on harmonized axes. Applied to profile and source comparisons. |
+| [10.1038/s41467-022-34934-x](https://doi.org/10.1038/s41467-022-34934-x) | 1 | Wide geographic context, then a compact paired distribution and a time series. Applied to F2's map-to-distribution evidence. |
+| [10.1038/s41467-026-69509-7](https://doi.org/10.1038/s41467-026-69509-7) | 1 | Model choices and their signed differences share geographical support, with their own scales for unlike variables. Applied to F2 and F8. |
+| [10.1038/s41467-025-64873-2](https://doi.org/10.1038/s41467-025-64873-2) | 3 | Matched time axes across temperature and heat-budget terms, retaining the residual. Sets the standard for a future heat-budget figure, for which Phase 10A lacks matched terms. |
+| [10.1038/s43247-023-01010-1](https://doi.org/10.1038/s43247-023-01010-1) | 3 | Fixed signed scale for consecutive regional temperature fields. Applied to the twelve-month plate. |
+| [10.1038/s43247-025-02633-2](https://doi.org/10.1038/s43247-025-02633-2) | 3 | Aligns timing to a defined reference and overlays an uncertainty envelope. Applied to the budget-prefix/interval emphasis in F6. |
+| [10.5194/os-19-729-2023](https://doi.org/10.5194/os-19-729-2023) | 2 | Drifter locations and testing domain use separate geographic objects on the same projection. Applied to the domain and trajectory distinction in F4 and F8. |
+| [10.5194/os-22-4033-2026](https://doi.org/10.5194/os-22-4033-2026) | 6 | Reconstruction skill and observation availability use distinct scales but aligned maps. Applied to reference, residual and sampling support in F2 and F3. |
+| [10.3389/fmars.2021.767850](https://doi.org/10.3389/fmars.2021.767850) | 3 | Linked temperature and salinity sections share horizontal position and pressure. Applied to coordinate consistency in F7. |
+| [10.3390/jmse9121316](https://doi.org/10.3390/jmse9121316) | 1 | Native bathymetric context and a separately marked transect clarify the source of a depth diagnostic. Applied to F1 and F7. |
+
+The study also queried JGR: Oceans and Ocean Modelling for open observing-system and data-assimilation examples. The verified numbered figures above are the ones used. The search results alone were insufficient to assign unviewed figure numbers or visual features. The typography, editable outputs and 183 mm two-column width follow the current [Nature research figure guide](https://research-figure-guide.nature.com/).

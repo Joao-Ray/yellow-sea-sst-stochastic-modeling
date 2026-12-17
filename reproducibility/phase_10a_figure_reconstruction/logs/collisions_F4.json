@@ -1,0 +1,48 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_10a_figure_reconstruction/figures/F4.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 68,
+  "text_trace_count": 85,
+  "stroke_path_count": 204,
+  "filled_region_count": 143,
+  "image_region_count": 18,
+  "summary": {
+    "fail": 1,
+    "warn": 0,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 1
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "0.3 m/s",
+      "text_bbox": [
+        58.72251892089844,
+        101.0009536743164,
+        76.4339370727539,
+        106.40095520019531
+      ],
+      "other_text": null,
+      "other_bbox": [
+        69.50289154052734,
+        51.7275390625,
+        69.83702850341797,
+        116.22079467773438
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        3
+      ]
+    }
+  ]
+}

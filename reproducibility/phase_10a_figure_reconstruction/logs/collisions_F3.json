@@ -1,0 +1,96 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_10a_figure_reconstruction/figures/F3.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 83,
+  "text_trace_count": 97,
+  "stroke_path_count": 170,
+  "filled_region_count": 86,
+  "image_region_count": 14,
+  "summary": {
+    "fail": 3,
+    "warn": 0,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        49.57758712768555,
+        99.17644500732422,
+        61.87649917602539,
+        104.67644500732422
+      ],
+      "other_text": null,
+      "other_bbox": [
+        59.63222122192383,
+        101.97933959960938,
+        152.28492736816406,
+        103.2999267578125
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        5
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        49.57758712768555,
+        234.43099975585938,
+        61.87649917602539,
+        239.93099975585938
+      ],
+      "other_text": null,
+      "other_bbox": [
+        59.63222122192383,
+        237.23388671875,
+        152.28492736816406,
+        238.55447387695312
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        36
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        49.57758712768555,
+        369.685546875,
+        61.87649917602539,
+        375.185546875
+      ],
+      "other_text": null,
+      "other_bbox": [
+        59.63222122192383,
+        372.4884338378906,
+        152.28492736816406,
+        373.80902099609375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        98
+      ]
+    }
+  ]
+}

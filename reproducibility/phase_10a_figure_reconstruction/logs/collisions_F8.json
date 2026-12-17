@@ -1,0 +1,168 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_10a_figure_reconstruction/figures/F8.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 106,
+  "text_trace_count": 113,
+  "stroke_path_count": 184,
+  "filled_region_count": 155,
+  "image_region_count": 6,
+  "summary": {
+    "fail": 3,
+    "warn": 3,
+    "contained_fill_overlays": 8,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        46.64536666870117,
+        86.70723724365234,
+        58.944278717041016,
+        92.20723724365234
+      ],
+      "other_text": null,
+      "other_bbox": [
+        56.553253173828125,
+        89.4658203125,
+        144.79750061035156,
+        90.92001342773438
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        5
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "0°",
+      "text_bbox": [
+        239.79478454589844,
+        116.45903778076172,
+        245.055908203125,
+        121.95903778076172
+      ],
+      "other_text": null,
+      "other_bbox": [
+        242.30911254882812,
+        22.60150146484375,
+        247.0859832763672,
+        117.25982666015625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        58
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "5°E",
+      "text_bbox": [
+        264.9751281738281,
+        116.45903778076172,
+        273.9089050292969,
+        121.95903778076172
+      ],
+      "other_text": null,
+      "other_bbox": [
+        267.45513916015625,
+        22.89495849609375,
+        269.5030822753906,
+        117.65164184570312
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        59
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "0°",
+      "text_bbox": [
+        239.79478454589844,
+        116.45903778076172,
+        245.055908203125,
+        121.95903778076172
+      ],
+      "other_text": null,
+      "other_bbox": [
+        215.3651885986328,
+        22.960601806640625,
+        307.47198486328125,
+        117.54150390625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        57
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "5°E",
+      "text_bbox": [
+        264.9751281738281,
+        116.45903778076172,
+        273.9089050292969,
+        121.95903778076172
+      ],
+      "other_text": null,
+      "other_bbox": [
+        215.3651885986328,
+        22.960601806640625,
+        307.47198486328125,
+        117.54150390625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        57
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "10°E",
+      "text_bbox": [
+        290.5445251464844,
+        116.45903778076172,
+        302.53997802734375,
+        121.95903778076172
+      ],
+      "other_text": null,
+      "other_bbox": [
+        215.3651885986328,
+        22.960601806640625,
+        307.47198486328125,
+        117.54150390625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        57
+      ]
+    }
+  ]
+}

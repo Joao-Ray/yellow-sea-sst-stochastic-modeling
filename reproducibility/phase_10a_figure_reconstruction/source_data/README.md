@@ -19,7 +19,7 @@ paths and reference calibration are simulated.
 
 The matched catalogue budget experiment uses the Phase 10 code design, seed
 and budget, the released 2023 OISST subset, and the Phase 6A archived forecasts.
-Because the original private Phase 10 frozen forecast cache is unavailable,
+Because the original Phase 10 frozen forecast cache is unavailable,
 it is a separate archive-input replay. Paired Gaussian outcomes are close
 to those in Phase 10. The raw shifted and paired sign outcomes differ.
 The signed differences at budget 32 are preserved in

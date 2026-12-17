@@ -1,0 +1,176 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_10a_figure_reconstruction/figures/F1.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 68,
+  "text_trace_count": 74,
+  "stroke_path_count": 122,
+  "filled_region_count": 150,
+  "image_region_count": 17,
+  "summary": {
+    "fail": 6,
+    "warn": 0,
+    "contained_fill_overlays": 9,
+    "contained_image_overlays": 3
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        53.220462799072266,
+        99.02233123779297,
+        65.51937866210938,
+        104.52233123779297
+      ],
+      "other_text": null,
+      "other_bbox": [
+        62.77726745605469,
+        101.7589111328125,
+        158.0802764892578,
+        103.32940673828125
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        5
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        53.220462799072266,
+        258.9060363769531,
+        65.51937866210938,
+        264.4060363769531
+      ],
+      "other_text": null,
+      "other_bbox": [
+        62.77726745605469,
+        261.642578125,
+        158.0802764892578,
+        263.21307373046875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        56
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        53.220462799072266,
+        418.7897033691406,
+        65.51937866210938,
+        424.2897033691406
+      ],
+      "other_text": null,
+      "other_bbox": [
+        62.77726745605469,
+        421.5262756347656,
+        158.0802764892578,
+        423.0967712402344
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        157
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 4 stroked path(s)",
+      "text": "Bohai Sea",
+      "text_bbox": [
+        90.810302734375,
+        48.66423034667969,
+        117.5295639038086,
+        54.4642333984375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        74.29605102539062,
+        29.714324951171875,
+        151.4850311279297,
+        130.46624755859375
+      ],
+      "object_count": 4,
+      "object_indexes": [
+        3,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 6 stroked path(s)",
+      "text": "Yellow Sea",
+      "text_bbox": [
+        120.08779907226562,
+        89.53245544433594,
+        148.52593994140625,
+        95.33245849609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        74.29605102539062,
+        29.714324951171875,
+        151.59523010253906,
+        130.46624755859375
+      ],
+      "object_count": 6,
+      "object_indexes": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        21
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "0.3 m/s",
+      "text_bbox": [
+        242.05812072753906,
+        270.1679992675781,
+        259.7695617675781,
+        275.5679931640625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        255.41864013671875,
+        189.5980224609375,
+        258.0317077636719,
+        290.097900390625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        68
+      ]
+    }
+  ]
+}

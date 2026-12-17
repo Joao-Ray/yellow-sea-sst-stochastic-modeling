@@ -1,0 +1,120 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_10a_figure_reconstruction/figures/F2.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 64,
+  "text_trace_count": 88,
+  "stroke_path_count": 101,
+  "filled_region_count": 58,
+  "image_region_count": 14,
+  "summary": {
+    "fail": 4,
+    "warn": 0,
+    "contained_fill_overlays": 2,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        50.536067962646484,
+        105.26818084716797,
+        62.83498001098633,
+        110.76818084716797
+      ],
+      "other_text": null,
+      "other_bbox": [
+        60.55649185180664,
+        108.06991577148438,
+        156.09381103515625,
+        109.42611694335938
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        5
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        50.536067962646484,
+        220.974853515625,
+        62.83498001098633,
+        226.474853515625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        60.55649185180664,
+        223.77658081054688,
+        156.09381103515625,
+        225.13278198242188
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        39
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        50.536067962646484,
+        336.6815185546875,
+        62.83498001098633,
+        342.1815185546875
+      ],
+      "other_text": null,
+      "other_bbox": [
+        60.55649185180664,
+        339.48321533203125,
+        156.09381103515625,
+        340.8394470214844
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        74
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "34°N",
+      "text_bbox": [
+        50.536067962646484,
+        452.38818359375,
+        62.83498001098633,
+        457.88818359375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        60.55649185180664,
+        455.18988037109375,
+        156.09381103515625,
+        456.5461120605469
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        105
+      ]
+    }
+  ]
+}

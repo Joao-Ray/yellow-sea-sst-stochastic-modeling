@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
+  "backend": "python-matplotlib",
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "comparisons": 11,
+    "exemptions": 0
+  },
+  "tolerances": {
+    "alignment_pt": 1.5,
+    "gutter_pt": 1.5
+  },
+  "layout": {
+    "schema_version": 1,
+    "backend": "python-matplotlib",
+    "figure": {
+      "width_pt": 518.740157480315,
+      "height_pt": 552.7559055118111
+    },
+    "panels": [
+      {
+        "id": "a",
+        "bbox_pt": [
+          63.87446071304598,
+          441.2549250798876,
+          148.04268316669638,
+          525.1181102362204
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 0,
+        "col_stop": 1,
+        "panel_label": "a",
+        "panel_label_anchor_pt": [
+          63.87446071304598,
+          529.3112694940372
+        ]
+      },
+      {
+        "id": "b",
+        "bbox_pt": [
+          232.8481722377418,
+          441.2549250798876,
+          317.0163946913922,
+          525.1181102362204
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 1,
+        "col_stop": 2,
+        "panel_label": "b",
+        "panel_label_anchor_pt": [
+          232.8481722377418,
+          529.3112694940372
+        ]
+      },
+      {
+        "id": "c",
+        "bbox_pt": [
+          401.8218837624376,
+          441.2549250798876,
+          485.99010621608795,
+          525.1181102362204
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 2,
+        "col_stop": 3,
+        "panel_label": "c",
+        "panel_label_anchor_pt": [
+          401.82188376243766,
+          529.3112694940372
+        ]
+      },
+      {
+        "id": "d",
+        "bbox_pt": [
+          63.87446071304598,
+          306.00038005975387,
+          148.04268316669638,
+          389.8635652160868
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 1,
+        "row_stop": 2,
+        "col_start": 0,
+        "col_stop": 1,
+        "panel_label": "d",
+        "panel_label_anchor_pt": [
+          63.87446071304598,
+          394.05672447390344
+        ]
+      },
+      {
+        "id": "e",
+        "bbox_pt": [
+          232.8481722377418,
+          306.00038005975387,
+          317.0163946913922,
+          389.8635652160868
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 1,
+        "row_stop": 2,
+        "col_start": 1,
+        "col_stop": 2,
+        "panel_label": "e",
+        "panel_label_anchor_pt": [
+          232.8481722377418,
+          394.05672447390344
+        ]
+      },
+      {
+        "id": "f",
+        "bbox_pt": [
+          401.8218837624376,
+          306.00038005975387,
+          485.99010621608795,
+          389.8635652160868
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 1,
+        "row_stop": 2,
+        "col_start": 2,
+        "col_stop": 3,
+        "panel_label": "f",
+        "panel_label_anchor_pt": [
+          401.82188376243766,
+          394.05672447390344
+        ]
+      },
+      {
+        "id": "g",
+        "bbox_pt": [
+          63.87446071304596,
+          170.74583503962012,
+          148.04268316669638,
+          254.60902019595306
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 2,
+        "row_stop": 3,
+        "col_start": 0,
+        "col_stop": 1,
+        "panel_label": "g",
+        "panel_label_anchor_pt": [
+          63.87446071304596,
+          258.8021794537697
+        ]
+      },
+      {
+        "id": "h",
+        "bbox_pt": [
+          232.8481722377418,
+          170.74583503962012,
+          317.0163946913922,
+          254.60902019595306
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 2,
+        "row_stop": 3,
+        "col_start": 1,
+        "col_stop": 2,
+        "panel_label": "h",
+        "panel_label_anchor_pt": [
+          232.8481722377418,
+          258.8021794537697
+        ]
+      },
+      {
+        "id": "i",
+        "bbox_pt": [
+          401.8218837624376,
+          170.74583503962012,
+          485.990106216088,
+          254.60902019595306
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 2,
+        "row_stop": 3,
+        "col_start": 2,
+        "col_stop": 3,
+        "panel_label": "i",
+        "panel_label_anchor_pt": [
+          401.82188376243766,
+          258.8021794537697
+        ]
+      },
+      {
+        "id": "j",
+        "bbox_pt": [
+          38.90551181102362,
+          49.74803149606298,
+          173.0116320687187,
+          119.35447517581929
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 3,
+        "row_stop": 4,
+        "col_start": 0,
+        "col_stop": 1,
+        "panel_label": "j",
+        "panel_label_anchor_pt": [
+          38.90551181102362,
+          122.8347973598071
+        ]
+      },
+      {
+        "id": "k",
+        "bbox_pt": [
+          207.87922333571947,
+          49.74803149606298,
+          341.98534359341454,
+          119.35447517581929
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 3,
+        "row_stop": 4,
+        "col_start": 1,
+        "col_stop": 2,
+        "panel_label": "k",
+        "panel_label_anchor_pt": [
+          207.87922333571947,
+          122.8347973598071
+        ]
+      },
+      {
+        "id": "l",
+        "bbox_pt": [
+          376.85293486041525,
+          49.74803149606298,
+          510.95905511811037,
+          119.35447517581929
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 3,
+        "row_stop": 4,
+        "col_start": 2,
+        "col_stop": 3,
+        "panel_label": "l",
+        "panel_label_anchor_pt": [
+          376.8529348604153,
+          122.8347973598071
+        ]
+      }
+    ],
+    "row_groups": [
+      {
+        "id": "row-1",
+        "panels": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "id": "row-2",
+        "panels": [
+          "d",
+          "e",
+          "f"
+        ]
+      },
+      {
+        "id": "row-3",
+        "panels": [
+          "g",
+          "h",
+          "i"
+        ]
+      },
+      {
+        "id": "row-4",
+        "panels": [
+          "j",
+          "k",
+          "l"
+        ]
+      }
+    ],
+    "column_groups": [
+      {
+        "id": "column-1",
+        "panels": [
+          "a",
+          "d",
+          "g"
+        ]
+      },
+      {
+        "id": "column-2",
+        "panels": [
+          "b",
+          "e",
+          "h"
+        ]
+      },
+      {
+        "id": "column-3",
+        "panels": [
+          "c",
+          "f",
+          "i"
+        ]
+      }
+    ],
+    "boundary_groups": [],
+    "exemptions": []
+  },
+  "findings": []
+}

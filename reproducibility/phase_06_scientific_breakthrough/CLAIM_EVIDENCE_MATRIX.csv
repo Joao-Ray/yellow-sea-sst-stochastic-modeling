@@ -1,0 +1,25 @@
+id,claim,grade,evidence,check,limit
+P6-01,历史主对夜间D为0.01975且HAC p为0.902,E3,logs/p4_replay.json,days D se p,历史对象哈希记录来自前期
+P6-02,前期重训与原历史树有幅度差异,E3,../phase_05_manuscript/EVIDENCE_MATRIX.csv,P5-01 P5-02,未在本机反序列化历史树
+P6-03,双留出R超过标定和0.66457°C,E3,results/anchor_holdouts.csv,original excess,相容性必要检验
+P6-04,单轴14折未发现同类几何冲突,E3,results/anchor_holdouts.csv,non-original excess,同平台年份可重叠
+P6-05,全域288格永久零观测,E3,logs/p4_replay.json,never zero_area,限历史夜间产品
+P6-06,状态条件区间可按固定权重求和,E1,THEOREMS_AND_PROOFS.tex,Proposition 1,需可行集按状态分解
+P6-07,精确线性可辨识由行空间决定,E1,THEOREMS_AND_PROOFS.tex,Proposition 2,无约束仿射可行集
+P6-08,高一致性可能掩盖共同偏差,E1/E2,results/phase_diagram.csv,analytic_flip and common_bias,高斯设计情景
+P6-09,不同预算相容仍可漏真值,E2,results/synthetic_budget.csv,conditional_shift,已知生成真值
+P6-10,外部锚点改善合成相关GP的宽度与正确率,E2,results/latent_models.csv,shared rows,使用已知误差机制
+P6-11,原RMS上限未支持任何实证潜在赢家,F,INDEPENDENT_OBSERVATION_REPORT.md,original double holdout,仍需独立同化排除
+P6-12,物理状态模型时间留出改善小且空间取向不一致,E3,results/state_prediction.csv,daily_rmse,2025海区留出为回顾性
+P6-13,热收支代理差额去季节后相关变号,E3,logs/real.txt,Spearman raw and season-centred,无法闭合和因果归因
+P6-14,强相关下HAC空效应错误宣告约17.64%,E2,results/inference.csv,persistent null row,特定730日生成机制
+P6-15,固定带宽已知律约4.03%错判但功效降低,E2,results/inference.csv,persistent null and 0.30,oracle reference
+P6-16,当前CBB与MCS不保证依赖下的水平,E2,results/mcs.csv,persistent D=0,三个模拟模型
+P6-17,两新增域直接迁移Holm p均为0.178,E4,results/cross_region.csv,full direct age0 rows,锁定的历史地理试验
+P6-18,地中海标准化代理更换点符号变动,E3,results/cross_region.csv,Mediterranean scaled paired,个别描述区间跨零
+P6-19,冷区间改进未达到覆盖和得分联合标准,E3,results/extreme_intervals.csv,cold 2025/26 rows,归档老化重训与事后标签
+P6-20,观测布局在已知律减少宽度而在偏移律仍失覆盖,E2,results/network.csv,uncertainty and robust,模拟布局和固定成本
+P6-21,赤道1米锚点451个可用日且同化未知,E3,results/tao_mooring.csv,qc 1 or 2,几何域之外
+P6-22,单次新观测方向价值是Gaussian Schur补,E1,THEOREMS_AND_PROOFS.tex,Proposition 4,线性已知独立误差
+P6-23,真实业务排名与物理过程归因,H,NATURE_REVIEW_REPORT.md,missing operational receipts and closure,禁止升级结论
+P6-24,同类数学框架优先权仍未建立,F,NOVELTY_COMPARISON.md,known literature overlap,不能声称首次

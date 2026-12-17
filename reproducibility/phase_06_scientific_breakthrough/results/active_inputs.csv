@@ -1,0 +1,10 @@
+key,sha256,bytes,note
+phase2_fields.npz,2571e5077cfa84ea9377f6150f5bf0f2e26fd11b48f0b5525b3d7cc5137cfc59,27922302,independently generated Phase 1–3 caches
+cube.npz,423779f7efbb127e799112e0ba6dbbcfe72d734697f3dfe7076d983415597c9c,16005206,independently generated Phase 1–3 caches
+yellow_bohai_forcing.csv,4591e849b806fa168556a7b985a4baf7976228e85a34e133165b80cdcfd8965b,934896,independently generated Phase 1–3 caches
+f30.npz,a3fecc48af3b453f9361489581fb7be0d083dab8e14459f54479d2e1c7285cad,35499684,"Phase 3 derived caches, do not redistribute"
+f46.npz,782690ea2f50acb70787168e685292df04151e1a1fdd453b6153a3164f79d84e,35499684,"Phase 3 derived caches, do not redistribute"
+environment.npz,47123947065a549c7540e3cbbf2e6d2c982ca16f68978f19b7cf0a251befbcc9,52314192,"Phase 3 derived caches, do not redistribute"
+buoy.pkl,feb1736c103bdbb9522e80ae663f6d68337269215c135bcd25ff343bb6fc3032,14813471,"Phase 3 derived caches, do not redistribute"
+cmpdata.meta,31034afcdfcdfef506c84e100b15bc323ae3a2433a735af2d8fceb427c384799,17185,"Phase 3 derived caches, do not redistribute"
+ostdata.meta,b492f3a56e7065f54a7be6b516132797eb0ad0445470e438830533d020f031bf,11754,"Phase 3 derived caches, do not redistribute"

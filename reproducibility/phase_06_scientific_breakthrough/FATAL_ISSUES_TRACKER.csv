@@ -1,0 +1,15 @@
+id,phase,severity,problem,resolution_attempt,actual_result,residual_risk,evidence_grade,status,evidence
+P6-F01,1/4/5,P1,原始PDF与最终补充缺失,核对Git树及历史SHA,本轮树无原稿PDF,不能认证原图,E3,OPEN,PHASE_01_05_INTEGRATED_AUDIT.md
+P6-F02,1/4/5,P1,历史冻结资产不可随公开仓库重建,核对前期恢复摘要与重训证据,三件历史对象既往哈希匹配,本机缺原对象和原环境,E3,PARTIAL,logs/p4_archive.csv
+P6-F03,1/3/4,P0,起报时不可得及产品内部未来观测,固定46天龄并核对数据时间,归档敏感性可算,无实时逐版接收,E3,OPEN,EXTREME_EVENT_CALIBRATION_REPORT.md
+P6-F04,2/5,P0,方法原创性重合,逐式核查前期全文对照与新增题录,平方损失仿射及几何范式重合,优先权缺独立审查,E1,REPOSITIONED,NOVELTY_COMPARISON.md
+P6-F05,2/3/4/5,P0,独立锚点未建立,Argo元数据及公开站点数据检索,同化排除证据不足,共享及代表性误差不可分,E3,OPEN,INDEPENDENT_OBSERVATION_REPORT.md
+P6-F06,3/4/5,P0,联合误差上限无法迁移,原门槛复算及14次额外留出,双留出超额0.66457摄氏度,相容无法证明包含真值,E3,FAILED_TO_TRANSPORT,results/anchor_holdouts.csv
+P6-F07,3/4,P0,全域零纳入概率,行空间条件及覆盖分层重审,288格无有效夜间观测,无法加权补足零支持,E1/E3,OPEN,IDENTIFIABILITY_PHASE_DIAGRAM_REPORT.md
+P6-F08,3/4/5,P1,强依赖下推断假阳性高,固定带宽模拟校准及重抽,指定已知律可缓解但功效降低,真实误差律未知,E2,PARTIAL,results/inference.csv
+P6-F09,3/4,P1,关键海洋方程无法闭合,表层储热水平输运表面驱动和扰动,得到未归因差额,垂向交换穿透短波及潮汐耗散缺失,E3,OPEN,OCEAN_HEAT_BUDGET_REPORT.md
+P6-F10,3/4,P1,复杂空间参数触边,区分资料核与已知合成核,用多种合成核检验,71/72触边未解决,E2/E3,OPEN,LATENT_TRUTH_MODEL_REPORT.md
+P6-F11,4/5,P1,跨区证据范围窄,锁定黑潮与地中海复核,各36格1096日且主要检验未拒绝,历史地理留出缺独立真值,E4,PARTIAL,CROSS_REGION_VALIDATION_REPORT.md
+P6-F12,4/5,P1,冷事件覆盖下降,30年基准及老化输入六种区间,条件分位仍漏盖且宽块法两期无统一优势,业务起报与独立验证缺失,E3,PARTIAL,EXTREME_EVENT_CALIBRATION_REPORT.md
+P6-F13,5/6,P1,观测设计缺外部证据,等成本已知真值试验,条件方差降低但过程漂移失覆盖,不能直接布站,E2,OPEN,OBSERVING_NETWORK_INFORMATION_VALUE.md
+P6-F14,3/6,P1,最小效应0.10功效不足,长期方差下比较MDE,1095日且SD5.337时功效9.51%,实际功效需独立时期,E2,OPEN,results/power.csv

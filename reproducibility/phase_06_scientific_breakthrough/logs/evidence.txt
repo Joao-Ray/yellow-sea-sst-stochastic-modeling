@@ -1,0 +1,7 @@
+baseline ba630a2 inventory 588 Counter({'.csv': 149, '.py': 113, '.txt': 71, '.md': 58, '.png': 58, '.pdf': 44, '.svg': 36, '.json': 17, '.jsonl': 10, '.npz': 9, '.tex': 6, '.sha256': 4, '.log': 4, '.gz': 3, '': 3, '.tsv': 1, '.sh': 1, '.docx': 1})
+active_inputs 9
+literature_doi 20
+literature_screen 48
+download HTTP Counter({'200': 310, '429': 29, 'error': 24, '404': 6, '503': 1, '403': 1})
+tao_mooring 1
+copernicus_inventory 18

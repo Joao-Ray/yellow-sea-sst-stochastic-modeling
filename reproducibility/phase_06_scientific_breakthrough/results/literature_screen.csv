@@ -1,0 +1,51 @@
+search_journal,rank,title,doi,source
+Nature,1,Onset of the south-west monsoon and sea-surface temperature anomalies in the Arabian Sea,10.1038/315561a0,retry_search_Nature.json
+Nature,2,Sea surface temperature and climate,10.1038/265291a0,retry_search_Nature.json
+Nature,3,Body Temperature of Yellowfin and Skipjack Tunas in Relation to Sea Surface Temperature,10.1038/203096b0,retry_search_Nature.json
+Nature,4,Interferometric radar measurement of ocean surface currents,10.1038/328707a0,retry_search_Nature.json
+Nature,5,Sea Surface Temperature in Coastal Waters of the British Isles,10.1038/192153a0,retry_search_Nature.json
+Science,1,Ocean Temperature Gradients: Solar Power from the Sea,10.1126/science.180.4092.1266,retry_search_Science.json
+Science,2,Reconciling sea surface temperature records,10.1126/science.355.6320.35-b,retry_search_Science.json
+Science,3,"Sea Surface Temperature, Surface Wind Divergence, and Convection over Tropical Oceans",10.1126/science.238.4827.657,retry_search_Science.json
+Science,4,Erratum: Sea-Surface Temperature from Coral Skeletal Strontium/Calcium Ratios,10.1126/science.264.5161.891.d,retry_search_Science.json
+Science,5,Erratum: Sea-Surface Temperature from Coral Skeletal Strontium/Calcium Ratios,10.1126/science.264.5161.891-d,retry_search_Science.json
+Nature_Geoscience,1,Importance of density-compensated temperature change for deep North Atlantic Ocean heat uptake,10.1038/ngeo1639,search_Nature_Geoscience.json
+Nature_Geoscience,2,Nutrient budgets in the subtropical ocean gyres dominated by lateral transport,10.1038/ngeo2812,search_Nature_Geoscience.json
+Nature_Geoscience,3,Global ocean heat transport dominated by heat export from the tropical Pacific,10.1038/s41561-019-0333-7,search_Nature_Geoscience.json
+Nature_Geoscience,4,Hiatus heat in the Indian Ocean,10.1038/ngeo2442,search_Nature_Geoscience.json
+Nature_Geoscience,5,Air temperature — not just ocean warming — affects submarine melting of Greenland glaciers,10.1038/s41561-022-01036-8,search_Nature_Geoscience.json
+Nature_Geoscience,6,"Divergent trends in land and ocean temperature in the Southern Ocean over the past 18,000 years",10.1038/ngeo931,search_Nature_Geoscience.json
+Nature_Geoscience,7,Millennial-scale climate variability over land overprinted by ocean temperature fluctuations,10.1038/s41561-022-01056-4,search_Nature_Geoscience.json
+Nature_Geoscience,8,"Ocean rises are products of variable mantle composition, temperature and focused melting",10.1038/ngeo2318,search_Nature_Geoscience.json
+JGR_Oceans,1,Using Sea Surface Temperature Observations to Constrain Upper Ocean Properties in an Arctic Sea Ice‐Ocean Data Assimilation System,10.1029/2019jc015073,retry_search_JGR_Oceans.json
+JGR_Oceans,2,Upper ocean flow statistics estimated from superresolved sea‐surface temperature images,10.1002/2014jc010357,retry_search_JGR_Oceans.json
+JGR_Oceans,3,Global Diurnal Sea Surface Temperature Variability and the Role of Ocean‐Atmosphere Interactions,10.1029/2025jc022862,retry_search_JGR_Oceans.json
+JGR_Oceans,4,"Global Chlorophyll
+                    <i>a</i>
+                    Concentrations of Phytoplankton Functional Types With Detailed Uncertainty Assessment Using Multisensor Ocean Color and Sea Surface Temperature Satellite Products",10.1029/2020jc017127,retry_search_JGR_Oceans.json
+JGR_Oceans,5,Parameterizing Sea Surface Temperature Cooling Induced by Tropical Cyclones: 2. Verification by Ocean Drifters,10.1029/2018jc014118,retry_search_JGR_Oceans.json
+Ocean_Modelling,1,On processes controlling seasonal North Atlantic sea surface temperature anomalies in ocean models,10.1016/j.ocemod.2004.05.001,retry_search_Ocean_Modelling.json
+Ocean_Modelling,2,Applying satellite sea surface temperature as Dirichlet-type surface thermal boundary condition in an ocean model,10.1016/j.ocemod.2024.102423,retry_search_Ocean_Modelling.json
+Ocean_Modelling,3,"Assimilation of sea surface temperature, sea ice concentration and sea ice drift in a model of the Southern Ocean",10.1016/j.ocemod.2015.07.011,retry_search_Ocean_Modelling.json
+Ocean_Modelling,4,Contribution of high-mode near-inertial waves to enhanced typhoon-induced sea surface temperature cooling in the South China Sea,10.1016/j.ocemod.2024.102452,retry_search_Ocean_Modelling.json
+Ocean_Modelling,5,The impact of vertical resolution in reducing biases in sea surface temperature in a tropical Pacific Ocean model,10.1016/j.ocemod.2020.101722,retry_search_Ocean_Modelling.json
+OSSE,1,Global Ocean Bottom Temperature Observation Design: Observing System Simulation Experiments For Strategic Deployment of SMART Subsea Cables,10.31390/gradschool_theses.6155,OSSE
+OSSE,2,Integrated Sea Surface Temperature Products within a Coastal Ocean Observing System,10.5772/8295,OSSE
+OSSE,3,Observing System Simulation Experiments for the assessment of temperature sampling strategies in the Mediterranean Sea,10.5194/angeo-21-151-2003,OSSE
+OSSE,4,Observing System Simulation Experiments evaluating the impact of wide-swath altimetry on ocean analysis and prediction.,10.5194/os-2018-58-rc2,OSSE
+OSSE,5,Exploring Non-Gaussian Sea Ice Characteristics via Observing System Simulation Experiments,10.5194/egusphere-2023-96,OSSE
+sst_errors,1,Passive microwave observation spatial biases and uncertainty induced by sea-surface salinity,10.23919/oceans.2011.6106940,sst_errors
+sst_errors,2,Biases in satellite-derived sea-surface-temperature data,10.1038/341728a0,sst_errors
+sst_errors,3,Estimation of sea surface temperature using passive microwave satellite imagery,10.1109/igarss.2002.1026471,sst_errors
+sst_errors,4,In situ calibration of satellite sea surface temperature,10.1109/igarss.1999.773381,sst_errors
+sst_errors,5,Satellite Sea Surface Temperature Determination from Microwave and Infrared Radiometry,10.1007/978-94-009-6421-1_7,sst_errors
+fixed_domain,1,Classifying Very Large Data Sets with Minimum Enclosing Ball Based Support Vector Machine,10.1109/fuzzy.2006.1681738,fixed_domain
+fixed_domain,2,Approximate Minimum Enclosing Ball algorithm with smaller core sets for binary Support Vector Machine,10.1109/ccdc.2010.5498584,fixed_domain
+fixed_domain,3,A minimum enclosing ball-based support vector machine approach for detection of phishing websites,10.1016/j.ijleo.2015.10.078,fixed_domain
+fixed_domain,4,An External Memory Algorithm for the Minimum Enclosing Ball Problem,10.5220/0005675600810088,fixed_domain
+fixed_domain,5,Support vector machine classification for large data sets via minimum enclosing ball clustering,10.1016/j.neucom.2007.07.028,fixed_domain
+thermocline,1,Thermal Fronts and Cross-Frontal Heat Flux in the Southern Yellow Sea and the East China Sea,10.21236/ada481596,thermocline
+thermocline,2,Shelf Sea tidal currents and mixing fronts determined from ocean glider observations,10.5194/os-2017-88-rc1,thermocline
+thermocline,3,Shelf sea tidal currents and mixing fronts determined from ocean glider observations,10.5194/os-2017-88-rc2,thermocline
+thermocline,4,Shelf sea tidal currents and mixing fronts determined from ocean glider observations,10.5194/os-2017-88,thermocline
+thermocline,5,Tidal fronts in the southeastern Hwanghae (Yellow Sea),10.1016/0278-4343(89)90019-8,thermocline

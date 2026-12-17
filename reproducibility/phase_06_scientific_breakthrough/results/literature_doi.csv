@@ -1,0 +1,21 @@
+topic,doi,title,venue,verification,status
+buccheri,10.1016/j.jeconom.2025.106068,Taking advantage of biased proxies for forecast evaluation,Journal of Econometrics,openalex_buccheri.json,metadata_confirmed
+patton,10.1016/j.jeconom.2010.03.034,Volatility forecast comparison using imperfect volatility proxies,Journal of Econometrics,doi_patton.json,metadata_confirmed
+hoga,10.1080/07350015.2021.2021923,On Testing Equal Conditional Predictive Ability Under Measurement Error,Journal of Business &amp; Economic Statistics,doi_hoga.json,metadata_confirmed
+collocation,10.1029/97JC03180,Toward the true near‐surface wind speed: Error modeling and calibration using triple collocation,Journal of Geophysical Research: Oceans,doi_collocation.json,metadata_confirmed
+extended,10.1002/2015JD024254,Troposphere‐stratosphere dynamical coupling in the southern high latitudes and its linkage to the Amundsen Sea,Journal of Geophysical Research Atmospheres,openalex_extended.json,rejected_topic_mismatch
+collocation_gnss,10.1002/2016JD026001,Effects of climate change on probable maximum precipitation: A sensitivity study over the Alabama‐Coosa‐Tallapoosa River Basin,Journal of Geophysical Research Atmospheres,openalex_collocation_gnss.json,rejected_topic_mismatch
+heat,10.1002/2014JC010021,Mixed layer heat and salinity budgets during the onset of the 2011 Atlantic cold tongue,Journal of Geophysical Research Oceans,openalex_heat.json,metadata_confirmed
+ybcw,10.1002/2014JC009873,Seasonal migration of the Yellow Sea Bottom Cold Water,Journal of Geophysical Research: Oceans,doi_ybcw.json,metadata_confirmed
+heatwaves,10.1016/j.pocean.2015.12.014,A hierarchical approach to defining marine heatwaves,Progress in Oceanography,doi_heatwaves.json,metadata_confirmed
+oisst,10.1175/JCLI-D-20-0166.1,Improvements of the Daily Optimum Interpolation Sea Surface Temperature (DOISST) Version 2.1,Journal of Climate,openalex_oisst.json,metadata_confirmed
+ostia,10.1016/j.rse.2010.10.017,The Operational Sea Surface Temperature and Sea Ice Analysis (OSTIA) system,Remote Sensing of Environment,openalex_ostia.json,metadata_confirmed
+mcs,10.3982/ECTA5771,The Model Confidence Set,Econometrica,doi_mcs.json,metadata_confirmed
+fixedb,10.1017/S0266466605050565,A NEW ASYMPTOTIC THEORY FOR HETEROSKEDASTICITY-AUTOCORRELATION ROBUST TESTS,Econometric Theory,doi_fixedb.json,metadata_confirmed
+stationary,10.1080/01621459.1994.10476870,The Stationary Bootstrap,Journal of the American Statistical Association,doi_stationary.json,metadata_confirmed
+gp_design,10.1145/1102351.1102385,Near-optimal sensor placements in Gaussian processes,International Conference on Machine Learning,openalex_gp_design.json,metadata_confirmed
+scores,10.1198/016214506000001437,"Strictly Proper Scoring Rules, Prediction, and Estimation",Journal of the American Statistical Association,openalex_scores.json,metadata_confirmed
+mhw_nature,10.1038/s41558-019-0412-1,Marine heatwaves threaten global biodiversity and the provision of ecosystem services,Nature Climate Change,doi_mhw_nature.json,metadata_confirmed
+mhw_nc,10.1038/s41467-018-03732-9,Longer and more frequent marine heatwaves over the past century,Nature Communications,openalex_mhw_nc.json,metadata_confirmed
+manski,10.1016/j.ijar.2004.10.006,Partial identification with missing data: concepts and findings,International Journal of Approximate Reasoning,openalex_manski.json,metadata_confirmed
+extended_verified,10.1002/2014GL061322,Extended triple collocation: Estimating errors and correlation coefficients with respect to an unknown target,Geophysical Research Letters,correct_extended,metadata_confirmed

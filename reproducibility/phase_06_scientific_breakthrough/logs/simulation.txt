@@ -1,0 +1,3 @@
+latent_models 21
+synthetic_budget 6
+phase_diagram 576

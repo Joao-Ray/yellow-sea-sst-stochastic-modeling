@@ -118,3 +118,5 @@ python "$study/plot_results.py" --private "$private_dir" --out "$result_dir"
 ```
 
 2026 年 12 月 17 日北京时间 18:24:27 完成内部配置与排序冻结，18:24:43 开始选择性读取，18:24:45 完成评价。运行共生成 10,530 个策略路径和 137,670 个案例—预算—种子记录，包含真实主实验、合并案例、两种敏感性盒及六次同步日期删块重放。正式回放使用 Python 3.12.16。[运行记录](results/run.json) [矢量 PDF 主图](results/budget_main.pdf)
+
+从独立的 Git 快照重跑全流程，53 项测试通过，13 个 CSV 和图件逐字节一致，冻结选择计划与评价路径摘要一致。[独立复跑校验](results/replay_verification.json)

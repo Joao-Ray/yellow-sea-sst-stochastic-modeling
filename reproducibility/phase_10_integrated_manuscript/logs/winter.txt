@@ -1,0 +1,1 @@
+Shelf_02_water_temp_0_1.nc dd19bcfdde77617601ae7de0377c2fb1c3aa239cfc88f6286263bd9d6bc69636 https://tds.hycom.org/thredds/ncss/GLBy0.08/expt_93.0?var=water_temp&north=37&south=35&west=122&east=124&time_start=2024-02-01T00:00:00Z&time_end=2024-02-07T00:00:00Z&vertCoord=0&timeStride=8&accept=netcdf4

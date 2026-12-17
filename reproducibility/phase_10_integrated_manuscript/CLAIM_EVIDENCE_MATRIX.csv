@@ -1,0 +1,17 @@
+id,claim,grade,input,code,output,limit
+01,Historical 9C baseline,E2,Phase 9C result CSVs,scripts/audit.py,logs/audit.txt,table recheck
+02,Linear recovery and alias conditions,E1,stated assumptions,scripts/verify.py,MATHEMATICAL_SUPPLEMENT.pdf,exactness on low rank subspace
+03,Oracle cost lower limit,E3,Phase 9C minimum cost,scripts/figures.py,figures/F2.pdf,realized hindsight
+04,Matched synthetic decisions,E2,translated 2023 patterns,scripts/catalogue.py,results/catalogue.csv,finite catalogue
+05,Residual dependence breaks sign control,F,synthetic 40 sites,scripts/risk.py,results/risk.csv,mechanism stress
+06,Sparse archive reconstruction,E3,fields.npz and NOAA OISST,scripts/sparse.py,results/sparse.csv,simulated readings
+07,Empirical early stopping,E3,2024 and 2025 scores,scripts/stopping.py,results/stopping.csv,post hoc and serially dependent
+08,HYCOM movement and coverage,E2,HYCOM 93.0 daily,scripts/ocean.py,results/ocean_daily.csv,assimilative model reference
+09,Transfer coverage below target,F,North Sea OISST,scripts/sparse.py,results/sparse.csv,previously inspected region
+10,Independent reference unavailable,F,Phase 8 Argo and station inventory,scripts/verify.py,INDEPENDENT_OBSERVATION_REPORT.md,unresolved product assimilation
+11,Geographic context,E3,derived native arrays,scripts/figures.py,figures/F1.pdf,midnight versus daily support
+12,EOF coefficients and virtual sites,E3,derived Yellow data,scripts/figures.py,figures/F3.pdf,rank five illustration
+13,Model paths,E2,derived Shelf August,scripts/figures.py,figures/F4.pdf,one displayed path
+14,Calibration and cost,E2,results/catalogue.csv,scripts/figures.py,figures/F5.pdf,nominal risk
+15,Error mechanism map,E2,results/risk.csv,scripts/figures.py,figures/F6.pdf,scenario specific
+16,Geographic comparison,E3,results/sparse.csv,scripts/figures.py,figures/F7.pdf,archive coverage

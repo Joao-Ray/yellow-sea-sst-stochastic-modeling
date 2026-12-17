@@ -1,0 +1,2 @@
+catalogue 8 cells, largest wrong fraction 0.2496
+risk 36 cells, largest wrong fraction 0.8024

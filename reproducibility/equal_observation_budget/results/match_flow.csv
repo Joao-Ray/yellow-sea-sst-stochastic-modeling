@@ -1,0 +1,17 @@
+partition,gate,records,days,platforms
+all,distance,124481,1036,25
+all,two_products,17483,742,19
+all,two_products_two_forecasts,17483,742,19
+all,one_reading_per_platform_day,3158,742,19
+development,distance,62480,727,13
+development,two_products,10007,519,9
+development,two_products_two_forecasts,10007,519,9
+development,one_reading_per_platform_day,1820,519,9
+held,distance,11965,273,6
+held,two_products,1197,167,4
+held,two_products_two_forecasts,1197,167,4
+held,one_reading_per_platform_day,209,167,4
+out_of_split,distance,50036,1026,22
+out_of_split,two_products,6279,650,17
+out_of_split,two_products_two_forecasts,6279,650,17
+out_of_split,one_reading_per_platform_day,1129,650,17

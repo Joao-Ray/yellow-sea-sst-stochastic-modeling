@@ -1,0 +1,20 @@
+{
+  "stage": "evaluation completed",
+  "started_selective_reveals_utc": "2026-12-17T10:24:43+00:00",
+  "started_complete_reference_utc": "2026-12-17T10:24:43+00:00",
+  "finished_utc": "2026-12-17T10:24:45+00:00",
+  "protocol_receipt_sha256": "8c72467d638e0739a84b5f269f67799ae664b43b31095236544759871495fa86",
+  "evaluation_paths_sha256": "f22878334e925593a7b927cda6b599726c918f70a92c3952ca22107f5a8d5d8b",
+  "held_min_SST_degC": 4.800000000000011,
+  "held_max_SST_degC": 30.100000000000023,
+  "held_outside_box": 0,
+  "phase4_holdout_records_replayed": 1197,
+  "evaluated_paths": 10530,
+  "evaluated_case_budget_seed_rows": 137670,
+  "summary_rows": 954,
+  "verified_historical_archive_files": 1133,
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "scipy": "1.18.1"
+}

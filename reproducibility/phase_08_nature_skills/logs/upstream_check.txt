@@ -1,0 +1,27 @@
+==> Verifying Codex skills in /workspace/yellow-sea-sst-stochastic-modeling/.agents/skills
+MATCH    nature-academic-search
+MATCH    nature-citation
+MATCH    nature-data
+MATCH    nature-downloader
+MATCH    nature-experiment-log
+MATCH    nature-figure
+MATCH    nature-image2ppt
+MATCH    nature-literature-pipeline
+MATCH    nature-paper-card
+MATCH    nature-paper-to-patent
+MATCH    nature-paper-trans
+MATCH    nature-paper-xray
+MATCH    nature-paper2ppt
+MATCH    nature-paper2word
+MATCH    nature-polishing
+MATCH    nature-proposal-writer
+MATCH    nature-reader
+MATCH    nature-ref-verifier
+MATCH    nature-response
+MATCH    nature-reviewer
+MATCH    nature-rockmech
+MATCH    nature-shared
+MATCH    nature-social-science
+MATCH    nature-statistics
+MATCH    nature-writing
+==> Verified against 53cecc0d65c9a0113bd34e00e1e0567c8c38f60e

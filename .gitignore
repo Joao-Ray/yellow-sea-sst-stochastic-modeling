@@ -27,3 +27,8 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+# Reproducibly provisioned Nature Skills and local runtime
+/.agents/skills/nature-*/
+/.agents/skills/.nature-skills-install.txt
+/.nature-runtime/

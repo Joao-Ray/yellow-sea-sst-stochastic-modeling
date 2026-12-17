@@ -1,0 +1,72 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_08a_nature_figure/figures/Figure_5.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 78,
+  "text_trace_count": 82,
+  "stroke_path_count": 125,
+  "filled_region_count": 116,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 2,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-page-clipping",
+      "page": 1,
+      "message": "Text extends beyond the final PDF page boundary",
+      "text": "Offset outside model",
+      "text_bbox": [
+        -6.741732120513916,
+        243.93942260742188,
+        48.261837005615234,
+        249.93942260742188
+      ],
+      "other_text": null,
+      "other_bbox": [
+        0.0,
+        0.0,
+        518.7401733398438,
+        362.83465576171875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        50
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-page-clipping",
+      "page": 1,
+      "message": "Text extends beyond the final PDF page boundary",
+      "text": "Informative missing",
+      "text_bbox": [
+        -3.476107358932495,
+        263.21502685546875,
+        48.247737884521484,
+        269.21502685546875
+      ],
+      "other_text": null,
+      "other_bbox": [
+        0.0,
+        0.0,
+        518.7401733398438,
+        362.83465576171875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        51
+      ]
+    }
+  ]
+}

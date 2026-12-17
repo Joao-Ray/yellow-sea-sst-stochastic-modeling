@@ -1,0 +1,109 @@
+{
+  "purpose": "Test whether geometry-guided selection confirms rankings earlier than both random and proxy-disagreement selection without increasing wrong declarations. This is an unconfirmed retrospective hypothesis.",
+  "phase5_base": "ba630a241d99b8f7f957c55e20f1ac1d786bb85d",
+  "archive_window": [
+    "2023-01-01",
+    "2025-12-31"
+  ],
+  "development_years": [
+    2023,
+    2024
+  ],
+  "holdout_year": 2025,
+  "models": {
+    "positive": "archived h30__eof_extra_trees",
+    "negative": "archived h30__eof_ar_increments"
+  },
+  "sample": {
+    "target": "archived iQuam in-situ SST of one QC-qualified reading per platform and UTC date",
+    "max_km": 20,
+    "max_hours": 3,
+    "tiebreak": [
+      "absolute overpass offset",
+      "great-circle distance",
+      "source index",
+      "archive row"
+    ],
+    "holdout": "SHA-256 order of type-prefixed platform keys within 20 km, every third key starting at the first; use only that set in 2025."
+  },
+  "comparison": {
+    "primary": "Four separate held platform-year domains with equal day weights within each. Aggregate platforms equally, average random seeds within platform.",
+    "pooled": "One fixed pooled evaluation on the same held station-days; equal UTC date weights, and equal candidate weights within date. Compare site-day selection across platforms as a single descriptive case.",
+    "cost": "One actual archived reading. Each choice costs one. Allocate min(B,N_i) in the platform design. Pooled design uses min(B,N).",
+    "platform_caps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96,
+      128,
+      "full"
+    ],
+    "pooled_caps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96,
+      128,
+      158,
+      192,
+      "full"
+    ]
+  },
+  "rules": {
+    "primary_box_celsius": [
+      -3,
+      35
+    ],
+    "sensitivity_quantile": 0.95,
+    "sensitivity_quantile_method": "higher",
+    "sensitivity_max": true,
+    "unseen_sensitivity_interval": "Intersect the fixed temperature box with the two-proxy envelope extended on both sides by the development-only quantile (or maximum) of temperature excess beyond the envelope.",
+    "invalidity": "If an observed value violates its frozen box, abstain while any values remain unrevealed. Keep nominal widths and mark the failure. Fully observed reference-support point contrast uses no box.",
+    "decision_epsilon_degC2": 1e-10
+  },
+  "strategies": {
+    "A": {
+      "seed_start": 85000,
+      "seed_count": 128
+    },
+    "B": "descending |OISST - AMSR2|",
+    "C": "descending 2 w_i |EOF-AR_i - ExtraTrees_i| (upper_i - lower_i)",
+    "ties": "original blinded candidate order, using platform hash alias then date"
+  },
+  "reference": {
+    "block_start_months": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "min_occupied_blocks": 4,
+    "min_site_days": 30,
+    "max_block_weight": 0.5,
+    "alpha": 0.05,
+    "method": "Delete each occupied two-calendar-month block. Require full-support point sign and every deletion sign to agree and the two-sided delete-block jackknife t diagnostic interval to exclude zero; otherwise mark reference direction uncertain.",
+    "dependence": "Keep dates synchronized across platforms. The diagnostic and paired cluster resampling are descriptive under tiny cluster count, seasonal variation and residual cross-block dependence."
+  },
+  "paired_uncertainty": {
+    "platform": "Enumerate all equal-probability bootstrap samples of four platforms, paired across strategies, after averaging A seeds within platform. Report percentile ranges and eligible draw counts.",
+    "date": "Replan and re-evaluate after deleting each calendar block for every platform together, with thresholds, rule and per-case caps unchanged. Report sensitivity range and sample size, using the platform reference criterion re-evaluated in each deletion."
+  },
+  "hypothesis_acceptance": "Require higher reference-confirmed correct declaration rate against both comparators at a prespecified partial budget, with no higher wrong rate, and sufficient independent reference directions to evaluate error control. A narrower interval alone is a geometric result. A small or unresolved reference set yields inconclusive evidence; never infer nominal error control from zero observed errors.",
+  "study_class": "Retrospective QC-conditioned observation masking; archived products and prior matching were already used. Historical radii are assessed for compatibility and left unchanged. Sensitivity boxes are not latent-truth confidence intervals."
+}

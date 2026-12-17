@@ -1,0 +1,29 @@
+{
+  "verified_at_utc": "2026-12-17T10:31:49+00:00",
+  "method": "Unpacked a clean git archive of the study commit and reran all stages from the SHA-256-verified historical data.",
+  "tests_passed": 53,
+  "identical_artifact_count": 13,
+  "identical_sha256": {
+    "box_checks.csv": "fed40c57e5505c2c740fe1ea491845874696ffff4644f0674b5e1cf636afb454",
+    "budget_curves.csv": "aebee880912ef91bd15f2263ad0bfd04d8cf2824a1af52017e6af56ebd676284",
+    "budget_main.pdf": "5e5aae36eeaa6c328052407f2cbf08127c5563531122192ffd9952310d3ae42b",
+    "budget_main.png": "9289a92c31f586c34d8266200831070ac25e359fa80349a66d6a60a8fc0aa9fa",
+    "by_platform.csv": "45317035a092a8f2bc4c2684f94887e5e23bb3a6faacc6b1691771edf982bd36",
+    "compatibility.csv": "8fdd7037aec6afcfc3caa49b418a7d0eeba3dbcda44cff22d340a952c24b75b0",
+    "cost_by_seed.csv": "5028a965fe70a7485d1a269e5cc0ea56fb1aaad0727b15f2439ede5772f004a0",
+    "coverage_gaps.csv": "e398de30702da69bf13e9e6c77bbb0cabe2e3842a322260ef0fee320d1c40511",
+    "match_flow.csv": "9779a26b9436e848e79121251bbe2bcb76202d719e96c14030d7b8b30babe1c2",
+    "monthly_flow.csv": "d74a8dd89c0c1606e2495f4e7ebe270ae089f5c8e14364b2d3e2e2dace90fa47",
+    "paired_differences.csv": "35c5f7ed2e9e2ca9d78521c45d6f1a35c9deea21326d358bf32ed1090f7389e7",
+    "platform_support.csv": "3fdf20c9872188706995b2f1d9e531b5a1a014173807228e583dd3eaa217e637",
+    "reference.csv": "5a596f876ac88d7bcce0e264cf5d0350548f025afe09c781fcc707ab20a10fd3"
+  },
+  "selected_path_sha256": "f22878334e925593a7b927cda6b599726c918f70a92c3952ca22107f5a8d5d8b",
+  "selection_plan_sha256": "3c2ef54673451ab50bbee1003e67635aca8836168fade52736170ba8450b5de9",
+  "phase5_manuscript_sha256": "fd99d6cdd436dae2dbd8d7b52cc0cf4f332e7c1d2a23f04acf24121fd4c4aa5a",
+  "checks": [
+    "equal-budget width order",
+    "zero resolved references coded as missing error estimates",
+    "no primary calls opposite to the finite-domain point sign on the reported budget grid"
+  ]
+}

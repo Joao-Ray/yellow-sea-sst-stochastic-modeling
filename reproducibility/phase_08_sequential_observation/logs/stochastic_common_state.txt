@@ -1,0 +1,5 @@
+checked nominal 1000 matched per policy
+checked heavy_tail 1000 matched per policy
+checked shared_bias_outside 1000 matched per policy
+checked mnar 1000 matched per policy
+checked shift 1000 matched per policy

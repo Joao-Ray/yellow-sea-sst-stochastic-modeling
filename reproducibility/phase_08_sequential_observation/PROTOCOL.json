@@ -1,0 +1,42 @@
+{
+  "status": "frozen before new adaptive replay, numerical witness and proxy-coupling tests",
+  "parents": {
+    "paper": "d6b1608b26db8066437f5ac45bfaa3e4cfa9d28c",
+    "phase7": "0e686ff98751e06ed1f74c9bb97fe9e93f6df0d6",
+    "equal_budget": "d08b40d1377d9c5e6180eddcf676be59b42d45fc"
+  },
+  "estimands": {
+    "archive": "Original platform-year instrument-temperature ranking and four-platform macro average; the released aggregate is evidence, with study reference directions unresolved. An optional exact-input replay requires the original file digests.",
+    "proxy": "EOF-AR minus ExtraTrees paired MSE on all 651 fixed Phase 6A wet centers for 15 August 2024 using archived OISST target values, cos(latitude) area weights and the original paired fields. Same product as forecast-family inputs. One previously published date; no independent error-rate denominator.",
+    "synthetic": "Known latent signed paired-loss functional under a discrete shelf mixing and bounded shared-bias design. Evaluate by state and law. Never interpret simulation as proof of field error control."
+  },
+  "physical_test": {
+    "mechanism_candidate": "Native horizontal neighbor contrasts and local diffusive tendency models have a hard envelope transportable across day, season and basin if a physically useful deterministic constraint is to be used without error allocation. Proxy test only. Failure rejects transport as a hard certificate under the tested calibration.",
+    "training_years": [2019, 2020, 2021],
+    "test_years": [2024, 2025],
+    "regions": ["yellow_bohai", "kuroshio_extension", "central_mediterranean"],
+    "support": "Fixed centers, four-connected wet neighbor grid; no land bridge. Exact grid alignment no interpolation. For the Yellow-Bohai paired forecast use fixed Phase 6A wet mask and NOAA PSL subsets enclosing it. For region transfer use existing Phase 7 native source and fixed masks.",
+    "gradient": "Use edge-wise fixed zero-centered |T_i-T_j| cap equal to its max over all training days + 0.25 degrees C. Also show 0.99 empirical and max without margin as sensitivity. All days with full fixed support; use same calibrated edge widths within each region.",
+    "diffusion": "For each center and each consecutive day with complete support compare persistence residual with neighbor degree-normalized 0.12 graph relaxation residual. Fixed 0.12, do not fit using test. Camp comparison within winter DJF and summer JJA, with comparable same center weights. Pure diffusion is a proxy, not a heat budget.",
+    "hard_fail": "Any held fully observed field violating any declared cap rejects the uniform hard envelope for that evaluation domain. Report edge fraction and day fraction as different estimands."
+  },
+  "proxy_replay": {
+    "strategies": ["random", "uniform", "proxy_disagreement", "loss_leverage", "adaptive_directional", "robust_directional", "physical_directional"],
+    "budgets": [0, 8, 16, 32, 49, 64, 96],
+    "random_seeds": [8140, 8141, 8142, 8143, 8144, 8145, 8146, 8147],
+    "observation_cost": "One revealed native OISST grid value unit cost, first four static plans use the identical fixed wet support and base box [-3,35] C each. If wet support differs or the required proxy arrays are incomplete, document source-specific eligibility and use disclosed historical fallback only for that policy.",
+    "shapes": "Use the categorical same-day OSTIA field on its native support for figure context; for the proxy-disagreement policy use exact frozen matched AMSR2/OISST climatological fields as a pre-observation surrogate where available and zero priority outside triple support. Use no held OISST target in ranking.",
+    "robust": "Model deterministic possible common calibration offset 0.5 C plus individual error 0.25 C. Physical strategy uses calibrated gradient graph and exact reveals. Disclose difference in constraint sets, evaluate paired costs and failure on exhaustive proxy closure. Strict stop only if interval outside zero or tolerance and feasible. Budget trajectories continue for diagnostics after first declaration.",
+    "numerics": "Record all budgets, first crossing, misses of known product contrast and model feasibility. Geometry is conditional on boxes and proxy setting."
+  },
+  "uncertainty_validation": {
+    "alpha": 0.05,
+    "seeds": [8831, 8832, 8833, 8834],
+    "campaign_max_cost": 36,
+    "n_trials_per_law": 1000,
+    "controls": ["nominal", "heavy_tail", "shared_bias_outside", "mnar", "shift"],
+    "endpoints": ["ever_wrong", "power_from_correct_decision", "abstain", "first_total_cost", "width_at_budget"],
+    "minimum_usefulness": "Report power per effect and law; the exact small finite design enforces a power condition, including a stop-at-zero lower bound witness. No method wins by always abstaining."
+  },
+  "prospective": "Original Phase 7 staging, immutable timestamp and Phase 3 frozen protocol retained; no formal issuance"
+}

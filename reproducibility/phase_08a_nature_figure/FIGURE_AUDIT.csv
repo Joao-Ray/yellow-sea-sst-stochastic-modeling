@@ -1,0 +1,24 @@
+plate,paired_baseline,new_evidence_or_encoding,width_mm,height_mm,minimum_text_pt,raster_dpi,alignment,collisions
+Figure_1,Figure_1,"Moved retrieval support, common-night SST and native density into a single observation-evidence plate.",183.0,128.0,5.55,600,PASS,PASS
+Figure_2,Figure_A,Added sharp sensor-block and finite cost witnesses next to the inherited diagnostics.,183.0,128.0,5.65,600,PASS,PASS
+Figure_3,Figure_D,Replaced the synthetic main budget panel with actual in situ budget curves and separate proxy replay.,183.0,128.0,5.55,600,PASS,PASS
+Figure_4,Figure_B,Added simultaneous physical constraint stress and real GDAC profile diagnostics.,183.0,128.0,5.65,600,PASS,PASS
+Figure_5,Figure_C,"Added known-truth cost paths, misspecification operating points and explicit abstention.",183.0,128.0,5.65,600,PASS,PASS
+Figure_6,Figure_E,"Linked native domain geometry, direct forest intervals, eligibility and cold-event trade-offs.",183.0,128.0,5.65,600,PASS,PASS
+ED_01_Figure_1,Figure_1,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,81.0,5.4,600,PASS,PASS
+ED_02_Figure_2,Figure_2,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,149.0,5.4,600,PASS,PASS
+ED_03_Figure_3,Figure_3,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,88.0,5.5,600,PASS,PASS
+ED_04_Figure_4,Figure_4,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,112.0,5.4,600,PASS,PASS
+ED_05_Figure_5,Figure_5,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,88.0,5.4,600,PASS,PASS
+ED_06_Figure_6,Figure_6,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,114.0,6.0,600,PASS,PASS
+ED_07_Extended_Data_1,Extended_Data_1,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,120.0,5.4,600,PASS,PASS
+ED_08_Extended_Data_2,Extended_Data_2,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,136.0,5.4,600,PASS,PASS
+ED_09_Extended_Data_3,Extended_Data_3,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,82.0,6.0,600,PASS,PASS
+ED_10_Extended_Data_4,Extended_Data_4,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,119.0,6.0,600,PASS,PASS
+ED_11_Extended_Data_5,Extended_Data_5,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,112.0,6.0,600,PASS,PASS
+ED_12_Extended_Data_6,Extended_Data_6,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,111.0,6.0,600,PASS,PASS
+ED_13_Figure_A,Figure_A,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,94.0,6.0,600,PASS,PASS
+ED_14_Figure_B,Figure_B,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,131.0,6.0,600,PASS,PASS
+ED_15_Figure_C,Figure_C,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,96.0,5.5,600,PASS,PASS
+ED_16_Figure_D,Figure_D,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,96.0,6.0,600,PASS,PASS
+ED_17_Figure_E,Figure_E,Rerendered the previously peer-reviewed evidence at 600 dpi; statistical encoding retained.,183.0,100.0,6.0,600,PASS,PASS

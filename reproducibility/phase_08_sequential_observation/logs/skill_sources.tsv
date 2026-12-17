@@ -1,0 +1,84 @@
+workflow	version	upstream_path	sha256	section_anchors
+nature-reviewer	1.5.0	nature-reviewer/SKILL.md	8ca28cc8e8bda2b5254056940d2a696dc0d3cabcd5573cdec98ffc3cbd162610	Nature Reviewer Assessment Skill / Default stance / Accepted inputs
+nature-reviewer	1.5.0	nature-reviewer/manifest.yaml	ae72a3851c25db11ddb8ce57791d197a849c25c1a60ce0b240a43c486bc037ff	Design note: reviewer simulation should remain grounded, mutually blind, / and non-inventive. / The official/local criteria and QA checks are always relevant to final reports,
+nature-reviewer	1.5.0	nature-reviewer/references/editorial criteria and processes.md	93b46198ecc5c68e6b5fb31bc9c3f77a4d869cef631dfbd6ab361766bc919cdc	Editorial criteria and processes / At submission / After submission
+nature-reviewer	1.5.0	nature-reviewer/references/source-basis.md	ff9626c18ac49b69ddf37db41a67bca0f4e671f3109952a5358650706bd55c48	Source basis / Authoritative local source / Direct source extracts converted into working rules
+nature-reviewer	1.5.0	nature-reviewer/references/reviewer-workflow.md	ffdf1b184e6f8625788526f75669ae0af6eb1dcc65c9884bf14453ad695fbd1e	Reviewer workflow / Contents / Default execution order
+nature-reviewer	1.5.0	nature-reviewer/references/review-axes.md	88eb4fec5afe162238dd380bedcba052e6f5fce2b9a67afd94b3fd483efc941f	Review axes / Core axes derived from the source / Axis-specific prompts
+nature-reviewer	1.5.0	nature-reviewer/references/forensic-consistency-audit.md	6555c0b85d81cf4f32d5607c95485bfa4ce48ab3a95827dd7a4aeb83d7771319	Forensic consistency and numerical audit / Contents / Purpose
+nature-reviewer	1.5.0	nature-reviewer/references/domain-specific-review-gates.md	394caa5c36b64bf32ba4059fd9bae926e280c4cf2d915705459d858a946c67a4	Domain-specific review gates / Contents / Shared gate pattern
+nature-figure	2.8.0	nature-figure/SKILL.md	5aefe708a2531c5ddaa8ee74d5155d747e96c0f21a33143d38316b7c5c88ffc4	Nature Figure Making — Router / Routing protocol
+nature-figure	2.8.0	nature-figure/manifest.yaml	f6cf1e50f55c74e159134edb8ca5a57fd5097b72b37463c7b2612757e01c24be	(manifest)
+nature-figure	2.8.0	nature-figure/static/core/contract.md	a2b6523a48192cf1dff0d194264c5662c832f4d1da6e9e4763ccd98cc0664d4c	Figure contract before plotting / Backend selection uses the task context and saved preference / The selected backend is exclusive
+nature-figure	2.8.0	nature-figure/static/core/stance.md	c7e6860e955a2ee9c24a30dbe88e28741da4eef8290c019e849c6b220ea0f07a	Default operating stance / Color policy / Stance
+nature-figure	2.8.0	nature-figure/static/fragments/backend/python.md	1d4809e4ec4ed2d40995d74828732012a6a72c941dfec341745a3118e9312865	Backend: Python (matplotlib / seaborn) / Python quick-start / Copy audit_panel_alignment.py beside the plotting source or add the skill's
+nature-figure	2.8.0	nature-figure/references/multipanel-evidence-architecture.md	79ca617cc05088d6fcfb065140d0ee036eb849738bb79306964eb9aa3a4ed274	Multi-panel evidence architecture / Contents / Status and scope
+nature-figure	2.8.0	nature-figure/references/qa-contract.md	4f31375cdb614d74eddb8aa7691c0bdfc8a8f20defcca27ce4a36192308748a8	QA Contract / Contents / Current official references to verify
+nature-figure	2.8.0	nature-figure/references/nature-article-requirements.md	d59ebd80a99b2a91d9b0861529044f6242e1430b37fa4d7c73935a40a6a6be33	Flagship Nature Article figure requirements / Contents / 1. Stage gate
+nature-figure	2.8.0	nature-figure/references/asset-adaptation.md	64c4f788962d73beba1bbd919255dffe620de3090579e7ec811e88e557ac4c3d	Plotting Asset Adaptation / Choose the reuse level / Inspect before mapping
+nature-data	2.2.0	nature-data/SKILL.md	4ef9c383411b069265901e9f157cb4d73861f42f6ddd28611084005e67eafa43	Nature Data Availability — Router / Routing protocol
+nature-data	2.2.0	nature-data/manifest.yaml	eb6fd2405975aa262a4ed754425d14c09130c30a016223838219d98c0ffefcb4	Design note: nature-data is a linear, parameterised workflow (inventory -> / classify access route -> choose repository/identifier -> draft statement -> / cite datasets -> FAIR audit). Its variation — journal, access route, user
+nature-data	2.2.0	nature-data/static/core/stance.md	fe0829bd6d7d21d284bc0b75c523ec8b9f4e28477ee07302cab471a363952237	Default stance and source hierarchy / Default stance / Source hierarchy
+nature-data	2.2.0	nature-data/static/core/workflow.md	51dfddc6406355ae3d0c926e95eeed823852159849d6941227d2bead3342de0e	Workflow and output format / Workflow / Output format
+nature-data	2.2.0	nature-data/static/core/chinese-mode.md	9d3cda4ad60a3e40b78b2ba9850bcde8ef3715992e363329983e13f3a88e2899	Chinese-user operating mode
+nature-data	2.2.0	nature-data/references/fair-metadata-checklist.md	396170bc77a8783bbe205e37f90d2d845d0653afc3252944c1b9e5cb10d250de	FAIR Metadata Checklist / Contents / Quick FAIR test
+nature-data	2.2.0	nature-data/references/nature-article-requirements.md	3b38e4842e56b866f9f0ead03714507995326f3e7f8024fcead2bd69ebcc1e54	Flagship Nature Article data, code and materials requirements / Contents / Data Availability
+nature-academic-search	2.0.0	nature-academic-search/SKILL.md	3ed327e3e9c56cddfaa0e48ffb3503b1f9e27f917916013798ef57bf8131101a	Academic Search — Router / Routing protocol
+nature-academic-search	2.0.0	nature-academic-search/manifest.yaml	06ed4654398fed269f8ef95b99b867e4718f7a90889f8427484610750b41ff20	Note on axis paths: the workflow files live in references/workflows/ and / cross-reference the shared modules with ../ relative links. The workflow axis / therefore points at them in place rather than moving them into
+nature-academic-search	2.0.0	nature-academic-search/static/core/tools.md	a279e282a66786ac6b3548058c2f49ebb2562ce753ac4cd88c94f12989abfcf9	MCP tools and shared modules / MCP tools / Shared modules
+nature-academic-search	2.0.0	nature-academic-search/static/core/routing-and-ops.md	a48d89cebd96fd1b319e5cdc26f72497fe2a9b4f86d9a86feb461cb988ef4b88	Source routing and operations / Source routing / Environment setup
+nature-academic-search	2.0.0	nature-academic-search/references/workflows/wf1-multi-source-search.md	5fdc6998651430d9d7871800b221e3e324ee237303149d7083784f44461aaccb	Workflow 1: Multi-Source Literature Search / Procedure / Output Format
+nature-academic-search	2.0.0	nature-academic-search/references/source-tiers.md	ba1f4249b0aeb684b374d13c7325ee673f395546f1f3c3ea715d6d9da1c5ceb6	Source Tiers & Reliability / Tier Definitions / Source Classification
+nature-academic-search	2.0.0	nature-academic-search/references/dedup-engine.md	4f0164c9fd8f542bf5e2d179ac6b5ecf3ae147eff2d787ac2ff68990bab79721	Dedup Engine / Primary Key: DOI / Fallback Key: Title + First Author
+nature-reader	2.1.0	nature-reader/SKILL.md	999a5c1b116558133d0389ce6c1bbc3dc9cf5242d1be2870358789769d97a84e	Full-Paper Markdown Reader — Router / Routing protocol
+nature-reader	2.1.0	nature-reader/manifest.yaml	f287b0f61dd096467ee4f670fc9c752b972b9b5d56a5c21397d816c200256051	(manifest)
+nature-reader	2.1.0	nature-shared/core/terminology-ledger.md	c8ff387fc55439dbec9835d624fb1c1e544cca06ae8d007f8e4f726f68080784	Terminology Ledger / 1. Build the ledger on first contact / 2. Present the ledger to the user
+nature-reader	2.1.0	nature-reader/static/core/principles.md	b4c0f9ee57b8d83ecee683e4b37637a331562b0b18cf77f249bf8c8975e1bd97	Core principles (reader) / Non-negotiable defaults / Core principle
+nature-reader	2.1.0	nature-reader/static/core/workflow.md	8920654b3e23b6e8a6a729292ec92aab8340ef009421c6073656e4aaf21bb411	Reading workflow / 1. Identify the source and paper type / 2. Build a full-document source map before translating
+nature-reader	2.1.0	nature-reader/static/core/output-contract.md	05d1ffda81d01c3241a7ff6ff3574243c3c967da942f3cd0f0fa12c32891be26	Output contract / Pre-response verification / Tooling guidance
+nature-reader	2.1.0	nature-reader/references/grounding-rules.md	3e05b8f9c1a76042c993b55474ea1b19757d6aada5fb58722cbed2108119055f	Grounding Rules / Answering questions / Good answer pattern
+nature-reader	2.1.0	nature-reader/static/fragments/source/doi-arxiv.md	c8b8d006f04f34b703021d9b76b3e62d17212b839fbe37a11a8e34baf86854d9	Source: DOI or arXiv identifier
+nature-reader	2.1.0	nature-reader/static/fragments/source/html.md	136a004201a8ad77e7af5ac8233d8a90cd39f33d7349fe215b4a7946e26b995e	Source: publisher or preprint HTML
+nature-reader	2.1.0	nature-reader/static/fragments/source/pdf-text.md	2f61a2253524683fbe899859c944dc86b20be7f1cf95712d1299a769265caef7	Source: selectable-text PDF
+nature-writing	1.5.0	nature-writing/SKILL.md	ce7c4d20329b96b03b0f0c0bb744411b1b4deaa7a7b69b90757705a83c195b12	Nature-Style Scientific Writing — Router / Routing protocol / Submission boundary
+nature-writing	1.5.0	nature-writing/manifest.yaml	91004af376547a51b033e7e7aeab9fd81eb1fa727995afb9e8823a844e32925a	(manifest)
+nature-writing	1.5.0	nature-shared/core/reader-workflow.md	acf54e59da3cd29d9179748895c7b5ed0da2d948704e97bee83771698ecbe10d	Reader workflow / The reader's question sequence / Implications
+nature-writing	1.5.0	nature-shared/core/paper-type-taxonomy.md	84878907fd0416f628c8e3969e583569b9930f0129e6553167112435d93a3ad1	Paper-type taxonomy / The five types / Detection guidance
+nature-writing	1.5.0	nature-shared/core/ethics.md	065db5761d72c295eb1ed5c231deb0b0bcbb0f1065d530f994c044398bd75056	Citation, ethics, and AI boundaries / Intellectual debt / Position attribution clearly
+nature-writing	1.5.0	nature-shared/core/terminology-ledger.md	c8ff387fc55439dbec9835d624fb1c1e544cca06ae8d007f8e4f726f68080784	Terminology Ledger / 1. Build the ledger on first contact / 2. Present the ledger to the user
+nature-writing	1.5.0	nature-writing/static/core/stance.md	ebe691909f4aef282e0d976565fb08ec2b41e62b72f464629c9781d732c53326	Default stance (writing) / Author evidence comes first / Reader workflow
+nature-writing	1.5.0	nature-writing/static/core/workflow.md	e02426a89e729d6f725d83a4ad41f8393a3aa0fcd968c7a0402a0e2b6b6293fd	Writing workflow / 1. Build a one-sentence argument / 1b. Build the Terminology Ledger
+nature-writing	1.5.0	nature-writing/static/core/output-format.md	46d34afa2eed2162051ac265eb14a7ce04de8aa022348cd7ad96045fafdc3b68	Output format (writing)
+nature-writing	1.5.0	nature-writing/static/fragments/task/manuscript.md	c798ea7e70241be9d00b62a762650b0984e3ea1abc228c5f469499551ae6bf94	Manuscript task
+nature-writing	1.5.0	nature-writing/static/fragments/paper_type/research.md	29a20cfce7525107867faf5ff8b6215d4b86fc8587b1dc92993154c18b2f33e1	Paper type: research / Full-paper argument chain / Drafting order
+nature-writing	1.5.0	nature-writing/static/fragments/section/abstract.md	0f60dc39a2e0f9cccf043cef55ad9ce9d629f9397a8ffc58436dd0dd6dae8fc5	Section: Abstract (writing) / Default Nature pattern / Paragraph movement (recommended)
+nature-writing	1.5.0	nature-writing/static/fragments/section/experiments.md	299182cbc369969f203237058bccf4abd439ca5459290fe075fe3a3be4ed1f5d	Section: Experiments / Results (writing) / Default evidence ladder / Drafting rules
+nature-writing	1.5.0	nature-writing/static/fragments/section/discussion.md	345fe173d7f6138170d259028c5f015f9708ecfce45ced8645bf5d068bb00e22	Section: Discussion (writing) / Default structure / Drafting rules
+nature-writing	1.5.0	nature-writing/static/fragments/journal/nature.md	4333c75dad3094bcd785060887986859152e53c1bed98d1b6d08e70ecf27de7f	Journal: flagship Nature — writing / Audience / Drafting priorities
+nature-writing	1.5.0	nature-shared/core/main-text-discipline.md	d43190c4d617096c1088bb5452cec5b0ae13f5d4947c2b21c28315181f051b8e	Main-Text Discipline for Scientific Papers / Contents / 1. Separate evidence completeness from main-text completeness
+nature-writing	1.5.0	nature-shared/core/nature-results-discussion.md	16f1ce1ed6d2aad7853eabf304cdbd661530931747bce4cf3f10b3dfb655adc1	Nature Results–Discussion Corpus Guidance / Contents / Core division of labour
+nature-citation	2.1.0	nature-citation/SKILL.md	f0436639c2bcf966e8f8cdda6e06501b396bb32cc3b7cce57f67eb0cd7b5a44d	Nature Citation — Router / Routing protocol
+nature-citation	2.1.0	nature-citation/manifest.yaml	024385463c48f722653d935e592d36766ebb00d2a35d7e138e1d87c72c0b8510	Design note: nature-citation is a linear, parameterised workflow (segment -> / parse -> search -> evaluate -> export -> report). Its variation — journal / scope, user language, input length — is handled at runtime by inline rules and
+nature-citation	2.1.0	nature-citation/static/core/principles.md	e0d25749ae92f407b833d671fca17aca7c1bb0ab58d9dacb1a09353afb5a1521	Core principles (citation) / Default scope / Source hierarchy
+nature-citation	2.1.0	nature-citation/static/core/workflow.md	a45e0cfbff85f209e562f006a546dd7f7ec273ab6c677dc0fc7222c353f75482	Workflow / 1. Segment the text / 2. Parse each segment
+nature-citation	2.1.0	nature-citation/references/script-usage.md	776824574803af6680c9185717f9d6e63b0ed3d8cc82ce05d3739ff311e3242d	Script usage and long-article strategy / Running the script / Long-article strategy
+nature-citation	2.1.0	nature-citation/references/ris-endnote.md	00523e5231a5fbfd21bdd2b2b79de7f74900ae989a7406897a3c395c4830dee9	RIS, EndNote, and Zotero RDF Output / Contents / RIS mapping for journal articles
+nature-response	1.7.0	nature-response/SKILL.md	a8283db56e73879413311cbcde1db4c72dd4390bbe21ab2f62f1f968610b5de1	Nature Reviewer Response — Router / Routing protocol
+nature-response	1.7.0	nature-response/manifest.yaml	a5f6c33760542c21ebf8789c7dccb1097653c309bfcce592a8bd76461c94cf06	Design note: nature-response is a linear, parameterised workflow (intake -> / extract editor/reviewer items -> classify -> strategise -> draft -> map -> / QA -> package). Its variation — task mode (draft/audit/revise/triage/cover-letter/
+nature-response	1.7.0	nature-response/static/core/stance.md	13e88e6a10a411cabc34a3340549606353bcf2ba6e0c6eb5966511b296782cce	Default stance and red lines / Default stance / Red lines
+nature-response	1.7.0	nature-response/static/core/workflow.md	455d0a663b662c9d867345e7ee55706e1b01cdbec9928b2edb5d457bed4eb625	Workflow and output format / Accepted inputs / Decision-type gate and revision strategy
+nature-response	1.7.0	nature-response/references/intake-and-routing.md	241c3bc7b4fd7e7c081a541504826267f844d1b9cae13ebad077573ef786bbcf	Intake and routing / Contents / Decision-type gate for package-level work
+nature-response	1.7.0	nature-response/references/comment-taxonomy.md	70b701edd2a31d0e471c8ff6809173b8d8218671a91d2bc6cb9d8d28a6d82e84	Comment taxonomy / Severity / Categories
+nature-response	1.7.0	nature-response/references/action-mapping.md	bcecebe64ae1e5a417c22c5881cb69f9ff0904c6eef3d3da6d7fdc6d85b79d59	Action mapping / Contents / Action labels
+nature-response	1.7.0	nature-response/references/package-consistency-audit.md	4154e4ba8e26551cfb4da2db6037801da62adc7645db3a36ce7052012a361627	Package consistency audit / Contents / 1. The coupling rule
+nature-polishing	6.6.0	nature-polishing/SKILL.md	9391b2a2487306cf2ed560377d4bc10c339fd2c220a79db278cb7f9d31e79023	Nature-Style Academic Polishing — Router / Routing protocol
+nature-polishing	6.6.0	nature-polishing/manifest.yaml	bf0a2279ab6a4bf0290d4637897e710c4acb6fec3675ad6cc343c0b43b2dd864	(manifest)
+nature-polishing	6.6.0	nature-shared/core/reader-workflow.md	acf54e59da3cd29d9179748895c7b5ed0da2d948704e97bee83771698ecbe10d	Reader workflow / The reader's question sequence / Implications
+nature-polishing	6.6.0	nature-shared/core/paper-type-taxonomy.md	84878907fd0416f628c8e3969e583569b9930f0129e6553167112435d93a3ad1	Paper-type taxonomy / The five types / Detection guidance
+nature-polishing	6.6.0	nature-shared/core/ethics.md	065db5761d72c295eb1ed5c231deb0b0bcbb0f1065d530f994c044398bd75056	Citation, ethics, and AI boundaries / Intellectual debt / Position attribution clearly
+nature-polishing	6.6.0	nature-shared/core/terminology-ledger.md	c8ff387fc55439dbec9835d624fb1c1e544cca06ae8d007f8e4f726f68080784	Terminology Ledger / 1. Build the ledger on first contact / 2. Present the ledger to the user
+nature-polishing	6.6.0	nature-polishing/static/core/stance.md	5aaa30bec7c2582e6267be107b9aa4d8085257e963a79fedeb951bc1ce19a66b	Default stance / Reader workflow / Protect the core argument
+nature-polishing	6.6.0	nature-polishing/static/core/failure-modes.md	d7e8906fa67dc63bccb7585f207b5bf6978a4684ecc0bc8b2a45309830bbb414	Diagnose failure mode before editing
+nature-polishing	6.6.0	nature-polishing/static/core/output-format.md	23b067fe52a9b3a5c5323a920df8ae2a234cd26d799116107ed3af2a5e043576	Output format
+nature-polishing	6.6.0	nature-shared/core/main-text-discipline.md	d43190c4d617096c1088bb5452cec5b0ae13f5d4947c2b21c28315181f051b8e	Main-Text Discipline for Scientific Papers / Contents / 1. Separate evidence completeness from main-text completeness
+nature-polishing	6.6.0	nature-shared/core/nature-results-discussion.md	16f1ce1ed6d2aad7853eabf304cdbd661530931747bce4cf3f10b3dfb655adc1	Nature Results–Discussion Corpus Guidance / Contents / Core division of labour

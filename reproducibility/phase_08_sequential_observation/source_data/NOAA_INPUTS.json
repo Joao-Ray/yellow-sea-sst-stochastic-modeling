@@ -1,0 +1,47 @@
+[
+  {
+    "year": 2019,
+    "local_file": "noaa/yellow_bohai_2019.nc",
+    "original_file": "frozen_shelf_2019.nc",
+    "sha256": "ff018553e384002e299ea02ec93249c5acbf101e7163fec208ab86b0eb756352",
+    "bytes": 668074,
+    "namespace": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2019.nc",
+    "evidence": "Immutable prior signed Phase 7 staging manifest input_files"
+  },
+  {
+    "year": 2020,
+    "local_file": "noaa/yellow_bohai_2020.nc",
+    "original_file": "frozen_shelf_2020.nc",
+    "sha256": "ab67ab6c4c527c6c059c5312ac56e69cc2892a4e23474d153f8250ddecd67169",
+    "bytes": 665251,
+    "namespace": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2020.nc",
+    "evidence": "Immutable prior signed Phase 7 staging manifest input_files"
+  },
+  {
+    "year": 2021,
+    "local_file": "noaa/yellow_bohai_2021.nc",
+    "original_file": "frozen_shelf_2021.nc",
+    "sha256": "cda94ece3569b396af7c3412b7973a83160e33ce5025a6b293bfb5274009f651",
+    "bytes": 663188,
+    "namespace": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2021.nc",
+    "evidence": "Immutable prior signed Phase 7 staging manifest input_files"
+  },
+  {
+    "year": 2024,
+    "local_file": "noaa/yellow_bohai_2024.nc",
+    "original_file": "frozen_shelf_2024.nc",
+    "sha256": "3321257c8f326856a1518fd39e47220c8a23356bafb9a780ee1acabd1bc21413",
+    "bytes": 671129,
+    "namespace": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2024.nc",
+    "evidence": "Immutable prior signed Phase 7 staging manifest input_files"
+  },
+  {
+    "year": 2025,
+    "local_file": "noaa/yellow_bohai_2025.nc",
+    "original_file": "frozen_shelf_2025.nc",
+    "sha256": "7c8d7f81cd86b4e759299aa7b50af9c6ff68fe3c5d32a187acee40dafbcc581e",
+    "bytes": 668983,
+    "namespace": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2025.nc",
+    "evidence": "Immutable prior signed Phase 7 staging manifest input_files"
+  }
+]

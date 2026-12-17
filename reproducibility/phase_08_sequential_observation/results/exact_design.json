@@ -1,0 +1,138 @@
+{
+  "actions": [
+    "regime",
+    "left",
+    "right",
+    "direct"
+  ],
+  "cost": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "states": [
+    [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "adaptive": [
+    4,
+    "regime",
+    {
+      "-1": [
+        2,
+        "left",
+        {
+          "-1": [
+            0,
+            null,
+            {}
+          ],
+          "1": [
+            0,
+            null,
+            {}
+          ]
+        }
+      ],
+      "1": [
+        3,
+        "right",
+        {
+          "-1": [
+            0,
+            null,
+            {}
+          ],
+          "1": [
+            0,
+            null,
+            {}
+          ]
+        }
+      ]
+    }
+  ],
+  "best_fixed": [
+    6,
+    [
+      "regime",
+      "left",
+      "right"
+    ]
+  ],
+  "adaptive_when_regime_always_missing": [
+    7,
+    "direct",
+    {
+      "-1": [
+        0,
+        null,
+        {}
+      ],
+      "1": [
+        0,
+        null,
+        {}
+      ]
+    }
+  ],
+  "best_fixed_when_regime_always_missing": [
+    7,
+    [
+      "direct"
+    ]
+  ],
+  "modulus_cases": {
+    "common_sum": 2,
+    "difference_noise_0.25": 0.5,
+    "exact_difference": 0,
+    "difference_noise_0.5": 1
+  }
+}

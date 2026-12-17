@@ -1,0 +1,19 @@
+{
+  "source": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+  "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+  "licence": "Natural Earth public domain",
+  "crop_bounds": {
+    "shelf": [
+      116.5,
+      30.5,
+      128.5,
+      42.5
+    ],
+    "north": [
+      -5.5,
+      49.5,
+      12.5,
+      61.5
+    ]
+  }
+}

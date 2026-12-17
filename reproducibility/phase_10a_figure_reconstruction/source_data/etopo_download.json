@@ -1,0 +1,5 @@
+{
+  "url": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.nc?altitude%5B(31):1:(42)%5D%5B(117):1:(128)%5D",
+  "bytes": 888792,
+  "sha256": "1c902c147a4ba21618c0e3ac957277de8e32a2c4f6481bd98df187d14faee2db"
+}

@@ -1,0 +1,17 @@
+{
+  "shelf": {
+    "url": "https://tds.hycom.org/thredds/ncss/GLBy0.08/expt_93.0?var=water_temp&west=117&east=128&south=31&north=42&time_start=2024-08-15T00%3A00%3A00Z&time_end=2024-08-15T00%3A00%3A00Z&vertCoord=0&accept=netcdf4",
+    "bytes": 56918,
+    "sha256": "c5d3939ca76d63f32f99f86b3ff937f2716fbbce0794b8e54ca310c3405d0975"
+  },
+  "north": {
+    "url": "https://tds.hycom.org/thredds/ncss/GLBy0.08/expt_93.0?var=water_temp&west=-5&east=12&south=50&north=61&time_start=2024-08-15T00%3A00%3A00Z&time_end=2024-08-15T00%3A00%3A00Z&vertCoord=0&accept=netcdf4",
+    "bytes": 61585,
+    "sha256": "9fd672538415b1367c2290b9dcf5a98240b902bc9008a731ba1eaa3c9054e0b2"
+  },
+  "north_west": {
+    "url": "https://tds.hycom.org/thredds/ncss/GLBy0.08/expt_93.0?var=water_temp&west=355&east=359.99&south=50&north=61&time_start=2024-08-15T00%3A00%3A00Z&time_end=2024-08-15T00%3A00%3A00Z&vertCoord=0&accept=netcdf4",
+    "bytes": 60633,
+    "sha256": "c9d7e6e5be80aacb328643f6719ba1b9bd64c335979a2ae828b87a06d060e894"
+  }
+}

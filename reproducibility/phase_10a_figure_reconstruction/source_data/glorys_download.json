@@ -1,0 +1,302 @@
+{
+  ".zmetadata": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/.zmetadata",
+    "bytes": 17185,
+    "sha256": "31034afcdfcdfef506c84e100b15bc323ae3a2433a735af2d8fceb427c384799"
+  },
+  "longitude/0": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/longitude/0",
+    "bytes": 3326,
+    "sha256": "35ed36f6041cb392550dfcbeb7f3094d57099184c05f39f14dc48908918e5e3d"
+  },
+  "latitude/0": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/latitude/0",
+    "bytes": 2227,
+    "sha256": "3a3e83d0a779203b360c5ea8c1e4c44798fea6d18109a0cf8cd0a3c1cf8915c1"
+  },
+  "elevation/0": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/elevation/0",
+    "bytes": 216,
+    "sha256": "69a247146cdfd6e493a459d0559776a2672a973c6252e24848a39b7515fd433a"
+  },
+  "time/0": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/time/0",
+    "bytes": 790,
+    "sha256": "d47703ca79225d19a9744557fe2e1161d17fcec4d82fc315cecc81ad41633cb9"
+  },
+  "time/1": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/time/1",
+    "bytes": 296,
+    "sha256": "e98f522f0d9deb8ddfd6060e0d5ae7760af59e31c129fe4e23127cae95189ccb"
+  },
+  "thetao/5.24.21.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.21.57",
+    "bytes": 682238,
+    "sha256": "00b7bfe5225fdcf9852aabe8c146c659eea724c32231944e19106629b41b6d46"
+  },
+  "thetao/5.24.22.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.22.55",
+    "bytes": 60890,
+    "sha256": "6c953c6e7cb3f0d648743e2a02185395b1c0ba29049f5014af6632d4487d5d90"
+  },
+  "thetao/5.24.20.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.20.56",
+    "bytes": 553746,
+    "sha256": "e6a9ec4ad10fd8c71f3d0829d8edbba7fca606981d906d27782a665e5d5bc8bf"
+  },
+  "thetao/5.24.22.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.22.56",
+    "bytes": 450259,
+    "sha256": "b7f0b545acc31322dca1efdd87d9820918b9f057880629ce42e9504376106b91"
+  },
+  "thetao/5.24.21.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.21.56",
+    "bytes": 616131,
+    "sha256": "f6b80ab8c2b499c6b3efb7170df82bb95258bf968f98dffef7ff4431478dcf8b"
+  },
+  "thetao/5.24.22.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.22.57",
+    "bytes": 301802,
+    "sha256": "ec1cef24bc58cb2fe4fa664740b3c16763246d211881d49f98ce000147a2b176"
+  },
+  "thetao/5.24.20.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.20.57",
+    "bytes": 769626,
+    "sha256": "f2d5122cbdb0f60709832108ab103cdbd72d2fe4a04829d3df9f1685e266fd70"
+  },
+  "thetao/5.24.20.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.20.55",
+    "status": 403,
+    "masked": true
+  },
+  "thetao/5.24.21.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.24.21.55",
+    "status": 403,
+    "masked": true
+  },
+  "thetao/5.16.21.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.21.56",
+    "bytes": 316062,
+    "sha256": "79864c68548cc6b23913cceefe48f64dd7eeb374199ae82f5c1a07fe606dfa2a"
+  },
+  "thetao/5.16.21.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.21.57",
+    "bytes": 669811,
+    "sha256": "7cff3e8db7af30e58c1b325dc3ba0f5770fe4dae7bff5741e309083a67444ab2"
+  },
+  "thetao/5.16.20.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.20.57",
+    "bytes": 887024,
+    "sha256": "c581db6fd49515399960551d115fe87a69b50a3f3d9fa3881458bf90d784c54b"
+  },
+  "thetao/5.16.20.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.20.56",
+    "bytes": 394177,
+    "sha256": "d636163dd41a6b325f8755af61ef4dd80c4856f0781a476728a09f589ffbbf0f"
+  },
+  "thetao/5.16.22.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.22.56",
+    "bytes": 162181,
+    "sha256": "4d89e36f30f71c72897a5748b841cd55c3a64c8302efda200ca1b1a01bbe246c"
+  },
+  "thetao/5.16.22.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.22.57",
+    "bytes": 219455,
+    "sha256": "9409e8a4ae68adc180afc408cff64df48f56b33d53a0b4e5f4ff805c5ef036e4"
+  },
+  "thetao/5.16.20.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.20.55",
+    "status": 403,
+    "masked": true
+  },
+  "thetao/5.16.22.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.22.55",
+    "status": 403,
+    "masked": true
+  },
+  "thetao/5.16.21.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/thetao/5.16.21.55",
+    "status": 403,
+    "masked": true
+  },
+  "so/5.24.21.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.21.56",
+    "bytes": 529048,
+    "sha256": "57b14ba036b2801bbc5ce384587df6ba57a1ad38ecea66b6bb6caacfa1462c0f"
+  },
+  "so/5.24.21.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.21.57",
+    "bytes": 552370,
+    "sha256": "4b8507f7ba3a1f9c980e3702463ca787f665eecd2e70324d89806f03a7f986f9"
+  },
+  "so/5.24.22.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.22.55",
+    "bytes": 58438,
+    "sha256": "762fc951579aef7d46a0e2328c704e0935773aff459c689cbe696d7f2694842d"
+  },
+  "so/5.24.20.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.20.56",
+    "bytes": 480493,
+    "sha256": "cbe418c6f3b26e3929275d060f0dd2f2255e9ad46b1aad6b99224c421282249b"
+  },
+  "so/5.24.20.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.20.57",
+    "bytes": 618339,
+    "sha256": "d924c9d56881fbb1881711957b1b8044832e2a88a866a6343ef6149f11a87110"
+  },
+  "so/5.24.22.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.22.57",
+    "bytes": 240676,
+    "sha256": "e8561a4e67463c7583358df2eb469088c138d237d02696aaa8689b1b3e5777aa"
+  },
+  "so/5.24.22.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.22.56",
+    "bytes": 366783,
+    "sha256": "8e308c5573044bd6e5ef3b9ee00825a4798b2728326dd4f469e82e4852b463ad"
+  },
+  "so/5.24.20.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.20.55",
+    "status": 403,
+    "masked": true
+  },
+  "so/5.24.21.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/so/5.24.21.55",
+    "status": 403,
+    "masked": true
+  },
+  "uo/5.24.20.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.20.56",
+    "bytes": 461397,
+    "sha256": "b11714ff3815f69aeb16bfeffd03dea52296c949bed34eb21ac9d2a22f5f82cb"
+  },
+  "uo/5.24.20.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.20.57",
+    "bytes": 675852,
+    "sha256": "5b5da645f1b5c841eb78f8e79095dcb2e0156b869afd96b994102190bb4a216f"
+  },
+  "uo/5.24.22.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.22.55",
+    "bytes": 47451,
+    "sha256": "789c0b90012d7ad8a4d4f43998b030e8728c1dc30ec84240e0f889feb6a3ad2c"
+  },
+  "uo/5.24.21.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.21.56",
+    "bytes": 537332,
+    "sha256": "c2183ff6828b4f5e99f793f28b151099f0437cdf80b6af5f8a72eb47ef3621af"
+  },
+  "uo/5.24.21.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.21.57",
+    "bytes": 571679,
+    "sha256": "849ac0a83fcc7bad26706e621d842de2b3c403011935a93fde30f45452a41c48"
+  },
+  "uo/5.24.22.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.22.57",
+    "bytes": 244371,
+    "sha256": "8bed2242210b32a7c68e23512fe7b8568c48a9e98ec7523faae0aa1db6afc188"
+  },
+  "uo/5.24.22.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.22.56",
+    "bytes": 370653,
+    "sha256": "6f1162875b7c93d10c041289f5c7ebb96ff6596d223f723d0a1fadc0d9f30e84"
+  },
+  "uo/5.24.20.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.20.55",
+    "status": 403,
+    "masked": true
+  },
+  "uo/5.24.21.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/uo/5.24.21.55",
+    "status": 403,
+    "masked": true
+  },
+  "vo/5.24.22.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.22.55",
+    "bytes": 46790,
+    "sha256": "c232c14e6d5db6a725adf0c870125e440d48dfc30d69d5017787efa774cb8f1c"
+  },
+  "vo/5.24.22.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.22.56",
+    "bytes": 389911,
+    "sha256": "794ae5aeeef107d0df6098138d46a9085886882e7acd7ec8e9b18de0bf2f455d"
+  },
+  "vo/5.24.21.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.21.56",
+    "bytes": 544219,
+    "sha256": "89477469bed327386dfc8341a9e528e006eae9baa1e020600d95a5dbf1e3de4a"
+  },
+  "vo/5.24.20.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.20.56",
+    "bytes": 473682,
+    "sha256": "5082a4505de713f1142f768cebe1e98163c1dbb252909ba73b69fce73b6b2ace"
+  },
+  "vo/5.24.22.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.22.57",
+    "bytes": 241330,
+    "sha256": "818d249a0af9ad347d53c29a4e899aedcd1823216a57798b168c67391c048b04"
+  },
+  "vo/5.24.21.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.21.57",
+    "bytes": 579131,
+    "sha256": "39f91b5eeaddef2e52ea6e64958069a90dc52754e5d680d1dfa191f40559595b"
+  },
+  "vo/5.24.20.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.20.57",
+    "bytes": 693706,
+    "sha256": "fa243abd4bbfd9c27c47a30c0e2a7ceb092f3469c47b34e28ae507dfb63613f8"
+  },
+  "vo/5.24.21.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.21.55",
+    "status": 403,
+    "masked": true
+  },
+  "vo/5.24.20.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/vo/5.24.20.55",
+    "status": 403,
+    "masked": true
+  },
+  "mlotst/5.21.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.21.56",
+    "bytes": 166969,
+    "sha256": "21b582c1a1a57ac5e9ab73faa9139a290523c57f8d5b90e0d76ca20a0a3f31e0"
+  },
+  "mlotst/5.21.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.21.57",
+    "bytes": 200876,
+    "sha256": "c6bf29641b4809b0ad0d4d9c8b7935ba401f7389c27f757a778e2757a8f3f269"
+  },
+  "mlotst/5.20.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.20.57",
+    "bytes": 281737,
+    "sha256": "bf4875f8272538a7c4201b21ba0712a7b07528e20bf9c0453334c56e3269cbaf"
+  },
+  "mlotst/5.22.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.22.55",
+    "bytes": 8145,
+    "sha256": "098947b75bccabae76d12e58244a1b8025baf495b3c60203266b76aadb86437a"
+  },
+  "mlotst/5.22.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.22.56",
+    "bytes": 108109,
+    "sha256": "85346c86e322493423ca5b9ec5bb63ea1cbe1075890c5929d84d003751ab30a8"
+  },
+  "mlotst/5.22.57": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.22.57",
+    "bytes": 77489,
+    "sha256": "8789ca63f6af4adc5c1ec78130e069a4b4fedc1e9f2f1328ad30f254f00dfa10"
+  },
+  "mlotst/5.20.56": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.20.56",
+    "bytes": 176525,
+    "sha256": "455c3109a63e71f930cffd96b2deb6168d034c3f54b5f03aa8f4e8d85211af5b"
+  },
+  "mlotst/5.20.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.20.55",
+    "status": 403,
+    "masked": true
+  },
+  "mlotst/5.21.55": {
+    "url": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-025/arco/GLOBAL_MULTIYEAR_PHY_001_030/cmems_mod_glo_phy_my_0.083deg_P1M-m_202311/geoChunked.zarr/mlotst/5.21.55",
+    "status": 403,
+    "masked": true
+  }
+}

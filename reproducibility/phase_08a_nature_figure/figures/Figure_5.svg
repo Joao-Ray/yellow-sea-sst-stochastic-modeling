@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-17T20:32:18.812768</dc:date>
+    <dc:date>2026-12-18T00:37:56.144327</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -104,7 +104,7 @@ L 0 2.1
      </g>
     </g>
     <g id="text_7">
-     <text style="font-size: 6.4px; font-family: 'Arial'; text-anchor: middle" x="143.149606" y="155.953227" transform="rotate(-0 143.149606 155.953227)">Wrong declaration rate</text>
+     <text style="font-size: 6.4px; font-family: 'Arial'; text-anchor: middle" x="143.149606" y="155.953227" transform="rotate(-0 143.149606 155.953227)">Ever wrong by given cost</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -420,7 +420,7 @@ z
      </g>
     </g>
     <g id="text_28">
-     <text style="font-size: 6.4px; font-family: 'Arial'; text-anchor: middle" x="395.433071" y="155.953227" transform="rotate(-0 395.433071 155.953227)">Wrong declaration rate</text>
+     <text style="font-size: 6.4px; font-family: 'Arial'; text-anchor: middle" x="395.433071" y="155.953227" transform="rotate(-0 395.433071 155.953227)">Ever wrong by given cost</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">

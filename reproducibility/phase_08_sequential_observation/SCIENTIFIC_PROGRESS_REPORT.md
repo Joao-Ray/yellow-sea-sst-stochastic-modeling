@@ -32,3 +32,7 @@
 | Narration and impact | 7% | 78 | Coherent conditional question. International novelty and policy utility depend on missing validation evidence. |
 
 Weighted internal estimate **64.5/100** under these explicit evidence gates. The previously supplied 73 is from a different review and is not directly comparable. Current work remains below the 85–90 goal. The route to higher maturity is independent field evidence and transportable, score-specific certification, with improved mathematics only where it can be defended against existing results.
+
+## Evidence produced after revision review
+
+The five baseline reports and the three revision reports, their freeze hashes and completed follow-up analyses were recorded at `a5ea0e7`. We crossed reveal order with the model set on actual OISST values. At cost 49 the selected order has a detectable width effect with the same graph. The order alone would not beat loss leverage in the uncoupled box. The audited earlier-date AMSR2 comparator remains uninformative about direction at that cost. The equal-model stochastic sensitivity changes the interpretation of the original risk/power gap; it does not reverse the failure under excessive offset. The final corrections specify counterexample assumptions and show these limits in the revised article. [Revision matrix](RESPONSE_TO_REVIEWERS.md)

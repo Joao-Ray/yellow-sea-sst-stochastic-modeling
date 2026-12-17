@@ -9,3 +9,6 @@ python reproducibility/phase_08_nature_skills/scripts/install_skills.py
 ~~~
 
 Preserve all committed observations, estimators, results and prior releases. Work from the latest relevant results and give empirical, simulated and theoretical claims explicit provenance. Keep paths for figure source data, executable plotting code and review outputs together with each research release.
+
+The sequential Phase 8 study and figure release are indexed under
+`reproducibility/phase_08_sequential_observation/README.md`. Its historical in situ and named proxy evaluations are separate estimands. Use both locked protocols and preserve reported failure cases when extending the study.

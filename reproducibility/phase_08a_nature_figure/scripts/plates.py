@@ -114,7 +114,7 @@ def map_base(ax):
     for artist in (*g.xline_artists,*g.yline_artists):
         artist.set_rasterized(True)
     ax.text(.5,-.115,"117.2°–126.7° E",transform=ax.transAxes,ha="center",va="top",fontsize=5.55)
-    ax.text(-.07,.50,"33.2°–40.9° N",transform=ax.transAxes,ha="right",va="center",rotation=90,fontsize=5.55)
+    ax.text(-.07,.50,"33.2°–40.9° N",transform=ax.transAxes,ha="center",va="center",rotation=90,rotation_mode="anchor",fontsize=5.55)
 
 
 def field(ax,x,y,v,cm,vmin,vmax):
@@ -204,7 +204,9 @@ def case_intervals(a,frame,y,key):
     for i,r in enumerate(frame.itertuples()):
         if np.isfinite(r.lo) and np.isfinite(r.hi):
             a.plot([r.lo,r.hi],[y[i],y[i]],c=COLORS[5],lw=.85)
-        a.scatter(r.estimate,y[i],c=COLORS[int(key[i])],marker=MARKERS[int(key[i])],s=15,zorder=3)
+        ink=COLORS[int(key[i])]
+        filled=ink if np.isfinite(r.lo) and np.isfinite(r.hi) else "none"
+        a.scatter(r.estimate,y[i],facecolors=filled,edgecolors=ink,marker=MARKERS[int(key[i])],s=15,zorder=3)
 
 
 def budget():
@@ -217,7 +219,6 @@ def budget():
     ax[0].set(xlabel="In situ readings across four platforms",ylabel="Mean score width (°C²)",xlim=(-3,215))
     ax[0].legend(loc="upper left",bbox_to_anchor=(0,-.30),ncol=3,borderaxespad=0,columnspacing=.75,handlelength=1.3)
     r=data("reference",EQ)
-    printcols = ["point_contrast","jackknife_lo","jackknife_hi"]
     col=[next(name for name in opts if name in r.columns) for opts in
          [("point_contrast","contrast","actual_contrast","full_contrast","full_score","actual_D","reference_score","D"),
           ("jackknife_lo","ref_lo","diagnostic_lo","reference_lo","lower","ci_lo","block_lo"),
@@ -227,9 +228,9 @@ def budget():
     sub.columns=["estimate","lo","hi"]
     ax[1].axvline(0,ls=":",c=COLORS[5],lw=.7)
     case_intervals(ax[1],sub,np.arange(len(y)),[0]*len(y))
-    ax[1].set(xlabel="Fully revealed score (°C²)",yticks=np.arange(len(y)),yticklabels=y.case,ylim=(3.5,-.5),
+    ax[1].set(xlabel="Fully revealed score (°C²)",yticks=np.arange(len(y)),yticklabels=[f"{i} [{j}]" for i,j in zip(y.case,y.occupied_blocks)],ylim=(3.5,-.5),
               xlim=(-1.85,1.16))
-    note(f,"Sparse platforms have no interval.",x=110,y=67)
+    note(f,"Brackets count occupied two-month blocks.",x=108,y=67)
     map_base(ax[2])
     q=data("proxy_case",S/"source_data")
     u=data("proxy_acquisitions")
@@ -243,10 +244,15 @@ def budget():
         if k=="random":
             ax[3].fill_between(d.index,d["min"],d["max"],color="#d7e6ec",lw=0)
         ax[3].plot(d.index,d["mean"],c=COLORS[i],marker=MARKERS[i],ls=["-","--",":","-.",":","--","-"][i])
+    cutoff=data("cutoff_proxy_sensitivity")
+    new_color="#406678"
+    ax[3].plot(cutoff.observations,cutoff.width,c=new_color,marker="<",ls=":")
     ax[3].axvline(49,ls=":",c=COLORS[5],lw=.65)
     ax[3].set(xlabel="OISST grid values revealed",ylabel="Feasible score width (°C²)")
     handles=[Line2D([],[],c=c,marker=m,ls="none") for c,m in zip(COLORS,MARKERS)]
-    ax[3].legend(handles,NAMES,loc="upper left",bbox_to_anchor=(0,-.31),ncol=3,borderaxespad=0,
+    handles.append(Line2D([],[],c=new_color,marker="<",ls="none"))
+    keys=["Random","Uniform","Gap (hindsight)","Loss leverage","Adaptive","Bias robust","Coupled","Prior-date gap"]
+    ax[3].legend(handles,keys,loc="upper left",bbox_to_anchor=(0,-.31),ncol=3,borderaxespad=0,
                  columnspacing=.75,handlelength=.8)
     name(f,ax,["Archived equal-count replay","Four unresolved reference directions",
                "Separate OISST masking sites","Same-day OISST masking replay"])
@@ -260,7 +266,8 @@ def physics():
     for i,(k,part) in enumerate(g.groupby("region",sort=False)):
         xx=np.arange(2)+i*2.8
         for a,num,den in [(ax[0],"violating_days","days"),(ax[1],"violating_edge_days","edge_days")]:
-            a.scatter(xx,part[num]/part[den],c=[COLORS[0],COLORS[1]],marker="o",s=14)
+            for offset,value in enumerate(part[num]/part[den]):
+                a.scatter(xx[offset],value,c=COLORS[offset],marker=MARKERS[offset],s=14)
         a=ax[2]
         for j,s in enumerate(("DJF","JJA")):
             z=x.query("region==@k and season==@s")
@@ -272,11 +279,12 @@ def physics():
     percent(ax[0])
     percent(ax[1], decimals=2)
     ax[2].axhline(0,c=COLORS[5],ls=":",lw=.7)
-    handles=[Line2D([],[],ls="none",c=COLORS[j],marker="o") for j in (0,1)]
+    handles=[Line2D([],[],ls="none",c=COLORS[j],marker=MARKERS[j]) for j in (0,1)]
     ax[0].legend(handles,["2024","2025"],loc="upper left",bbox_to_anchor=(0,-.28),ncol=2,borderaxespad=0)
     handles=[Line2D([],[],ls="none",c=COLORS[j],marker=MARKERS[j]) for j in (0,1)]
     ax[2].legend(handles,["DJF","JJA"],loc="upper left",bbox_to_anchor=(0,-.28),ncol=2,borderaxespad=0)
-    r=data("argo_profile_audit").query("within_shelf_bounds==True").dropna(subset=["deep_minus_shallow_sigma0"])
+    within=data("argo_profile_audit").query("within_shelf_bounds==True")
+    r=within.loc[within.deep_minus_shallow_sigma0.notna()]
     for key, g1 in r.groupby("season"):
         i=0 if key=="JJA" else 1
         ax[3].scatter(g1.shallow_minus_deep_C,g1.deep_minus_shallow_sigma0,
@@ -303,7 +311,7 @@ def operating():
                 xerr=np.maximum(0,[[end.ever_wrong-end.wrong_lo],[end.wrong_hi-end.ever_wrong]])
                 yerr=np.maximum(0,[[end.correct-end.correct_lo],[end.correct_hi-end.correct]])
                 ax[lim].errorbar(end.ever_wrong,end.correct,xerr=xerr,yerr=yerr,fmt="none",color=COLORS[i],lw=.68)
-        ax[lim].set(xlabel="Wrong declaration rate",ylabel="Correct declaration rate",xlim=(-.015,.28),ylim=(0,.74))
+        ax[lim].set(xlabel="Ever wrong by given cost",ylabel="Correct declaration rate",xlim=(-.015,.28),ylim=(0,.74))
         ax[lim].axvline(.05,c=COLORS[5],ls=":",lw=.68)
         percent(ax[lim],"x"); percent(ax[lim])
     h=[Line2D([],[],c=COLORS[i],marker=MARKERS[i]) for _,i in picks]
@@ -393,8 +401,9 @@ def output(fig,axs,rows,path,qa,label):
     require_matplotlib_panel_alignment(fig,axes=axs,panel_ids=list("abcd")[:len(axs)],
         row_groups=rows,require_panel_labels=True,strict=True,tolerance_pt=1.5,
         json_out=qa/f"{label}.alignment.json")
-    for ext in ("pdf","svg","png"):
-        target=path/f"{label}.{ext}"
+    for suffix in (".pdf",".svg",".png"):
+        ext=suffix[1:]
+        target=path/f"{label}{suffix}"
         fig.savefig(target,dpi=600,metadata={"Creator":"Phase 8A reproducible Python renderer"} if ext!="svg" else None)
         if ext=="svg":
             target.write_text("\n".join(line.rstrip() for line in target.read_text().splitlines())+"\n")

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-17T20:34:16.359264</dc:date>
+    <dc:date>2026-12-18T00:38:45.360211</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -56,7 +56,7 @@ z
     <text style="font-size: 5.55px; font-family: 'Arial'; text-anchor: middle" x="143.149606" y="151.187008" transform="rotate(-0 143.149606 151.187008)">117.2°–126.7° E</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 5.55px; font-family: 'Arial'" transform="translate(84.936504 105.212129) rotate(-90)">33.2°–40.9° N</text>
+    <text style="font-size: 5.55px; font-family: 'Arial'; text-anchor: middle" x="87.540777" y="87.874016" transform="rotate(-90 87.540777 87.874016)">33.2°–40.9° N</text>
    </g>
    <g id="text_3">
     <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="93.110037" y="32.755352" transform="rotate(-0 93.110037 32.755352)">a</text>
@@ -134,7 +134,7 @@ z
     <text style="font-size: 5.55px; font-family: 'Arial'; text-anchor: middle" x="395.433071" y="151.187008" transform="rotate(-0 395.433071 151.187008)">117.2°–126.7° E</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 5.55px; font-family: 'Arial'" transform="translate(337.219969 105.212129) rotate(-90)">33.2°–40.9° N</text>
+    <text style="font-size: 5.55px; font-family: 'Arial'; text-anchor: middle" x="339.824241" y="87.874016" transform="rotate(-90 339.824241 87.874016)">33.2°–40.9° N</text>
    </g>
    <g id="text_7">
     <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="345.393501" y="32.755352" transform="rotate(-0 345.393501 32.755352)">b</text>
@@ -172,7 +172,7 @@ z
      <text style="font-size: 5.55px; font-family: 'Arial'; text-anchor: middle" x="143.149606" y="309.927166" transform="rotate(-0 143.149606 309.927166)">117.2°–126.7° E</text>
     </g>
     <g id="text_10">
-     <text style="font-size: 5.55px; font-family: 'Arial'" transform="translate(84.936504 263.952287) rotate(-90)">33.2°–40.9° N</text>
+     <text style="font-size: 5.55px; font-family: 'Arial'; text-anchor: middle" x="87.540777" y="246.614173" transform="rotate(-90 87.540777 246.614173)">33.2°–40.9° N</text>
     </g>
     <g id="text_11">
      <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: start" x="93.110037" y="191.495509" transform="rotate(-0 93.110037 191.495509)">c</text>

@@ -9,3 +9,5 @@
 | In situ 49-reading experiment | [Integrated original branch](../../equal_observation_budget/README.md) contains the frozen protocol, released aggregate, record-level archive hashes and independent-replay receipt. The complete raw historical forecast file and matched candidate archive were absent from this workspace. |
 | Generated versus measured outcomes | [Seeded outcomes and experiment logs](../results/). There are no simulated rows in the Argo or NOAA source directory. |
 | Original forecast rehearsal and timestamps | [Phase 7 readiness](../../phase_07_robust_identifiability/PROSPECTIVE_READINESS.md). Only prior staging is inherited. |
+
+The independent revision round found that the original climate-mean gap guide can use later days. The new historical-date-cutoff sensitivity preserves a separate [native July RSS subset](prior_date_proxy.csv) and [the source URL and full-file fingerprint](PRIOR_RSS_INPUT.json). It verifies the provider scene date, with first-publication time unknown.

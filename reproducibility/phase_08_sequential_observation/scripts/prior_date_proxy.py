@@ -19,6 +19,10 @@ URL=f"https://data.remss.com/amsr2/ocean/L3/v08.2/daily/2024/RSS_AMSR2_ocean_L3_
 def main(raw):
     if not raw.exists():
         urlretrieve(URL,raw)
+    digest=hashlib.sha256(raw.read_bytes()).hexdigest()
+    receipt=PHASE/"source_data/PRIOR_RSS_INPUT.json"
+    if receipt.exists() and digest!=json.loads(receipt.read_text())["sha256"]:
+        raise ValueError("RSS bytes differ from the archived cutoff scene")
     p=pd.read_csv(PHASE/"source_data/proxy_case.csv")
     coords=p[["latitude","longitude"]].to_numpy()
     time, cube=load_cube("yellow_bohai",2024,coords)
@@ -47,11 +51,11 @@ def main(raw):
     pd.DataFrame(dict(latitude=coords[:,0],longitude=coords[:,1],
         OISST=y0,AMSR2=np.where(valid,s,np.nan),AMSR2_utc_hours=np.where(valid,t,np.nan),
         accepted=valid,priority=key)).to_csv(PHASE/"source_data/prior_date_proxy.csv",index=False)
-    meta=dict(scene_date=DATE,verification_date="2024-08-15",url=URL,sha256=hashlib.sha256(raw.read_bytes()).hexdigest(),
+    meta=dict(scene_date=DATE,verification_date="2024-08-15",url=URL,sha256=digest,
               audited_valid_cells=int(valid.sum()),fallback=(int(valid.sum())<20),
               first_available_release_record="unknown",
               criterion="Fixed month-before scene; validate descending pass and four flags, SST and UTC limits")
-    (PHASE/"source_data/PRIOR_RSS_INPUT.json").write_text(json.dumps(meta,indent=2)+"\n")
+    receipt.write_text(json.dumps(meta,indent=2)+"\n")
     print(meta)
     print(out.query("observations==49").to_string(index=False))
 

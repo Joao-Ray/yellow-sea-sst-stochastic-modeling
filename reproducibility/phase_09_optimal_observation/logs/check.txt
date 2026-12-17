@@ -1,0 +1,15 @@
+strategy     width  uncertain_cases
+       A 10.704980                4
+       B 10.350586                4
+       C  6.662059                4
+               order  budget admissible_set     lower     upper     width
+       loss_leverage      49            box -8.323349 14.571372 22.894721
+       loss_leverage      49          graph -3.122272  2.652318  5.774590
+physical_directional      49            box -8.742575 15.348850 24.091425
+physical_directional      49          graph -2.182022  1.248043  3.430065
+region
+central_mediterranean    296
+kuroshio_extension       493
+yellow_bohai             383
+Name: violating_days, dtype: int64
+{'adaptive': "[4, 'regime', {'-1': [2, 'left', {'-1': [0, None, {}], '1': [0, None, {}]}], '1': [3, 'right', {'-1'", 'best_fixed': "[6, ['regime', 'left', 'right']]", 'adaptive_when_regime_always_missing': "[7, 'direct', {'-1': [0, None, {}], '1': [0, None, {}]}]", 'best_fixed_when_regime_always_missing': "[7, ['direct']]"}

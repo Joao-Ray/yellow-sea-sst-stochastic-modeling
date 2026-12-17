@@ -1,0 +1,11 @@
+Using configuration from /usr/lib/ssl/openssl.cnf
+Warning: certificate from 'reproducibility/phase_07_robust_identifiability/source_data/rehearsal/freetsa_leaf.pem' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert
+Verification: OK
+Using configuration from /usr/lib/ssl/openssl.cnf
+Warning: certificate from 'reproducibility/phase_07_robust_identifiability/source_data/rehearsal/freetsa_leaf.pem' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert
+Verification: OK
+Using configuration from /usr/lib/ssl/openssl.cnf
+Status: Granted.
+Hash Algorithm: sha256
+Time stamp: Dec 17 07:36:33.581 2026 GMT
+Tampered manifest: receipt rejected

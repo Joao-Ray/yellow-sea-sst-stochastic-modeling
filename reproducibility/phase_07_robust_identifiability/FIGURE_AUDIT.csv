@@ -1,0 +1,6 @@
+figure,actual_evidence,type,verified_checks,review_boundary
+Figure_A,Archived folds and exact moment-class power boundary,retrospective plus analytic,zero line; true versus allowed bias; lower power normalized,Does not infer causal joint interaction
+Figure_B,GLORYS TEOS-10 density and monthly seasonal adjustment,reanalysis plus archive,common density range; native cells and depths; month support,Monthly physics is descriptive without independent closure
+Figure_C,Simulated operating points and calendar power,computed known generator plus analytic,false risk vs power; refusal and n; variance assumption,Pointwise simulation and certified-law conditional power
+Figure_D,Equal-cost network comparisons and variance gain,known truth simulation,cost and color/shape; nominal variance gain distinguished from shifted coverage,Purely synthetic layout; no real budget optimum
+Figure_E,NOAA product-only geographic transfer,retrospective OISST,zero and practical margins; years and cells; pointwise intervals labeled,Holm tests null; local fit is exploratory

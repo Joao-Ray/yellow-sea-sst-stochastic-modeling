@@ -1,0 +1,91 @@
+{
+  "record": "10.17632/nnr7xnfybc.1",
+  "datacite": {
+    "titles": [
+      {
+        "title": "Seawater chemical parameters in April 2023 in the Bohai and Yellow Seas"
+      }
+    ],
+    "publisher": "Mendeley Data",
+    "creators": [
+      {
+        "name": "Wang, Zhibo",
+        "nameType": "Personal",
+        "givenName": "Zhibo",
+        "familyName": "Wang",
+        "affiliation": [
+          "Institute of Oceanology Chinese Academy of Sciences"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0009-0004-7760-0757",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      },
+      {
+        "name": "Li, Xuegang",
+        "nameType": "Personal",
+        "givenName": "Xuegang",
+        "familyName": "Li",
+        "affiliation": [
+          "Institute of Oceanology Chinese Academy of Sciences"
+        ],
+        "nameIdentifiers": [
+          {
+            "schemeUri": "https://orcid.org",
+            "nameIdentifier": "https://orcid.org/0000-0001-9613-9450",
+            "nameIdentifierScheme": "ORCID"
+          }
+        ]
+      }
+    ],
+    "publicationYear": 2024,
+    "descriptions": [
+      {
+        "description": "This data supports the article \"Acidification state and interannual variability in marginal sea: A case study of the Bohai and the Yellow Seas surface waters in April 2023\". The data was collected from April 12 to April 28, 2023, by R/V Blue Ocean 101, covering a total of 46 stations. Parameters measured include surface and bottom temperature, salinity, pH (Total scale), TA, DIC, Ωarag, NO3-, PO43-, NO2-, NH4+, SIO3-, DO, DO%, Chl-a, and other related parameters. Additionally, this dataset includes data for correlation analysis.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "rightsList": [
+      {
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      },
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "url": "https://data.mendeley.com/datasets/nnr7xnfybc/1",
+    "relatedIdentifiers": [
+      {
+        "relationType": "IsVersionOf",
+        "relatedIdentifier": "10.17632/nnr7xnfybc",
+        "resourceTypeGeneral": "Dataset",
+        "relatedIdentifierType": "DOI"
+      }
+    ]
+  },
+  "official_file_listing": [
+    {
+      "filename": "data.xlsx",
+      "id": "02774a75-fa2c-4432-8973-f5e349d6b3ab",
+      "content_details": {
+        "id": "a85e2131-a54f-40d2-b1af-5e70d9729dbe",
+        "sha256_hash": "8c24666cd3a2b49a84013f07dfbc266447fea0198b605ed52e2d4abf2f2011cb",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 236960,
+        "created_date": "2024-06-26T08:55:04.785Z",
+        "download_url": "https://data.mendeley.com/public-files/datasets/nnr7xnfybc/files/02774a75-fa2c-4432-8973-f5e349d6b3ab/file_downloaded",
+        "view_url": "https://data.mendeley.com/public-files/datasets/nnr7xnfybc/files/02774a75-fa2c-4432-8973-f5e349d6b3ab/file_viewed"
+      },
+      "size": 236960,
+      "last_modified_date": "2024-06-26T08:55:04.785Z",
+      "status": "COMPLETED"
+    }
+  ]
+}

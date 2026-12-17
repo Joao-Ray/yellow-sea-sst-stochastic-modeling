@@ -1,0 +1,27 @@
+# Phase 9C checkpoint
+
+The Phase 9B baseline was confirmed at 62981f2c0ebe10bd780885ea0068f62f7e850b9d. scripts/cost.py matches every Phase 9B unweighted oracle cost and re-aggregates both the replay and the GLORYS monthly point experiment. The new heterogeneous integer price schedule costs two units at every fifth ordered grid cell and one elsewhere. Across 325 practically resolved dates, the median hindsight minimum is 671 units versus 564 unit-cost observations. Forty dates never support a practical winner even after full observation. The new costs are scenarios, not instrument budgets.
+
+The exact noiseless finite-state minimax dynamic program returns cost four for the regime witness, versus six for the inherited fixed subset. The large experiment has 48 explicit states across 651 possible point measurements. The original catalogue fell in a single practical class and is retained as RSRI_ONE_CLASS.csv. For the stress experiment, archived patterns were displaced along the loss direction to five specified contrasts. This is a synthetic catalogue experiment; actual sea states need not be catalogue members. Shared bias is part of each state. The active rule scores the two most plausible surviving states of opposing classes by conditional Gaussian separation per unit price. Both rules invert the same mixture likelihood process across all looks, block empty certificates, and share simulation tapes. The adaptive heuristic is not exact for this Gaussian problem. The protocol description of worst separation refers only to the most plausible opposing class and does not imply a global worst-case search.
+
+At matching error law both policies correctly declared 80.8% of 5,000 independent paths. Mean spent units fell from 12.2868 to 8.5064 under the adaptive rule. Error was 0.10% fixed and 0.02% adaptive. A +1.5 °C shared shift increased error to 43.60% and 26.26%, respectively. The apparent cost decrease under misspecification includes premature incorrect stops. These operating characteristics do not establish an observational field advantage. Coverage in the catalogue experiment is retention of the source catalogue state, even in the shifted generator, which is outside its assumed conditional error law.
+
+The 2023 EOF fit, early-2024 selection diagnostics, late-2024 residual calibration and 2025 evaluation are separate. Rank 20 gave 365/365 contrast residuals within an empirical 0.08291 °C² radius but only 308/365 simultaneous whole-field residuals within the corresponding whole-field radius. Contrast residual coverage assumes exact projection onto the EOF basis. It is not coverage after inferring coefficients from sparse sensors and cannot be used as such. Dependent archive days give no exchangeable conformal claim.
+
+The first HYCOM daily full 3D subset request timed out without bytes. No monthly temperature was substituted for daily forecast verification. No independent platform was newly certified. The full dynamic multi-instrument experiment, new regional holdouts, all figure plates, and ensemble real-data RSRI validation remain incomplete.
+
+## Reproduce
+
+Run both scripts in this directory using PHASE9_CACHE pointing to the Phase 9 archive cache containing fields.npz. Keep the pinned Phase 9B outputs in the sibling directory. Use NumPy, pandas and SciPy. scripts/cost.py checks daily values against the committed Phase 9B dataset. The tests are analytic fixture replay and independent Gaussian simulation draws, not independent oceans.
+
+## Literature and novelty
+
+The observation equivalence construction applies the optimal recovery modulus and partial identification. The weighted cover and knapsack calculations are classical discrete optimization. The projected residual radius is standard dual norm geometry. c-optimal design targets variance of a contrast under a specified model and does not by itself bound residual bias or declare winners. The likelihood ratio inversion is an application of Ville's inequality and stopped change-of-measure analysis. No mathematical novelty beyond their combined application is established. See Donoho, Statistical Estimation and Optimal Recovery (1994), and Garivier and Kaufmann, Optimal Best Arm Identification with Fixed Confidence (2016).
+
+## Successful surface-only HYCOM retry
+
+The smaller retry obtained native, daily 00 UTC surface SST, eight days from 12 to 19 August 2024. See HYCOM_PROTOCOL.md. The fixed buoy, idealized satellite footprint and speed-limited mobile sensor were simulated with shared bias, failures and a daily deadline that excludes the delayed ship read. The 63-cell matched shelf subdomain had archive contrasts from −6.730 to −1.992 °C². Both strategies averaged 2.637 available readings out of four attempts per day, at 10 scenario cost units, and abstained on all 256 trajectory-days each. All feasible score intervals covered the designated HYCOM result. The 256 path-days are not independent verification dates. This is an assimilative-model reference test. No current or depth was retrieved for this subset.
+
+Source: https://tds.hycom.org/thredds/ncss/GLBy0.08/expt_93.0?var=water_temp&north=37&south=35&west=122&east=124&time_start=2024-08-12T00:00:00Z&time_end=2024-08-19T00:00:00Z&vertCoord=0&timeStride=8&accept=netcdf4
+
+Run scripts/hycom.py with NetCDF4 in the same environment. The source digest is in logs/hycom.txt. The result CSV is gzip-compressed. The source provider grid is not redistributed.

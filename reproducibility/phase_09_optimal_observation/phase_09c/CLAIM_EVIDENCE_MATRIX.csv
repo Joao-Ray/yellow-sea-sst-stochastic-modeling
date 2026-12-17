@@ -1,0 +1,8 @@
+claim,grade,evidence,limitation
+Weighted oracle exact on archived box,E1+E3,IDENTIFIABILITY_THEORY.tex and MINIMUM_COST_RESULTS.csv,hindsight and scenario prices
+Equal correct decisions with lower mean simulated cost,E2,RSRI_RESULTS.csv,finite synthetic catalogue
+Shared bias shift breaks protection,F,RSRI_RESULTS.csv,scenario model error
+Contrast residual smaller than field residual coverage would suggest,E3,EOF_RESULTS.csv,exact projection and retrospective
+Dynamic daily acquisition,F,SCIENTIFIC_PROGRESS_REPORT.md,no bytes retrieved
+Independent observation validation,H,DATA_REQUEST_REQUIREMENTS.md,assimilation independence unverified
+Date-matched surface reference test,E2,OSSE_RESULTS.csv.gz,only eight assimilative-model dates and three timely instrument types

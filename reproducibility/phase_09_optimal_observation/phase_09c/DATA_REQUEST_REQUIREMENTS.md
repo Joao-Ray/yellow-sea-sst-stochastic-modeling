@@ -1,0 +1,5 @@
+# Independent reference data request
+
+Request machine-readable timestamp in UTC and publication timestamp, platform and deployment IDs, latitude and longitude at sampling, sensor depth or adjusted pressure, temperature and instrument uncertainty, calibration history, QC flags and provenance, relocation logs, and explicit input exclusion or assimilation decisions for each verification product and version. Archive separately the original files and provider hashes.
+
+Priority contacts for the authors are KIOST Socheongcho S-ORS, Korean western-shelf CTD cruise custodians, China Ocean University laboratories, NOAA NDBC and Argo GDAC. No outreach was made. Retain at least three independent platforms and 30 distinct test dates. A gridded product, same-day matchup or delayed-mode QC alone does not establish assimilation exclusion. Compute matchup thresholds from preregistered horizontal, temporal and depth tolerances and preserve rejected records. Evaluation switches to a signed independent validation only after the platform and product relationship is established.

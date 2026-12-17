@@ -1,0 +1,23 @@
+{
+  "pdf": "/workspace/yellow-sea-sst-stochastic-modeling/reproducibility/phase_08a_nature_figure/extended/ED_01_Figure_1.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 42,
+  "text_trace_count": 43,
+  "stroke_path_count": 25,
+  "filled_region_count": 57,
+  "image_region_count": 9,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 8,
+    "contained_image_overlays": 8
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": []
+}

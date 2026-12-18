@@ -1,0 +1,97 @@
+path,bytes,sha256,contents
+../phase_11_optimal_sequential_theory/BENCHMARK.md,5498,c5464551e1c8f37f1b1fdff4b9255bc8f8f4d087d440f8202e74223867fdf33e,25 lines # Adaptive value under a common operating requirement | ## A finite problem with a verifiable gap | ## A second implementation certifies strict separation | ## Different benchmark for the continuous theorem
+../phase_11_optimal_sequential_theory/NOVELTY.md,5521,012296cae9a3fa2e3a3080f4fc448ca888e07f09a63a2563c52b2533cecde75c,20 lines # Prior art and priority assessment | ## A. Expected cost with a persistent random effect | ## B. Hard price cap and one-use sites | ## C. Finite experiment and residual repair
+../phase_11_optimal_sequential_theory/PROOF_AUDIT.md,3768,895a22a42e85f7b9c2f46e68218cc055d47a507d6a488a81e672a8971cec6971,18 lines # Internal proof audit
+../phase_11_optimal_sequential_theory/README.md,4771,748644823266208841d7b5c4cdced953ee807e40ef0851a90f5269f5056cec0e,35 lines # Phase 11 | 共享误差下的序贯排名识别 | ## 什么条件下值得根据读数改变观测安排 | ## Phase 10 的失败怎样改变结论 | ## 海洋证据与原创性边界 | ## 复现
+../phase_11_optimal_sequential_theory/RESIDUAL.md,7665,9dbf3f3011a4818cb42b18c62977608b52b3effc7f584450e8b4afce8629cf7b,31 lines # What failed after calibration | ## Why the old bet fails | ## Corrections and proofs | ## Necessary expected price | ## Matched tapes
+../phase_11_optimal_sequential_theory/SHA256SUMS,3886,95a426eed4908b64c530c48f4001fecd0709ba3666afaa19a8b7af3d553c26f9,46 lines
+../phase_11_optimal_sequential_theory/THEORY.pdf,75980,6ec94b4e9291ceaac72f07029ca780cfdc94b238d0530a9073bf233ac42f408f,"7 pages, 22256 characters"
+../phase_11_optimal_sequential_theory/THEORY.tex,14961,ec27c88e940d28dd02298bb686651df5265621aa91a943a57f0c20b537405a49,122 lines \section{Decision problem} | \section{A minimax frontier} | \section{When ordinary observations cannot substitute for calibration} | \section{Price switches and a three-channel region}
+../phase_11_optimal_sequential_theory/hardcap.tex,9492,3db008fe520f01f997f8f12fce4ceb3e8ead9f09cb5c317cd206727218a952ed,46 lines \section{A hard-budget obstruction for the inherited forty-site experiment}
+../phase_11_optimal_sequential_theory/logs/attain.txt,972,5ed6c293820443d99937c8ec70cc1c63e6ac66b52a5cf12cc4724f1a6400f1e8,12 lines
+../phase_11_optimal_sequential_theory/logs/build.txt,330,8f209123ff1bcbaa1b082788d848ad820fbff41604b6e8038ba4e5e400064813,7 lines
+../phase_11_optimal_sequential_theory/logs/certificate.txt,699,de0663945de9319671640d3d50993301604463c356a212f83a793fa406bfbb21,4 lines
+../phase_11_optimal_sequential_theory/logs/check.txt,2034,a6ae70acc86d6401081581c933deaf552e3399ca4161ecaacf13b674f22c4c9b,38 lines
+../phase_11_optimal_sequential_theory/logs/frontier.txt,1398,289ef9549b7a0afe3fc6002a6c9ce3e466696974457c146ccea9f592a55939e1,16 lines
+../phase_11_optimal_sequential_theory/logs/infeasible.txt,1003,58d7f1b219c9683ca439e4652fd1b4385a4837409f6a3f9ad673b204f6cc2c9b,11 lines
+../phase_11_optimal_sequential_theory/logs/inheritance.txt,4207,55b226ff8aff51060070b4d8d63ff0d952ffe908aebbe4429efb573e80820eb6,51 lines
+../phase_11_optimal_sequential_theory/logs/lp.txt,1744,fd04059f8741c7dd41b61387c62265995220f6f35bed6d226e5f47e7fc1ccb44,15 lines
+../phase_11_optimal_sequential_theory/logs/residual.txt,840,5f410eabe2805e13949b4007acd6d973e59d2792ce03667dd4979bb92d55dae4,8 lines
+../phase_11_optimal_sequential_theory/logs/separated.txt,3143,88a76abc64b28d5d9b67e19af5682942600b42239a7ade8584ee814798fb4054,25 lines
+../phase_11_optimal_sequential_theory/logs/strong.txt,2255,ac1ab5979d33f59fdae2a5b9b5c229a06b3a6c96eab08762445db2137b8aa8b6,19 lines
+../phase_11_optimal_sequential_theory/logs/weak.txt,1429,245d3f998c613c3562b8c42a6fba0c54a3b356caca70b84c70e7d7b852e132db,15 lines
+../phase_11_optimal_sequential_theory/results/attain.csv,22852,442204dd0d94f81b59c6db9f59023a306ea91cae54d23101c063cd456da41ff3,"150 rows, alpha,tau,theta,bias,gain_offset,nO,nC,nJ,fallback,minimax_lower,separated_upper,first_cost,wrong,correct,abstain,mean,p95,exact_cost,wrong_upper"
+../phase_11_optimal_sequential_theory/results/by_state.csv,2907,5e910ca622f92227f26c4dace61bb66140d64519f8297c33b6f9512fef3a56fc,"35 rows, rule,d,n,right,wrong,abstain,cost"
+../phase_11_optimal_sequential_theory/results/eliminate-fixed.npz,9917,59e6000fd64d3bb5100a9ef0acf32a29186875c30386d964559e44d1945293df,"true(5000,) decision(5000,) paid(5000,)"
+../phase_11_optimal_sequential_theory/results/eliminate.npz,10007,cfadb2900f4de08e6a71f78969c87fdae3d5c5cbb69778c981d78b8616c01a43,"true(5000,) decision(5000,) paid(5000,)"
+../phase_11_optimal_sequential_theory/results/frontier.csv,20127,1a0190c1799e8bd8c415ad9b22907660503ea89f5592e011a21b5d08e6784059,"144 rows, B,h,rho,s,joint_price,ordinary,calibration,joint,total,z,beta,shortfall,gap"
+../phase_11_optimal_sequential_theory/results/hardcap.csv,1213,11a7211d89323c229f5f768643a1a6eb20f3dbb08197f4441a6df0f08925dd33,"14 rows, cap,precision,Q,ceiling,sites"
+../phase_11_optimal_sequential_theory/results/known.npz,9970,db2e5de51b83f47044ca1459f3649dbba8d41349096693f232fd4cf886034e69,"true(5000,) decision(5000,) paid(5000,)"
+../phase_11_optimal_sequential_theory/results/low-tau.npz,9753,575c759fb5ed4906120a1d7aa22271213d813900b3830cd672b823c266a9e3b3,"true(5000,) decision(5000,) paid(5000,)"
+../phase_11_optimal_sequential_theory/results/naive-gaussian.npz,9728,f50337e61048d761044fa315a36061d54b35f4dad5e84509b5f4d68a680111c1,"true(5000,) decision(5000,) paid(5000,)"
+../phase_11_optimal_sequential_theory/results/optimal.csv,1506,c084e0709388ee6a60da2cbe8152916e6cc2192d6c9ec91e4fa48e877b65c937,"9 rows, policy,horizon,class_id,alpha,power,correct,wrong,abstain,mean,p95,max,avg_cost,dual,max_residual,variables"
+../phase_11_optimal_sequential_theory/results/optimal.multipliers.txt,150,b039b0e4b0bf8d084377ef9977675f21745ef5ff4bbd6905afbd96b71a69bf92,6 lines
+../phase_11_optimal_sequential_theory/results/original.npz,9198,b6bc04ba504c0e12fbb91c63e97e2251539f902ad02b2c33b7fdd80f31d87658,"true(5000,) decision(5000,) paid(5000,)"
+../phase_11_optimal_sequential_theory/results/paired-sign.npz,9496,4db1b4b6f38b382772fcc38aec5b2f96aa426e6de8a73f5735a85aa751f966c4,"true(5000,) decision(5000,) paid(5000,)"
+../phase_11_optimal_sequential_theory/results/policy.csv,860,b9d28916123a2db929878379f721d8ad8e80872db8a1ef122400dff48f71a147,"56 rows, path,action,prob"
+../phase_11_optimal_sequential_theory/results/precommit.multipliers.txt,150,681f3a93ee4a875e75e3f5861570122f1bac6fc707713770b331ed05d6715468,6 lines
+../phase_11_optimal_sequential_theory/results/residual.csv,842,db45881ac8b358f0ce5954e1591bd1aaa0bc451c1f9df92da83377f3e7330fcf,"7 rows, rule,n,errors,wrong,correct,abstain,coverage,mean,p90,p99,max,lo,hi"
+../phase_11_optimal_sequential_theory/results/separated.csv,2825,ad2f7157e10e69fdaad37ffa645be3013561d2c7bdabe468b35dcd877bf450ce,"18 rows, policy,horizon,class_id,alpha,power,correct,wrong,abstain,mean,p95,max,avg_cost,dual,max_residual,variables"
+../phase_11_optimal_sequential_theory/results/weak.csv,108,5d79c1ffe689850bcbae1bd9767ce6fbee19f708106b84ba412dbfd5bfabaf8e,"0 rows, policy,horizon,class_id,alpha,power,correct,wrong,abstain,mean,p95,max,avg_cost,dual,max_residual,variables"
+../phase_11_optimal_sequential_theory/run.sh,540,2193f4947ddf0a53f8ea6431c6e701d58892250312209dbcbaee66252eb50128,14 lines
+../phase_11_optimal_sequential_theory/scripts/attain.py,3755,4f51da1ea9e4cdaee947017212453887d87a85540d1b11797f34f1834439e247,"76 lines plan,run,point,distance"
+../phase_11_optimal_sequential_theory/scripts/certificate.py,2832,318414a71e97435c3345bc4d8906d5008e711789ad09df2b06b33f383a9bbf6e,"70 lines children,lower,evaluate,prob,dp,go"
+../phase_11_optimal_sequential_theory/scripts/check.py,3304,89ab7c94c1337feaba5cf58a0adc2789dfd24dd1dc1386aad7a401b3483c3e5d,"83 lines knapsack,tails,info"
+../phase_11_optimal_sequential_theory/scripts/decision.py,5280,705e6b77dbaf747c6baf1fd57b44d6e4202c491180166ad1e5c553b3b32531fa,"107 lines solve,visit,add"
+../phase_11_optimal_sequential_theory/scripts/frontier.py,2563,e52ee0e7084e8d81d5854835c2dd7b7d4fe3211c4617c29b76545ff9257f38bd,"58 lines solve,check,terms,minimize_weight,epi,func"
+../phase_11_optimal_sequential_theory/scripts/inherit.py,873,3037294fd6333e13d0c19d8408228466d0bafe720cbe35d7bfa2e383a652f562,19 lines 
+../phase_11_optimal_sequential_theory/scripts/residual.py,4049,e2312b4eafca9834af797bbe483a49cd684b433a09181fb5140ecb7652021233,89 lines 
+../phase_13_physics_sequential_validation/CHECKS.md,570,ebc25e00de319680ac09e99e6fd82ec4f30d249f35e0a2f7bc915958a1a635c3,2 lines # Release checks
+../phase_13_physics_sequential_validation/EVIDENCE.csv,591,a34287b31e27b22630e3b0c56486c77fb708b8b4f409719b99b2e1e1b933b5cb,"9 rows, claim,basis,limit"
+../phase_13_physics_sequential_validation/LITERATURE.md,6090,bd053ed116531996d6c25f5c68b591892a28b195307d73c94ae33aa6c9f82669,21 lines # Priority audit and comparison with prior work | ## Search design and limits | ## Attribution and tests for a stronger claim
+../phase_13_physics_sequential_validation/OBSERVATIONS.md,4746,fb36acc668df202d607588c644ecfb43b0c73450c256ca1eefc164596298cfdd,32 lines # Independent measurement audit | 18 December 2026 | ## Discovery and exclusions | ### Reproduce nominal distances | ## Conditions before opening field outcomes
+../phase_13_physics_sequential_validation/PROTOCOL.md,2261,70540d4fd989436eebf936db2f4294d1d4e7d55dec6e009e901849badf76fd6a,5 lines # Locked analysis plan | base 0450c742b9a64914e45db5b0780ec808c3a8ba51
+../phase_13_physics_sequential_validation/README.md,3391,c7123c5d7a1456db0c4336abac05f6d1f4af93ed651dce31e899b4736f6455b5,29 lines # Phase 13 | Physics-constrained sequential identifiability and independent ocean validation | ## Reproduce | ## Lineage | ## Source inventory and figure map
+../phase_13_physics_sequential_validation/REVIEW_editor.md,2085,67d0d8272d672d30b74e566b9cd166ca2ec3e6d94cec21c9a5b8e655b6c4f34a,9 lines # Editorial assessment | internal simulation
+../phase_13_physics_sequential_validation/REVIEW_math.md,6899,5e7d08ee6539ae89cb8c44ed132b807c770625cd2f3e8e7f130708e6a33b3171,44 lines # Independent simulated mathematical review | ## A certificate independent of the LP solver | ## Interpretation of the numerical frontier | ## Proof audit of the supplement
+../phase_13_physics_sequential_validation/REVIEW_ocean.md,2192,c8e8492f5165fc54904beab3358be08b0f6a37b531aae1c814f707f49538fd5e,9 lines # Independent simulated physical oceanography review
+../phase_13_physics_sequential_validation/REVIEW_stats.md,4257,a4b89796b8377ed50463c8fbc178b16c047579c350b24ca32d427958c8c1c598,21 lines # Statistical review | simulation and external gate | ## Independent checks | ## Interpretation and limitations | ## External validation
+../phase_13_physics_sequential_validation/SHA256SUMS,3775,bc71ee8668c939bf035f9b78fb4c98f309590e3296b6c70f6d7dfa2c1d8f7fac,48 lines
+../phase_13_physics_sequential_validation/SWITCH_TEST.md,2328,df2217f49224f15b97199494cffa815bcd0c8dbc00890e7ebf806f661711d584,9 lines # Prospective extension | 18 December 2026
+../phase_13_physics_sequential_validation/analysis.py,2304,74a63fe493c93479e4d6d126d5e28d572e2a1fc21d42f7eb251d0c4dfb981789,47 lines 
+../phase_13_physics_sequential_validation/candidates.csv,1652,5cc79bd756486c7907c86c21e1660bad85f983922ac88efd56f1be8a75d58485,"10 rows, area,source,kind,lat_degN,lon_degE,depth_m,nominal_nearest_km,record_2027,exclusion_evidence,screen,url"
+../phase_13_physics_sequential_validation/decision.py,4296,213882a3e0f848392a8fbeab1ffae01571845be1da6f8c0bbbd38dc8c00c3c60,"93 lines entropy,label,belief,route,solve,gain,row,add,var,visit,utility,criterion"
+../phase_13_physics_sequential_validation/exchange.csv,10335,122d8540c5c39da569f48dad6ddf6df2b10c009d5c0161de26abecc00e6219a9,"404 rows, r,early,reference,price,radius"
+../phase_13_physics_sequential_validation/fig/F1.pdf,26599,03f16f73a359cb7e05f1bfb8d2e32043f0ff38fccbc72618ebfd23c7282a39bd,"1 pages, 257 characters"
+../phase_13_physics_sequential_validation/fig/F1.png,126045,57b9b71119cde20859e40e87a2b01a43bb63736834bc029167c028e21fab1415,binary
+../phase_13_physics_sequential_validation/fig/F1.svg,92019,1081ddc1f1f9d3680446a4e5f4a9f551ab0338c3b73f03e29249cb7474653240,1925 lines
+../phase_13_physics_sequential_validation/fig/F2.pdf,22059,a6855ecf33b21edf712a15413467fb006eb488d66e2ad595e7ad6968e65e3334,"1 pages, 277 characters"
+../phase_13_physics_sequential_validation/fig/F2.png,188248,61be5e5f956efdea3a7ace06b2914cae7b38d8b50d746776515aa4c056777567,binary
+../phase_13_physics_sequential_validation/fig/F2.svg,34770,c3eff9a70ef06a597df4ce07c1643641a5cf40968cf26d419bc50048e5a79441,935 lines
+../phase_13_physics_sequential_validation/fig/F3.pdf,19713,456c07c7cf9906dd23f403a1adad4ea907d0fe93119c18a65ab66b2c34b7a841,"1 pages, 249 characters"
+../phase_13_physics_sequential_validation/fig/F3.png,117344,4f2332442cd1bea50508aa81148a75bae02394808c1208ae50032d77b454a40b,binary
+../phase_13_physics_sequential_validation/fig/F3.svg,34816,1c484ca1079a42975db3695a31a7f652385e024eadeba01076ae43e6dd74c881,975 lines
+../phase_13_physics_sequential_validation/fig/F4.pdf,30915,ab5f6284117e44c52c24abc437370cde84df1a2af2d2bb4939b1a6fb1fdd5667,"1 pages, 226 characters"
+../phase_13_physics_sequential_validation/fig/F4.png,223091,dc07b6aea606be6f7c949e9801c3eeb70f14f0d398e07a3aafbbddb126406288,binary
+../phase_13_physics_sequential_validation/fig/F4.svg,124037,d6c18ae542a5e6a115e49f2816df5faebe976d70cd6b421af7855b7e06a609a4,1312 lines
+../phase_13_physics_sequential_validation/fig/F5.pdf,20919,a27eaedef92d6a4b03cb088f6b58c0f3265c47363fd0d845135169abb2945d46,"1 pages, 280 characters"
+../phase_13_physics_sequential_validation/fig/F5.png,154393,ac1cd6ac99714cc00a8717b7d1c87046bc1d076baf1242017d5aee218f7f08ee,binary
+../phase_13_physics_sequential_validation/fig/F5.svg,27469,42a0a535de3cd41bb1adcc799f92d91da1b0196c9d87c15830b040b56d1571c3,576 lines
+../phase_13_physics_sequential_validation/fig/F6.pdf,20435,e826740c9dfe50a3bd5549e37fdad6fbd018e4238608139ede9fff265e6616d0,"1 pages, 252 characters"
+../phase_13_physics_sequential_validation/fig/F6.png,120901,d88c78488e35a258e03fb8438c4974c9926069f66aca9f31a78dd2a4b3cf52ab,binary
+../phase_13_physics_sequential_validation/fig/F6.svg,20571,a232ded1459fd796ca17787628534ffc08dc0716c5548d4957d18b202dbdbb69,449 lines
+../phase_13_physics_sequential_validation/figures.py,5359,40b2f5ccffac75df58bf4bcb7f2422ff314ab486e61b5d72ff92f87e4ebcb51d,"91 lines start,finish"
+../phase_13_physics_sequential_validation/frontier.csv,28261,1ccff08a9d3cc4ab9024458f53474c090291929527150da511a68770bd6c8d3e,"608 rows, cap,goal,rule,feasible,cost,worst_error,power,err_minus,err_tie,err_plus,correct_minus,correct_plus,abstain"
+../phase_13_physics_sequential_validation/math.pdf,154122,a5fd10ab5c2fa6b003b89c2468fcdb9b2564c0503a1e2cf26a27c4f4021ac38c,"3 pages, 6197 characters"
+../phase_13_physics_sequential_validation/math.tex,6922,799ac171f98e9b353f4fc320c3cc412fe226753cad7ea0fa12aa3dedef30ddec,43 lines \section{Common experiment} | \section{Conditional recovery} | \section{Depth and price} | \section{Stochastic cost} | \section{Strict improvement}
+../phase_13_physics_sequential_validation/movement.csv,259,7e00d90e27fa80347923a5b9c263e7f12391165e77b3758aad4ae477596cb1b4,"4 rows, area,month,n,mean,low,high"
+../phase_13_physics_sequential_validation/ocean_daily.csv,17024,047c5c72d25f581ffade249d23ea09e4582e8bc3b0912f93157d39ac417fe467,"152 rows, area,day,rule,rep,cells,cost,received,D,width,correct,wrong,abstain,covered,profile,month"
+../phase_13_physics_sequential_validation/paper.pdf,253514,73fffdb127ed511e78e80291ff05557330e2af22e52239358d986285a0ba2a5c,"6 pages, 14020 characters"
+../phase_13_physics_sequential_validation/paper.tex,13221,c8b2b839b3d63e00de05f2e7fd6e50b19355c50fbfad273450d3352d7c0c2c49,71 lines \section*{\LARGE When does an earlier ocean measurement buy more information than calibration?} | \section*{Exchange can reverse the preferred purchase twice} | \section*{A budget threshold is conditional on the physical model} | \section*{Spatial structure and the price of a decision} | \section*{Limits of transport across regions} | \section*{Methods and availability}
+../phase_13_physics_sequential_validation/physical_feasibility.csv,9022,543fb0e46d97678e4840367a8e4890087a545b4daacee1c3556d50446dffb98d,"54 rows, region,year,radius,season,cells,edges,days,edge_days,violating_edge_days,violating_days,median_cap,max_excess,persistence_daily_mae,diffusion_daily_mae,paired_mae_difference"
+../phase_13_physics_sequential_validation/platform_support.csv,1928,3fdf20c9872188706995b2f1d9e531b5a1a014173807228e583dd3eaa217e637,"13 rows, platform,partition,type_code,candidates,cells,first_date,last_date,km_median,km_max,offset_minute_median,offset_minute_max,depth_metadata,assimilation_exclusion"
+../phase_13_physics_sequential_validation/requirements.txt,60,7cc9a7650ef4bf55dd0efdab27183678af5ca6ef6b82fe1bcd83f29900125695,4 lines
+../phase_13_physics_sequential_validation/run.sh,410,3670c77e00436e044b9e8babe611be36a6f0e8ea1d9db6b06e6436e7bdbd8438,12 lines
+../phase_13_physics_sequential_validation/section.csv,43289,ffaba276d70d4121fa69ee0f80e4a420d2d0350c1a90da080fdc33cd215127bc,"498 rows, lon,lat,feb,aug,deep,mld,front"
+../phase_13_physics_sequential_validation/sensitivity.csv,15626,62e1983b3b1dce792a162fb0ae517543b3d1fd99188c47a6b39ee3bf5e3e31c3,"224 rows, limit,goal,rule,feasible,cost,worst_error,power,err_minus,err_tie,err_plus,correct_minus,correct_plus"
+../phase_13_physics_sequential_validation/threshold.csv,2323,9cf2637775ec6481d71c5fd76e1c94e04fa2d9e2234e871a5073ae0c92ecfd8e,"101 rows, r,threshold"

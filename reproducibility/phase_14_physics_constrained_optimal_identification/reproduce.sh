@@ -4,6 +4,7 @@ cd "$(dirname "$0")"
 export MPLCONFIGDIR=/tmp/mpl14
 export PYTHONDONTWRITEBYTECODE=1
 export PYTHONPATH=../../.agents/skills/nature-figure/scripts
+python inputs.py
 python verify.py
 python policies.py
 python figures.py

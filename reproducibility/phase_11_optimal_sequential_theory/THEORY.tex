@@ -1,0 +1,122 @@
+\documentclass[11pt]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[OT1]{fontenc}
+\renewcommand{\rmdefault}{cmr}
+\usepackage{amsmath,amssymb}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\begin{document}
+{\Large\bfseries A calibration cost frontier for sequential ranking with one persistent Gaussian effect}
+
+\textit{Phase 11 research note. Candidate result with internal proof checks. Priority is open.}
+
+\section{Decision problem}
+For fixed forecasts $a,f$ and weights $w$ let $D=\sum_i w_i[(a_i-T_i)^2-(f_i-T_i)^2]=c+q^\top T$,
+$q_i=-2w_i(a_i-f_i)$. We study direct scalar channels for $\theta=D$, for example after projection of a single known temperature mode with nonzero score derivative. Their nuisance and price parameters require external measurement. An arbitrary thermometer is not a direct contrast sensor.
+
+The practical margin is $\Delta=0.10$ in squared degrees. A positive or negative declaration requires respectively $\theta>\Delta$ or $\theta<-\Delta$. Declaring either winner inside the closed band is wrong. Abstention is separate. Fix $g>0$. Every policy must stop almost surely, have wrong-declaration probability at most $\alpha<1/2$ everywhere, and declare correctly with probability at least $1-\alpha$ whenever $|\theta|\ge\Delta+g$. Minimize the supremum of expected price over these separated instances. There is no power requirement in the guard bands. A different power floor $p>\alpha$ replaces the binary divergence in the lower bound by $\mathrm{kl}(p,\alpha)$ and may change the asymptotic constant.
+
+One $U\sim N(0,\tau^2)$ is drawn per trajectory. Unknown fixed offset $b\in[0,B]$ and response error $e=\lambda b$ with $|\lambda|\le h\le1$ are nuisance parameters. At each step choose a repeatable action at positive prices $p_O,p_C,p_J$:
+\[
+ O:\theta+b+U+\epsilon,\quad
+ C:b+e+U+\eta,\quad
+ J:(\theta+b+U,b+U)+(\xi,\zeta).
+\]
+The separate calibration $C$ has independent fresh noise and sees the same persistent environment. Its gain uncertainty acts on $b$ only. The joint reference has certified unit response to both common terms. A residual absent from the reference is a different experiment studied in the companion report. Fresh errors are independent across rounds and of $U$, centered Gaussian with variances $v_O,v_C>0$ and positive definite joint covariance $\Sigma$. Joint readings can be correlated. The policy may use all preceding observations and external independent randomness.
+
+\section{A minimax frontier}
+Let $L=\log(1/\alpha)$, $k=\mathrm{kl}(1-\alpha,\alpha)$, $x_+=\max(x,0)$ and
+\begin{align*}
+ I_O(z)&=(g-z)^2/(2v_O),\\
+ I_C(z,\beta)&=(|z|-h(2B-|\beta|))_+^2/(2v_C),\\
+ I_J(z)&=\tfrac12(g-z,-z)\Sigma^{-1}(g-z,-z)^\top,\\
+ F_s(t)&=\inf_{z\in\mathbb R,\ |\beta|\le B}
+ \left\{\frac{(z-\beta)^2}{2s}
+ +t\max_{a\in\{O,C,J\}}\frac{I_a(z,\beta)}{p_a}\right\}.
+\end{align*}
+At $s=\infty$ drop the first term. At $s=0$ impose $z=\beta$. Write $F_s(t_s)=1$. The joint rate is at least $g^2/(2p_Jv_D)$ with $v_D=(1,-1)\Sigma(1,-1)^\top$ by Cauchy--Schwarz. Thus $F_s$ increases at least linearly and starts at zero. Finiteness and continuity follow by concavity in $t$ and evaluation at $z=\beta=0$ near zero. The root is unique.
+
+\textbf{Theorem 1.} The minimax expected separated price satisfies
+\[
+ V_\alpha\ge k t_{k\tau^2},\qquad
+ \lim_{\alpha\downarrow0} V_\alpha/L=t_s
+ \quad\text{if }L\tau^2\to s\in[0,\infty].
+\]
+All other parameters of the experiment stay fixed. Every fixed positive residual variance gives $s=\infty$. Finite positive $s$ describes a sequence of instruments with decreasing persistent error. It is not a claim that imposing a smaller risk makes instruments more accurate.
+
+\subsection{Converse for arbitrary stopped policies}
+Take a positive alternative $\theta_1=\Delta+g$ and a null $\theta_0=\Delta$. Put $\beta=b_0-b_1$. Augment the transcript by $U_1$ under the first experiment and $U_0-(z-\beta)$ under the second. This latent coordinate is hidden from the policy. Its divergence is $(z-\beta)^2/(2\tau^2)$. Conditional on a common coordinate, the differences of fresh means are $g-z$, $-z+e_1-e_0$, and $(g-z,-z)$. Choose $b_1,b_0$ with difference $\beta$ and maximum sum $2B-|\beta|$ by setting the larger to $B$. Their attainable response differences fill the interval with endpoints $\pm h(2B-|\beta|)$. Projecting $z$ onto this interval gives the displayed calibration divergence. These choices precede the observations.
+
+At a common history policy kernels agree. Chain conditional Gaussian likelihoods through step $m$, padding after stopping. The augmented KL is the latent divergence plus $\sum_a E_1[N_a(m)]I_a$, where counts are through step $m$. Marginalizing the latent variable and projecting to the event of a positive declaration by time $m$ can only decrease KL. Monotone convergence of counts, lower semicontinuity of binary KL and its monotonicity for ordered probabilities give
+\[
+ k\le (z-\beta)^2/(2\tau^2)+\sum_a E_1N_a I_a
+ \le (z-\beta)^2/(2\tau^2)+V\max_a I_a/p_a
+\]
+for the policy's worst separated price $V$. Take the infimum and divide by $k$. The true nuisance can vary with the adversarial displacement. No common allocation across true parameters is assumed.
+
+For an instance-specific necessary constraint fix $(\Delta+g,b_1,e_1)$, leave $b_0$ free and replace the calibration numerator by $(|z-e_1|-hb_0)_+^2$ with $\beta=b_0-b_1$. Minimize $\sum p_an_a$ over nonnegative expected counts subject to the first inequality for every $(z,b_0)$. The same argument proves this pointwise bound. The minimax policy need not attain each pointwise optimum.
+
+The unaugmented predictive law gives a separate dependence check. Stack past means $m$, unit (all-ones) loadings $\ell$ and block fresh covariance $R$. At any hypothesis posterior latent variance is $v=(\tau^{-2}+\ell^\top R^{-1}\ell)^{-1}$ and mean $v\ell^\top R^{-1}(Y-m)$. Add this mean times the next loading and add $v\ell\ell^\top$ to the next fresh covariance. This follows by completing the Gaussian square. Predictable actions cancel from the posterior. Adding unconditional marginal KLs would miss this update.
+
+\subsection{Constructive upper bound}
+For real nonnegative counts set
+\[
+ G(n)=\inf_{z,\beta}\{(z-\beta)^2/(2\tau^2)+\sum_a n_a I_a\}.
+\]
+All terms are convex in $(z,\beta)$ since the calibration term squares the positive part of a convex function. The price simplex is compact and the objective affine in counts. Sion's minimax theorem gives $\max_{p^\top n\le tK}G(n)=K F_{K\tau^2}(t)$ for $K>0$. At zero variance restrict to $z=\beta$.
+
+For integer counts the deterministic schedule has common marginal covariance $R+\tau^2\ell\ell^\top$. Its half squared Mahalanobis distance between the closest null and alternative mean sets equals $G(n)$. Indeed, completing the square gives
+\[
+ \tfrac12d^\top(R+\tau^2\ell\ell^\top)^{-1}d
+ =\min_u\{u^2/(2\tau^2)+(d-u\ell)^\top R^{-1}(d-u\ell)/2\}.
+\]
+Insert $u=z-\beta$ and minimize response discrepancy as above. The convex nuisance difference set contains zero. Scaling a larger gap and its nuisance difference down to $g$ cannot increase distance, so the closest pair is at the boundary. Reflection and exchange of nuisance points give the same distance for the negative decision. This equality to the stopped-policy variational expression is the key step.
+
+Let $z_\alpha=\Phi^{-1}(1-\alpha/4)$ and $K=(z_\alpha+L^{1/4})^2/2$. Choose maximizing counts at price $Kt_{K\tau^2}$ and round each upwards. Distance cannot decrease. Whiten the observations and project onto the unit vector joining closest null and positive means. The projection of any null mean is at most the closest null projection, and every separated positive mean projects at least the distance beyond it. Differentiate squared distance along segments inside the convex mean sets to obtain both inequalities. The nuisance image is convex since $|e|\le hb$ is a wedge. The null includes all $\theta\le\Delta$. Declare positive above null support plus $z_\alpha$ and use the reflected test for negative. The same scalar direction with opposite support bounds works by translation symmetry of the nuisance difference set. Both cannot fire because the nulls intersect. One-sided errors are at most $\alpha/4$. Failure to cross the correct boundary on a separated state is at most $\Phi(-L^{1/4})$.
+
+On non-crossing take $\lceil4z_\alpha^2v_D/g^2\rceil=m$ fresh joint differences. Their average has variance $v_D/m$ and is independent of all earlier observations. Require its standardized distance beyond either practical boundary to exceed $z_\alpha$, otherwise abstain. Each one-sided error and the separated failure probability are at most $\alpha/4$. A union bound over signs and stages gives the risk guarantee. A wrong first-stage decision or failure of the potential fallback to declare correctly covers all failures on separated states, giving probability at most $\alpha/2$. The maximum cost is finite. Expected separated price is at most
+\[
+ Kt_{K\tau^2}+\sum_a p_a+p_J m\Phi(-L^{1/4}).
+\]
+Since $K/L,k/L\to1$ and $m=O(L)$ the sandwich proves the limit. For $t$ bounded away from zero the joint quadratic confines minimizers to a common compact set. At $s\downarrow0$ bounded objective forces $z-\beta\to0$. At $s\to\infty$ the prior vanishes uniformly there. Subsequence compactness and evaluation at a limiting minimizer give convergence of $F_s(t)$ and strict monotonicity gives root convergence. This is first-order minimax efficiency over separated states. Observation values govern whether the policy switches to fresh joint observations. A deterministic first design suffices at this order.
+
+\section{When ordinary observations cannot substitute for calibration}
+At $\beta=\min(B,g)$ and $z=g$, ordinary information vanishes. The two limiting ordinary locations are single Gaussian draws separated by $(g-B)_+$ at standard deviation $\tau$. Every finite or stopped ordinary transcript can be generated from this one draw by adding independent fresh errors. By the normal monotone likelihood ratio test the positive power of a size-$\alpha$ test is at most
+$\Phi((g-B)_+/\tau-\Phi^{-1}(1-\alpha))$ for $\tau>0$. This bound is sharp in the one-sided infinite-read endpoint comparison since the sample mean reveals that location. Uniform two-sided protection can require more. A finite joint-difference experiment as above succeeds for every $g>0$. If $\tau=0$ and $g\le B$, ordinary endpoint laws can coincide exactly.
+
+For the same pair the theorem implies
+\[
+ I_C(g,\beta)E_1N_C+I_J(g)E_1N_J
+ \ge [k-(g-\beta)^2/(2\tau^2)]_+ .
+\]
+Divide by the maximum of the two informations for an expected count bound or the maximum information per price for a calibration-bearing price bound. This is not a rounded deterministic sample requirement. For $g=1,B=.2,h=.5,\tau=.5,\alpha=.05$, unit fresh variances and independent joint errors, the right side is about $1.37$ nats, $I_C=.405,I_J=.5$. The necessary mean count exceeds 2.73 even if ordinary observations are free.
+
+When $2hB\ge g$ and joint readings are absent, take $\beta=0,z=g$. The residual comparison costs only $g^2/(2\tau^2)$ irrespective of sample size. Conversely if $2hB<g$, repeated ordinary-minus-separate-calibration readings cancel the persistent component, leaving worst nuisance difference $2hB$ and positive separation. Gaussian averaging achieves arbitrarily small error. This dichotomy assumes a fixed positive $\tau$. A calibration with unknown gain on the persistent component itself would require a new model.
+
+\section{Price switches and a three-channel region}
+Assume $s=\infty$, $g=1$, unit fresh variances, $p_O=p_C=1$ and joint correlation $\rho\in(-1,1)$. Set $H=2hB\in[0,1)$ and write $p=p_J$. Eliminating $\beta$ gives three price-normalized curves
+\[
+ A=(1-z)^2/2,\quad C=(|z|-H)_+^2/2,\quad
+ J/p=\big[1/(4(1-\rho))+(z-1/2)^2/(1+\rho)\big]/p.
+\]
+Put $z_0=(1+H)/2$, $p_1=2/(1-\rho)$ and $p_2=J(z_0)/A(z_0)$. Here $J$ is the unpriced numerator. The minimizing $z$ is $1/2$ for $p\le p_1$, the unique solution of $A=J/p$ in $(1/2,z_0)$ for $p_1<p<p_2$, and $z_0$ for $p\ge p_2$. The cost constant is the reciprocal of the largest curve there.
+
+Proof. Left of $1/2$ moving right reduces $A,J$ and $C$ cannot dominate $A$. Beyond $z_0$, $C,J$ increase and $C$ dominates $A$. In the remaining interval $A$ decreases while $J$ increases. Endpoint comparisons give the claims. At an interior crossing the spending weight on $A$ is $(J'/p)/(J'/p-A')$ and the rest goes to joint reads, by setting the weighted derivative to zero. Joint alone suffices below the first price. Equal ordinary and separate calibration spending suffices above the second. At equality allocations may be nonunique. For $H>0$ the left derivative of the cost constant at $p_2$ is strictly positive by implicit differentiation, and the right derivative is zero. The first switch need not be a kink. At $H=0$ the intermediate region disappears.
+
+With $H=.2$ and $\rho=0$ the thresholds are 2 and 3.25. In the cheap joint regime cost is $4p(1-\rho)$, whereas in the expensive regime it is $8/(1-H)^2$. Take $H=0,.2$ and $\rho=0,.5$ at $p=3.5$. Costs are respectively $8,12.5$ at zero correlation and $7,7$ at correlation $.5$. The nonzero cross difference rules out a universal additive decomposition of gain uncertainty and joint correlation.
+
+\paragraph{A strict three-channel example.}
+Set $s=1,B=.2,h=.5,g=1,\rho=0,p=2.5$ and the same unit marginal variances and separate prices. Let
+\[
+ z=\sqrt{1.5}/(1+\sqrt{1.5}),\quad
+ \beta=2.4-4z,\quad u=z-\beta,\quad d=1-z,\quad t=(2-u^2)/d^2 .
+\]
+Then $0<\beta<B$, all three rates per price equal $d^2/2$, and the unique optimal relaxed counts per log risk are
+\[
+ n_C=2u/d,\qquad n_J=(td-2dn_C-u)/((p-1)d+z),\qquad
+ n_O=t-n_C-pn_J.
+\]
+Indeed $0.55050<z<0.55052$, which gives $1.56<n_C<1.58$, $1.95<n_J<1.99$, $2.73<n_O<2.87$. The derivative in $\beta$ of the prior plus count-weighted divergences is $-u+n_Cd/2=0$. The derivative in $z$ is $u-n_Od+n_Cd+n_J(2z-1)=0$. Convexity implies global minimality. The value is one. No cheaper allocation works by evaluation at this same adversarial pair. Any allocation attaining one at that price must minimize at the interior pair and satisfy both derivative equations plus the price identity. Their solution is unique. Replace $u$ in the derivative equations by $u/s$ and $u^2$ by $u^2/s$ in $t$ to get strict positivity on an open interval of $s$ around one. This uniqueness concerns the relaxed saddle allocation, not each realized adaptive path. For any fixed positive $\tau$ the limiting allocation at this price drops standalone calibration. The small-noise and stringent-risk limits need not commute. For instance, at $\tau=0$ ordinary reads alone suffice with constant $2/(1-B)^2=3.125$ at these parameters, while taking stringent risk first with positive variance gives $9.899$ even as variance subsequently decreases.
+\input{hardcap}
+\end{document}

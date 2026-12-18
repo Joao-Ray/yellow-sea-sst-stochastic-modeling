@@ -1,0 +1,19 @@
+3 optimal The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 precommit The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 pair-KL The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 information The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 adaptive The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 joint The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 pair-KL The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 information The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 adaptive The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+   policy  horizon  class_id  alpha  power  correct   wrong  abstain    mean  p95  max  avg_cost    dual  max_residual  variables
+  optimal        4        -1   0.05    0.3      0.3 0.00010  0.69990 3.73598 5.65  6.2   3.47501 3.47501           0.0      15798
+  optimal        4         0   0.05    0.3      0.0 0.05000  0.95000 3.15764 4.55  6.2   3.47501 3.47501           0.0      15798
+  optimal        4         1   0.05    0.3      0.3 0.00009  0.69991 3.53142 5.10  6.2   3.47501 3.47501           0.0      15798
+precommit        4        -1   0.05    0.3      0.3 0.00009  0.69991 3.94783 6.20  6.2   3.76954 3.76954           0.0      22005
+precommit        4         0   0.05    0.3      0.0 0.05000  0.95000 3.41297 5.10  6.2   3.76954 3.76954           0.0      22005
+precommit        4         1   0.05    0.3      0.3 0.00009  0.69991 3.94783 6.20  6.2   3.76954 3.76954           0.0      22005
+    joint        4        -1   0.05    0.3      0.3 0.00010  0.69990 4.37073 6.20  6.2   4.04068 4.04068           0.0       1108
+    joint        4         0   0.05    0.3      0.0 0.05000  0.95000 3.57333 6.20  6.2   4.04068 4.04068           0.0       1108
+    joint        4         1   0.05    0.3      0.3 0.00009  0.69991 4.17798 6.20  6.2   4.04068 4.04068           0.0       1108

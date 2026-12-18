@@ -1,0 +1,51 @@
+CLAIM_EVIDENCE_MATRIX.csv 17 65424f144ca3efb292e58b2d39ee292251af9baabebef08a4744883dd9aaa2aa
+CROSS_REGION_VALIDATION.md 11 3f47afca1e63ca0d8e8bb17410bd806f3648f9452b93adae08b7858d1ea18f95
+FIGURE_CONTRACT.md 1 45ed3ab3c1c9764bb406c89da2d376d5f742f87377fbe94eedbd036f370d1ae0
+INDEPENDENT_OBSERVATION_REPORT.md 13 1f8eb5ce22789fcd4dc9438356d6e2c902eaabdf1ed53776856587cab47d6448
+MANUSCRIPT.md 113 06ab8848d93e4e84bbf155175a17546590b3d15fa490b57e628dc931d22a2b63
+MANUSCRIPT.tex 130 29d395956b395f826a61f1681950ad95041baa3e0b0bc766acdb7c7abb67fab0
+MATHEMATICAL_SUPPLEMENT.md 41 d7e0f2991b8049d333308cdadf71cec0d26c6d8dc6278b2d945a72c749be0aa2
+MATHEMATICAL_SUPPLEMENT.tex 47 e3a929ddaa74da42c0295aff49d2dd2b5d6e0c63a9a952c3fe29b5c9f8ad2f14
+NATURE_REVIEW_REPORT.md 14 2f5dbc7449922bd6a47207676f5ee041a6b4e6a8101ed990916d85600936214b
+ORIGINALITY_AUDIT.md 11 a5327b637196c561ecb8784634e053f8a8f06ccb07ad365fb65d3b10fa0e3395
+PHASE_11.md 7 07a4641f455f41189189c71f4a7335b558dc4c03c236da2bb7caf4cd72e76de4
+README.md 12 68209aaaf784009f290c85afaff9251b7056e6ecbb1a8e0c6ab4ee557a21473f
+REPRODUCIBILITY_REPORT.md 19 58fa3e0c9a8c99592299efcc161570efd16f5771ff6ee315facf9e28ee2f1bf6
+SPARSE_OBSERVATION_REPORT.md 19 898aca3ea8de5703db93af3a30d7e5306017c7ff1435f81f41a74682751bd372
+STATISTICAL_RISK_REPORT.md 13 464ff6e6c26af293dbfe68c007e10a4e17b6e43fd572945e2c78e84da519e82a
+results/catalogue.csv 9 c77e489d37f94a6797edc3ea9706919c299305265d76bd24bd45a71271df8dad
+results/ocean.csv 9 bd6413f82e33274dd2ddeb5038cb6c4c9da061af6450719f1def4d78da1b16be
+results/ocean_daily.csv 153 047c5c72d25f581ffade249d23ea09e4582e8bc3b0912f93157d39ac417fe467
+results/risk.csv 37 5253ad34234657a508de70d2f4c4c46ed86cb2e5025984777a9e15c15df3f933
+results/sparse.csv 41 ee0ddd8579d021f4a9cc3406836453d0f8236c9c277df58f4598f92e4a381fe7
+results/stopping.csv 7 0de4503946f865f0744dde1893056934ccac14c3096b8a2fbb6b37a79ed5c067
+scripts/audit.py 19 3fb91d6cc55255c973eab9b90a0f4cb66f840d384d05458641fd6bb2cb1ebd6a
+scripts/build.py 43 5f5b7ad411bc953d22cab7bf04d59146d6a6084d4409db622367ced6a0194c1f
+scripts/catalogue.py 64 044ebc621aef50848525cdca17283d25a3ff08d61c0faa6b75f64d0a94a66da2
+scripts/chunks.py 14 f99a0c74b97b946102d6fab0c3c6ee664471b6f275f63c1414ea16a3d5c11d3f
+scripts/download.py 20 48d4e79da44cdfae74544483172e5d4ab08a761620da4c825103fb6f8f739d2a
+scripts/figures.py 110 ed0739373efecde204578895b92382d700ea7896822f611aace82ed3a0b18bc2
+scripts/ocean.py 124 c203aa2ff47b8fa895d3520a400f684594ea6dff736409a8d7890078d8f39ea5
+scripts/risk.py 84 937624302346c4b07eb1fee2798f43b1ec8d35c60a353c189a96729d1d9b2b17
+scripts/sparse.py 114 35f89094d873c9f593c930e0f260b85e822d4fd81d1c18078f4088fa98679a1d
+scripts/stopping.py 59 968c44e66d015cd58516038af4a76d10fb5cfa2061d16af9a4a0561cc8787d85
+scripts/verify.py 50 923b32d2e18e81fc9128295e9abc4e1a45c2c39bc9472d379fb2e59abf094720
+scripts/weekly.py 18 e1e33ecdd3b6838d5da37e3235826cb274f574ed4a51060b9180ff1572ab1d9b
+scripts/winter.py 16 37e48473852407d9fcfe8811c2f3591d762477e1086be5065abc93754e7bf86c
+catalogue.csv (8, 11)
+ocean.csv (8, 14)
+ocean_daily.csv (152, 15)
+risk.csv (36, 11)
+sparse.csv (40, 13)
+stopping.csv (6, 7)
+                 shift     n  correct   wrong  abstain  retained     cost  worst  error_lo  error_hi
+method                                                                                              
+legacy             1.5  5000   0.6556  0.2496   0.0948    0.0434   4.2290     32  0.237653  0.261840
+paired_fixed       1.5  5000   0.7560  0.0008   0.2432    0.9970  11.5700     32  0.000218  0.002047
+paired_adaptive    1.5  5000   0.8128  0.0010   0.1862    0.9978   9.5260     32  0.000325  0.002332
+paired_sign        1.5  5000   0.7584  0.0000   0.2416    0.9942  23.4086     32  0.000000  0.000738
+relative saving 0.1766637856525497
+    scenario           method     n  correct   wrong  abstain  retained     cost  worst  error_lo  error_hi
+27  coherent           legacy  5000   0.6516  0.1654   0.1830    0.6714  11.5760   50.0  0.155199  0.175993
+28  coherent     paired_fixed  5000   0.5404  0.1512   0.3084    0.5188  26.2672   63.0  0.141376  0.161433
+29  coherent  paired_adaptive  5000   0.5404  0.1512   0.3084    0.5188  26.2672   63.0  0.141376  0.161433

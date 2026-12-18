@@ -1,0 +1,15 @@
+3 optimal The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 precommit The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 pair-KL The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 information The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 adaptive The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 joint The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 optimal The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 precommit The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 pair-KL The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 information The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 adaptive The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+4 joint The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+Empty DataFrame
+Columns: [policy, horizon, class_id, alpha, power, correct, wrong, abstain, mean, p95, max, avg_cost, dual, max_residual, variables]
+Index: []

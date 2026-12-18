@@ -1,0 +1,25 @@
+3 optimal The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 precommit The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 pair-KL The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 information The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 adaptive The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+3 joint The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+     policy  horizon  class_id  alpha  power  correct   wrong  abstain    mean  p95  max  avg_cost    dual  max_residual  variables
+    optimal        4        -1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0      15798
+    optimal        4         0   0.05    0.3      0.0 0.05000  0.95000 0.95183  4.0  4.0   1.18017 1.18017           0.0      15798
+    optimal        4         1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0      15798
+  precommit        4        -1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0      22005
+  precommit        4         0   0.05    0.3      0.0 0.05000  0.95000 0.95183  4.0  4.0   1.18017 1.18017           0.0      22005
+  precommit        4         1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0      22005
+    pair-KL        4        -1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0        108
+    pair-KL        4         0   0.05    0.3      0.0 0.05000  0.95000 0.95183  4.0  4.0   1.18017 1.18017           0.0        108
+    pair-KL        4         1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0        108
+information        4        -1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0        108
+information        4         0   0.05    0.3      0.0 0.05000  0.95000 0.95183  4.0  4.0   1.18017 1.18017           0.0        108
+information        4         1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0        108
+   adaptive        4        -1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0        108
+   adaptive        4         0   0.05    0.3      0.0 0.05000  0.95000 0.95183  4.0  4.0   1.18017 1.18017           0.0        108
+   adaptive        4         1   0.05    0.3      0.3 0.00001  0.69999 1.29433  4.0  4.0   1.18017 1.18017           0.0        108
+      joint        4        -1   0.05    0.3      0.3 0.00000  0.70000 1.99220  6.2  6.2   1.81769 1.81769           0.0       1108
+      joint        4         0   0.05    0.3      0.0 0.05000  0.95000 1.46869  6.2  6.2   1.81769 1.81769           0.0       1108
+      joint        4         1   0.05    0.3      0.3 0.00000  0.70000 1.99220  6.2  6.2   1.81769 1.81769           0.0       1108

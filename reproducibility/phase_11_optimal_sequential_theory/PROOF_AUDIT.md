@@ -1,0 +1,18 @@
+# Internal proof audit
+
+No independent human referee or external proof certification has occurred. The checks below use additional derivations and separate implementations. They are not formal verification.
+
+|Challenge|Check and resulting limit|
+|---|---|
+|A policy may infer the latent variable and selectively continue.|Translate the hidden coordinate only on the comparison probability space. Chain the augmented law at finite horizon, then project and take limits. Do not expose that coordinate to the actual policy.|
+|Worst true nuisance changes with the adversary.|Use the supremum of expected cost before minimizing over displacements. The pointwise program keeps the true nuisance fixed. Do not infer pointwise optimality.|
+|Calibration errors might not vary independently of bias.|The feasible pairs form a wedge. Its fixed-difference maximum sum is 2B minus the absolute difference. If both worlds must share exactly the same known response, this least-favourable construction changes.|
+|Fallback might depend on first-stage data through the residual.|Only fresh joint differences cancel both common terms. If the reference misses the residual, the fallback proof fails. That is precisely the inherited counterexample.|
+|The threshold could reward abstention.|Separated power at least 1−α is explicit. Failure at either practical boundary is counted as a false call. The finite LP has its own lower 30% requirement. Its tie budget is shared by both directions.|
+|Does scaling by log risk lose a factor?|The first implementation tried an unscaled variance in the saddle. The distance check failed. The corrected program uses Kτ² for the upper and kτ² for the lower. The half squared distance defines K. Exact support at all three wedge vertices audits the rounded design.|
+|Could the three-price result be a numerical artifact?|The derivative equations and positivity intervals in THEORY.tex prove the example. The 144-cell exchange and epigraph comparison in frontier.csv is secondary. Both solvers share a rate function. Numerical gaps under 10⁻⁵ are diagnostics, not proofs.|
+|Does hard-cap adaptive composition spend the right clock?|First bound by a translated latent experiment. Then independently compute the incremental conditional mean gap and variance. The latter telescope exactly, with maximum outside profiling. Two distinct loadings and a one-site cap show strict loss from reversing the order.|
+|Could finite LP tolerance explain the gap?|certificate.py rebuilds likelihood paths directly with rational probabilities. It checks a feasible upper and Bellman lower bounds using exported multipliers, without trusting the optimizer's status. The proof applies only to the intermediate case. Different solver versions may choose different optimal supports. Retain the supplied policy and multipliers for the exact certificate.|
+|Could the residual fix simply suppress all calls?|State-specific power in by_state.csv falls well below 95% for weak alternatives. The Gaussian hard-cap ceiling shows the target is infeasible even in a simpler experiment. The corrected rule is not certified cost-optimal.|
+
+Independent numerical checks in logs/check.txt compare direct covariance inversion to hidden-shift completion for 400 positive-definite examples, and bisection of the price law to the numerical saddle. The script also enumerates extreme subsets for each price class. Roundoff applies to floating-point ceilings. No claims depend on the last decimal. Scripts use standardized scenarios only. In particular the four-coordinate simulator in attain.py uses zero joint fresh correlation and the tested prices. The solver's finite search interval is a computational restriction for these grids. The analytic theorem has no such truncation.

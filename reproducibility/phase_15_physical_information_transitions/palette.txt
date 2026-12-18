@@ -1,0 +1,3 @@
+protan #456093 #675a0c #767570 #cfd1d6 #d9d9da #e3dab8 #d1d9f1
+deutan #355590 #827310 #686b71 #ced0d6 #d1d4db #ebe1ba #ccd5f0
+tritan #006970 #c72a3e #008079 #cad2d3 #abe0dd #ffd1d0 #badee0

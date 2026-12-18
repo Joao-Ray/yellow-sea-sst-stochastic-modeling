@@ -1,0 +1,138 @@
+Nature Figure PDF Text Audit
+pdf: figures/F1.pdf
+minimum required: 6 pt
+minimum found: 8 pt
+text runs: 4
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: figures/F1.pdf
+pages: 1
+visible text boxes: 13
+stroke paths: 8
+
+
+summary: 0 fail, 0 warn, 3 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     15  0
+BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     22  0
+Nature Figure PDF Text Audit
+pdf: figures/F2.pdf
+minimum required: 6 pt
+minimum found: 8 pt
+text runs: 4
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: figures/F2.pdf
+pages: 1
+visible text boxes: 37
+stroke paths: 28
+
+
+summary: 0 fail, 0 warn, 2 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     16  0
+BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     23  0
+Nature Figure PDF Text Audit
+pdf: figures/F3.pdf
+minimum required: 6 pt
+minimum found: 8 pt
+text runs: 5
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: figures/F3.pdf
+pages: 1
+visible text boxes: 35
+stroke paths: 43
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     15  0
+BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     22  0
+Nature Figure PDF Text Audit
+pdf: figures/F4.pdf
+minimum required: 6 pt
+minimum found: 7 pt
+text runs: 9
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: figures/F4.pdf
+pages: 1
+visible text boxes: 63
+stroke paths: 74
+
+
+summary: 0 fail, 0 warn, 4 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     15  0
+BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     22  0
+Nature Figure PDF Text Audit
+pdf: figures/F5.pdf
+minimum required: 6 pt
+minimum found: 7 pt
+text runs: 5
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: figures/F5.pdf
+pages: 1
+visible text boxes: 22
+stroke paths: 22
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     15  0
+BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     22  0
+Nature Figure PDF Text Audit
+pdf: figures/F6.pdf
+minimum required: 6 pt
+minimum found: 7 pt
+text runs: 16
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: figures/F6.pdf
+pages: 1
+visible text boxes: 94
+stroke paths: 382
+
+
+summary: 0 fail, 0 warn, 10 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EVICAO+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     20  0
+BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     27  0

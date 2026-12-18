@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+Pillow==13.0.0
+PyMuPDF==1.26.6
+gsw==3.6.20

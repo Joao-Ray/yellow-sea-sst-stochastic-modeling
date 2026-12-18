@@ -1,0 +1,50 @@
+# Conditional observation choice with independent instruments
+
+## Prior proof audit before extension
+
+Phase 14 THEORY §5 has a genuine separation for its six states. At equal thickness and retention 1/2 the bottom increment is one quarter the initial contrast. Thus the final surface anomaly equals three times the final bottom minus twice the initial bottom. Substituting the two noisy-instrument means after removing the offset gives 3D−2E−b, equal to the target in each row. Sign of E separates regimes and twice .04 is smaller than every within-regime useful spacing. C in B must be decoded with reversed sign.
+
+Fix one regime. Couple policy coins and the entire common additive noise tape across both signs and the tie. Up to purchase of the useful instrument, every history agrees. If the purchase probability is u, the two powers sum to at most 2u+.05 since all calls made without it together cost at most .05 under the tie. This includes randomized declarations without observation. Hence u≥p=π−.025. For first scheduled late action probabilities x and y (independent of data), the two expected late counts are at least p+(p−x)₊ and p+(p−y)₊. Buying second entails paying for first even if randomized stopping is allowed. Since x+y≤1 the larger count is at least 2p−.5. At .8 this is 1.05. Buying E and the useful reading on mass p and spending .025 on each unconditional sign call costs .93, with remaining mass abstaining. No flaw found for the specified coupling or a robust class including zero noise. A fixed state-dependent error law need not admit the coupling. The instrument bias in B is minus the target, so the old proof alone gives no independent-instrument inference.
+
+Phase 11 BENCHMARK uses prior-average cost and binary outputs. Phase 13 math gives a regime selecting a sign and separate deterministic symmetric recovery results. We use their respective flow and information ideas. Neither numerical benchmark supplies the following costs.
+
+## Theorem for a new deployment menu
+
+One unforced column, fixed thickness fraction a=.05, has final surface anomaly
+S_T = w S₀ + (1−w) D₀, w=a+(1−a)r.
+Here D₀ denotes bottom anomaly. Use Phase 14's scalar forecasts ±.25 and closed tie ±.10 in squared degrees. The three possible initial anomaly intervals are centred at −.6, 0, .6 °C with radius .01. Take the full Cartesian product of the two interval unions, regime r in {.96,.02}, and all nuisance supports below. Initial levels need no dependence on the exchange regime. In particular independent draws with arbitrary marginal laws are allowed. Risks are uniform, with expected cost maximized over separated states. This is a restricted, disconnected state space.
+
+Before sampling, a pilot P at price .2 measures the constant exchange environment, returning an estimate of retention with absolute error ≤.10. For example it could monitor a prior window of the same duration using a controlled tracer with known initial difference and identical decay. This requires persistence across windows and no perturbation of the target. It cannot inspect the future. At the initial epoch S and D read the upper and lower level respectively for one unit each. They can be read sequentially in either order on the frozen initial state. All three actions are optional and single-use. P expires when the first temperature is purchased. No later measurements exist. The pilot and prices are assumptions requiring experimental verification.
+
+Take readings X+b+U+eᵢ where b is a shared residual offset bounded by .04, U persistent drift bounded by .03 and fresh errors bounded by .02 °C. The joint tape is independent of the initial ocean and the regime, except the pilot mean. Arbitrary correlation within the tape is allowed. One can also take uniform risk over all deterministic allowable tapes. No correlation between bias and ocean is used.
+
+The two surface weights are .962 and .069. The smaller loading is at most .069 in both regimes. If the dominant level has central label zero then |S_T|≤.01+.069×.6=.0514. For either nonzero label the signed magnitude is at least .6(1−2×.069)−.01=.5072. Thus the class is exactly the dominant label throughout every box. Nearest-centre decoding is exact since .01+.04+.03+.02<.30. The pilot separates regimes by threshold .49. Consequently the experiment reduces to revealing components of an 18-state vector (dominant index, upper label, lower label). Conversely the centre subexperiment with noiseless labels simulates any actual observation policy on the centres by drawing its independent error tape and feeding shifted readings to that policy. This preserves timing and cost even for correlated errors. Thus label optima are also continuous-box optima.
+
+| Policy class | π=.80 | π=.95 |
+|---|---:|---:|
+| One deterministic subset, fully purchased | 2.200 | 2.200 |
+| One fixed order with randomized stopping | 1.705 | 2.035 |
+| Randomized subsets, fully purchased | 1.705 | 2.035 |
+| Randomized orders with randomized stopping | 1.250 | 1.550 |
+| Adaptive | .930 | 1.110 |
+| Free regime information | .775 | .925 |
+
+Error ceiling .05 throughout. A deterministic subset omitting a temperature cannot separate the two signs when it dominates. Omitting P cannot distinguish opposite labels interchanged in importance by the regime. Hence all three are necessary in the first row. The same argument excludes single orders lacking P or either level, and swapping layer names in the label experiment equates the two complete pilot-first orders. The oracle needs at least p purchases by the coupling above and achieves p by randomized purchase of the dominant level. The adaptive policy adds the pilot on that same mass p. Full purchase on mass p achieves 2.2p. In each case use unconditional .025 mass per sign and abstain with remaining unsampled mass. A randomized stopped order buys P always, preorders the levels by fair coin and buys the first if dominant. Otherwise it buys both with conditional probability 2p−1, with the same unconditional guessing and abstention masses assigned within the remaining branches. All sampled dominant labels are decoded exactly, abstaining on the central label. Thus even the simple analytic lower bound 2p−.5 against stopped orders strictly exceeds adaptive cost at both targets. The stronger exact comparisons follow below.
+
+### Computational proof of optimality
+
+Run python routing.py from this directory. For each history assign nonnegative flows to stop decisions (including abstention) and allowed actions. Their sum equals incoming flow. Copy each action flow to every possible observation branch, restricting its compatible state list. At root the schedule weights sum to one. For adaptive policies a single root permits every legal action. For preorders mix all maximal lists PSD, PDS, SD, DS with stopping at every prefix, which includes shorter schedules. Fully purchased randomized subsets instead mix all eight subsets, allowing decisions only at the end. Flows are exactly implementable by normalizing at each reached node. Conversely policy random seeds give these flows by measuring the sets consistent with a path under hypothetical fixed replies. Each state follows a unique reply to each action, so the sum of compatible declaration flows gives its probability and the sum of compatible purchase flows weighted by prices gives its expected cost.
+
+Minimize a nonnegative scalar above every separated cost with each state's wrong mass ≤1/20 and each winner's negative correct mass ≤−π. Write constraints Ax≤b, Ex=f and objective cᵀx. The script uses HiGHS only to propose fractions. For each solver row of the table it checks in rational arithmetic primal feasibility, y≤0, Aᵀy+Eᵀz≤c and bᵀy+fᵀz=cᵀx. Multiplying inequalities proves that every feasible policy costs at least the displayed primal value. Run with assertions enabled. CSV records exact values. The first and last rows use the analytic proofs above. These are finite certificates for this menu alone.
+
+### Controls and failure conditions
+
+A. Known regime and independent fresh errors give the oracle row for both fixed and adaptive choice. More generally, in a scalar linear Gaussian experiment with independent fresh noise, equal costs, repeatable actions and a uniformly most precise nonzero normalized channel, one can buy that channel every time and add independent Gaussian noise to simulate any other normalized response, rescaling as needed. Zero loadings need only independent coins. Recursion preserves stopping and risk, so action adaptation gives no saving. This argument requires identical opportunities over time.
+
+B. Unknown constant exchange gives the table. The pilot alone has no class information at fixed regime over all initial labels, yet selects which depth matters. The saving relative to randomized stopped orders is .32 or .44 design units. It is additional to any stopping advantage.
+
+C. For time-varying decay λ(t)=k(t)(1/h_s+1/h_d), the same result holds when integrated decay remains −log r and the pilot predicts its regime. For instance use zero then twice the mean rate on equal half intervals with a repeated cycle. Without predictability, identical pilot laws and opposite initial labels make the regimes indistinguishable even after both readings, defeating both powers.
+
+D. A residual b after imperfect calibration and persistent U were already included. For an explicit calibration record add b+e_c at a positive price with independent bounded discrepancy. It cannot improve the noiseless label lower bound since the entire nuisance tape is simulable independently on the centres. The upper policy ignores it.
+
+E. An additive perturbation of terminal temperature strictly below .0486 °C preserves the class proof. A changing thermocline needs an entrainment model to bound such a perturbation. The constructed initial contrast is ≤1.22 °C and excludes the large summer gradients documented in Phase 14 FIELD. There is no empirical demonstration that pilot predictability, the layer fraction or prices hold in the Yellow Sea.

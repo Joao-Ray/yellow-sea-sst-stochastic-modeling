@@ -1,0 +1,77 @@
+Python 3.12.14
+2.3.5 3.10.8 1.17.0
+../phase_13_physics_sequential_validation/section.csv: OK
+../phase_13_physics_sequential_validation/PROTOCOL.md: OK
+../phase_14_physics_constrained_optimal_identification/observed.csv: OK
+../phase_11_optimal_sequential_theory/THEORY.tex: OK
+../phase_14_physics_constrained_optimal_identification/THEORY.md: OK
+../phase_07_robust_identifiability/source_data/glorys_teos10_section.csv: OK
+../phase_08_sequential_observation/results/argo_profile_audit.csv: OK
+../phase_08_sequential_observation/source_data/argo/D1902661_107.nc: OK
+../phase_08_sequential_observation/source_data/argo/D2903932_013.nc: OK
+../phase_08_sequential_observation/source_data/argo/D3902565_094.nc: OK
+../phase_08_sequential_observation/source_data/argo/D3902565_120.nc: OK
+../phase_08_sequential_observation/source_data/argo/D5907069_014.nc: OK
+../phase_08_sequential_observation/source_data/argo/D5907070_010.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990597_001.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990597_027.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990597_030.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_001.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_002.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_003.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_004.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_005.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_006.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_007.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_008.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_009.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_010.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_011.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_013.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_033.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_052.nc: OK
+../phase_08_sequential_observation/source_data/argo/D6990659_080.nc: OK
+Running transitions
+Known rate roots [0.1414794480086042, 0.8835205519913958]
+Running package_test
+500 raw-channel checks and 902 direct integrations passed. Diagnostic break-even 0.01766649691873856
+Running bounds
+One-sided upper in billionths at theta=i/40 {-3: 11467335, -2: 13622693, 0: 19155899, 2: 26776864, 3: 31573033, 4: 37152092}
+Tie upper, miss upper including wrong crossing in billionths, cost upper in half-billionths 48619427 48735430 60688690360
+Running check_bounds
+Floating comparison only [0.01136314 0.01351789 0.01904998 0.02667016 0.0314663  0.03704515] 0.9513933759677733 30.343319328127805
+Running integrity_check
+0.1 0.2 [3.48450132e-02 6.07941415e-03 9.59075577e-01 8.06962150e+01]
+1.1 0 [9.54868730e-01 4.38709326e-06 4.51269170e-02 2.99300779e+01]
+-0.1 0 [6.07941415e-03 3.48450132e-02 9.59075577e-01 8.06962150e+01]
+-1.1 0.2 [4.38709326e-06 9.54868730e-01 4.51269170e-02 2.99300779e+01]
+Running routing
+Running physical
+2024-02 Counter({(0, 0, 0): 67})
+2024-08 Counter({(1, 1, 0): 38, (1, 1, 1): 28, (1, 0, 0): 1})
+2024-08-29 Counter({(0, 0, 0): 1})
+Running density
+2024-02 medians thermal, saline, total [-0.01662214  0.05457094  0.03232994] thermal <0 and total >0 57 density threshold found 35 median depth if found 23.405115127563477 median and max abs horizontal slope (top,20m) [0.01975856 0.01980803] [0.16147425 0.15723738]
+2024-08 medians thermal, saline, total [4.28408825 3.80341509 7.99304537] thermal <0 and total >0 0 density threshold found 67 median depth if found 1.0177000164985657 median and max abs horizontal slope (top,20m) [0.00339828 0.00996872] [0.01417503 0.04708654]
+Running field_check
+null failure rate, alternative, first n, k, power 0.05 0.01 446 10 0.9940108488790977
+at joint design 446 10 0.9940108488790977
+null failure rate, alternative, first n, k, power 0.2 0.1 331 46 0.9906570670511096
+at joint design 446 65 0.9991147703342157
+null failure rate, alternative, first n, k, power 0.2 0.15 1529 262 0.9903079680903554
+at joint design 1529 262 0.9903079680903554
+zero-error upper limit at 12 0.39303776899708276
+attempts per area, lower bound 7327 0.911087699572323
+attempts per area, lower bound 23577 0.9124678935090828
+transitions.csv: OK
+physical.csv: OK
+rawargo.csv: OK
+routing.csv: OK
+density.csv: OK
+This is BibTeX, Version 0.99d (TeX Live 2025/dev/Debian)
+The top-level auxiliary file: main.aux
+The style file: plain.bst
+Database file #1: references.bib
+main 7 pages
+supplement 13 pages
+PASS

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="511.2pt" height="195.84pt" viewBox="0 0 511.2 195.84" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T17:18:06.719296</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 195.84 
+L 511.2 195.84 
+L 511.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 3.00024 90.179214 
+L 200.183861 90.179214 
+L 200.183861 43.198963 
+L 3.00024 43.198963 
+z
+" clip-path="url(#p2cc25105ee)" style="fill: #fce1c8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 3.00024 112.799334 
+L 200.183861 112.799334 
+L 200.183861 90.179214 
+L 3.00024 90.179214 
+z
+" clip-path="url(#p2cc25105ee)" style="fill: #dfece8"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 3.00024 182.399704 
+L 200.183861 182.399704 
+L 200.183861 112.799334 
+L 3.00024 112.799334 
+z
+" clip-path="url(#p2cc25105ee)" style="fill: #c3dded"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183449" x="15.480216" y="68.896588" transform="rotate(-0 15.480216 68.896588)">Mixed layer    S</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183449" x="15.480216" y="103.696774" transform="rotate(-0 15.480216 103.696774)">Seasonal thermocline</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183449" x="15.480216" y="149.807019" transform="rotate(-0 15.480216 149.807019)">Cold bottom water    D</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183449" x="12.984221" y="32.758908" transform="rotate(-0 12.984221 32.758908)">Surface heat flux ↓</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 210.167842 142.743396 
+Q 210.167842 105.838174 210.167842 68.932952 
+" style="fill: none; stroke: #225d91; stroke-linecap: round"/>
+    <path d="M 211.767842 139.543396 
+L 210.167842 142.743396 
+L 208.567842 139.543396 
+" style="fill: none; stroke: #225d91; stroke-linecap: round"/>
+    <path d="M 208.567842 72.132952 
+L 210.167842 68.932952 
+L 211.767842 72.132952 
+" style="fill: none; stroke: #225d91; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #183449" transform="translate(226.230572 125.385547) rotate(-90)">Exchange</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183449" x="3.00024" y="9.838834" transform="rotate(-0 3.00024 9.838834)">a   Seasonal column  /  schematic</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_1">
+    <path d="M 258.60024 46.678982 
+L 508.19976 46.678982 
+" clip-path="url(#pf2ba68cf40)" style="fill: none; stroke: #d4dfe3; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 258.60024 75.563136 
+L 508.19976 75.563136 
+" clip-path="url(#pf2ba68cf40)" style="fill: none; stroke: #d4dfe3; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 258.60024 104.447289 
+L 508.19976 104.447289 
+" clip-path="url(#pf2ba68cf40)" style="fill: none; stroke: #d4dfe3; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 258.60024 133.331443 
+L 508.19976 133.331443 
+" clip-path="url(#pf2ba68cf40)" style="fill: none; stroke: #d4dfe3; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 258.60024 162.215597 
+L 508.19976 162.215597 
+" clip-path="url(#pf2ba68cf40)" style="fill: none; stroke: #d4dfe3; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #225d91" x="268.584221" y="34.966408" transform="rotate(-0 268.584221 34.966408)">Deploy early deep sensor E at time 0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #225d91" x="268.584221" y="63.850562" transform="rotate(-0 268.584221 63.850562)">Read late deep D or surface O at T</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #b54716" x="268.584221" y="92.734715" transform="rotate(-0 268.584221 92.734715)">Shared offset affects the two depths</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #007d70" x="268.584221" y="121.618869" transform="rotate(-0 268.584221 121.618869)">Reference C or synchronous pair J</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #708597" x="268.584221" y="150.503023" transform="rotate(-0 268.584221 150.503023)">Estimate surface loss difference</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #225d91" x="268.584221" y="179.387177" transform="rotate(-0 268.584221 179.387177)">Call F, call A or abstain</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #183449" x="258.60024" y="9.838834" transform="rotate(-0 258.60024 9.838834)">b   Measurements and decision</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2cc25105ee">
+   <rect x="3.00024" y="18.838834" width="249.59952" height="174.000926"/>
+  </clipPath>
+  <clipPath id="pf2ba68cf40">
+   <rect x="258.60024" y="18.838834" width="249.59952" height="174.000926"/>
+  </clipPath>
+ </defs>
+</svg>

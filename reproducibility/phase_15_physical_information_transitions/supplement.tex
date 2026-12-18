@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\usepackage{fontspec}\title{Supplementary information\\From a temperature fibre to a finite-risk price}
+\author{Yellow--Bohai Sea SST research}\date{}
+\begin{document}\maketitle
+\section{Experiment and estimand}
+Freeze candidate forecasts $A_i,F_i$ and nonnegative weights summing to one before verification. The first minus second loss is
+$\theta=\sum_i w_i[A_i^2-F_i^2+2(F_i-A_i)S_i]$.
+A positive call favours $F$. Take $A=-.25,F=.25$ in degrees C for the scalar examples so the numerical score in squared degrees equals surface anomaly. A vector perturbation in the kernel of the score loading need never be recovered. A class is identified by the complete law precisely when the score image of every equal-law set belongs to one class. Indeed the law then defines that class, whereas indistinguishable parameters also induce identical stopped laws by replaying the policy. For fixed Gaussian covariance this reduces to equality of all available means. This criterion concerns the population law, not performance from one record.
+
+For constant layer depths $h_s,h_d>0$, write $a=h_s/(h_s+h_d)$ and $X=(S,D_b)'$. The generator is
+$M=k\left(\begin{smallmatrix}-1/h_s&1/h_s\\1/h_d&-1/h_d\end{smallmatrix}\right)$.
+The row $(a,1-a)$ annihilates $M$. With $z=S_0-D_{b,0}$,
+$r=\exp[-\int k(1/h_s+1/h_d)dt]$,
+\[
+ X_T=\begin{pmatrix}a+(1-a)r&(1-a)(1-r)\\a(1-r)&1-a+ar\end{pmatrix}X_0+
+ \int_0^T F(T,t)Q(t)dt+W .
+\]
+Here $F$ is the same transition from $t$ onward, $Q$ includes heat flux divided by volumetric capacity and thickness plus horizontal temperature tendency, and $W$ is integrated process innovation. Changing depths require conservative entrainment and new transitions. Measurements stack selected rows of $X$ plus instrument gain times fixed offset $b$, calibration discrepancy, persistent loadings $LU$ and fresh error. Independent Gaussian components give covariance $R+L\Sigma_U L'$ conditional on the physical path. Marginalising process noise also changes cross-covariances with the target. A realized random score needs a joint law or pathwise constraints. We use pathwise parameters below.
+
+For $\theta>\Delta$ require a positive call or abstention except for error probability $\alpha$, symmetrically below $-\Delta$. On the closed tie interval either call counts as error. Require correct probability at least $\pi$ for $|\theta|\ge\Delta+g$. Minimize worst separated expected total attempted price over randomized history policies. For a path cap $M$, maximize minimum separated power with the same error constraint. Access is explicit. Ordinary $O$ measures surface, $D$ deep at $T$, $E$ deep at zero, $C$ the offset at $T$, $J$ synchronous surface and reference. The repeated benchmark instead sells repeated noisy score records after verification, with prices $1,1,2.5$ for $O,C,J$ respectively. Its $C$ sees the persistent effect and gain error, its $J$ reference matches exactly. The live routing example uses a distinct initial menu.
+
+\section{Exact support calculation}
+In the unforced column with unrestricted initial mean, set $|z|\le Z$, $r\in[cu,u]$, $0\le c,u\le1$. A known rate has $c=1$. Choose at time zero either the entire $DE$ package or the entire $DC$ package, with no interim observation before payment. Each costs $p_j>0$ and is available once. A zero-purchase randomized decision is allowed. No late purchase can recover an undeployed sensor.
+\[
+ D=D_{b,T}+hb+e_D+U,\quad E=D_{b,0}+hb+e_E+U,\quad C=b+e_C .
+\]
+Use $|b|\le B$, $|e_D|,|e_E|\le\epsilon$, $|e_C|\le s$, $h>0$. All bounded coordinates are unknown Cartesian parameters. Only $U$ and policy coins are random. The auxiliary $v=D-E$ or $C$ removes $U$. At fixed $v$, the possible values of $\theta-(D-U)$ form a compact set independent of $D-U$ by level translation. Denote its extrema by $m_v,M_v$. Use $X=D+(m_v+M_v)/2$. Then $X=\theta+\eta+U$ with $|\eta|\le R_j=\max_v(M_v-m_v)/2$. Both endpoints occur at a common maximizing auxiliary. For implementation optimize $rz-hb-e_D$ with the auxiliary constraint $v=a(z-rz)+e_D-e_E$ or $v=b+e_C$. Split on the sign of $z$ and use $rz$ as a separate variable between $cuz$ and $uz$ in either order. These are linear programs.
+
+Put $d=2\epsilon/a$, $t=(1-u)Z$, $H=hB+\epsilon+uZ$. Then $R_C=H-h(B-s)_+$ and $R_E=H-G$, where
+\[
+ G=\begin{cases}0&t\le d,\\u(Z-d/(1-u))&d<t\le2d,\\
+ [uZ+cu(t-2d)/(1-cu)]/2&t>2d.\end{cases}
+\]
+For calibration this follows by intersecting the bias intervals at zero. For early data take two equal auxiliaries, $x_1=z_1,x_2=-z_2$, $w_i=(1-r_i)x_i$. Then $|\sum w_i|\le2d$. At fixed $w$, the largest $rx=x-w$ is $\min(uw/(1-u),Z-w)$ for positive $w$ and $cuw/(1-cu)$ for negative $w$. Two positive coordinates give $2u\min(Z,d/(1-u))$. With one negative the optimum positive coordinate is $t$ because its initial slope dominates cancellation cost and its later slope is negative. Pay only $(t-2d)_+$ in negative magnitude. Two negatives cannot improve. The winning sum divided by two is $uZ-G$. The selected sum of $w$ lies in $[0,2d]$, so late errors $-\epsilon,+\epsilon$ and early difference $a\sum w_i-2\epsilon$ attain the full late contribution simultaneously with opposite biases. At $u=1$ take both rates one. The noiseless-increment case at $u=1$ also gives zero gain.
+
+For $0<d<Z$, curvature on the first active interval in increasing $u$ (if present) is $c[(c-1)Z-2cd]/(1-cu)^3$, with positive slope when $c=0$. At $t=2d$ the slope drops by $uZ(1-c)/[2(1-u)(1-cu)]$. Subsequent curvature is $-2d/(1-u)^3$ up to the zero plateau. The initial slope is positive and the last active slope negative. Thus exactly two strict changes occur for $0<h(B-s)_+<\max G$. At equality there is contact. For $d\ge Z$ there is no gain.
+\paragraph{Correction to the historical zero-error claim.}
+For $d=0,u<1$, $(2G/Z)'=2-(1-c)/(1-cu)^2$. If $1/2<c<1$ the maximum is at $(1-\sqrt{(1-c)/2})/c$ and the left limit at one is $Z/2$. Two interior crossings occur for $Z/2<h(B-s)_+<\max G$. For $c=.8,Z=1$, $G(.85)>.55$ while both endpoint limits are smaller. For $c\le1/2$ the curve increases, and for $c=1$ it is $uZ$ before the endpoint. This corrects only the degenerate boundary.
+
+\section{Finite-risk price theorem}
+Take $g>0$. Assume $U$ uniform on $[-L,L]$, $L>0$, independent of the unknown parameters. The deterministic total radii are $R_j+L$. Set
+\[
+ v_j=\min(1,(g-2R_j)_+/(2L)),\qquad
+ q_j=\max\left\{\frac{\pi-\alpha}{v_j},\frac{2\pi-\alpha}{1+v_j}\right\}.
+\]
+Assume $0<\alpha<\pi<1$, $\pi+\alpha/2\le1$ and $\Delta>2L\alpha/(\pi-\alpha/2)$. Use $q_j=\infty$ at zero variation. If $g>2R_j$, the exact minimax price is $p_j q_j$ when $q_j\le1$, infinity otherwise. For $g\le2R_j$ it is infinite provided the maximizing fibre spans a difference $g$ or more, as shown below. Both results allow any decision using the raw records.
+\paragraph{Converse.}
+Reflect observations and calls and average with the original policy. This preserves constraints and purchase probability $q$. Each sign now has unconditional no-buy mass $b_0$, with $2b_0\le\alpha$. At a widest fibre take the tie $\Delta$ with shift $+R_j$ and winner $\Delta+\max(g,2R_j)$ with shift $-R_j$. Translation permits both choices at the same auxiliary even for disconnected fibres. The raw observations given purchase are translates of a uniform interval on the same line. Their total variation is exactly $v_j$. Hence
+$\pi\le b_0+q$ and $\pi\le\alpha-b_0+qv_j$.
+Adding and using $b_0\ge0$ gives both lower bounds. Zero variation is impossible.
+\paragraph{Attainment.}
+Take $q=q_j$, $b_0=(\pi-q)_+$. Then $2b_0\le\min(\alpha,1-q)$ since $q\ge\pi-\alpha/2$ and $\pi+\alpha/2\le1$. Abstain on unused mass. The conditional allowance $(\alpha-2b_0)/q$ is nonnegative and below one. For $q\ge\pi$ this follows from $\alpha<\pi$, and otherwise $\alpha-2\pi+2q<q$. Upon purchase call beyond symmetric thresholds
+$k=\Delta+R_j+L-2L(\alpha-2b_0)/q$.
+Here $k>L$, so a single uniform interval cannot trigger both tails with positive mass. On a tie the largest purchased call probability is $(\alpha-2b_0)/q$. The wrong tail elsewhere is no larger. At a separated winner correct probability is at least
+$b_0+\min(q,\alpha-2b_0+qv_j)\ge\pi$.
+This proves optimality. With cap below price, power is $\alpha/2$. With cap at least price and $\Delta>2L\alpha$, buying surely and using $b_0=0$ achieves $\min(1,\alpha+v_j)$, also an upper bound by the same pair (for $v_j=0$ and $g<2R_j$ this last attainment need not hold, so we restrict the hard-cap equality to $g\ge2R_j$).
+
+\section{Transitions and limits}
+On the common feasible unsaturated region price at equal $p$ is strictly increasing in radius. Thus the two crossings above transfer exactly. Take $p=1$, $a=.5$, $Z=.04$, $\epsilon=s=.001$, $B=.006$, $h=1$, $L=.2$, $\Delta=.10$, $\pi=.80$, $\alpha=.05$, $g=.40$. Both radii lie in $[.002,.047]$, giving $v\ge.765$ and $q<1$. For $c=1$ crossings solve $.04u^2-.041u+.005=0$. With $g=.50$ all $v=1$ and both optimal prices are $.775$ everywhere despite unchanged deterministic crossings. Even at fixed $g=.40$, reducing $L$ to $.15$ has the same effect without changing the deterministic preference. With the initial $L,g$, a price ratio $p_E/p_C>1/.775$ eliminates early preference. A positive price ratio indexed by the publicly known upper bound $u$ oscillating around $q_C/q_E$ can create arbitrarily many changes. These comparisons concern a single irrevocable purchase. Replays of identical records add nothing. Fresh independent deployments can improve risk and require a new converse.
+
+For free access to the true rate the package can be selected conditionally. If a diagnostic costs $f$ upfront, a sufficient condition for a net worst-case saving relative to a fixed package under rate uncertainty is $f+\sup_r\min_j p_jq_j(r)<\min_j p_jq_j([cu,u])$. Both menus here exclude random mixing between package types before observation. Estimating a noisy rate requires including misclassification. A shift error bounded by $\delta$ increases either tail by at most $\delta/(2L)$ by translation variation. More generally a uniform total variation perturbation $\rho$ of each law brackets optimal price between the original prices at $(\alpha+\rho,\pi-\rho)$ and $(\alpha-\rho,\pi+\rho)$ since purchase probability is parameter independent. Strict signs persist when these brackets separate. Random exchange with specified mixing laws need not attain the extreme pair. Robustness to all point masses restores the pathwise model. Known additive forcing can be subtracted when its response is known. Unknown flux, horizontal transport, drift or entrainment require recomputing fibres. The theorem still applies to compact translation-invariant shifts with reflection symmetry and an unaffected auxiliary. Gaussian measurement errors overlapping the auxiliary break the interval proof. A smaller variance alone gives no general comparison. A parameter-independent garbling can be simulated after purchase at equal price, giving weak dominance for every risk target. The fibre argument proves no such universal ordering.
+\paragraph{A priced diagnostic on the same parameter set.}
+For the unit-price illustration restrict the unknown rate to $[.28,.70]$ for both designs. Without the diagnostic the best single package has $q=.8343634\ldots$ (early). A diagnostic bought before deployment reveals the rate exactly, at sunk price $f$ on every path. With that information the known-rate early radius is $.007+.004r/(1-r)$ on this interval and the calibration radius is $.002+.04r$. Both increase. Even if one package is selected conditionally on the revealed rate, the worst price is attained at $.70$ and equals $f+.8166969\ldots$. We restrict the package type at each revealed rate to a deterministic choice, retaining randomized skipping. Therefore the maximum net benefit of an optional diagnostic purchased deterministically up front is $(.01766649\ldots-f)_+$. This example assigns no field value to $f$. If incorrectly using the narrower known-rate radius throughout, the proof need no longer protect the operating point.
+
+\paragraph{Scope of the hard-cap calculation.}
+For $g<2R$ take $Z=\epsilon=0,h=1,s=B\ge\Delta+g$. The states $\theta=0,\pm(\Delta+g)$ with $b=-\theta,e_C=-b$ all give $(D,C)=(U,0)$. The tie limits the smaller winner power to $\alpha/2$, attained by random guesses. Thus $\alpha+v$ need not be attainable in this region.
+\begingroup\setmainfont{DejaVu Sans}\small\sloppy
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\input{technical}
+\endgroup\end{document}

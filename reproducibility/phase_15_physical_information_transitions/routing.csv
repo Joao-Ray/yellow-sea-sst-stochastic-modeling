@@ -1,0 +1,13 @@
+power,policy,exact,cost
+4/5,deterministic_full,11/5,2.2
+4/5,one_order_stop,341/200,1.705
+4/5,random_full,341/200,1.705
+4/5,random_stop,5/4,1.25
+4/5,adaptive,93/100,0.93
+4/5,oracle,31/40,0.775
+19/20,deterministic_full,11/5,2.2
+19/20,one_order_stop,407/200,2.035
+19/20,random_full,407/200,2.035
+19/20,random_stop,31/20,1.55
+19/20,adaptive,111/100,1.11
+19/20,oracle,37/40,0.925

@@ -1,0 +1,165 @@
+Phase11 (57, np.float64(17.416557089076896)) 43.54139272269224
+thickness 0.5917516821839952 0.900680342955755 [0.15574636049465485, 0.8025869728387505]
+exchange 0.6666645696760303 0.8333319353249178 [0.18892266251075965, 0.8025869728387502]
+pulse 0.7037021278872526 1.0833323787421718 [0.1634721359888846, 0.8289196859128466]
+response 0.7037021278872526 0.8833323787421719 [0.23432315479475369, 0.8170116441860239]
+residual 0.7037021278872526 0.8833323787421719 [0.23432315479475369, 0.8170116441860239]
+failure 0.9999940391390134 -0.5 []
+                   first       last        min  size
+month   lon                                         
+2024-02 122.0   6.365032   9.395154   6.362102    18
+        123.5  11.486282  11.571978  11.481887    20
+2024-08 122.0  29.007813  11.610065  11.610065    18
+        123.5  28.466536  11.686239  11.686239    20
+         PRES    TEMP       PSAL
+0    8.000000  27.032  31.006001
+34  66.800003  19.316  31.582001
+planning 0.05 198 3 0.8616335720370834
+planning 0.8 134 118 0.8164049018538878
+210 pair checks passed
+Nature Figure Static Preflight
+source: figures.py
+backend: python
+
+[PASS] SOURCE-SYNTAX: Python source parses successfully
+[PASS] FONT-FAMILY: A publication-safe sans-serif family is configured
+  - Liberation Sans
+[PASS] FONT-SIZE: All detected text sizes are at least 5 pt (minimum 7 pt)
+[PASS] FONT-GLYPH-FLOOR: No mathtext superscript/subscript expression detected
+[PASS] LEGEND-LABEL-CASE: Detected literal legend labels start with display-style capitalization
+[PASS] COLOR-MAP: No rainbow/jet/hsv color mapping detected
+[PASS] EDITABLE-TEXT: SVG and PDF editable-text settings are configured
+[PASS] EXPORT-VECTOR: Both SVG and PDF exports are present
+[PASS] EXPORT-RASTER: TIFF raster export is present
+[PASS] RASTER-DPI: A raster export of at least 600 dpi is configured
+  - 600
+[PASS] FINAL-WIDTH: Detected width 179.1 mm matches a common journal column width
+[PASS] DATA-SAMPLING: No high-confidence row-sampling operation detected
+[PASS] DATA-EXCLUSION: No high-confidence missing-data exclusion detected
+[PASS] DEMO-DATA: No obvious simulated-data generator detected
+[PASS] LOG-GUARD: No logarithmic transform or axis detected
+[PASS] INTERP-MONOTONIC: No NumPy interpolation requiring an increasing x-grid detected
+[PASS] UNCERTAINTY-ENCODING: No stochastic aggregate requiring a variability audit was inferred
+[PASS] ROTATION-ANCHOR: No rotated Matplotlib text detected
+[PASS] ANNOTATION-WORKAROUND: No high-risk hard-coded label height or opaque white text mask detected
+[PASS] PANEL-ALIGNMENT-GATE: Render-time panel-alignment gate is wired into the plotting source
+  - require_matplotlib_panel_alignment(
+[PASS] BACKEND-EXCLUSIVE: No obvious cross-backend plotting reference found for python
+
+summary: 21 pass, 0 warn, 0 fail
+verdict: READY FOR VISUAL QA
+note: static preflight does not validate statistics, source-data truth, or rendered appearance
+Nature Figure PDF Text Audit
+pdf: fig/F1.pdf
+minimum required: 5 pt
+minimum found: 7 pt
+text runs: 8
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: fig/F1.pdf
+pages: 1
+visible text boxes: 37
+stroke paths: 39
+
+
+summary: 0 fail, 0 warn, 2 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+Nature Figure PDF Text Audit
+pdf: fig/F2.pdf
+minimum required: 5 pt
+minimum found: 7 pt
+text runs: 8
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: fig/F2.pdf
+pages: 1
+visible text boxes: 36
+stroke paths: 37
+
+
+summary: 0 fail, 0 warn, 4 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+Nature Figure PDF Text Audit
+pdf: fig/F3.pdf
+minimum required: 5 pt
+minimum found: 7 pt
+text runs: 8
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: fig/F3.pdf
+pages: 1
+visible text boxes: 36
+stroke paths: 36
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+Nature Figure PDF Text Audit
+pdf: fig/F4.pdf
+minimum required: 5 pt
+minimum found: 7 pt
+text runs: 8
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: fig/F4.pdf
+pages: 1
+visible text boxes: 40
+stroke paths: 44
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+Nature Figure PDF Text Audit
+pdf: fig/F5.pdf
+minimum required: 5 pt
+minimum found: 8 pt
+text runs: 7
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: fig/F5.pdf
+pages: 1
+visible text boxes: 27
+stroke paths: 21
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review
+Nature Figure PDF Text Audit
+pdf: fig/F6.pdf
+minimum required: 5 pt
+minimum found: 7 pt
+text runs: 8
+below minimum: 0
+spacing issues: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)
+Nature Figure Rendered Collision Audit
+pdf: fig/F6.pdf
+pages: 1
+visible text boxes: 31
+stroke paths: 108
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review

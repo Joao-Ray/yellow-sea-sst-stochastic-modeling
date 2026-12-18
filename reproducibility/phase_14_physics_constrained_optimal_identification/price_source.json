@@ -1,0 +1,13 @@
+{
+  "url": "https://www.onsetcomp.com/products/data-loggers/utbi-001",
+  "sha256": "3b0083f8049679c8585f634a93c0dbc35d2f153825da41bd3ba7a42cfdc49398",
+  "sku": "UTBI-001",
+  "price": {
+    "without_tax": {
+      "formatted": "$215.00",
+      "value": 215,
+      "currency": "USD"
+    },
+    "tax_label": "Tax"
+  }
+}

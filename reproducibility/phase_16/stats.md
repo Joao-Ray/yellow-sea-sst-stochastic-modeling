@@ -1,0 +1,5 @@
+# Internal simulated statistical review · exploratory freeze
+
+**Major revision.** The 2019–2024 freeze defines geography and a direction-change question. It leaves the stratification cutoff, eligible forecast pairs, action prices and tie handling underspecified for a confirmatory test. Lock them on disjoint development data. Specify how the Gaussian benchmark’s uniform error and separated power constraints will be assessed in the field. A pooled success fraction cannot establish either guarantee.
+
+Require simultaneous uncertainty intervals on both signed cost contrasts, lying strictly on opposite sides of zero, after checking feasibility of both policies. Include abstentions in denominators and report missing verification separately with best and worst case bounds. Control multiplicity across regions and policy comparisons. For repeated platforms crossing events, tabulate independent platform and event counts and use crossed clustering only with adequate replication. One float permits descriptive trajectories, not population inference. Missing eligible pairs imply undefined validation success.

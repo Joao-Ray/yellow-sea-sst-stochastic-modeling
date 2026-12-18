@@ -1,0 +1,74 @@
+frontier
+shortfall    0.000004
+gap          0.000004
+dtype: float64
+  B   h  rho   s  joint_price  ordinary  calibration   joint    total       z     beta  shortfall  gap
+0.2 0.5  0.0 1.0          1.0   0.00000      0.00000 3.84073  3.84073 0.46544  0.20000        0.0 -0.0
+0.2 0.5  0.0 1.0          2.0   0.59931      0.00000 3.52035  7.64000 0.49996  0.20000        0.0  0.0
+0.2 0.5  0.0 1.0          2.5   2.79680      1.56903 1.96718  9.28380 0.55057  0.19791        0.0  0.0
+0.2 0.5  0.0 1.0          3.0   4.27368      2.55392 1.06621 10.02624 0.58584  0.05685        0.0  0.0
+0.2 0.5  0.0 1.0          4.0   5.87659      4.37341 0.00000 10.25000 0.60012  0.00000        0.0  0.0
+0.2 0.5  0.0 1.0          8.0   5.87330      4.37670 0.00000 10.25000 0.60074 -0.00000       -0.0 -0.0
+0.2 0.5  0.0 inf          1.0   0.00000      0.00000 4.00000  4.00000 0.50000  0.00000        0.0 -0.0
+0.2 0.5  0.0 inf          2.0   0.00000      0.00000 4.00000  8.00000 0.50000  0.00000        0.0  0.0
+0.2 0.5  0.0 inf          2.5   0.81493      0.00000 3.63362  9.89898 0.55042  0.00000        0.0  0.0
+0.2 0.5  0.0 inf          3.0   1.41472      0.00000 3.41404 11.65685 0.58582  0.00000        0.0 -0.0
+0.2 0.5  0.0 inf          4.0   6.24893      6.25107 0.00000 12.50000 0.59993 -0.00000        0.0  0.0
+0.2 0.5  0.0 inf          8.0   6.24893      6.25107 0.00000 12.50000 0.59993 -0.00000        0.0  0.0
+decision
+rule     Bayes        DP     Fixed  ...    Margin    Random     c-opt
+goal                                ...                              
+0.05  0.079902  0.079902  0.079902  ...  0.105012  0.079902  0.079902
+0.08  0.258701  0.255699  0.255699  ...  0.284446  0.255699  0.258701
+0.10  0.407122  0.396530  0.396530  ...  0.412842  0.399550  0.407122
+0.11  0.481333  0.466946  0.466946  ...  0.477040  0.473761  0.481333
+0.12  0.555544  0.537361  0.537361  ...  0.541238  0.547972  0.555544
+0.13       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.14       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.15       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.16       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.17       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.18       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.19       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.20       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.30       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.40       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.50       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.60       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.70       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.80       NaN       NaN       NaN  ...       NaN       NaN       NaN
+
+[19 rows x 8 columns]
+test14
+210 pair checks passed
+transitions
+Known rate roots [0.1414794480086042, 0.8835205519913958]
+bounds
+One-sided upper in billionths at theta=i/40 {-3: 11467335, -2: 13622693, 0: 19155899, 2: 26776864, 3: 31573033, 4: 37152092}
+Tie upper, miss upper including wrong crossing in billionths, cost upper in half-billionths 48619427 48735430 60688690360
+check_bounds
+Floating comparison only [0.01136314 0.01351789 0.01904998 0.02667016 0.0314663  0.03704515] 0.951393375967774 30.3433193281278
+refine
+(48994346, 10, 0) 46278402 29.6089066175
+study
+13 7.715999603271484 5
+regional
+                      day   cells         D    radius   nominal    stable
+area                                                                     
+Kuroshio Extension  202.0  2080.0  0.277925  0.146504  0.963526  0.911854
+North Sea           202.0    64.0  0.595073  0.100285  0.848024  0.808511
+Yellow–Bohai        202.0   658.0  4.578081  0.204622  0.987842  0.972644
+GLORYS archived shelf median MLD 10.528886
+note: Running TeX ...
+warning: MANUSCRIPT.tex:27: Overfull \hbox (5.72545pt too wide) in paragraph at lines 25--27
+note: Rerunning TeX because "MANUSCRIPT.aux" changed ...
+warning: MANUSCRIPT.tex:27: Overfull \hbox (5.72545pt too wide) in paragraph at lines 25--27
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `MANUSCRIPT.pdf` (86.978515625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+note: Running TeX ...
+note: Rerunning TeX because "MATHEMATICAL_SUPPLEMENT.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `MATHEMATICAL_SUPPLEMENT.pdf` (37.7958984375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)

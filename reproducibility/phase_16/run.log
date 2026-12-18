@@ -1,0 +1,61 @@
+One-sided upper in billionths at theta=i/40 {-3: 11467335, -2: 13622693, 0: 19155899, 2: 26776864, 3: 31573033, 4: 37152092}
+Tie upper, miss upper including wrong crossing in billionths, cost upper in half-billionths 48619427 48735430 60688690360
+Floating comparison only [0.01136314 0.01351789 0.01904998 0.02667016 0.0314663  0.03704515] 0.951393375967774 30.3433193281278
+Phase11 (57, np.float64(17.416557089076896)) 43.54139272269224
+thickness 0.5917516821839952 0.900680342955755 [0.15574636049465485, 0.8025869728387505]
+exchange 0.6666645696760303 0.8333319353249178 [0.18892266251075965, 0.8025869728387502]
+pulse 0.7037021278872526 1.0833323787421718 [0.1634721359888846, 0.8289196859128466]
+response 0.7037021278872526 0.8833323787421719 [0.23432315479475369, 0.8170116441860239]
+residual 0.7037021278872526 0.8833323787421719 [0.23432315479475369, 0.8170116441860239]
+failure 0.9999940391390134 -0.5 []
+Traceback (most recent call last):
+  File "/Users/jr/Documents/Codex/2026-12-18/nature-nature-geoscience-nature-communications-annals/work/check14/verify.py", line 1, in <module>
+    from run import gain,np
+  File "/Users/jr/Documents/Codex/2026-12-18/nature-nature-geoscience-nature-communications-annals/work/check14/run.py", line 42, in <module>
+    f=src('phase_07*/source_data/glorys_teos10_section.csv')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jr/Documents/Codex/2026-12-18/nature-nature-geoscience-nature-communications-annals/work/check14/run.py", line 8, in src
+    def src(pattern):return next(Path('..').glob(pattern))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+210 pair checks passed
+rule     Bayes        DP     Fixed  ...    Margin    Random     c-opt
+goal                                ...                              
+0.05  0.079902  0.079902  0.079902  ...  0.105012  0.079902  0.079902
+0.08  0.258701  0.255699  0.255699  ...  0.284446  0.255699  0.258701
+0.10  0.407122  0.396530  0.396530  ...  0.412842  0.399550  0.407122
+0.11  0.481333  0.466946  0.466946  ...  0.477040  0.473761  0.481333
+0.12  0.555544  0.537361  0.537361  ...  0.541238  0.547972  0.555544
+0.13       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.14       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.15       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.16       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.17       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.18       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.19       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.20       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.30       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.40       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.50       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.60       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.70       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.80       NaN       NaN       NaN  ...       NaN       NaN       NaN
+
+[19 rows x 8 columns]
+shortfall    0.000004
+gap          0.000004
+dtype: float64
+  B   h  rho   s  joint_price  ordinary  calibration   joint    total       z     beta  shortfall  gap
+0.2 0.5  0.0 1.0          1.0   0.00000      0.00000 3.84073  3.84073 0.46544  0.20000        0.0 -0.0
+0.2 0.5  0.0 1.0          2.0   0.59931      0.00000 3.52035  7.64000 0.49996  0.20000        0.0  0.0
+0.2 0.5  0.0 1.0          2.5   2.79680      1.56903 1.96718  9.28380 0.55057  0.19791        0.0  0.0
+0.2 0.5  0.0 1.0          3.0   4.27368      2.55392 1.06621 10.02624 0.58584  0.05685        0.0  0.0
+0.2 0.5  0.0 1.0          4.0   5.87659      4.37341 0.00000 10.25000 0.60012  0.00000        0.0  0.0
+0.2 0.5  0.0 1.0          8.0   5.87330      4.37670 0.00000 10.25000 0.60074 -0.00000       -0.0 -0.0
+0.2 0.5  0.0 inf          1.0   0.00000      0.00000 4.00000  4.00000 0.50000  0.00000        0.0 -0.0
+0.2 0.5  0.0 inf          2.0   0.00000      0.00000 4.00000  8.00000 0.50000  0.00000        0.0  0.0
+0.2 0.5  0.0 inf          2.5   0.81493      0.00000 3.63362  9.89898 0.55042  0.00000        0.0  0.0
+0.2 0.5  0.0 inf          3.0   1.41472      0.00000 3.41404 11.65685 0.58582  0.00000        0.0 -0.0
+0.2 0.5  0.0 inf          4.0   6.24893      6.25107 0.00000 12.50000 0.59993 -0.00000        0.0  0.0
+0.2 0.5  0.0 inf          8.0   6.24893      6.25107 0.00000 12.50000 0.59993 -0.00000        0.0  0.0
+(48994346, 10, 0) 46278402 29.6089066175

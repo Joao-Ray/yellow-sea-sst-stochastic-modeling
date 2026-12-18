@@ -1,0 +1,8 @@
+# Testable heat budget
+Use a slab of thickness h above H−h. For heat flux Q into the slab, density ρ, heat capacity C and positive downward contrast Δ=T_s−T_d, define
+R=Q/(ρC)−h(∂t T_s+u_s·∇T_s)−w_e Δ.
+The model is R=k Δ+η (K m/s). Positive entrainment w_e includes interface motion relative to water. The lower layer receives +kΔ, with its own transport, bottom flux and moving-boundary mass balance. Use a conservative moving-volume discretization to avoid counting entrainment twice. Salinity needs a separate freshwater and salt budget. Density gradients constrain stratification, tidal shear and dissipation measurements would constrain mixing. Cold bottom water may also be advected. Season and cold-pool membership need external definitions.
+
+If joint residual and discrepancy bounds imply kΔ in [l,r] and Δ in [a,b] with a>0, the outer interval is [max(0,l/b),r/a] for r≥0. Negative r falsifies that combination. When contrast can vanish and zero residual is feasible, no finite upper bound follows from this rectangular set. Without flux or transport bounds any k can be offset by η. In the unforced fixed-depth limit u=exp(−∫k(1/h+1/(H−h))dt). A varying h alone changes retention. No inversion from casts.
+
+Observed quantities are pressure, temperature, salinity and their accepted-level contrasts. GLORYS archived shelf median mlotst 10.529 m is a model diagnostic. Its uo, vo and 40.344 m fields do not close the budget. No matched ERA5 heat flux, tides, dissipation or independent interface velocities were established. No numerical k interval is warranted. For uncertainty, propagate a joint space-time covariance through the budget and bound residual advection using independently sampled gradients before labeling regimes.

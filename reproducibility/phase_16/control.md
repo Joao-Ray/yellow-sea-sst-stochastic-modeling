@@ -1,0 +1,5 @@
+# Simulated control and information theory review
+
+The Gaussian conditional innovation calculation supports the mixture lower bound for known common covariance and world-independent feasible actions. Use a supremum over countably many edges. Maximizing an edge rate ignores the price of reaching that edge, so tightness needs a separate argument. The closed tie benchmark needs a declaration event controlled under a tie alternative, beyond the supplement's opposite-sign case.
+
+At first inspection refine.py compared scores with 2.90 in decide while the certificate used 2.82. This blocks attributing the improved cost to that implementation until corrected. Test three ordinary observations of 2.77, which should stop immediately under the revised rule. The revised wrong-crossing contribution is bounded by exp(-3.4 × 2.82) < 0.0001. The shared-offset rectangular cover is valid by monotonicity in both signed truth and signed offset, using reflection for negative truth. No conclusion about optimal action routing follows from improving a fixed-order stopping rule.

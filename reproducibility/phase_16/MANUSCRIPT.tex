@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\title{Shared instrument bias narrows a sequential cost bound for forecast ranking}
+\author{Phase 16 research note}
+\date{}
+\begin{document}\maketitle
+\sloppy
+\begin{abstract}
+An unknown common offset limits how accurately two forecasts can be ranked. The same offset constrains the two ways of making a false declaration. Retaining that constraint in a Gaussian stopping calculation lowers a certified upper bound on expected cost from 30.3444 (rounded up) to 29.609 at unchanged risk and power requirements. A separate test on one Yellow Sea float rejects a fixed thermal contrast cap for five of thirteen profiles. The profiles cannot determine exchange rates or verify a change in optimal sampling.
+\end{abstract}
+\section*{Which uncertainty matters?}
+An early deep reading can constrain an evolving temperature contrast. A simultaneous reference can instead remove a common offset. These actions compete only if they can be purchased under the same rules. We therefore ask first what a common offset implies within a fixed repeatable experiment, then whether a thermal restriction used in a different design survives a field check.
+\section*{One bias constrains both errors}
+Within the closed tie band either sign is an error. An offset favouring a positive declaration suppresses the negative one. Bounding both risks over small common rectangles permits an earlier stop. The resulting ratio to the inherited lower bound is below 1.246. This tightening concerns the guarantee. It does not measure savings at sea.
+\begin{center}\includegraphics[width=\linewidth]{Fig5.pdf}\end{center}
+\newpage
+\section*{A field constraint fails on one trajectory}
+\includegraphics[width=\linewidth]{Fig2.pdf}
+The shallowest and deepest accepted temperatures differed by at least 7.71 degrees Celsius. Integrating between sampled levels gives a stronger test than comparing endpoints. Only five casts ruled out a contrast of 4.5 degrees or less for every internal split. The others illustrate why a large endpoint difference cannot alone exclude a two-layer mean constraint.
+\section*{Methods and limitations}
+We used archived delayed-mode KMA float 6990659, restricting the inherited context selection to 2024 and requiring flag 1 jointly for adjusted pressure, temperature and salinity. Two of fifteen casts lacked adequate support. The split test integrates a piecewise linear temperature curve in pressure and checks the signed quadratic inequalities on each segment. It assumes exact reported values. We did not extrapolate above or below the sampled interval. Data provenance is in DATA\_MANIFEST.csv (Argo DOI 10.17882/42182).
+\par The supplement specifies the policy and mathematical comparisons. We simulated 50,000 trajectories per scenario and endpoint. A persistent component in paired differences raised estimated tie error from 4.35 to 45.11 percent even though each difference retained its marginal variance. Calibrating the temporal covariance is a prerequisite for interpreting a field cost comparison. Independent forecast matchups and concurrent heat budgets remain missing.
+\clearpage
+\section*{Ranking stability in an analysis product}
+\includegraphics[width=\linewidth]{Fig6.pdf}
+For days 38 through 366 of 2024 we compared persistence at lag 30 with twice lag 30 minus lag 37 using final daily NOAA OISST v2.1 (DOI 10.25921/RE9P-PT57). For forecasts $A,B$ we averaged $(A-Y)^2-(B-Y)^2$ over available grid cells. Holding the forecasts fixed, independent bounded perturbations of verification of magnitude 0.1 degrees shift the mean by at most $0.2$ times mean $|B-A|$. Alignment with each coefficient attains this radius. Count a stable day only when this interval excludes the entire shaded tie band.
+\par The three archives cover different fractions of the regional boxes. A spatial mean over 64 North Sea cells and one over 2,080 Kuroshio cells need not have comparable variability. These frequencies describe archived products. Neither real-time availability nor independent validation follows from them.
+\end{document}

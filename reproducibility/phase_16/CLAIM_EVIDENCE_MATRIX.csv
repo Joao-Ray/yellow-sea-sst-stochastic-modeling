@@ -1,0 +1,9 @@
+claim,evidence,status,limitation
+shared offset bound,refine.py and replay.log,conditional proof,Gaussian only
+original bounds,bounds.py and bounds.md,reproduced,continuous benchmark
+contrast cap,profiles.csv,5 exclusions among 13,one float and interpolated pressure
+regional robustness,regional.csv,descriptive,final OISST
+error inflation,stress.csv,simulated,selected endpoints
+routing,frontier.csv,numerical LP,finite prior
+exchange inversion,PHYSICAL_MECHANISM_REPORT.md,not identified,missing budget
+independent transition,PROTOCOL.md,pending,2027

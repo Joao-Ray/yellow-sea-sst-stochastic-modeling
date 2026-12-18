@@ -1,0 +1,52 @@
+note: using only cached resource files
+note: Running TeX ...
+error: MANUSCRIPT.tex:6: Font TU/lmr/m/n/17.28=[lmroman17-regular]:mapping=tex-text; at 17.28pt not loadable: Metric (TFM) file or installed font not found
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(MANUSCRIPT.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(size11.clo)) (graphicx.sty (keyval.sty) (graphics.sty (trig.sty) (graphics.cfg
+) (xetex.def))) (l3backend-xetex.def)
+No file MANUSCRIPT.aux.
+(ts1cmr.fd)
+! Font TU/lmr/m/n/17.28=[lmroman17-regular]:mapping=tex-text; at 17.28pt not lo
+adable: Metric (TFM) file or installed font not found.
+<to be read again> 
+                   relax 
+l.6 \begin{document}\maketitle
+                              
+No pages of output.
+Transcript written on MANUSCRIPT.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+note: using only cached resource files
+note: Running TeX ...
+error: MATHEMATICAL_SUPPLEMENT.tex:4: Font TU/lmr/m/n/14.4=[lmroman12-regular]:mapping=tex-text; at 14.4pt not loadable: Metric (TFM) file or installed font not found
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(MATHEMATICAL_SUPPLEMENT.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(size11.clo)) (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (l3backend-xetex.def)
+No file MATHEMATICAL_SUPPLEMENT.aux.
+(ts1cmr.fd)
+! Font TU/lmr/m/n/14.4=[lmroman12-regular]:mapping=tex-text; at 14.4pt not load
+able: Metric (TFM) file or installed font not found.
+<to be read again> 
+                   relax 
+l.4 \section*{Phase 16 / Mathematical supplement}
+                                                 
+No pages of output.
+Transcript written on MATHEMATICAL_SUPPLEMENT.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified

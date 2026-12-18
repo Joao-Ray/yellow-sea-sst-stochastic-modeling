@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx}
+\begin{document}\sloppy
+\section*{When does persistence exhaust information?}
+Phase 17 research note and proof supplement, 18 December 2026
+\paragraph{Finding.}
+A high lag-one correlation cannot distinguish a finite information ceiling from arbitrarily large eventual information. A single mooring record also cannot identify the variance of a random intercept by its centred autocorrelation. We quantify these limitations and derive a sampling switch in a restricted sequential model.
+\paragraph{Observations.}
+We matched 2024 NOAA NDBC station 46026 water temperatures to daily NOAA OISST via NOAA PSL. We averaged valid readings within hour, then hours equally within UTC dates with at least 18 hours. Four nearby grid centres share the same buoy. Of 366 dates, 337 qualify. For analysis minus mooring, the 333 adjacent pairs yield correlations 0.787--0.795. At seven days, 320 pairs yield 0.107--0.275. Monthly centring reduces adjacent correlations to 0.665--0.723. Circular resampling of paired day indices in blocks of 14, 28 and 56 days (2,000 replicates each) gives a minimum lower 2.5 percentile of 0.349 for the lag-one minus lag-seven contrast across these settings. This is a sensitivity summary, with no simultaneous coverage claim. Seasonality and missingness complicate stationary inference.
+\par These differences include analysis smoothing, location and time mismatch, and ocean variability. The station may contribute to the product. There is no verified independence, calibration error decomposition or platform replication. The grid choice uses a nominal station location, not historical GPS fixes. In particular none of the following variance fractions are estimates of instrument variance.
+\paragraph{A fundamental ambiguity.}
+Write $Y_i=\theta+B+E_i$, $B\sim N(0,t)$ independent of a stationary Gaussian AR(1) sequence of variance $1-t$ and correlation parameter $0\le f<1$, $0\le t<1$. For a fixed platform, applying the demeaning projection annihilates $B$ identically. Sample correlations are also invariant to scaling the remainder. Consequently their joint law is independent of $t$ for fixed $f$. Even knowing the ensemble lag-one correlation $r$ leaves $0\le t\le r$ with $f=(r-t)/(1-t)$. Distinct independent deployments or calibrated priors are needed.
+\clearpage
+\noindent\includegraphics[width=\linewidth]{Persistence.pdf}
+\par A is historical. B--D are mathematical sensitivity calculations. D shades the region above the critical value, with equality discussed below. The illustrative 0.79 in B is an ensemble constraint, not a fitted floor. C and D use independent fresh residuals conditional on a common offset.
+\paragraph{Theorem 1. Precision and saturation.}
+For $n\ge1$ consecutive readings, define $q_n=1+(n-1)(1-f)/(1+f)$. Precision for a constant mean is
+\[
+ J_n=\frac{q_n}{1-t+tq_n},\qquad J_0=0.
+\]
+Indeed whitening with the first reading and subsequent AR innovations gives precision $q_n/(1-t)$ conditional on the intercept. Gaussian integration adds $t$ to the variance of the sufficient mean. Equivalently apply the rank-one inverse formula. Thus $J_n$ grows linearly for $t=0$ and tends to $1/t$ otherwise. For $n\ge1$ its next increment is
+\[
+ \frac{(1-t)(q_{n+1}-q_n)}
+ {(1-t+tq_n)(1-t+tq_{n+1})}.
+\]
+In particular the increments are nonincreasing including the first. A bounded unknown fixed bias is a different nuisance. With $|B|\le b$, gaps at most $2b$ can be exactly masked.
+\clearpage
+\paragraph{Theorem 2. Sequential cost sandwich.}
+Test two simple means separated by $g>0$ with both correct probabilities at least .95 and both errors at most .05. Abstention counts against correct probability. A finite number of independent streams follow Theorem 1 with known parameters. An action advances the chosen stream by one sample (no free time evolution), price $c_j>0$. Let $V$ minimize worst expected cost over almost surely finite randomized tests. For $K=.9\log 19$ and $T=4\Phi^{-1}(.95)^2$,
+\[
+\begin{split}
+V&\ge\inf_{x_j\ge0}\{\textstyle\sum c_jx_j:g^2\sum J_j(x_j)\ge2K\},\\
+V&\le\inf_{n_j\in\mathbb N}\{\textstyle\sum c_jn_j:g^2\sum J_j(n_j)\ge T\}.
+\end{split}
+\]
+Include zero counts. Use piecewise linear interpolation below. Gaussian regression on the chosen stream gives conditional log likelihood increments of conditional mean $g^2\Delta J/2$ under the numerator law. This follows by the Schur complement decomposition of mean precision. Policy probabilities cancel at identical histories. Apply the chain rule through a bounded time, then data processing to the event of a correct declaration by that time. Lower semicontinuity and monotone convergence give $K\le g^2\sum E J_j(N_j)/2$. Concavity gives the lower program. The upper design tests the pooled precision-weighted mean at the midpoint, giving error $\Phi(-g\sqrt{\sum J_j}/2)$ in either world. Empty infima are infinite.
+\par A stronger infeasibility test observes all streams forever for free. The sufficient limiting Gaussian has precision $\sum J_j(\infty)$ (for positive floors the infinite sample recovers each shifted mean). If $g^2\sum J_j(\infty)<T$, even the equal-prior Bayes test fails. At equality with all floors positive, the unique infinite-data midpoint decision cannot agree almost surely with a finite stopping decision. At each finite history both sides of the limiting midpoint have positive conditional probability. Randomization cannot remove that uncertainty. Thus repeat-only unit variance, gap one, is infeasible for $t\ge 1/T\approx0.092403$. No such threshold follows from the measured daily ACF.
+\clearpage
+\paragraph{Theorem 3. An optimal action order.}
+For equal prices take the largest available next precision increment at every purchase. This order supports a policy as good as any feasible sequential policy at the same stopping costs. Gaussian conditional innovations standardized and rescaled yield independent increments with law $N(\theta d,d)$ for information increment $d$. The transform subtracts the regression on earlier values, with all coefficients known independently of the mean. Thus a stream of acquisitions is an experiment observing Brownian motion of drift $\theta$ at cumulative precision times.
+\par Since each stream has decreasing increments, greedy merges the sorted lists and dominates every other schedule's cumulative time at each purchase count. After each greedy purchase simulate the competing policy's next observation at its requested cumulative time, conditionally interpolating within the available Brownian path using independent bridge randomness. Given the endpoints the bridge law is drift independent. Keep all previously sampled points and simulate the competitor using only its own past and private seed. Induction gives exactly the competitor's transcript law under either mean and the same number of purchases. This establishes order dominance, without solving the optimal stopping boundaries. Unequal prices invalidate this pathwise budget argument.
+\par For a unit-variance stream with $t=.2,f=0$ and an independent fresh reference of variance four, the fifth repeat increment is .27778 and the sixth .22222. The reference contributes .25, so after five readings the optimal order switches permanently if still continuing. With $t=f=0$ it never switches. With positive $f$ and zero floor, the post-first rate is constant and can itself be inferior to the reference. A switch alone does not prove saturation.
+\paragraph{Numerical example.}
+With gap one, unit prices and the two specified streams, five repeats provide precision $25/9$. The Jensen lower program needs $5+4(2K-25/9)$ purchases in expectation, about 15.09. The fixed upper design needs five plus 33 reference readings. Repeats alone cannot succeed. This binary experiment is distinct from the benchmark on the next page.
+\clearpage
+\section*{Separate audit of the original Gaussian benchmark}
+Retain Phase 16's closed tie $[-.1,.1]$, separation $|\theta|\ge1.1$, offset $b\in[0,.2]$, common normal variance .25 and fresh unit noises. The ordinary average $Y$ of three has mean $\theta+b$ and variance $7/12$. Each simultaneous difference $X$ is independent $N(\theta,2)$. The calibration option remains available to competitors. The inherited hidden-shift converse in bounds.md gives $V>23.7715$. It uses the shifted latent normal once and bounds each subsequent conditional divergence by price times the maximum conditional rate. It does not posit independent ordinary readings.
+\par Start scores $(48/35)(Y-.7)$ and $(48/35)(-Y-.5)$ and add $(\pm X-.6)/2$. Stop on either score reaching 2.74, checking immediately and through 30 pairs. Otherwise abstain. Maximum cost is 78. For nonnegative tie truth (use reflection for the rest), put $d=.2-b$. With $M=400$, cover $M\theta\in[i-1,i]$, $Md\in[5j,5j+5]$, $1\le i\le40$, $0\le j<16$. The positive crossing bound uses $(i,5j)$ and the negative bound $(1-i,75-5j)$ in these scaled coordinates. This follows by common-noise monotonicity of the initial mean $(48/35)(\theta+.2-d-.7)$ and later increments. Outside the tie the wrong sign is dominated by the zero-truth adverse offset. For separated truths use $\theta=1.1,b=0$ after reflection for correct crossing. Exponentiating the wrong score times 3.4 gives crossing probability at most $\exp(-9.316)<10^{-4}$ by the Gaussian moment bound.
+\par The backward recursion lower bounds null survival after rounding increments upward and clamping below $-10$. It lower bounds correct hits after rounding downward and killing paths below $-10$. For each live site it convolves lower bin masses with previous lower continuation values, adding lower-tail reset mass times the first value for null, or upper hit mass for power. Integer division rounds downward. The original CDF proof applies at rational grid points. Products sum to at most $10^{18}$ because the bin and tail lower masses are disjoint subprobabilities. With $h_k$ lower hits after $k$ pairs, cost is bounded by $3+2.5\sum_{k=0}^{29}(1-h_k)$. The resulting bounds are .049992472 error, .950154210 power and 28.3384752025 cost. The ratio is below 1.193. This certificate has very little slack and does not extend to misspecified covariance.
+\end{document}

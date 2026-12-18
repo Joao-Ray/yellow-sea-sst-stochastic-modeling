@@ -1,0 +1,4 @@
+file,url,valid_readings_or_days,sha256
+46026.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/46026h2024.txt.gz,48296,d6aecacdfafa7211d3aa2a95f3e8cb2ee496eb5087284e3b40946302cdb94e93
+46013.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/46013h2024.txt.gz,0,b909cfa4a501866c3bae9a739a745fe2e024c28fe6e08f4f3f2c1a0dc33d44ce
+CA.nc,https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2024.nc?var=sst&north=38.6&south=37.4&west=236.3&east=237.6&time_start=2024-01-01T00:00:00Z&time_end=2024-12-31T23:59:59Z&accept=netcdf,366,1b153df5f1b999754a8c6691cb0c9890b05224b441c7cfe52c2bfb71cc922a88

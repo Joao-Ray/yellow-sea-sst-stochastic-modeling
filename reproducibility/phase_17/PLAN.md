@@ -1,0 +1,1 @@
+Exploratory historical 2024 only. Reproduce P16 first. Estimate same-platform product minus sensor discrepancies at matched days. Report dependence by lag without assigning it to sensors. Separate persistent Gaussian sensitivity from observed covariance. Do not open 2027.

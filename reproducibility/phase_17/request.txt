@@ -1,0 +1,1 @@
+https://psl.noaa.gov/thredds/ncss/grid/Datasets/noaa.oisst.v2.highres/sst.day.mean.2024.nc?var=sst&north=38.6&south=37.4&west=236.3&east=237.6&time_start=2024-01-01T00:00:00Z&time_end=2024-12-31T23:59:59Z&accept=netcdf

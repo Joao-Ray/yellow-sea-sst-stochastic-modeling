@@ -1,0 +1,11 @@
+area,source,kind,lat_degN,lon_degE,depth_m,nominal_nearest_km,record_2027,exclusion_evidence,screen,url
+Yellow,YSB-2007,mooring,35.86,124.578333,NA,NA,pending,unknown,outside_longitude_and_historical,https://sciwatch.kiost.ac.kr/handle/2020.kiost/4367
+Yellow,CMEMS-global,discovery,NA,NA,NA,NA,pending,unknown,requires_record_query,https://catalogue.marine.copernicus.eu/documents/PUM/CMEMS-INS-PUM-013-030-036.pdf
+North,INSITU_NWS_PHYBGCWAV_DISCRETE_MYNRT_013_036,discovery,NA,NA,NA,NA,pending,unknown,requires_record_query,https://data.marine.copernicus.eu/product/INSITU_NWS_PHYBGCWAV_DISCRETE_MYNRT_013_036/description
+North,Cefas-12-04,cruise,NA,NA,NA,NA,pending,unknown,historical_only,https://www.bodc.ac.uk/resources/inventories/cruise_inventory/report/6195/
+Kuroshio,KEO,mooring,32,144,NA,NA,pending,unknown,outside_box,https://www.jamstec.go.jp/egcr/e/oal/keo.html
+Kuroshio,KESS-test,mooring,35.08,146.46,NA,NA,pending,unknown,historical_only,https://www.godac.jamstec.go.jp/doc_catalog/external/metadata/shiken47_09/file/shiken47_09.pdf
+Kuroshio,Argo-GDAC,discovery,NA,NA,NA,NA,pending,unknown,requires_profile_level_query,https://argo.ucsd.edu/data/data-from-gdacs/
+California,NDBC-46042,mooring,36.787,-122.408,1.5,10.216,pending,unknown,nominal_distance_exceeds_gate,https://www.ndbc.noaa.gov/station_page.php?station=46042
+California,NDBC-46026,mooring,37.750,-122.838,1.5,14.276,pending,unknown,nominal_distance_exceeds_gate,https://www.ndbc.noaa.gov/station_page.php?station=46026
+California,NDBC-46012,USV,37.356,-122.881,NA,NA,pending,unknown,0.2m_below_MLLW_datum_ineligible,https://www.ndbc.noaa.gov/station_page.php?station=46012

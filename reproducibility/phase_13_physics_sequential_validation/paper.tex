@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{graphicx,amsmath}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\panel}[3]{\par\medskip\includegraphics[width=\linewidth]{fig/F#1.pdf}\par{\small\textbf{Fig. #1. #2} #3\par}}
+\begin{document}
+{\small YELLOW--BOHAI SEA \hfill RESEARCH ARTICLE \quad PHASE 13}
+\section*{\LARGE When does an earlier ocean measurement buy more information than calibration?}
+\textbf{Abstract.}
+A persistent instrument offset and weak vertical exchange can each prevent a deep thermometer from resolving a surface forecast comparison. We derive the exact worst-case surface error in an idealized two-layer system with a required late reading. The value of an additional early reading peaks at intermediate retention of the initial temperature contrast. Calibration can therefore be preferable at both ends of the exchange range. In a separate finite decision experiment the maximum smaller of two correct-declaration probabilities is 12.62\% at a 5\% classwise error cap. Adaptive scheduling matches the best fixed cost at a 12\% power target. Retrospective shelf experiments expose a further limitation. Directed movement reduced mean interval width in two archived regions without resolving a single ranking. Neither benchmark directly tested the two switches. Independent sensor validation remains pending. The exchange threshold is a testable design prediction conditional on error bounds.
+
+\textbf{The observation problem.}
+For two fixed forecasts the difference in squared losses is affine in the verifying field. An error along the direction of forecast disagreement can change a ranking even when typical reconstruction error is small. This connects evaluation with imperfect proxies [1], optimal recovery [2] and controlled sensing [3]. We ask when repetition reveals enough vertical structure to outweigh the benefit of measuring a shared offset. We distinguish error in recovering temperature, error in a directional decision, and the cost of acquiring the data. The three experiments below keep separate targets and units.
+
+\panel{1}{The measurement gap.}{a, August 2024 GLORYS12 surface minus 40.34 m potential temperature on 498 jointly available cells. White space denotes excluded cells. b, Historical paired station counts in the wider Yellow--Bohai archive (2025). These counts describe availability only. None of the four platform records has verified assimilation exclusion. Neither panel samples the planned external test.}
+\newpage
+\section*{Exchange can reverse the preferred purchase twice}
+Consider equal layers with mean $m$ and initial half-difference $z$, $|z|\le Z$. The surface is $m+rz$ and the deep layer $m-rz$ at the deadline. Contrast retention $r=\exp(-2kt/h)$ depends on exchange velocity $k$, elapsed time $t$ and layer thickness $h$. A mandatory deep measurement and an optional earlier reading share a fixed offset bounded by $B$. Each reading has bounded error $e$. A separate observation measures the offset to within $s$.
+
+At equal price, a reference reduces the worst surface error by $(B-s)_+$. An early deep reading reduces it by
+\[
+ G(r)=2r\left[Z-\frac{2e}{1-r}\right]_+,\qquad G(1)=0.
+\]
+A difference between readings eliminates the offset but amplifies error when the temperatures barely evolve. Under strong exchange, the late temperature already approaches the surface. Between these limits the change is informative. The supplement obtains both endpoints of the remaining ambiguity using identical data, so a nonlinear estimator cannot improve this worst-case radius.
+
+\panel{2}{Error envelopes for a two-unit cap.}{a, Worst absolute error after buying an earlier deep reading or an offset reference in addition to the required late reading. b, Gain from the earlier measurement under three deterministic error bounds. The dashed line is the reference gain. Parameters $Z=2$, $B=0.6$, $s=e=0.1$ in degrees Celsius unless varied. These are scenario values. The envelopes are deterministic and carry no sampling confidence intervals.}
+
+For $0<2e<Z$ the gain peaks at $r=1-\sqrt{2e/Z}$. There are exactly two switches when the reference gain lies strictly between zero and $2(\sqrt Z-\sqrt{2e})^2$. For the illustrated bounds the earlier reading wins between approximately 0.141 and 0.884 retention. We checked 404 radius predictions by optimizing over hidden states at zero data. Known exchange, equal gains, no forcing and a persistent offset are essential assumptions. A single reading may carry other information when the forcing is observed.
+\newpage
+\section*{A budget threshold is conditional on the physical model}
+\panel{3}{Which purchase is defensible?}{a, The boundary $B=s+G(r)$ separates preferred second purchases for $B>s$ at unit price. Equality gives a tie. The dotted line is the example in Fig. 2. b, Minimum total price that guarantees the stated absolute temperature tolerance, evaluated every 0.01 in $r$. None denotes infeasibility even after all three purchases. A crossing in temperature units translates to a score only after applying its known loading.}
+
+Seasonal stratification can inhibit exchange while tidal stirring can increase it. A shallower surface layer changes both the time scale and the weight assigned to each layer. The two-layer calculation tests the effect of exchange holding the initial range fixed. It does not distinguish tidal input, wind mixing or advection. In particular a large vertical temperature difference alone cannot identify $r$ without the initial contrast. A cold subsurface anomaly does not establish the presence, boundary or origin of a particular water mass.
+
+\panel{4}{Seasonal and spatial diagnostics in the Yellow Sea.}{a, Matched February and August 2024 surface temperatures. b, August horizontal gradient magnitude and vertical temperature contrast. Each point represents one archived cell. Adjacent cells share information. Spatial deletion sensitivity is reported in the text.}
+
+\newpage
+\section*{Spatial structure and the price of a decision}
+Across the 498 retained cells, median August surface minus deep temperature was 15.70$^\circ$C. Its rank correlation with surface gradient magnitude was 0.270 (0.195--0.441 to rounding after omitting individual longitude strips). The mixed-layer variable took one value, 10.529 m, throughout this subset. No association with mixed-layer depth could be estimated. Fronts could transport water horizontally across the analysis domain, violating the closed-column assumption. Seasonal profiles, current observations and a measured tidal dissipation proxy would be needed to isolate that possibility. This exploratory association concerns a reference product and does not validate the price threshold.
+
+\textbf{Can sampling order overcome an information limit?}
+In a separate controlled three-class problem with four binary readings, no policy reaches the primary 80\% correct-declaration target under a 5\% error cap. The largest likelihood ratio of a winner against a tie over all complete records is $0.279104/0.055275$. The average winner power cannot exceed this ratio times half the tie error cap. A randomized rule on three unanimous readings attains the resulting 12.6234\% ceiling (proof in the mathematical audit). Adaptive choices cannot improve this ceiling because their transcripts can be generated from the complete record.
+
+\panel{5}{Model cost frontiers and missing external validation.}{a, Minimum expected cost at selected power requirements and four classwise error limits. Only feasible points are plotted. At 1\% no tested target is feasible. Lines connect grid points. b, Eight acquisition rules at a 5\% error cap and 12\% minimum power. Prices include randomized early stopping. External outcomes in all four planned regions are unavailable, so no field estimates or confidence bars can be drawn.}
+
+At cap four, the best randomized fixed order with early stopping and unrestricted dynamic programming each cost 0.53736 at 12\% required power. Both abstained on 90.31\% of paths. The proposed margin heuristic cost 0.54124. No advantage follows. Of 608 grid entries, 520 were infeasible. Small costs reflect permission to abstain or randomize before purchasing anything. Low-power solutions describe a mathematical trade-off and have little practical utility.
+\newpage
+\section*{Limits of transport across regions}
+\panel{6}{Two distinct tests of transfer.}{a, Fraction of archived days with any violation of a regional edge bound learned in 2019--2021 and expanded by 0.25$^\circ$C. Kuroshio denotes the Extension and Med. the central Mediterranean. b, Paired changes in mean squared-loss interval width in 2024 virtual networks. Blue ranges delete each consecutive seven-day block in August. February has only seven dates (orange). The two panels differ in area, product and estimand.}
+
+Even the expanded historical neighbour bound failed on 217 of 366 and 166 of 365 Yellow--Bohai days. In the Kuroshio Extension the counts were 242 and 251, and in the central Mediterranean 136 and 160. One exceedance falsifies a deterministic claim on that archive. Counts also depend on network size. They cannot rank basin physics.
+
+In the August HYCOM replay directed motion changed mean width by $-1.280$ $^\circ$C$^2$ in the Yellow Sea (deletion range $-1.481$ to $-1.026$) and $-0.186$ in the North Sea ($-0.234$ to $-0.155$). February means changed by $-0.217$ and $-0.192$ respectively. Every network decision remained unresolved. These are paired descriptive sensitivities, not confidence limits on future benefit.
+
+\textbf{Implications for validation.}
+The first test should measure the range of plausible exchange rates and shared error using new co-located instruments. Repeated profiles can estimate retention only after accounting for forcing. With fixed initial contrast and known error limits, the predicted gain should peak at intermediate retention. A monotone increase across both predicted switches would challenge the model. The locked external plan tests a related bottom-information association. A distinct prospective intervention comparing the two purchases would be needed to test the switches directly. No regional deployment recommendation follows.
+\newpage
+\section*{Methods and availability}
+\textbf{Archived fields.}
+We used monthly GLORYS12 data at 0.494 and 40.344 m on the native grid from $122$--$124^\circ$ E and $35$--$37^\circ$ N. Central differences on the full grid use 111 km per degree with longitude scaled by cosine latitude. Complete cells require both surface months, August deep temperature, mixed-layer depth and gradient. Sensitivity deletes each of four half-degree longitude strips starting at $122^\circ$ E, retaining the eastern boundary. No assumption of independent grid samples enters. Regional edge checks use Phase 8 four-neighbour OISST summaries. Movement summaries average over the archived 32 paths per rule and day before paired date differences. The two model experiments have no fitted ocean parameters.
+
+\textbf{Finite decision system.}
+Classes $t=-1,0,1$ have equal weights. The fair latent sign $b=\pm1$ persists. Conditional on both, independent binary instruments have positive probabilities $1/2+u t+v b$, with $(u,v)$ equal to $(.31,.17),(.31,-.17),(0,.44),(.39,0)$. Each costs one and can be used once. Caps are one through four. Errors average over $b$ in each class. Any direction on ties is wrong. Power is the smaller correct probability on the two winners. We minimize mean cost under linear class constraints by sequence-form dynamic programming [4]. Each history splits its realization weight among declarations, abstention and allowable actions. Each outcome inherits the action weight. Conditional path probabilities enter risk and cost coefficients. A fixed policy may mix orders before observing, and random uses a uniform permutation. Linear c optimizes the full-cap subset for estimating $t$ with nuisance $b$ under working variance $1/4$ [5]. Greedy c maximizes one-step variance reduction of $t$. Bayes maximizes expected posterior classification accuracy, Info minimizes class entropy and Margin maximizes expected positive winning probability less four times the remaining probability, floored at zero. Stopping is optimized for every rule. Additional power levels and error limits are exploratory.
+
+\textbf{Independent test.}
+The December 2026 protocol fixes 2027 observations and a margin of 0.10$^\circ$C$^2$. No qualifying data are in hand. Even 12 independent windows with zero errors would give a one-sided 95\% upper limit of 22.1\%, before class subdivision. Risk certification requires a larger study.
+
+\textbf{Data and code.} Release tables, scripts, source identifiers, audit reports and full eligibility criteria accompany this article. No new station-level data are distributed.
+
+{\small\raggedright [1] Patton, J. Econometrics (2011), doi:10.1016/j.jeconom.2010.03.034.\par [2] Ettehad \& Foucart, arXiv:2004.00192.\par [3] Nitinawarat et al., arXiv:1205.0858.\par [4] Smallwood \& Sondik, Operations Research (1973), doi:10.1287/opre.21.5.1071.\par [5] Holland-Letz et al., PMID 21643483. Further comparisons and links in the literature audit.\par}
+\end{document}

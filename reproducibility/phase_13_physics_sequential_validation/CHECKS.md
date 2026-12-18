@@ -1,0 +1,2 @@
+# Release checks
+Copied release to a separate directory, ran bash run.sh with inherited NPZ and pinned figure audit scripts. All generated numerical CSV files matched byte-for-byte. All six panel alignment calls completed and all six rendered PDF collision audits passed. Main article 6 pages, supplement 3 pages. Numerical LP primal checks use 1e-7 tolerance. No independent raw observations were reprocessed. See four REVIEW files for scope, including the corrected stopping cap. Additional risk grid (sensitivity.csv) is separate from the 608-row primary cost table.

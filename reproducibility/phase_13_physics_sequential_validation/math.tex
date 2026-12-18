@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\title{Supplementary mathematics\\When an earlier reading can replace calibration}
+\author{Yellow--Bohai SST study \quad Phase 13}\date{}
+\begin{document}\maketitle
+\section{Common experiment}
+Stack temperature anomalies and offsets in $x_t$. Let
+$x_{t+1}=F_t x_t+u_t+G_t w_t$, $Y_k=H_{a_k}x_{t_k}+\epsilon_k$.
+Offset rows may have unit persistence. A joint factor $L$ maps standardized disturbances to initial, process and measurement errors with spatial and temporal dependence. Actions are predictable with ordered times, positive prices, a deadline and pathwise cap $C$. Stop before exceeding either limit. For frozen forecasts $a,f$ and weights summing to one, their squared loss difference is $D=c+q^\top T$, $q_i=2w_i(f_i-a_i)$, $c=\sum w_i(a_i^2-f_i^2)$. Declare only beyond $\pm\delta$. Any declaration inside the tie band is wrong. Require error at most $\alpha$ on each class and correct probability at least $\pi$ on separated winners. Distinguish worst state from class averages over random offsets.
+
+\section{Conditional recovery}
+For fixed actions eliminate dynamics by substitution and center, giving $y=Az,\ D=d+g^\top z$, $z$ in a compact convex symmetric disturbance body $K$ about zero including noise. Gaussian truncation would require an additional simultaneous failure allowance. Take extrema over the observation fibre. Exact identification throughout is equivalent to $g$ annihilating $\ker A\cap\mathrm{span}(K)$. The relative interior at zero permits short segments along every such direction and equal data imply a null difference. For class identification require disjoint data images of different classes. Overlap supplies indistinguishable states, otherwise membership decides.
+The minimax absolute error is
+\[
+ R=\max_{z\in K,Az=0}g^\top z=\min_l h_K(g-A^\top l).
+\]
+Opposite points force the first quantity at zero. On the span extend the functional restricted to the kernel by Hahn--Banach in the gauge norm without increasing the dual norm. Its difference from $g$ factors through $A$, giving the minimizing linear estimator. Support functions add for product sets. An ellipsoid contributes $\|L^\top(g-A^\top l)\|_2$. This is classical optimal recovery. Deterministic adaptive design cannot beat the smallest fixed $R$ at equal cap for this symmetric worst-error objective. Follow the zero-data path and use its opposite witnesses. A fixed optimal schedule attains the bound for finite action lists.
+
+\section{Depth and price}
+Two equally thick layers exchange heat at rate $k/h$ per day without external forcing. Temperatures are $m\pm z$ initially and $m\pm rz$ after time $t$, $r=\exp(-2kt/h)$. Let $m$ be unrestricted, $|z|\le Z$, persistent offset $|b|\le B$. A late deep reading $Y_1=m-rz+b+e_1$ costs one. An optional earlier deep reading $Y_0=m-z+b+e_0$ costs one. Plan both chronologically. Errors satisfy $|e_i|\le e$ as a box. An optional offset reference $b+v$ costs $p>0$, $|v|\le s$. Target is late surface $m+rz$. Require the late reading.
+For early indicator $i$ and reference indicator $j$ the exact worst radius is
+\[
+ R_{ij}=B-j(B-s)_++e+2r[Z-i(Z-2e/(1-r))_+].
+\]
+At $r=1$ take zero early gain. The late reading alone has error bounded by $B+e+2rZ$. The estimator $Y_1+\lambda(Y_1-Y_0)$ has remaining contrast coefficient $2r-\lambda(1-r)$ and noise cost $e(|1+\lambda|+|\lambda|)$. Use $\lambda=0$ or $2r/(1-r)$ and subtract the reference only if advantageous. For a lower bound take zero outputs, $b=-B_j$ with $B_j=B-j(B-s)_+$, $e_1=-e$, $m=rz+B_j+e$, $z$ equal to the bracket above. If used, $e_0=(1-r)z-e$ and $v=B_j$ are feasible. Negating attains the other extreme. The same zero path works for deterministic adaptive radius minimization. Multiply by the absolute scalar score loading for score units.
+
+For $r<1$, at $p=1$ and cap two the earlier reading wins exactly when
+$2r[Z-2e/(1-r)]_+>(B-s)_+$. For $0<2e<Z$ the gain peaks at $r=1-\sqrt{2e/Z}$ with height $2(\sqrt Z-\sqrt{2e})^2$ by differentiation. Two switches occur for a positive reference gain strictly below this peak. Strong exchange erases initial contrast, whereas very weak exchange makes readings redundant. Least guaranteed price for tolerance $u$ is $\min_{R_{ij}\le u}(1+i+pj)$, infinity for an empty set.
+\clearpage
+\section{Stochastic cost}
+For opposed states $P,Q$, the chain rule up to bounded stopping gives
+\[
+ E_P\sum_{k\le\tau} {\rm KL}(P_k(\cdot|{\cal H}_{k-1},a_k)\Vert Q_k(\cdot|{\cal H}_{k-1},a_k))
+ \ge {\rm kl}(\pi,\alpha)
+\]
+by data processing on declaring P for $\pi>\alpha$. Actions have the same conditional policy and stopped paths are padded. If conditional divergences are bounded by $I$ times cost, expected cost is at least $\mathrm{kl}(\pi,\alpha)/I$. Conditional Gaussian laws require filtering the persistent effect. For fixed jointly Gaussian samples with signal gap $\Delta$ and covariance $\sigma^2 I_n+\tau_b^2{\bf1}{\bf1}^\top$, the common-direction divergence is $\Delta^2 n/[2(\sigma^2+n\tau_b^2)]$ by inversion along the constant vector. Below the required binary divergence at the cap, stopping earlier cannot help in this single stream.
+
+An attainable case is a binary experiment with fresh paired differences $N(\pm a,\sigma_d^2)$, $a>0$, after exact cancellation, price $p_d$, no ties and no action with greater conditional information per price. For fixed $n$, the sign of the sum minimizes maximum error by symmetry and the likelihood ratio lemma, so $n=\lceil(\sigma_d\Phi^{-1}(1-\alpha)/a)^2\rceil$ is exact among fixed paired samples for $\pi=1-\alpha$, $0<\alpha<1/2$. For expected price take log likelihood boundaries $\pm A$, $A=\log(2/\alpha)$, and abstain if neither crossed by $N=\lceil 6A/J\rceil$, $J=2a^2/\sigma_d^2$. Each wrong crossing has probability at most $\alpha/2$ by the likelihood martingale. Under plus the potential log likelihood at $N$ is normal with mean $NJ$ and variance $2NJ$, so timeout is at most $\exp[-(NJ-A)^2/(4NJ)]\le e^{-A}$, similarly under minus. At $\lceil(1+\eta)A/J\rceil$ for fixed $0<\eta<1$ the noncrossing probability tends to zero by the same bound. Bounded truncation gives $\limsup E\tau J/A\le1+\eta$. Let $\eta$ decrease to zero. The divergence bound matches to first order. This requires growing finite caps and a stationary paired signal.
+
+\section{Strict improvement}
+Let a uniform regime select one of $M$ independent fair signs as the target. A unit action reveals the regime or one sign exactly. Adaptive choice resolves with two actions. Any fixed subset of $m\le M$ actions has success at most $(1+(m-1)/M)/2$ with regime and $m-1$ signs, or $1/2+E|\sum_{j=1}^m S_j|/(2M)$ without regime by posterior majority. For $m=M=2$ both give $3/4$. Random mixtures preserve this upper bound. This generalizes the earlier routing witness, with no implied gain for the numerical experiment.
+\end{document}

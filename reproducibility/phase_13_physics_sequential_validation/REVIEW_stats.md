@@ -1,0 +1,21 @@
+# Statistical review | simulation and external gate
+
+**Decision: restrict the claim to a finite decision experiment.** I examined the locked plan, code and frontier separately from the model derivation. No independent field outcomes entered this review.
+
+## Independent checks
+
+I checked the unique cap, goal and method combinations, missing entries, worst error, smaller winner power and mean abstention in the CSV. Across 608 combinations, 88 were feasible. All feasible rows met both class constraints to 1e-7. All 520 infeasible rows retained missing objectives. The solver enumerates histories exactly but uses floating-point optimization. Binomial sampling intervals are inappropriate for these enumerated probabilities.
+
+I also evaluated an independent Bellman lower bound on expected cost, dropping both wrong-winner constraints. Let w be the vector of three history likelihoods after averaging over the persistent sign within each class. Set the terminal value to min(0, L w_tie − M max(w_minus,w_plus)). At earlier histories minimize this and the costs of each unused action, where continuation costs mean(w) plus the two child values. The root value minus 0.05 L plus twice M times the required power is a lower bound by nonnegative Lagrangian multipliers. At cap four, (L,M) near (6.15252511,3.52078135) gives 0.396530 at power 0.10 and 0.537361 at 0.12, matching the saved minima to six decimals. At 0.05, (3.83870968,2.71837622) gives 0.079902. These are numerical checks.
+
+## Interpretation and limitations
+
+- The optimized fixed-order mixture ties the unrestricted adaptive program on every feasible grid point to numerical precision. At cap four, power 0.12, both abstain on roughly 90.31% of the equal-prior mixture. No method reaches 0.80. The plotted trade-off is a slice at 5% class error. No substantive optimality conclusion follows outside that slice and model.
+- A policy may abstain or randomize its declaration before reading anything. This explains sub-unit expected prices. Even the uniform-order comparator optimizes its stopping and decision jointly with the known order. Its realized acquisition subset can be highly selective. A field design requiring at least one purchase would need another optimization.
+- Costs average the three labels equally. Error bounds average over the specified fair persistent sign within each label. They do not control the worst individual sign. The label probabilities, conditional independence and instrument responses are specified, without uncertainty from estimating them.
+- LinearC minimizes the full-subset linear target variance under a constant working variance of 0.25 and nuisance intercept loading. For caps one through four the corresponding instrument sets (zero-based) are {3}, {0,1}, {0,1,3} and all four. The decision program may mix permutations and stop early, so the realized prefix need not be c-optimal. At cap two and 0.05 target power, this restriction raises average price from 0.079902 to 0.105012. At cap four the subset restriction is vacuous. This working criterion does not optimize the true heterogeneous Bernoulli variance.
+- The separate c-opt rule is a greedy posterior variance reduction for a target coordinate. Bayes and entropy routes optimize one-step utilities. Margin's penalty of four is a heuristic. The identical optimized stopping layer is what enforces the risk constraint. Policies restricted by these heuristics cannot represent all classical design families.
+
+## External validation
+
+A year supplies at most twelve complete non-overlapping 30-day windows per region. Even observing zero errors in twelve independent homogeneous trials gives a one-sided 95% upper error limit of 1 − 0.05^(1/12) ≈ 22.1%. At least 59 such zero-error trials per class would be needed for an upper limit below 5%, before accounting for dependence or multiplicity. The gate can screen data availability and yield descriptive fractions. It cannot establish the proposed reliability target in a single year. Report unresolved windows and unconditional sensitivity bounds alongside conditional rates. Freeze any changes to power planning, exact window handling, candidate selection, timing and multiplicity before accessing new values. Preserve the original lock.

@@ -1,0 +1,15 @@
+id,claim,evidence_class,source,limit
+C1,Old five quantities reproduced,integer replay,replay17.log and comparator/bounds.py,Gaussian only
+C2,V greater than 24.48,proof,Supplement S1-S2 and lower.py,no least favourable prior
+C3,Price upper 28.125447645,integer,upper.py and check.log,separated expectation
+C4,Ratio below 1.149,directed arithmetic,S3 and lower.py,no optimality equality
+C5,Finite loading criterion,proof,S4,known nested covariance
+C6,Universal order iff prefix envelope,proof,S5,static finite Gaussian menu
+C7,Shared probability improvement,proof,S6,scalar inequalities
+C8,Exchange response,prediction,S7 and physical.csv,unforced fixed layers
+C9,Zero atom and robust test,proof,S8,fixed design
+C10,High station contrast persistence,descriptive,daily.csv and sync.csv,no error decomposition
+C11,Small correlation stress,simulation,stress.csv,pointwise only
+C12,Perfect correlation failure,analytic,THEOREM_AND_PROOF_AUDIT.md,changed joint noise
+C13,Independent field verification,unmet,comparator/PROTOCOL.md,2027 untouched
+C14,Permanent variance,unidentified,INFORMATION_SATURATION_REPORT.md,no calibrated replication

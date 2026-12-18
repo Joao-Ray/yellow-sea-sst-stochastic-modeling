@@ -1,0 +1,89 @@
+note: Running TeX ...
+note: downloading t1lmtt.fd
+warning: failure fetching "t1lmtt.fd" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "t1lmtt.fd" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "t1lmtt.fd" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input t1lmtt.fd failed
+caused by: failed to download "t1lmtt.fd"; please check your network connection.
+note: downloading t1lmtt.fd
+warning: failure fetching "t1lmtt.fd" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "t1lmtt.fd" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "t1lmtt.fd" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input t1lmtt.fd failed
+caused by: failed to download "t1lmtt.fd"; please check your network connection.
+note: downloading ecrm1095.tfm
+warning: failure fetching "ecrm1095.tfm" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "ecrm1095.tfm" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "ecrm1095.tfm" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input ecrm1095 failed
+caused by: failed to download "ecrm1095.tfm"; please check your network connection.
+error: MANUSCRIPT.tex:51: Font T1/cmr/m/n/10.95=ecrm1095 at 10.95pt not loadable: Metric (TFM) file or installed font not found
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(MANUSCRIPT.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(size11.clo)) (fontenc.sty (t1lmr.fd)) (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (graphicx.sty (keyval.sty) (graphics.sty (trig.sty)
+(graphics.cfg) (xetex.def))) (geometry.sty (ifvtex.sty (iftex.sty)))
+(l3backend-xetex.def)
+No file MANUSCRIPT.aux.
+(ts1cmr.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(umsa.fd) (umsb.fd) [1] [2] [3]
+
+LaTeX Font Warning: Font shape `T1/lmtt/m/n' undefined
+(Font)              using `T1/cmr/m/n' instead on input line 51.
+
+! Font T1/cmr/m/n/10.95=ecrm1095 at 10.95pt not loadable: Metric (TFM) file or 
+installed font not found.
+<to be read again> 
+                   relax 
+l.51 ...www.ndbc.noaa.gov/data/historical/stdmet/}
+                                                  . Station-specific paths a...
+Output written on MANUSCRIPT.xdv (3 pages, 8564 bytes).
+Transcript written on MANUSCRIPT.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified

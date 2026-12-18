@@ -1,0 +1,30 @@
+note: Running TeX ...
+error: MANUSCRIPT.tex:50: Illegal unit of measure (pt inserted)
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(MANUSCRIPT.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(size11.clo)) (fontenc.sty (t1lmr.fd)) (amsmath.sty
+For additional information on amsmath, use the `?' option.
+(amstext.sty (amsgen.sty)) (amsbsy.sty) (amsopn.sty)) (amssymb.sty
+(amsfonts.sty)) (graphicx.sty (keyval.sty) (graphics.sty (trig.sty)
+(graphics.cfg) (xetex.def))) (geometry.sty (ifvtex.sty (iftex.sty)))
+(l3backend-xetex.def)
+No file MANUSCRIPT.aux.
+(ts1cmr.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(umsa.fd) (umsb.fd) [1] [2] [3]
+! Illegal unit of measure (pt inserted).
+<to be read again> 
+                   \relax 
+l.50 [2]
+         Berrendero, J. R., Cuevas, A. \& Torrecilla, J. L. On the use of re...
+Output written on MANUSCRIPT.xdv (3 pages, 8228 bytes).
+Transcript written on MANUSCRIPT.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified

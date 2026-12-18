@@ -1,0 +1,14 @@
+Fig1.pdf 8
+Fig2.pdf 22
+clip Fig3.pdf 350
+clip Fig3.pdf $\mathdefault{10^{4}}$
+overlap Fig3.pdf $\mathdefault{10^{-1}}$ Known Gaussian covariance   /   Unit marginal variance, consecutive observations
+Fig3.pdf 22
+clip Fig4.pdf 6
+Fig4.pdf 17
+clip Fig5.pdf 6
+Fig5.pdf 20
+Fig6.pdf 21
+clip Fig7.pdf 1.2
+Fig7.pdf 19
+Fig8.pdf 17

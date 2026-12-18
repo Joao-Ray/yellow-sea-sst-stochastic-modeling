@@ -1,0 +1,7 @@
+file,url,sha256,unique_valid,eligible_days
+41001.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/41001h2023.txt.gz,346f32eca0d4e5a94fd53b510cd78288634ba0f377c0eecf2ca4e92e6b655f53,50152,351
+41002.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/41002h2023.txt.gz,187185a0fc30bb0407760703239034427be331518051ca7e5192247138b04e8e,52277,365
+41004.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/41004h2023.txt.gz,eaffe154dd3bd9ff6f2ada51598e458a4124596445d7816ee535fd3a4b94a46e,52158,365
+46025.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/46025h2023.txt.gz,5f25c9bce35186aa0ee4544db11c4ffc1b7feea88af1fe87926bdc664842ad86,52223,365
+46053.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/46053h2023.txt.gz,3db6aa0b4aa72c10bdd037037a2ab72015b19872e1463b6f280873653f9003bd,52180,365
+46054.gz,https://www.ndbc.noaa.gov/data/historical/stdmet/46054h2023.txt.gz,5e24d1ca7576f395b0e431591ed8605842988a67d4fddcf6b6ebe6abc3e87c91,52214,365

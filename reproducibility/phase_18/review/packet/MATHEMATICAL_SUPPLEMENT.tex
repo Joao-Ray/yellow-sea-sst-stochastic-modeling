@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage[margin=24mm]{geometry}
+\begin{document}\sloppy
+\section*{S1. A common tie for two changes of measure}
+Write a state as $(\theta,b,e)$ with $\theta\in\mathbb R$, $0\le b\le.2$, $|e|\le b/2$. At each purchase add fresh independent standard normal noise to each listed component. A single $U\sim N(0,1/4)$ persists. The conditional means and prices are
+\[
+ O:\theta+b+U\ (1),\quad C:b+e+U\ (1),\quad
+ J:(\theta+b+U,b+U)\ (5/2).
+\]
+Policies use private randomization, stop almost surely and report $+, -,0$ (abstain). A sign $s$ is wrong if $s\theta\le.1$. Require total wrong probability at most .05 everywhere and correct probability at least .95 when $|\theta|\ge1.1$. Write $V$ for worst expected cost there. We can assume $V<\infty$.
+
+Take the tie $P_0=(.1,.2,-.1)$ and alternatives
+\[
+ P_+=(1.1,.2-\beta,(.2-\beta)/2),\qquad P_-=(-1.1,.2,-.1),
+ \quad z=.55051,\quad\beta=2.4-4z .
+\]
+For either alternative expose an auxiliary coordinate $W=U$ there and $W=U-a$ under the tie. At common $W$ the tie has intercept $W+a$. The initial divergence is $2a^2$. With $a=z-\beta$ for the positive alternative, the mean differences for $O,C,J$ are
+$1-z,-z+.2-\beta/2,(1-z,-z)$. With $a=-.6$ for the negative alternative they are $-.6,.6,(-.6,.6)$. Thus the maximum divergence per price is
+\[
+ r_+=\max\{(1-z)^2/2,(z-.2+\beta/2)^2/2,((1-z)^2+z^2)/5\},
+ \qquad r_-=.18 .
+\]
+At identical histories the policy kernels cancel. Pad stopped transcripts through step $m$. The chain rule bounds augmented divergence by $2a^2+r_s V$. Project to declaration $s$ by $m$ and let $m$ increase. Lower semicontinuity and monotonicity of binary divergence give
+$\mathrm{kl}(.95,q_s)\le2a^2+r_s V$ for tie probabilities $q_s$. The auxiliary coordinates differ between comparisons but the observable tie law is identical.
+\newpage
+\section*{S2. Strict endpoints and a feasible policy}
+Since $q_++q_-\le.05$, either $q_+\le.04634$ or $q_-\le.00366$. Substitution yields $V>24.4844$ or $V>24.5080$, respectively. These uniform constants preserve strictness at 24.48 after taking an infimum. In lower.py the logarithm of $x\ge1$ uses $y=(x-1)/(x+1)$ and the first 60 terms of $2\sum_{j\ge0}y^{2j+1}/(2j+1)$. The tail is at most $2y^{121}/[121(1-y^2)]$. Invert for negative logarithms. This proves the conservative endpoint with rational arithmetic. We have not shown that the three states are least favourable.
+
+\paragraph{Policy.}
+Let $Y$ be the mean of three ordinary readings. For sign $s=\pm1$ define
+\[
+ S_s(k)=\frac{48}{35}[s(Y-.1)-.6]+\sum_{i=1}^k (s X_i-.6)/2,
+\]
+where $X_i$ is first minus second component of pair $i$. Check at $k=0,\ldots,27$, buying a pair only if continuing. Call when $S_s(k)\ge B_k$, with $B_k=1107/400$ until $k=26$ and $B_{27}=627/400$. Abstain on final failure. The sum of scores is strictly negative. Pair differences are independent $N(\theta,2)$ independent of $Y\sim N(\theta+b,7/12)$.
+
+\paragraph{Reduction.}
+Under sign reflection replace $(\theta,b)$ by $(-\theta,.2-b)$ for these scores alone. Put $d=.2-b$. For the positive comparison the initial mean is $(48/35)(\theta-.5-d)$ with variance $192/175$. Subsequent increments have mean $(\theta-.6)/2$ and variance $1/2$. Ignore the rival barrier. Coupling with common noises shows crossing increases with $\theta$ and decreases with $d$. Cover nonnegative ties by $400\theta\in[i-1,i]$, $400d\in[5j,5j+5]$ for $1\le i\le40$, $0\le j<16$. Sum upper bounds at $(i,5j)$ and $(1-i,75-5j)$ in scaled coordinates. Outside the tie the sole wrong sign is dominated by $(0,0)$, itself bounded by the first rectangle's positive term.
+\newpage
+\section*{S3. A directed computation}
+Separated correct potential hits are minimized at $(\theta,b)=(1.1,0)$ after reflection. The rival initial mean is at most $-4(96/175)$, with later means at most $-.85$. The Gaussian moment formula makes $\exp(3.4 S_{\rm rival})$ a supermartingale with initial expectation at most one. Through step 26 its crossing probability is below $e^{-9.409}<1/11000$. At step 27 the unrestricted rival has mean at most $-25.14$ and variance below 14.60. The terminal threshold is more than six standard deviations above that mean. Adding $e^{-18}$ still gives less than .0001. Subtract this allowance from correct potential hits.
+
+Use grid spacing $1/400$ from $-10$ to just below $1107/400$. For null survival round increments including initialization up and reset all lower escapes to $-10$. For power round down and kill lower escapes as failures. These couplings bound the continuous paths even with the final boundary change. For a live row $i$ indexed from zero and continuation vector $v$, the backward update before rounding is
+\[
+ \sum_{j=0}^{5106}p_{j-i}v_j+
+ \begin{cases}P(D<-i)v_0&\text{survival},\\
+ P(D\ge5107-i)&\text{hit},\end{cases}
+\]
+where $D$ counts rounded increment steps. Terminal hit values are one on the last 480 sites and zero elsewhere. Survival reverses these values. Initialize a separate hit recursion with zero everywhere to compute constant-barrier hits $h_0,\ldots,h_{26}$ for cost. Integrate against the rounded initial score with the same escape rules. The price bound is $3+2.5\sum_{k=0}^{26}(1-h_k)$.
+
+Use $Q=3\cdot10^9$. At standardized magnitude $x<8$, integrate the density by summing $x\sum_{j=0}^{180}(-x^2/2)^j/[j!(2j+1)]$ times the density at zero. The remainder inside the sum is below $32^{181}/181!<10^{-59}$. Fixed point scale $10^{80}$ bounds accumulated recurrence error by $181(e^{32}+1)10^{-80}$ since each subsequent product is bounded by $32^j/j!$. The square root error is below $10^{-80}$ and the density constant error below $10^{-30}$ by the inherited Machin brackets. At $x\ge8$ the tail is below $e^{-32}$. Nearest integer CDF rounding thus errs by less than one scaled unit.
+\newpage
+Subtract two units per bin and one per tail, clipping at zero. All weights are disjoint lower masses. Downward division preserves lower bounds and nonnegative partial sums never exceed $Q^2=9\cdot10^{18}<2^{63}$. The maximizing rectangle is $(40,0)$. The resulting bounds are
+\[
+ P_{\rm wrong}\le149409637/Q,\quad P_{\rm correct}\ge1-147247087/Q,\quad
+ V^*\le168752685865/(2Q).
+\]
+Power is restricted to separated states. The final ratio is below 1.149. The certificate applies to exact real observations and comparisons.
+
+\section*{S4. Saturation with several persistent sources}
+For a nested deterministic Gaussian design let the mean be $\theta h_n$ and covariance $K_n=R_n+L_nL_n^\top$, with consistent leading blocks, positive definite $R_n$ and a fixed finite number of loading columns. The columns may include a square root of a correlated random-effect covariance. Write $\|x\|_A^2=x^\top A x$. Then
+\[
+ \sup_n h_n^\top K_n^{-1}h_n<\infty
+ \iff \exists u:\ \sup_n\|h_n-L_nu\|_{R_n^{-1}}^2<\infty .
+\]
+Indeed minimizing $\|u\|^2+\|h_n-L_nu\|_{R_n^{-1}}^2$ gives the left precision by completing the square. The objective increases weakly in $n$ at fixed $u$ by Schur complementation. Bounded minima give bounded minimizers. Take a convergent subsequence and pass to its limit at each fixed prefix. The converse uses the same witness for all prefixes. This is a finite-loading formulation of Gaussian mean geometry.
+
+For gap $g$, midpoint error is $\Phi(-g\sqrt{J_n}/2)$ by projection onto $K_n^{-1}h_n$. For any test its larger error with forced choice dominates the equal-prior optimum. Abstention cannot improve both correct probabilities. The same bound in the limit follows by approximating decision events by finite-prefix conditional expectations. Thus bounded precision prevents consistent discrimination. A finite target can still be met. Equality at the limiting target requires a finite maximizer for finite deterministic samples. For almost surely finite stopping with strictly increasing precision, each finite history leaves positive Gaussian residual variance in the limiting score. The unique limiting Bayes decision cannot be implemented at a finite stop.
+\newpage
+\section*{S5. A budget ordering criterion}
+Take a finite library of scalar jointly Gaussian observations with known positive definite covariance and mean $\theta h$, each purchasable once, positive deterministic prices and no evolution. A fixed order can simulate every competitor online with no larger cumulative spend at each reported prefix if and only if its completed prefix at every budget $b$ attains
+\[
+ F(b)=\max_{S:\ c(S)\le b} h_S^\top K_S^{-1}h_S.
+\]
+Here simulation means exact transcript laws at two distinct means, allowing private randomness and unused observations. Necessity follows by simulating any deterministic subset at its budget. The entire affordable prefix is sufficient to run the simulator. Relative entropy for the two means cannot increase under its kernel.
+
+For sufficiency, given past indices $S$, subtract the regression $K_{jS}K_S^{-1}Y_S$. The residual has mean $\theta a$ with $a=h_j-K_{jS}K_S^{-1}h_S$ and variance $v$ the conditional variance. Multiply by $a/v$ to obtain a Brownian drift increment of length $a^2/v$, exactly the precision difference. A zero loading needs only fresh parameter-free noise. At each competitor request reveal the fixed order through the affordable prefix. Its cumulative Brownian time covers the requested time. Sample any missing point between the nearest stored endpoints by linear interpolation plus independent normal noise of variance $(t-l)(r-t)/(r-l)$. Retain every point and reuse coincidences. Conditional on stored points the still hidden bridges are independent of drift. The request depends only on previously reconstructed values and private seeds. Induction therefore gives the same law as querying one drifted Brownian path at predictable successive times, followed by inverse regression. Stop with the competitor. This proves the claim for correlated static observations. It does not characterize a single risk-constrained optimum when no such order exists.
+
+At prices 2 and 3 with independent precisions 3 and 4, the preferred single purchase changes at budget 3. The higher ratio item blocks the unique optimum there. No order attains both budgets. Two items are minimal for a choice failure. With equal prices the existence question reduces to a nested chain of maximizing subsets. For unit loadings and unit variances take correlations $r_{12}=r_{13}=.3,r_{23}=-.5$. The determinant is .48. A first tie broken toward 1 prevents the optimal pair 2 and 3. Correlation can destroy decreasing increments.
+\end{document}

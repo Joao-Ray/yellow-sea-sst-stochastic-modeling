@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage[margin=24mm]{geometry}
+\begin{document}\sloppy
+\noindent PHASE 18 \quad RESEARCH DRAFT \hfill Gaussian decision theory
+\section*{Two directions of error constrain the cost of identifying a forecast winner}
+A monitoring programme can pay repeatedly for observations that retain the same error. Even with a known error law, the price of resolving a ranking depends on how false decisions are counted. We bound the worst expected purchase cost of a Gaussian ranking test by charging both directions of error to the same tie. A separate finite policy certifies a ratio below 1.15 between upper and lower bounds. Changing a single correlation in the observation law invalidates the practical interpretation of this result. Historical buoy contrasts illustrate why a time series alone cannot calibrate the shared component.
+
+\subsection*{A shared allowance for two decisions}
+Consider a scalar forecast loss contrast $\theta$. Calls require a signed margin above 0.1. At a tie, either call is wrong. A test must keep the probability of any wrong call below or equal to 5\% and call correctly at least 95\% of the time for $|\theta|\ge1.1$. Abstention costs power. The objective $V^*$ is the smallest worst expected price on separated states, interpreted as an infimum. Ordinary, calibration and paired observations cost 1, 1 and 2.5. They share an uncertain offset and a Gaussian intercept (Supplement S1).
+
+A conventional comparison with a positive winner lets the tie spend its entire allowance on positive calls. But the same policy must identify a negative winner too. Comparing both winners with a single admissible tie forces one declaration probability there to be small. The two finite-time changes of measure [1] imply $V^*>24.48$, up from 23.7715. The split 0.04634 and 0.00366 is a proof device. The policy never receives this allocation.
+
+\begin{center}\includegraphics[width=.77\linewidth]{Fig6.pdf}\end{center}
+\noindent\textbf{Fig. 6 | Certified brackets.} Endpoints are conservative limits in price units. The lower endpoints are strict. The gap measures uncertainty about the optimum.
+\newpage
+\subsection*{A final opportunity to decide}
+After three ordinary readings, the policy buys at most 27 simultaneous pairs. Differencing cancels the offset. At the final check a lower boundary converts some timeouts into decisions. Integer bounds on continuous Gaussian paths give wrong probability at most 0.049803213, separated power at least 0.950917637 and expected cost at most 28.125447645 on separated states. The maximum bill is 70.5. These bounds do not prove that this order or boundary minimizes cost.
+
+\begin{center}\includegraphics[width=.77\linewidth]{Fig8.pdf}\end{center}
+\noindent\textbf{Fig. 8 | A dependence stress test.} Each estimate uses 400,000 paths at the positive tie endpoint with maximal ordinary offset. Bars span two Monte Carlo standard errors. Common seeds pair scenarios. The dashed line is the risk limit.
+
+\subsection*{Why a field guarantee does not follow}
+A standard deviation of 0.6 instead of 0.5 for the intercept gave 5.482\% wrong calls in simulation. Even with the nominal intercept, a common component accounting for just 0.5\% of pair-difference variance gave 5.446\%. These are pointwise diagnostics. A small rounding allowance cannot absorb arbitrary covariance error.
+
+For a second, simpler experiment, two possible means share a known Gaussian covariance. A bounded squared whitened separation limits discrimination [2]. Which sensor to buy then depends on the direction of its response relative to sustained disturbances. A permanently biased instrument can still be useful if a second loading lets one cancel the bias. Conversely, repeatedly buying a nominal reference cannot remove an error that enters both sensors exactly like the signal.
+\newpage
+\subsection*{Historical contrasts retain ocean variability}
+Across six within-region pairs of NOAA stations in 2023, lag-one correlations of daily temperature differences ranged from 0.810 to 0.931. After temporal differencing the range was $-0.073$ to 0.103 (rounded). Each region contributes only three stations. Pair reuse precludes treating the six contrasts as independent replicates. Distinct water masses, seasonal gradients and deployment changes can all contribute. A constant platform offset disappears from centred correlations.
+
+\begin{center}\includegraphics[width=.77\linewidth]{Fig7.pdf}\end{center}
+\noindent\textbf{Fig. 7 | Historical comparison only.} Points represent station pairs. The two series compare transformations of the same records. Neither measures an instrument variance.
+
+\subsection*{A testable mechanism}
+In an unforced two-layer water column, weaker exchange reduces the response of deep temperature to an initial surface perturbation. At fixed noise and depth, this lowers attainable precision from deep measurements. A field test needs independently estimated exchange and synchronized verification of the surface response. Tidal mixing, moving interfaces and horizontal transport are competing explanations. The buoy comparison does not measure the response or validate a transition.
+
+\subsection*{Scope}
+A common decision framework links these examples through action-dependent distributions and an option to abstain. The numerical bracket concerns a repeatable scalar experiment. Physical forecasting has a calendar deadline, evolving signals and uncertain covariance. Equal-price information ordering transfers only where observations can emulate competitors within the same budget and time. Independent calibration is the immediate empirical priority.
+\newpage
+\section*{Methods and access}
+\paragraph{Decision calculations.}
+We retained the inherited admissible policy class, including randomized use of calibration. We optimized neither a prior nor a full stopping surface. We explored initial sample sizes, linear boundaries and terminal reductions using floating convolutions. We certified a selected design by rounding score increments against the desired claim. S1--S3 give the proof. The choice of policy used no field data. The stress simulation sets $X_i=\theta+\sqrt{2\rho}Z+\sqrt{2(1-\rho)}Z_i$ with independent standard normals independent of the ordinary mean. The rival signs use the same observations.
+\paragraph{Historical data.}
+We used NOAA NDBC historical standard meteorological records [3] for 41001, 41002, 41004, 46025, 46053 and 46054. We retained water temperatures from $-2$ to $40\,^\circ$C, averaged duplicate timestamps and required 72 valid timestamps per UTC day. Daily means weight timestamps equally. We used pairwise complete calendar lags without filling gaps. Selection was exploratory. No 2027 observations entered any analysis. No matched forecast errors, probe-level lineage or assimilation exclusions were established.
+\paragraph{Availability.}
+The accompanying archive contains the six compressed source files with URLs and digests in DATA\_MANIFEST.csv, daily and lag tables, stress counts, figure scripts and integer checks. The prior branch supplies the historical comparator. No permanent repository identifier has been assigned. Supplementary figures 1--5 and the audit reports accompany this draft.
+\paragraph{Selected sources.}
+[1] Kaufmann, E., Capp\'e, O. \& Garivier, A. On the complexity of best-arm identification in multi-armed bandit models. JMLR 17 (2016), Lemma 1 and Appendix A.\\
+[2] Berrendero, J. R., Cuevas, A. \& Torrecilla, J. L. On the use of reproducing kernel Hilbert spaces in functional classification. arXiv 1507.04398, Theorems 2 and 4.\\
+[3] NOAA National Data Buoy Center. Historical standard meteorological records, 2023. \texttt{www.ndbc.noaa.gov/data/historical/stdmet/}. Station-specific paths accompany the data.
+\end{document}

@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('../phase_17/finalcert.py').read_text().replace('range(31)','range(28)').replace('i<30','i<27').replace('F(137,50)','(F(277,100) if i<27 else F(157,100))').replace('F(156,2)','F(141,2)').replace('Q=10**9','Q=3*10**9').replace('n=5096','n=5108').replace('1096','1108').replace('if k==30:break','if k==27:break').replace('V=[]','w[-480:]=Q if win else 0\n V=[]').replace('return Q//2+(r*s*c*Q)//','return Q//2+(r*s*c*Q+S*S*10**30//2)//').replace('np.diff(f)-4','np.diff(f)-2').replace('f-2','f-1').replace('within 2','within 1').replace('cost/2e9','cost/(2*Q)').replace('23.7715','24.48').replace('100000','300000').replace('cost<58*Q','cost*1000<56304*Q').replace('F(11,4)','F(3)')
+Path('withdrawn.txt').write_text(s)

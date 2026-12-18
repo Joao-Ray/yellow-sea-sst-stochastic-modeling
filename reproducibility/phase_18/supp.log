@@ -1,0 +1,122 @@
+note: Running TeX ...
+note: Rerunning TeX because "MATHEMATICAL_SUPPLEMENT.aux" changed ...
+note: Running xdvipdfmx ...
+note: downloading cmsy6.pfb
+warning: failure fetching "cmsy6.pfb" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input cmsy6.pfb failed
+caused by: failed to download "cmsy6.pfb"; please check your network connection.
+note: downloading cmsy6.pfb
+warning: failure fetching "cmsy6.pfb" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input cmsy6.pfb failed
+caused by: failed to download "cmsy6.pfb"; please check your network connection.
+note: downloading cmsy6.pfb
+warning: failure fetching "cmsy6.pfb" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input cmsy6.pfb failed
+caused by: failed to download "cmsy6.pfb"; please check your network connection.
+note: downloading cmsy6.pfb
+warning: failure fetching "cmsy6.pfb" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input cmsy6.pfb failed
+caused by: failed to download "cmsy6.pfb"; please check your network connection.
+note: downloading cmsy6.pfb
+warning: failure fetching "cmsy6.pfb" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input cmsy6.pfb failed
+caused by: failed to download "cmsy6.pfb"; please check your network connection.
+note: downloading cmsy6.pfb
+warning: failure fetching "cmsy6.pfb" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: failure fetching "cmsy6.pfb" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: failed to lookup address information: nodename nor servname provided, or not known
+warning: open of input cmsy6.pfb failed
+caused by: failed to download "cmsy6.pfb"; please check your network connection.
+warning: Tectonic unable to generate PK font "cmsy6.pfb" (dpi 600) on-the-fly
+warning: Could not locate a virtual/physical font for TFM "cmsy6".
+warning: >> This font is mapped to a physical font "cmsy6.pfb".
+warning: >> Please check if kpathsea library can find this font: cmsy6.pfb
+error: something bad happened inside xdvipdfmx; its output follows:
+
+===============================================================================
+
+===============================================================================
+error: the xdvipdfmx engine had an unrecoverable error
+caused by: Cannot proceed without .vf or "physical" font for PDF output...

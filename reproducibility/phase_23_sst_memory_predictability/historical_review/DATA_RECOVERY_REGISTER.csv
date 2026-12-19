@@ -1,0 +1,8 @@
+asset,status
+phase01 scores,present summary replay
+phase10 fields.npz,missing original keep separate
+AMSR2 night,paired daily archived errors only
+iQuam,archived aggregates no new independent match
+OISST,retrieve annual NOAA subsets externally
+GLORYS,2024 snapshot only
+ETOPO1,phase10a shelf available

@@ -1,0 +1,47 @@
+sample,year_zero_pooled,lead,model,baseline,gain_pct
+regional folds,2017,1,ridge_harmonic_trend,AP,16.147648695313332
+regional folds,2018,1,ridge_harmonic_trend,AP,14.143778108149785
+regional folds,2019,1,ridge_harmonic_trend,AP,13.235924596558025
+regional folds,2020,1,ridge_harmonic_trend,AP,16.429770343761806
+regional folds,2021,1,ridge_harmonic_trend,AP,19.92546794014277
+regional folds,2022,1,ridge_harmonic_trend,AP,20.91253881669186
+regional folds,2023,1,ridge_harmonic_trend,AP,20.890202629549336
+regional folds,2024,1,ridge_harmonic_trend,AP,25.453880801919727
+regional folds,2025,1,ridge_harmonic_trend,AP,19.629604046401884
+regional folds,2017,7,ar_harmonic_trend,AP,14.18592693868147
+regional folds,2018,7,ar_harmonic_trend,AP,-5.811153720737283
+regional folds,2019,7,ar_harmonic_trend,AP,-4.600514715660298
+regional folds,2020,7,ar_harmonic_trend,AP,7.768007892125162
+regional folds,2021,7,ar_harmonic_trend,AP,11.643974880872033
+regional folds,2022,7,ar_harmonic_trend,AP,5.581612076549769
+regional folds,2023,7,ar_harmonic_trend,AP,6.457558525148144
+regional folds,2024,7,ar_harmonic_trend,AP,10.119991397466844
+regional folds,2025,7,ar_harmonic_trend,AP,11.12433921410988
+regional folds,2017,30,ar_harmonic_trend,AP,5.0878422754140225
+regional folds,2018,30,ar_harmonic_trend,AP,-10.470614738273841
+regional folds,2019,30,ar_harmonic_trend,AP,-37.90245178454805
+regional folds,2020,30,ar_harmonic_trend,AP,9.104497927283983
+regional folds,2021,30,ar_harmonic_trend,AP,18.137941081922637
+regional folds,2022,30,ar_harmonic_trend,AP,-3.8922874413328534
+regional folds,2023,30,ar_harmonic_trend,AP,4.9131718282011345
+regional folds,2024,30,ar_harmonic_trend,AP,15.408356448793592
+regional folds,2025,30,ar_harmonic_trend,AP,18.839841101462028
+regional Jan-Aug,2026,1,ridge_harmonic_trend,AP,21.0946402871484
+regional Jan-Aug,2026,7,ar_harmonic_trend,AP,2.3937079507630465
+regional Jan-Aug,2026,30,ar_harmonic_trend,AP,-16.22710292903953
+AMSR2 night all,0,30,tree,grid_anomaly_persistence,7.594425325432397
+AMSR2 night all,0,30,tree,eof_ar_increments,0.2370301233587946
+AMSR2 night JJA,0,30,tree,grid_anomaly_persistence,15.141456939256804
+AMSR2 night JJA,0,30,tree,eof_ar_increments,-10.121738688765136
+AMSR2 night all,2023,30,tree,grid_anomaly_persistence,6.354067320944434
+AMSR2 night all,2023,30,tree,eof_ar_increments,-1.5188887926975259
+AMSR2 night JJA,2023,30,tree,grid_anomaly_persistence,12.766986444837547
+AMSR2 night JJA,2023,30,tree,eof_ar_increments,-7.527134510948175
+AMSR2 night all,2024,30,tree,grid_anomaly_persistence,7.48552718969856
+AMSR2 night all,2024,30,tree,eof_ar_increments,2.9716050952661277
+AMSR2 night JJA,2024,30,tree,grid_anomaly_persistence,14.819427493880733
+AMSR2 night JJA,2024,30,tree,eof_ar_increments,-9.344358353853032
+AMSR2 night all,2025,30,tree,grid_anomaly_persistence,8.717684922527946
+AMSR2 night all,2025,30,tree,eof_ar_increments,-1.2583988780806576
+AMSR2 night JJA,2025,30,tree,grid_anomaly_persistence,17.070557464388834
+AMSR2 night JJA,2025,30,tree,eof_ar_increments,-13.120690644368649

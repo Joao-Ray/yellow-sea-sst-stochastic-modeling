@@ -1,0 +1,5 @@
+role,status,manufacturer,model,serial_number,firmware,readout_id,calibration_lab,transfer_standard_id,upstream_standard_ids,certificate_id,certificate_uri,calibration_date_utc,expiry_utc,correction_curve_uri,response_curve_uri,standard_uncertainty_degC,coverage_factor,covariance_uri,timebase_id,position_depth_uri,reset_log_uri,configuration_sha256,raw_uri,raw_sha256,custodian
+DUT_A,unverified,,,,,,,,,,,,,,,,,,,,,,,,
+DUT_B,unverified,,,,,,,,,,,,,,,,,,,,,,,,
+R1_calibration,unverified,,,,,,,,,,,,,,,,,,,,,,,,
+R2_blind,unverified,,,,,,,,,,,,,,,,,,,,,,,,

@@ -12,4 +12,4 @@ def fetch(u):
   Path(str(f)+'.part').rename(f)
  return hashlib.sha256(f.read_bytes()).hexdigest()
 with ThreadPoolExecutor(3) as pool:df['new_hash']=list(pool.map(fetch,df.url))
-df.to_csv((sys.argv[2] if len(sys.argv)>2 else 'EXTERNAL')+'_MANIFEST.csv',index=False)
+df.to_csv((sys.argv[2] if len(sys.argv)>2 and sys.argv[2]!='iQuam' else 'EXTERNAL')+'_MANIFEST.csv',index=False)

@@ -1,47 +1,78 @@
 {
   "schema_version": 1,
-  "applicable": false,
-  "auditable": false,
-  "verdict": "NOT APPLICABLE",
+  "applicable": true,
+  "auditable": true,
+  "verdict": "PASS",
   "backend": "python-matplotlib",
   "summary": {
     "fail": 0,
     "warn": 0,
-    "comparisons": 0,
+    "comparisons": 1,
     "exemptions": 0
   },
   "tolerances": {
     "alignment_pt": 1.5,
     "gutter_pt": 1.5
   },
-  "errors": [],
-  "findings": [],
   "layout": {
     "schema_version": 1,
     "backend": "python-matplotlib",
     "figure": {
       "width_pt": 518.740157480315,
-      "height_pt": 260.78740157480314
+      "height_pt": 249.4488188976378
     },
     "panels": [
       {
         "id": "a",
         "bbox_pt": [
-          180.16472440944884,
-          22.600000000000012,
-          409.952125984252,
-          252.38740157480314
+          50.317795275590555,
+          57.62267716535433,
+          240.1169659016504,
+          209.53700787401576
         ],
         "grid_id": "matplotlib-grid-1",
         "row_start": 0,
-        "row_stop": 3,
+        "row_stop": 1,
         "col_start": 0,
-        "col_stop": 1
+        "col_stop": 1,
+        "panel_label": "a",
+        "panel_label_anchor_pt": [
+          18.241735439786435,
+          229.28587086614172
+        ]
+      },
+      {
+        "id": "b",
+        "bbox_pt": [
+          305.597679767641,
+          57.62267716535433,
+          495.3968503937009,
+          209.53700787401576
+        ],
+        "grid_id": "matplotlib-grid-1",
+        "row_start": 0,
+        "row_stop": 1,
+        "col_start": 1,
+        "col_stop": 2,
+        "panel_label": "b",
+        "panel_label_anchor_pt": [
+          273.5216199318369,
+          229.28587086614172
+        ]
       }
     ],
-    "row_groups": [],
+    "row_groups": [
+      {
+        "id": "inferred-row-1",
+        "panels": [
+          "a",
+          "b"
+        ]
+      }
+    ],
     "column_groups": [],
     "boundary_groups": [],
     "exemptions": []
-  }
+  },
+  "findings": []
 }

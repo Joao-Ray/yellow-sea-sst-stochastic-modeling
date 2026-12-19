@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="518.740157480315pt" height="260.78740157480314pt" viewBox="0 0 518.740157480315 260.78740157480314">
+<svg xmlns="http://www.w3.org/2000/svg" width="518.740157480315pt" height="249.4488188976378pt" viewBox="0 0 518.740157480315 249.4488188976378">
 <rect width="100%" height="100%" fill="white"/>
-<rect x="48.258" y="8.400" width="462.082" height="218.587" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
-<text x="50.258" y="18.400" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">a</text>
-<text x="4" y="255.787" font-family="Arial, sans-serif" font-size="7" fill="#333">NOT APPLICABLE: 0 fail, 0 warn</text>
+<rect x="50.318" y="39.912" width="189.799" height="151.914" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="52.318" y="49.912" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">a</text>
+<rect x="305.598" y="39.912" width="189.799" height="151.914" fill="none" stroke="#2c7bb6" stroke-width="1.2"/>
+<text x="307.598" y="49.912" font-family="Arial, sans-serif" font-size="8" fill="#2c7bb6">b</text>
+<text x="4" y="244.449" font-family="Arial, sans-serif" font-size="7" fill="#333">PASS: 0 fail, 0 warn</text>
 </svg>

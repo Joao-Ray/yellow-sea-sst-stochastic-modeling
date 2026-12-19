@@ -2,7 +2,15 @@
 
 This project studies daily sea surface temperature (SST) forecasts in the Yellow–Bohai Sea and asks when a ranking is supported under observation error, incomplete spatial coverage and temporal dependence.
 
-## Latest manuscript and results
+## Phase 20 research draft
+
+*Joint calibration dependence can make sequential ocean forecast decisions unattainable*
+
+[Revised manuscript](reproducibility/phase_20_independent_instrument_validation/main.pdf) · [Six figures](reproducibility/phase_20_independent_instrument_validation/Figures.pdf) · [Mathematical supplement](reproducibility/phase_20_independent_instrument_validation/supplement.pdf) · [中文总结](reproducibility/phase_20_independent_instrument_validation/EXECUTIVE_SUMMARY_CN.md) · [Figure source bundle](reproducibility/phase_20_independent_instrument_validation/SST-Phase20-Figure-Source.zip)
+
+The new figures distinguish theoretical bounds, a proposed calibration experiment and a retrospective float analysis. Independent instrument validation remains open.
+
+## Phase 5 manuscript and results
 
 *When Can We Trust Ocean Forecast Rankings? Evidence from Multi-source Observations, Statistical Dependence and Geographic Transfer*
 

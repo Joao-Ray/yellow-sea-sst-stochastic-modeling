@@ -80,21 +80,28 @@ Code, proofs, instrument protocol, review records and the reproducibility script
 \end{thebibliography}
 
 \clearpage
-\begin{figure}[p]\centering\includegraphics[width=\linewidth]{figures/Fig1.pdf}
-\caption{Joint persistent factor structure. Positive definite correlation matrix of the constructed least-favourable oracle for the chosen simple pair. Entries are theoretical, not estimated. Total residual off-diagonal cap is $r$; displayed correlations are between persistent factors only.}\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{figures/Fig1.pdf}
+\caption{\textbf{Persistent errors can couple readings across purchases.} a, The correlation matrix R describes the persistent factors in the one-sign Gaussian comparison. b, For distinct purchases, the correlation between standardized residuals from channels i and j is r times the corresponding entry of R. These are model assumptions. The shared-tie comparison uses a different matrix.}
+\vspace{12pt}\par
+\includegraphics[width=\linewidth]{figures/Fig2.pdf}
+\caption{\textbf{A shared error budget tightens the upper bound on power.} a, One-sign bounds use Gaussian likelihood ratios. The shared-tie bound limits the smaller of the two correct-call probabilities. b, The shaded range in a shows where the joint-factor curves cross 95\%. The shared-tie threshold is about 0.04590, and equality at the exact root is infeasible. Lower values alone do not establish feasibility.}
+\end{figure}
 \clearpage
-\begin{figure}[p]\centering\includegraphics[width=\linewidth]{figures/Fig2.pdf}
-\caption{Full-menu oracle power bounds. One-sign curves are Gaussian likelihood-ratio bounds. The shared-tie curve bounds the minimum of the two separated correct-call probabilities by inversion of their common null risk budget. Vertical lines mark two sufficient impossibility cutoffs; horizontal dotted line is target power. No sampling uncertainty applies.}\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{figures/Fig3.pdf}
+\caption{\textbf{Certified costs rise as the residual correlation cap increases.} a, Upper bounds on expected cost in separated states, on a logarithmic scale. OC pairs ordinary and calibration readings. J denotes a joint purchase. Two-stage designs start with six purchases or six OC pairs. b, Dots mark the last certified grid points (step 0.001) for 5\% error, 95\% power and 5\% abstention targets. Grey denotes a lack of certification.}
+\vspace{12pt}\par
+\includegraphics[width=\linewidth]{figures/Fig4.pdf}
+\caption{\textbf{Probe rotation and the effect of unequal immersion depths.} a, One possible allocation of probes A and B over five resets. The order must be randomized and recorded before measurement. R1 calibrates the probes and R2 remains sealed for verification. b, The predicted temperature difference equals the assumed gradient times the depth mismatch. These are design calculations. No probes have been tested.}
+\end{figure}
 \clearpage
-\begin{figure}[p]\centering\includegraphics[width=\linewidth]{figures/Fig3.pdf}
-\caption{Cost certificates. Balanced fixed ordinary--calibration (OC) or joint (J) designs and two-stage orders with six early purchases (pairs for OC). Values are upper bounds in design units for the separated states under 5\% wrong-call, at least 95\% correct-call and at most 5\% abstention targets. Missing curves are designs not certified, rather than missing observations.}\end{figure}
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{figures/Fig5.pdf}
+\caption{\textbf{A finite purchase cap further limits correct decisions.} a, The oracle receives the maximum count of each purchase type simultaneously and the exact joint sum mean. b, Markers identify the first integer cap from 3 to 200 at which the upper bound reaches 95\%. At r = 0.05 and 0.10, it stays below 95\% throughout. Crossing the target does not guarantee that an adaptive policy can attain it.}
+\vspace{12pt}\par
+\includegraphics[width=\linewidth]{figures/Fig6.pdf}
+\caption{\textbf{Temperature and salinity can fit separately but conflict jointly.} a, Each cell compares cycles k and k + 1 of float 6990659 in 2024. White dots mark incompatible retention ranges despite separate fits. Rows vary the deep-bin edge and scale the tolerances of 1 $^{\circ}$C for temperature (T) and 0.10 for practical salinity (S). b, Counts cover eligible pairs only. Pairs overlap, so the counts are descriptive.}
+\end{figure}
 \clearpage
-\begin{figure}[p]\centering\includegraphics[width=\linewidth]{figures/Fig4.pdf}
-\caption{Illustrative prospective bench schedule. A and B denote unregistered instrument roles, not identified equipment. Positions are swapped in each planned reset; the realized randomization must be frozen before measurement. Reference 1 calibrates, reference 2 is sealed. No observed performance is shown.}\end{figure}
-\clearpage
-\begin{figure}[p]\centering\includegraphics[width=\linewidth]{figures/Fig5.pdf}
-\caption{Power ceilings under finite hard purchase cap. The stronger oracle is allowed the maximum counts of every type simultaneously as well as the exact joint sum mean. The bounds need not be sharp for feasible adaptive schedules. Curves are theoretical.}\end{figure}
-\clearpage
-\begin{figure}[p]\centering\includegraphics[width=\linewidth]{figures/Fig6.pdf}
-\caption{Retrospective constraint screen. Adjacent eligible cast pairs of Argo 6990659, 2024. Lower edge of deep pressure bin is 40, 50 or 60 dbar. Allowance scale multiplies 1 degree Celsius and 0.10 practical salinity. Categories are mutually exclusive. Pairs overlap; no independent replicate confidence intervals or calibrated coverage can be inferred.}\end{figure}
 \end{document}

@@ -1,0 +1,12 @@
+source,unit,estimator,dependence,value
+offset,K,plateau intercept,device,
+gain,1,multilevel slope,device and bath,
+upstream,K,certificate covariance,all downstream,
+clock,s,UTC comparison,logger,
+depth,m,pressure plus datum,mooring,
+horizontal,m,position fix,track,
+lag,s,step response,device,
+tide,K,phase residual,station,
+MLD,m,density profiles,season,
+persistent,K,block random effects,cross channel and time,
+footprint,K,collocated array,pixel,

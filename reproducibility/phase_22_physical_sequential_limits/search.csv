@@ -1,0 +1,97 @@
+query,rank,title,doi,date_utc
+ocean data assimilation,1,Ocean Data Assimilation,10.1007/978-3-540-74703-1_20,2026-12-19
+ocean data assimilation,2,Operational Ocean Data Assimilation,10.17125/gov2018.ch18,2026-12-19
+ocean data assimilation,3,Regional Ocean Data Assimilation,10.1146/annurev-marine-010814-015821,2026-12-19
+ocean data assimilation,4,Open Ocean Data Assimilation,10.21236/ada629134,2026-12-19
+ocean data assimilation,5,Wavelet ocean data assimilation,10.1016/j.ocemod.2025.102589,2026-12-19
+ocean data assimilation,6,Open Ocean Data Assimilation,10.21236/ada627701,2026-12-19
+ocean data assimilation,7,Open Ocean Data Assimilation,10.21236/ada629176,2026-12-19
+ocean data assimilation,8,Data assimilation in ocean models,10.1088/0034-4885/59/10/001,2026-12-19
+forecast verification observation uncertainty,1,Uncertainty of Groundwater System Observation and Forecast,10.1142/9789811229046_0003,2026-12-19
+forecast verification observation uncertainty,2,Addressing spatial uncertainty of convection in thunderstorm forecast verification,10.5194/ecss2023-121,2026-12-19
+forecast verification observation uncertainty,3,An observation-based daily gridded precipitation dataset for forecast verification,10.1038/s41597-026-08145-8,2026-12-19
+forecast verification observation uncertainty,4,Forecast verification,10.1017/cbo9780511608278.003,2026-12-19
+forecast verification observation uncertainty,5,Forecast Verification,10.1002/9781119960003,2026-12-19
+forecast verification observation uncertainty,6,Forecast Verification,10.1016/b978-0-443-49002-6.00001-2,2026-12-19
+forecast verification observation uncertainty,7,Forecast Verification,10.1016/b978-0-12-815823-4.00009-2,2026-12-19
+forecast verification observation uncertainty,8,Forecast Verification,10.1016/b978-0-12-385022-5.00008-7,2026-12-19
+partial identification measurement error,1,Identification of measurement error distribution law,10.31653/2306-5761.27.2017.10-14,2026-12-19
+partial identification measurement error,2,Identification of multivariate measurement error models,10.47004/wp.cem.2025.1925,2026-12-19
+partial identification measurement error,3,A recursive measurement error estimation identification method,10.1109/mper.1991.88733,2026-12-19
+partial identification measurement error,4,IDENTIFICATION OF PAIRED NONSEPARABLE MEASUREMENT ERROR MODELS,10.1017/s0266466616000207,2026-12-19
+partial identification measurement error,5,Network identification with partial excitation and measurement,10.1109/cdc40024.2019.9029909,2026-12-19
+partial identification measurement error,6,General Gross Error Identification for Maximum-error Specification and Measurement Uncertainty,10.1109/itaic49862.2020.9339185,2026-12-19
+partial identification measurement error,7,Identification of simultaneous equation models with measurement error,10.1016/0304-4076(76)90037-3,2026-12-19
+partial identification measurement error,8,Non-collocated Measurement Error and Sign Error Identification to Enhance State Estimator,10.1109/naps.2007.4402340,2026-12-19
+robust statistics Gaussian testing convex hypotheses,1,Medical Statistics: Testing hypotheses,10.1136/sbmj.0210367,2026-12-19
+robust statistics Gaussian testing convex hypotheses,2,Testing convex hypotheses on the mean of a Gaussian vector. Application to testing qualitative hypotheses on a regression function,10.1214/009053604000000896,2026-12-19
+robust statistics Gaussian testing convex hypotheses,3,Testing composite hypotheses via convex duality,10.3150/10-bej249,2026-12-19
+robust statistics Gaussian testing convex hypotheses,4,On Testing Hypotheses with Divergence Statistics,10.1007/978-3-540-44465-7_41,2026-12-19
+robust statistics Gaussian testing convex hypotheses,5,On testing hypotheses with divergence statistics,10.1080/03610929608831710,2026-12-19
+robust statistics Gaussian testing convex hypotheses,6,Discussion of “Hypotheses testing by convex optimization”,10.1214/14-ejs980,2026-12-19
+robust statistics Gaussian testing convex hypotheses,7,Discussion of “Hypotheses testing by convex optimization”,10.1214/15-ejs1014,2026-12-19
+robust statistics Gaussian testing convex hypotheses,8,On sequential hypotheses testing via convex optimization,10.1134/s0005117915050070,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,1,Sequential Design of Experiments for Hypothesis Testing,10.1137/1129109,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,2,Adaptive sensor selection in sequential hypothesis testing,10.1109/cdc.2011.6160483,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,3,Optimal Adaptive Strategies for Sequential Quantum Hypothesis Testing,10.1109/itw48936.2021.9611395,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,4,Optimal Adaptive Strategies for Sequential Quantum Hypothesis Testing,10.1007/s00220-022-04362-5,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,5,Sequential Hypothesis Testing,10.1201/9781315367989-11,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,6,Sequential Hypothesis Testing,10.1007/978-1-4757-2829-3_5,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,7,Distributed Sequential Detection for Gaussian Shift-in-Mean Hypothesis Testing,10.1109/tsp.2015.2478737,2026-12-19
+sequential hypothesis testing Gaussian adaptive experiments,8,Distributed sequential detection for Gaussian binary hypothesis testing: Heterogeneous networks,10.1109/acssc.2014.7094543,2026-12-19
+best arm identification correlated observations,1,Best-Arm Identification in Correlated Multi-Armed Bandits,10.1109/jsait.2021.3082028,2026-12-19
+best arm identification correlated observations,2,Best Arm Identification in Sample-path Correlated Bandits,10.1109/ncc55593.2022.9806785,2026-12-19
+best arm identification correlated observations,3,Best Arm Identification with Arm Erasures,10.1109/isit57864.2024.10619688,2026-12-19
+best arm identification correlated observations,4,Constrained Best Arm Identification,10.52202/085713-3366,2026-12-19
+best arm identification correlated observations,5,Quantum Best Arm Identification,10.1145/3626570.3626596,2026-12-19
+best arm identification correlated observations,6,Universal Best Arm Identification,10.1109/tsp.2019.2929936,2026-12-19
+best arm identification correlated observations,7,Covariance-adaptive best arm identification,10.52202/075280-3204,2026-12-19
+best arm identification correlated observations,8,Best Restless Markov Arm Identification,10.1109/itw54588.2022.9965908,2026-12-19
+correlated observation errors,1,Correlated observation errors in data assimilation,10.1002/fld.1636,2026-12-19
+correlated observation errors,2,Models should account for correlated observation errors,10.1002/2013eo440016,2026-12-19
+correlated observation errors,3,The benefits of correlated observation errors for small scales,10.1002/qj.2582,2026-12-19
+correlated observation errors,4,Statistical Estimates in Linear Regression Models with Correlated Observation Errors,10.1137/1134086,2026-12-19
+correlated observation errors,5,On effective observation methods in regression models with correlated errors,10.1080/02331888208801666,2026-12-19
+correlated observation errors,6,"Correlated Errors,",10.1201/9780429092060-21,2026-12-19
+correlated observation errors,7,*Correlated Errors,10.1007/978-1-4612-4470-7_7,2026-12-19
+correlated observation errors,8,Correlated Errors,10.1007/978-3-662-25092-1_7,2026-12-19
+persistent measurement uncertainty,1,"Complex Models, Persistent Uncertainty",10.1212/wn9.0000000000000126,2026-12-19
+persistent measurement uncertainty,2,"Measurement error, measurement uncertainty, and measurand uncertainty",10.1007/bf02503592,2026-12-19
+persistent measurement uncertainty,3,Measurement Uncertainty,10.1515/iupac.90.0200,2026-12-19
+persistent measurement uncertainty,4,Measurement Uncertainty,10.1007/978-3-662-09621-5_13,2026-12-19
+persistent measurement uncertainty,5,Measurement uncertainty,10.1201/9781351228206-14,2026-12-19
+persistent measurement uncertainty,6,Measurement Uncertainty,10.1117/3.741687.ch5,2026-12-19
+persistent measurement uncertainty,7,Measurement Uncertainty,10.1093/annhyg/men034,2026-12-19
+persistent measurement uncertainty,8,Measurement Uncertainty,10.1016/b978-0-12-823677-2.00315-9,2026-12-19
+optimal experimental design discrimination,1,"Optimal Experimental Design, Model Discrimination",10.1007/978-1-4419-9863-7_1228,2026-12-19
+optimal experimental design discrimination,2,Optimal experimental design for model discrimination.,10.1037/a0016104,2026-12-19
+optimal experimental design discrimination,3,Optimal Experimental Design for Model Discrimination,10.1037/e527312012-124,2026-12-19
+optimal experimental design discrimination,4,Adaptive optimal experimental design for model discrimination,10.1037/e520592012-108,2026-12-19
+optimal experimental design discrimination,5,An anticipatory approach to optimal experimental design for model discrimination,10.1016/j.chemolab.2008.08.002,2026-12-19
+optimal experimental design discrimination,6,Optimal Experimental Design for Probabilistic Model Discrimination Using Polynomial Chaos,10.3182/20140824-6-za-1003.01562,2026-12-19
+optimal experimental design discrimination,7,Entropy-Based Experimental Design for Optimal Model Discrimination in the Geosciences,10.3390/e18110409,2026-12-19
+optimal experimental design discrimination,8,Optimal Experimental Design,10.1007/978-1-4419-9863-7_101078,2026-12-19
+oceanographic metrology thermometer calibration,1,Thermometer calibration :,10.6028/nbs.mono.174,2026-12-19
+oceanographic metrology thermometer calibration,2,PROTECTED OCEANOGRAPHIC REVERSING THERMOMETER COMPARISON STUDY1,10.4319/lo.1967.12.2.0361,2026-12-19
+oceanographic metrology thermometer calibration,3,Calibration of Thermometer,10.1007/978-3-031-91986-2_1,2026-12-19
+oceanographic metrology thermometer calibration,4,Germanium thermometer calibration,10.1063/1.1134283,2026-12-19
+oceanographic metrology thermometer calibration,5,Marine Metrology and Oceanographic Measurements 2020,10.3390/jmse11101999,2026-12-19
+oceanographic metrology thermometer calibration,6,Calibration and Metrology,10.1201/9781003163138-8,2026-12-19
+oceanographic metrology thermometer calibration,7,Calibration and Metrology,10.3109/9781420019797-11,2026-12-19
+oceanographic metrology thermometer calibration,8,A RESISTANCE THERMOMETER CALIBRATION  PROGRAM,10.2172/12817422,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,1,Gaussian universal likelihood ratio testing,10.1093/biomet/asac064,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,2,Subspace projection for adaptive generalized likelihood ratio detection in Compound-Gaussian clutter,10.1109/cie-radar.2011.6159902,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,3,Adaptive focusing: The likelihood ratio,10.1121/1.386789,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,4,Adaptive focusing: The likelihood ratio,10.1121/1.2017624,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,5,Adaptive unscented Gaussian likelihood approximation filter,10.1016/j.automatica.2015.02.005,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,6,The Adaptive Likelihood Ratio Detector,10.1121/1.2144030,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,7,Adaptive Log-Likelihood-Ratio for Optical Channels with Non-Additive-White-Gaussian-Noise,10.23919/ofc49934.2023.10116932,2026-12-19
+adaptive Gaussian sensing likelihood ratio Brownian information time,8,Likelihood ratio test for univariate Gaussian mixture,10.1016/s0378-3758(00)00216-0,2026-12-19
+Yellow Sea cold water mass tidal fronts,1,"The Seasonal Evolution of the Yellow Sea Cold Water Mass Circulation：Roles of Fronts, Thermoclines, and Tidal Rectification",10.2139/ssrn.4692046,2026-12-19
+Yellow Sea cold water mass tidal fronts,2,"The seasonal evolution of the Yellow Sea Cold Water Mass Circulation: Roles of fronts, thermoclines, and tidal rectification",10.1016/j.ocemod.2024.102375,2026-12-19
+Yellow Sea cold water mass tidal fronts,3,Meiofauna community structure in the Yellow Sea Cold Water Mass and non‐Yellow Sea Cold Water Mass,10.1016/j.rsma.2024.103375,2026-12-19
+Yellow Sea cold water mass tidal fronts,4,Tidal fronts in the southeastern Hwanghae (Yellow Sea),10.1016/0278-4343(89)90019-8,2026-12-19
+Yellow Sea cold water mass tidal fronts,5,Chemicohydrographic characteristics of the Yellow Sea Cold Water Mass,10.1007/s13131-015-0681-0,2026-12-19
+Yellow Sea cold water mass tidal fronts,6,The fronts of the Huanghai cold water mass (HCWM) induced by tidal mixing,10.1007/bf02850432,2026-12-19
+Yellow Sea cold water mass tidal fronts,7,Interannual variability of the southern Yellow Sea Cold Water Mass,10.1007/bf02842553,2026-12-19
+Yellow Sea cold water mass tidal fronts,8,Responses of Yellow Sea Cold Water Mass to Typhoon Bolaven,10.1007/s11802-019-3610-6,2026-12-19

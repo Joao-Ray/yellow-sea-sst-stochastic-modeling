@@ -1,0 +1,5 @@
+role,serial,certificate,lab,chain,valid_until,custodian,status
+A,,,,,,,unverified
+B,,,,,,,unverified
+R1,,,,,,,unverified
+R2,,,,,,,sealed role only

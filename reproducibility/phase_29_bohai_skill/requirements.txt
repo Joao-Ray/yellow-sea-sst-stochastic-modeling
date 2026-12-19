@@ -1,0 +1,13 @@
+numpy==2.3.5
+scipy==1.17.0
+pandas==3.1.2
+matplotlib==3.10.8
+pillow==13.0.0
+python-docx==1.2.0
+pymupdf==1.26.6
+gsw==3.6.23
+h5py==3.16.0
+netCDF4==1.7.6
+numcodecs==0.17.1
+beautifulsoup4==4.15.0
+requests==2.34.2

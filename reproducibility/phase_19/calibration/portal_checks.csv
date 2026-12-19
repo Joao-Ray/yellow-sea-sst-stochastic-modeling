@@ -1,0 +1,16 @@
+url,redirect,http,page_title_or_error,sha256,runtime_utc
+https://www.ndbc.noaa.gov/faq/measdes.shtml,-,HTTPError,HTTP Error 403: Forbidden,-,2026-12-19T03:03:22.426842+00:00
+https://www.pmel.noaa.gov/gtmba/pirata,-,HTTPError,HTTP Error 404: Not Found,-,2026-12-19T03:03:21.785477+00:00
+https://www.oceansites.org/data/,-,HTTPError,HTTP Error 503: Service Unavailable,-,2026-12-19T03:03:20.625845+00:00
+https://oceanobservatories.org/data-policy/,-,HTTPError,HTTP Error 404: Not Found,-,2026-12-19T03:03:23.919353+00:00
+https://argo.ucsd.edu/data/data-from-gdacs/,https://argo.ucsd.edu/data/data-from-gdacs/,200,Data from GDACs | Argo,cc68e5666af001bf954e7d8a1512f3f87b03223de6831b9646c889efb1bbb554,2026-12-19T03:03:22.447872+00:00
+https://www.go-ship.org/,https://go-ship.org/,200,Home | GO-SHIP,96057bef4676c9d9b56de37df39ae119996709def0fa1424fa5162d3ae9147f9,2026-12-19T03:03:23.560126+00:00
+https://cchdo.ucsd.edu/,https://cchdo.ucsd.edu/,200,CCHDO - Home,abb4391960914273d27442dcd7c652f3ceeb8930f0a4a5804100beb44957d71a,2026-12-19T03:03:22.066030+00:00
+https://www.ncei.noaa.gov/products/world-ocean-database,https://www.ncei.noaa.gov/products/world-ocean-database,200,World Ocean Database | National Centers for Environmental Information (NCEI),b4bc6b5c88b4954fbe93c547368ff61f848c32e2b8ae896294493074c4cde84f,2026-12-19T03:03:22.155152+00:00
+https://marine.copernicus.eu/,https://marine.copernicus.eu/,200,-,cf0e62fb7bffd2fd5f2adb8388590f24ab7eb2ec00953bc07cbf8617862f2fa0,2026-12-19T03:03:22.400698+00:00
+https://www.kiost.ac.kr/eng.do,-,TimeoutError,timed out,-,2026-12-19T03:03:35.994949+00:00
+https://www.jamstec.go.jp/cruisedata/e/,-,HTTPError,HTTP Error 404: Not Found,-,2026-12-19T03:03:24.505239+00:00
+https://www.seabird.com/,https://www.seabird.com/,200,"Sea-Bird Scientific | Powering science-based decisions, for a better ocean.",e63e02c59fedef8c566b6afb6d84976c166d88df8421fefab61e8cff524422c5,2026-12-19T03:03:22.619152+00:00
+https://www.unols.org/ship-schedules,https://www.unols.org/vessel-schedules,200,Vessel Schedules | UNOLS,4003bcfa0735895fd498db5c62d5e9dc1454ef7bd46c1c9e3dc4ec61d76a718d,2026-12-19T03:03:24.202837+00:00
+https://www.seabird.com/service,https://www.seabird.com/service,200,Sea-Bird Scientific | Service,585afb1f064b685b34b60f32d3bc4cd162764bae5b9462a10f965b019f28410f,2026-12-19T03:03:22.851939+00:00
+https://raw.githubusercontent.com/castelao/seabird/0e847017aed80bf8928cae447dd7f323b711e3fd/LICENSE.rst,https://raw.githubusercontent.com/castelao/seabird/0e847017aed80bf8928cae447dd7f323b711e3fd/LICENSE.rst,200,-,9e9d8529ecbec03e3de4524ecb50e7bb9af19e78c80db547e7f9ae06e959b21c,2026-12-19T03:03:22.963361+00:00

@@ -1,0 +1,17 @@
+# Internal simulated review, Nature editorial perspective
+
+This assessment concerns the theory sections, numerical outputs and field reports available before compilation. I contributed to the literature audit. I have not used other reports. This is an internal assessment with overlapping research roles. It cannot represent an editorial decision or a blinded external review. I cannot assess the final PDF or its figure legibility from this packet.
+
+An observing programme can sometimes buy a better measurement by changing its reference than by repeating a reading. This question should interest field scientists and statisticians. The most convincing advance here is a priced policy that guarantees both error and power despite arbitrary dependence in one channel. The sharper population interval for a persistent component also explains why finite data cannot validate indefinite extrapolation. The case for broad scientific impact remains incomplete. I would prioritize a statistical methods submission with a worked oceanographic application.
+
+## Major concerns
+
+**NE-M1. Blocking Yes for a claim of demonstrated environmental decision benefit.** The switch in [the policy definition](../theory/robust_sequential_identification.tex) buys only the first joint difference. Its validity therefore depends on the ordinary and calibration sequence after switching. The [thermometer audit](../calibration/README.md) reports a moving segment under 12 seconds and coefficients from another instrument. Neither observes a fresh calibration sequence with the specified joint law. The [float discrepancies](../ocean_physics/README.md) exceed the unit allowance in 19 of 41 overlapping pairs at 40 dbar. Those data challenge a model assumption at a chosen tolerance without estimating instrument uncertainty. Distinguish these empirical tests from validation of a deployment policy. A convincing test would use traceable, independently logged reference swaps and a held-out campaign with prespecified forecast contrasts, tolerance and failure rules.
+
+**NE-M2. Blocking Yes for a general mathematical priority claim.** The [fixed-prefix saddle](../theory/information_saturation.tex) and [atom bound](../theory/finite_horizon_identifiability.tex) have close prior formulations in Kim and Boyd, theorem 1, and Simon, theorem 9.2. The [shared-null argument](../theory/robust_cost_bounds.tex) adds a residual term whose practical force needs quantification. Show the cost bound with and without that term at the same rounding precision. If it contributes negligible tightening, explain why the result matters structurally. Limit novelty claims to demonstrated extensions and the certified construction.
+
+## Minor comments
+
+**NE-m1.** In [certificate.txt](../results/certificate.txt) the bound of 35.926 concerns separated states. In [paths.csv](../results/paths.csv) the switch costs about 130.49 at the tie endpoint in simulation. State both populations at first mention and put the hard cap of 135.5 next to the expected cost. A planner may operate mostly near ties.
+
+**NE-m2.** In [the finite-record argument](../theory/finite_horizon_identifiability.tex), explain the open endpoint using a concrete example. Even perfect knowledge of an identity covariance over ten readings permits permanent variance arbitrarily close to one tenth of total variance. This addresses a nonspecialist more directly than an extrapolation from a fitted autocorrelation.

@@ -1,0 +1,11 @@
+# Figure data and visual checks
+
+Five composite figures combine the eight requested themes. [Python source](../scripts/figures.py) exports vector PDF, live-text SVG and 600-dpi PNG and LZW TIFF. The complete captions appear in [the manuscript](../manuscript/main.pdf).
+
+1. Loading geometry and recovery. [Response](../source_data/response.csv) uses g=(1−exp(−x))/4. The first two limits are g²/.01 and 100 for positive g. [Calibration](../source_data/recovery.csv) uses .04n/(1+n/(1+m)). The response and calibration panels use distinct variance examples.
+2. [Point simulations](../results/paths.csv) and [calibration failure](../source_data/calibration_failure.csv). The triangle is a directed [lower endpoint](../results/failure.txt). The green line bounds error from above for the switch. The simulation strip is common across joint laws. The dashed line and risk limit differ by 0.0144 percentage points, too close for accurate graphical comparison. Consult the [certificate](../results/certificate.txt).
+3. [Price intervals](../results/envelope.csv), [regime experiment](../source_data/regime.csv) and [span constraints](../results/spectral_span.csv) use three different menus. Connector heights give uncertainty about optima, not sampling intervals.
+4. [CTD](../calibration/scan_contrast.csv), [positions](../ocean_physics/casts.csv) and [discrepancy minima](../ocean_physics/pairs.csv). The CTD case and the float are unrelated. Grey points include incomplete profiles. Overlapping pairs do not supply independent trials.
+5. [Validation protocol](../validation/README.md) fixes the illustrated ABBA allocation and the two constant references. Both devices share A on day five. For gain g the three precision curves are g², 1 and g²/(1+g²). [Planning data](../validation/planning.csv) assume known noise and gain. The archive contains no results from the future campaign.
+
+The plotting code checks panel bounding boxes and page margins at layout time and writes [clearances](QA.txt). Visual inspection of rasterized PDFs identified a legend crossing an information curve and another hiding portions of cost intervals. Legends were relocated. Inspect printed proofs if converting SVG fonts or changing aspect ratios.

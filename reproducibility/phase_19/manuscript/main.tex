@@ -1,0 +1,117 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[margin=21mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage[font=small,labelfont=bf]{caption}
+\newcommand{\plotpanel}[2]{\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{../figures/Fig#1.pdf}\caption{#2}\end{figure}}
+\title{\bfseries When repeated measurements cannot resolve competing ocean forecasts}
+\author{Research manuscript for internal review}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A second thermometer can remove a shared offset while leaving successive differences correlated. We study how this distinction affects a sequential choice between two forecasts with an option to abstain. In a Gaussian benchmark, residual correlation of just 0.005 raises the probability of a false call at a specified tie above 5.2358\%, as established by directed integration. A rule using one joint observation followed by fresh ordinary and calibration readings limits error to 4.9856\% and attains at least 95.713\% power at separation. It requires independence of the first joint residual from these other streams. Reusing correlated calibration errors can defeat the rule. We characterize the bias directions that prevent consistent discrimination and quantify what finite records can reveal about persistence. Among 41 adjacent pairs of Yellow Sea profiles, 19 violate a common heat and salt retention model at illustrative tolerances. These records expose a missing constraint on transport. They cannot validate the assumed instrument errors or determine an exchange ceiling.
+\end{abstract}
+
+\section{Introduction}
+Which reading should an observing system buy after several measurements favour one forecast? The answer depends on what the next reading can resolve. A colocated reference may remove an instrument offset. It may also inherit the same error in the forcing used to interpret both observations. A record long enough to make sampling noise negligible can then give a precise estimate of the wrong quantity.
+
+We separate three questions. Can repeated observations ultimately resolve a difference in means? Can a finite observing programme determine whether information will saturate? Can a decision maker maintain stated error probabilities without first learning the dependence law? These questions have different answers even for Gaussian observations. We use a standardized forecast contrast to study the last question. No conversion from observed degrees Celsius to this contrast is assumed. The field analysis instead tests one prerequisite for interpreting changes in physical response.
+
+Controlled sensing and robust sequential testing provide asymptotic designs and minimax results under specified observation laws \cite{Nitin2013,Fauss2020}. Time-uniform bounds protect inference when the requisite conditional moment conditions hold \cite{Howard2021}. Our starting point is a case in which even a correct one-reading distribution fails to supply that condition. We keep separate the error guarantee for a particular rule and the price no feasible rule can beat.
+
+\section{When repeated observations cease to provide independent evidence}
+For stationary Gaussian readings of a constant mean, the limiting variance of the best linear unbiased estimate is the spectral mass at frequency zero. Every unbiased filter passes that frequency. Equal weights suppress every other fixed frequency in the limit. Even a nonsummable autocovariance can therefore allow consistent estimation.
+
+Consider an investigator given the exact population covariance $K$ of $n$ consecutive readings. If $K$ is positive definite and Toeplitz and all longer blocks must remain positive definite, the possible zero-frequency masses fill exactly
+\[
+  [0,(\mathbf1^\top K^{-1}\mathbf1)^{-1}).
+\]
+The upper constraint is a classical extremal variance bound \cite{Simon2008}. For any smaller mass, subtract the corresponding intercept covariance, extend the remainder by stable autoregression, then add the intercept back. The endpoint would require a finite spectral support. For ten apparently white readings even exact population knowledge allows an atom arbitrarily close to 0.1 at unit variance. Repeating that ten-reading design independently cannot distinguish extensions with identical blocks.
+
+Allowing an investigator to stop at an arbitrary finite time also has limits. Suppose an intercept is replaced by an exponential covariance of the same latent variance, with independent positive reading noise in both models. Every finite block approaches its intercept law as the decay time grows. A rule that stops almost surely under the intercept and declares persistence with probability at least .95 must therefore declare persistence with probability arbitrarily close to .95 or higher in some finite-decay worlds. The proof restricts first to declarations using a finite subset of a countable schedule. A known upper bound on the decay time changes the design problem.
+
+\section{Physical mechanisms governing information saturation}
+A response may change both the magnitude and the direction of a forecast signal relative to a sensor offset. Let $d_n$ denote the difference of two possible mean records. Let the observation covariance have the form $R_n+L_nL_n^\top$, with positive definite residual covariance and finitely many persistent components. The squared separation is
+\[
+ \min_u\{\|u\|^2+\|d_n-L_nu\|^2_{R_n^{-1}}\}.
+\]
+It stays bounded precisely when one fixed vector $u$ leaves bounded residual energy over all prefixes. A depth change with a distinct response can break this ambiguity if repeated often enough. A transient response that decays geometrically towards a shared offset direction may add only finite energy.
+
+\plotpanel{1}{\textbf{Where the error enters determines what calibration can achieve.}
+\textbf{a}, Closed two-layer response with upper volume fraction one quarter. The horizontal coordinate is the integrated contrast decay rate.
+\textbf{b}, Deep precision limits with one persistent variance .01 applied at the instrument or upstream. The upstream curve excludes zero response.
+\textbf{c}, At response .2 with unit offset and unit residual variances, ten independent unit-noise offset readings raise the plateau. One calibration per physical cycle removes it. All curves are theoretical.}
+
+For compact convex mean sets and a common independent choice from a compact convex covariance class, uniform recovery is possible exactly when no allowed mean pair and covariance have bounded separation. The finite-dimensional saddle follows from robust filtering and Gaussian discrimination geometry \cite{Kim2008,Gold2015,Berrendero2018}. Compactness turns the increasing finite-prefix distances into a uniform criterion. Every finite prefix must be jointly acquirable. Even adaptive subsetting cannot undo a bounded-information obstruction in the full record. In particular, new calibration rows must eliminate every persistent explanation of the signal. A finite number of positive-noise calibrations leaves each finite-energy explanation intact. When dynamics constrain both covariance and signal jointly, the Cartesian model may give only a conservative sufficient design.
+
+\section{Robust identification under uncertain dependence}
+In the decision experiment, a declaration of sign $s$ is wrong if $s\theta\le .1$, where $\theta$ is a standardized scalar advantage. At a tie both directions count against one .05 allowance. Correct declarations must have probability at least .95 for $|\theta|\ge1.1$. An ordinary reading $O$, a calibration $C$ and a synchronous pair $J$ have conditional means
+\[
+ \theta+b+U,\qquad b+e+U,\qquad(\theta+b+U,b+U)
+\]
+and prices $1,1,2.5$. Here $0\le b\le.2$, $|e|\le b/2$ and the persistent intercept $U$ has variance $1/4$ and zero Gaussian mean. Fresh component noises are initially independent standard normals. We then allow arbitrary temporal dependence among standardized joint differences, keeping each marginal standard normal after centring and scaling. Other streams remain independent of these residuals.
+
+The benchmark starts with three ordinary readings and may buy 27 pairs. With equicorrelation $r$, the variance of the sum of $k$ differences is inflated by $1+(k-1)r$. A favourable history changes the conditional expectation of the next exponential score. At $r=.005$ and $(\theta,b,e)=(.1,.2,-.1)$, directed lower integration gives wrong probability above .052358. This conclusion uses neither a Monte Carlo test nor a supposition that greater correlation always increases crossing probabilities.
+
+\plotpanel{2}{\textbf{A weak residual dependence breaks the original guarantee.}
+\textbf{a,b}, Original calls at the specified tie over the full sweep and a magnified range. Bars are 1.96 Monte Carlo standard errors, with 120,000 paths per point and common random numbers. The triangle is a certified lower bound at 0.5\% correlation. Green shading shows the switch simulation interval, common to every joint law by construction. The dashed bound is just below the dotted 5\% limit.
+\textbf{c}, With calibration correlation instead, the unrestricted terminal positive score supplies a lower bound on switch error. The dot marks correlation .1.}
+
+The switch rule uses three ordinary readings, one paired difference and, if necessary, at most 65 ordinary--calibration pairs. Each subsequent difference eliminates $U$ but leaves $e$. We use private randomization to realize continuous boundary crossing probabilities between purchased endpoints. The conditional moment bound integrated over the initial score is separately convex in each nuisance coordinate and the tie parameter. Eight vertices therefore suffice for the entire tie. The resulting global error is below .049856, separated power above .95713 and separated abstention below .04287. The joint dependence disappears because only one such pair is used.
+
+This shifts the burden to calibration. Give calibration errors alone an equicorrelation of .1. The same tie now has wrong probability at least .06529 by the terminal Gaussian tail. If joint equicorrelation is independently bounded by .01, an alternative using 48 joint differences and no calibration readings meets both targets at cost 120. If every component simply repeats its own initial error, even observing every action cannot meet the targets.
+
+\section{The minimum cost of reliable decisions}
+The objective is worst expected price over separated states and permitted laws. A tie gives two lower constraints on declaration probabilities through changes of measure \cite{Kaufmann2016}. For equicorrelated differences the cumulative information charge for one comparison has a term proportional to $n/[1+(n-1)r]$ after $n$ joint purchases. Summing predictable conditional charges handles random counts. For overlapping sets of acceptable rankings the null masses must jointly solve linear inequalities. Under a bounded density condition on informative log likelihood increments we also bound the information discarded by the final decision. In the independent negative comparison this loss exceeds $10^{-10}$ nats uniformly at expected price at most 30. Its strictness matters more than its magnitude.
+
+\plotpanel{3}{\textbf{Three distinct costs of uncertainty.}
+\textbf{a}, Bounds for classes of equicorrelations from zero to each labelled ceiling. Horizontal spacing is categorical. A different policy supplies the upper bound at zero.
+\textbf{b}, Price intervals in a separate evolving two-layer experiment. Random and fixed denote preassigned orders with stopping. All buys both terminal channels.
+\textbf{c}, Necessary counts from Gaussian affinity for distinguishing a random intercept from a finite-decay process with equal latent and reading variances. Counts are lower bounds evaluated numerically.}
+
+Independent reconstruction gives $24.48736<V(0)\le28.12525652$. For the class $0\le r\le.1$, $24.77387<V(.1)<35.926$. Thus the extra optimum cost lies between zero and 11.43864 and the ratio is below 1.468. The nested value is continuous from the right at zero by mixing with a strictly feasible policy, truncating and applying finite-block continuity. We have no strictly positive premium. The switch costs at most 135.5 on any path. It averaged 130.49 at the simulated tie, which the separated objective does not penalize.
+
+The benefit of adaptation depends on which observations expire. In a separate two-layer experiment a noisy pilot reveals which of two terminal instruments carries the initial anomaly. Buying the pilot and routing to one instrument costs 1.1. Any randomized order with stopping costs at least 1.35 in the worst separated state. This comparison depends on a stable exchange regime between pilot and terminal observations. It does not prescribe when a real vessel should redeploy.
+
+\section{Observational evidence and limitations}
+An archived dual-temperature CTD sample contains 282 consecutive scans from channels 5186 and 5188. Their difference averages $-1.086$ mK with adjacent correlation .958 over only 11.71 seconds. The sample was distributed for software testing and lacks a verified reference chain. A second cast series contains a flagged-as-good temperature of 98.4519 $^\circ$C. We retain that failure. Seven calibration coefficient files for a separate instrument cannot repair the missing traceability of the paired records. A common offset cancels in a difference, so close agreement cannot establish absolute accuracy \cite{Baba2023}.
+
+\plotpanel{4}{\textbf{Instrument differences and ocean contrasts answer different questions.}
+\textbf{a}, Primary minus secondary CTD temperature in the PIRA001 sample outside the Yellow Sea.
+\textbf{b}, Yellow Sea float 6990659, June--December 2024. Usability requires accepted temperature and salinity spanning both pressure bins. Lines connect successive reported positions.
+\textbf{c}, Fraction of supported adjacent pairs whose minimum joint discrepancy exceeds the horizontal threshold. The upper bin is 8--20 dbar. Lower endpoints of 40, 50 and 60 dbar yield 41, 32 and 25 pairs.}
+
+For the Yellow Sea, 45 of 94 delayed-mode profiles supported both tracer contrasts in 8--20 and 20--40 dbar bins. Of 41 adjacent pairs, 19 admit no common retention in $[0,1]$ with discrepancies at most 1 $^\circ$C and .10 practical salinity. Seven still fail at twice these allowances. Median horizontal separation was 8.52 km. The sample is a moving platform with overlapping pairs. Modelled August surface advection in a regional reanalysis had median absolute equivalent flux 9.58 W\,m$^{-2}$. This scale diagnostic cannot correct the trajectories. Direct mixing observations under nonstratified conditions \cite{Nie2021} cannot bound summer exchange without additional assumptions.
+
+\section{Discussion}
+A physical explanation for a precision plateau requires controlled variation in response and an independent account of the forcing. With two normalized gains, a persistent instrument intercept and a gain-proportional upstream error make different predictions for the across-deployment covariance. A held-out third gain can test the assumed linear transfer. A local standard alone cannot observe the upstream anomaly. A design that cannot establish gain, independent resets or tidal balance should return an inconclusive result.
+
+\plotpanel{5}{\textbf{A proposed mechanism test.}
+\textbf{a}, One randomized allocation, with both mobile units at site A on day five and independent standards at both sites throughout.
+\textbf{b}, Conditional limits for unit variance of each included independent component.
+\textbf{c}, Minimum blocks under a 60-record cap per gain, for three ratios of component to residual standard deviation. Gains and residual laws are assumed known. No deployment is claimed.}
+
+For 32 observations spanning one hundredth of a decay time, the affinity calculation requires at least 2,898 independent deployments to distinguish the specified persistence laws with both errors at most .05. Spanning one decay time reduces this necessary count to four. Neither number is sufficient by itself. In the separate two-gain variance experiment, AR coefficient .8 and unit signal-to-noise standard deviation require 77 independent blocks of 60 readings per gain under the stated test. The logistics alone would consume at least 385 recording days for one team. No comprehensive maritime quotation was available.
+
+\section{Methods}
+\paragraph{Risk calculations.}
+The Supplement specifies all scores and stopping decisions. We computed discrete lower masses by enclosing Gaussian probabilities with real balls and using integer convolution. For the failure certificate we condition on the shared residual, use opposite monotonicity of the two potential hits, and integrate by a symmetric density bound. For the switch rule we integrate the exponential bound over the initial Gaussian score and use a truncated first-passage argument for cost. Simulations evaluate fixed parameter points. We use common random numbers within each law and state. Simulated worst cases are never substituted for uniform certificates.
+
+\paragraph{Ocean diagnostics.}
+Pressure-weighted means use piecewise linear interpolation without extrapolation. We minimize the larger scaled temperature and salinity discrepancy over one common retention. An independent linear programme checks each minimum. The integrated heat and salt equations in the Supplement separate moving-interface transport from mixing. A finite upper bound on exchange requires a feasible retention set bounded away from zero under independently justified discrepancy bounds. No such budget is available here, leaving the physical range $[0,\infty)$.
+
+\paragraph{Prospective design.}
+Alternate mobile instruments between two sites in randomized ABBA or BAAB order with separate local standards. Co-locate on day five. Record depth, lag, calibration history and tidal phase. For block residuals $L,H$ at normalized gains $1/2,1$, the projections $2L-H$ and $2(H-L)$ isolate additive and upstream effects plus noise. The planning calculation uses one-sided variance tests at .025 per component with at least .975 power at the specified alternatives. The independent 2027 protocol remains unchanged and unexamined for outcomes.
+
+\section*{Data availability}
+Argo data and metadata are provided by the international Argo programme and contributing national programmes (DOI 10.17882/42182). The archive includes the float snapshot and identifies the Copernicus Marine product GLOBAL\_MULTIYEAR\_PHY\_001\_030. Public CTD and Ocean Observatories Initiative files are retrieved from pinned repositories with hashes. Access terms, exclusions and limits are detailed in the accompanying calibration and ocean physics registers.
+
+\section*{Code availability}
+The \href{https://github.com/Joao-Ray/yellow-sea-sst-stochastic-modeling/tree/research/phase-19-robust-physical-information-limits/reproducibility/phase_19}{research archive} contains executable rules, independent checks, source tables and a rebuild script. Prices are dimensionless. The calculations assume exact comparisons for theoretical guarantees.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\section*{Supplementary information}
+The companion supplement gives the benchmark audit, switch and failure certificates, cost and recovery theorems, counterexamples, dynamic comparison and tracer equations. The validation protocol and internal simulated reviews are separate archive documents.
+\end{document}

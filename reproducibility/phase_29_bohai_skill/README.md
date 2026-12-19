@@ -21,20 +21,22 @@ verify.py 核对两阶段清单，执行前期离线验证，临时重算全部�
 
 |证据|复算入口与输出|
 |---|---|
-|图1，表1|pairs.py 从前期 inputs.csv、predictions.csv 生成 pairs.csv。表1来自前期 baseline.csv。checks.py 生成 sensitivity.csv，recent_mse先平均后开方。delete列为删去对应年，正数为记忆模型错序较少。|
-|图2|前期 predictions.csv、scores.csv、ranking.csv、decomposition.csv。旧版等样本量检验用 ../phase_28_bohai_validation/equal_count.py，目标年扩展训练时复用种子2809产生的各历史年起点。|
-|图3|physics.py 从 layers.csv.gz、stress.csv 和前期 energy.csv 生成 annual.csv、delete_one.csv、spatial.csv、shallow.csv。shallow的True为深度≤10 m。密度单位kg/m³，温差℃，风应力指标N/m²，热量MJ/m²。|
-|图4，附图S1|前期 reference_scores.csv、reference_cells.csv 及本期 checks.py 生成的 satellite18.csv。后三列为删除该行后H与T的相关差。satcheck.py、raw_match.py 提供来源、像元计数及逐日温差。|
+|图1|[四联图 PDF](Fig1.pdf) · [600 dpi PNG](Fig1.png) · [数据](Fig1_values.csv) · [脚本](bohai_map.py)。pct 为逐年技巧百分位的十年平均（%），delta 为跨季减季内记忆的十年平均（天）。2026年仅用于标出507、586号格点。|
+|图2，表1|pairs.py 从前期 inputs.csv、predictions.csv 生成 pairs.csv。表1来自前期 baseline.csv。checks.py 生成 sensitivity.csv，recent_mse先平均后开方。delete列为删去对应年，正数为记忆模型错序较少。|
+|图3|前期 predictions.csv、scores.csv、ranking.csv、decomposition.csv。旧版等样本量检验用 ../phase_28_bohai_validation/equal_count.py，目标年扩展训练时复用种子2809产生的各历史年起点。|
+|图4|physics.py 从 layers.csv.gz、stress.csv 和前期 energy.csv 生成 annual.csv、delete_one.csv、spatial.csv、shallow.csv。shallow的True为深度≤10 m。密度单位kg/m³，温差℃，风应力指标N/m²，热量MJ/m²。|
+|图5，附图S1|前期 reference_scores.csv、reference_cells.csv 及本期 checks.py 生成的 satellite18.csv。后三列为删除该行后H与T的相关差。satcheck.py、raw_match.py 提供来源、像元计数及逐日温差。|
 |现场与文献|stations.py 逐月调用原质控。见 station_sources.csv、in_situ.csv、前期同名表及 SOURCES.md。journal.py 为官网逐期检索，网页变化会影响匹配。|
 
 ## 重建与下载
 
-在工作副本执行。图文重建需要 Noto Sans/Serif CJK、Liberation Serif、LibreOffice。执行顺序如下。
+在工作副本执行。图文重建需要 Noto Sans/Serif CJK、Liberation Serif、LibreOffice 和 Cairo 动态库。图1还需保留 phase_26_sst_validation/source/etopo_shelf.npz。执行顺序如下。
 
 ~~~bash
 python pairs.py
 python physics.py
 python checks.py
+python bohai_map.py
 python figures.py
 python supplement.py
 bash render.sh

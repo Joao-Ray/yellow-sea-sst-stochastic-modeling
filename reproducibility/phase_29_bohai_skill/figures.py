@@ -34,7 +34,7 @@ for a,metric,title in zip(ax,['rmse','loss_pct'],['a   相对历史平均的误�
     a.set(xticks=np.arange(2016,2027,2),xlabel='春季年份',xlim=(2015.6,2026.45),ylabel='均方根误差变化/%' if metric=='rmse' else '错序率差/百分点')
     a.set_title(title,loc='left')
 ax[0].legend(frameon=False,loc='upper left',fontsize=7)
-save(fig,1)
+save(fig,2)
 fig,ax=pair()
 v=d[d.year==2026]
 for i,k in enumerate('HTI'):
@@ -49,7 +49,7 @@ for i,k in enumerate('HTI'):
     ax[1].plot([0,1],x,marker='os^'[i],color=colors[i],lw=1.1)
 ax[1].set(xlim=(-.2,1.2),xticks=[0,1],xticklabels=['原始预测','重新排序后'],ylabel='百分位均方根误差')
 ax[1].set_title('b   统一秩尺度前后',loc='left')
-save(fig,2)
+save(fig,3)
 fig,ax=pair()
 u=pd.read_csv('annual.csv')
 for a,k,lab,title in zip(ax,['net','stress'],['累计净热输入/(MJ·m⁻²)','风应力指标/(N·m⁻²)'],['a   冬春热输入','b   冬春风应力指标']):
@@ -57,7 +57,7 @@ for a,k,lab,title in zip(ax,['net','stress'],['累计净热输入/(MJ·m⁻²)',
     a.set(xlabel=lab,ylabel='密度差增量/(kg·m⁻³)')
     a.set_title(title,loc='left')
     a.margins(.15,.15)
-save(fig,3)
+save(fig,4)
 fig,ax=pair()
 r=pd.read_csv('../phase_28_bohai_validation/reference_scores.csv').query('pixels==5 and days==30')
 s=r.query('source=="multi" and reference=="external"')
@@ -72,4 +72,4 @@ for i,k in enumerate('HTI'):
     ax[1].scatter(np.arange(3)+(i-1)*.16,z.loc[['external','matched','skill'],k],s=26,c=colors[i],marker='os^'[i])
 ax[1].set(xticks=range(3),xticklabels=['卫星','同日网格','整季网格'],ylabel='空间秩相关',xlim=(-.55,2.55))
 ax[1].set_title('b   2026年相同18个格点对照',loc='left')
-save(fig,4)
+save(fig,5)

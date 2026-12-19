@@ -36,17 +36,32 @@ def verify():
  assert v.groupby('cell').date.apply(lambda x:x.str[:7].nunique()).eq(3).all()
  same(v.difference,v.sst-v.oisst.astype("float32").astype(float))
  same(v.groupby('cell').difference.mean().loc[[507,586]].round(2),[-.31,.07])
+ m=read('Fig1_values.csv').set_index('cell')
+ u=pd.read_csv(p/'predictions.csv').query('2016<=year<=2025').copy()
+ assert len(u)==990 and len(m)==99 and u.groupby('cell').size().eq(10).all()
+ u['pct']=100*(u.groupby('year').skill.rank()-.5)/99
+ u['delta']=u.M_target-u.M_inside
+ cols=['lon','lat','pct','delta']
+ same(m[cols],u.groupby('cell')[cols].mean())
+ nodes=pd.read_csv(p/'nodes.csv')
+ dist=sum((m[k].values[:,None]-nodes[k].values)**2 for k in ('lon','lat'))
+ idx=dist.argmin(1)
+ same(m[['node_lon','node_lat','node_land']],nodes.iloc[idx][['lon','lat','land']])
+ same(np.bincount(idx),nodes.cells)
+ assert m.node_land.sum()==37
+ z=read('satellite18.csv').set_index('cell').loc[[507,586]]
+ assert (z.external*z.matched<0).all()
  b=pd.read_csv(p/'baseline.csv')
  doc=Document(here/'Phase29_CN.docx')
- assert len(doc.inline_shapes)==5 and len(doc.tables)==1
+ assert len(doc.inline_shapes)==6 and len(doc.tables)==1
  for row,k in zip(doc.tables[0].rows[1:],['H','T','I','direct'],strict=True):
   assert [c.text.replace('−','-') for c in row.cells[1:]]==[x for z in b[b.model==k].itertuples() for x in (f'{z.rmse:.4f}',f'{z.rho:.3f}')]
  with fitz.open(here/'Phase29_CN.pdf') as pdf:
-  assert len(pdf)==11 and all(len(pg.get_text())>500 for pg in pdf)
-  assert [pg.number+1 for pg in pdf if pg.get_image_info()]==[4,5,6,7,10]
+  assert len(pdf)==12 and all(len(pg.get_text())>(300 if pg.number==2 else 500) for pg in pdf)
+  assert [pg.number+1 for pg in pdf if pg.get_image_info()]==[3,5,6,7,8,11]
   txt=''.join(''.join(pg.get_text().split()) for pg in pdf)
   for num in ['39.90%','40.72%','26.70%','0.2813','0.2434','0.174','0.024','0.491','0.299','0.09','3.20','41.42%']:assert num in txt,num
- for k in ['1','2','3','4','S1']:
+ for k in ['1','2','3','4','5','S1']:
   with fitz.open(here/('Fig'+k+'.pdf')) as fig:assert len(fig)==1 and fig[0].get_drawings()
- print('PASS Phase 29: hashes, refits, all paired losses, physical diagnostics, sensitivity, coverage, table, 11 pages, 5 figures')
+ print('PASS Phase 29: hashes, refits, all paired losses, physical diagnostics, sensitivity, coverage, table, 12 pages, 6 figures')
 if __name__=='__main__':verify()

@@ -4,7 +4,9 @@ This project studies daily sea surface temperature (SST) forecasts in the Yellow
 
 ## Phase 29 · 渤海春季海温记忆对持续性预报技巧空间排序的影响
 
-[导师审阅稿 Word](reproducibility/phase_29_bohai_skill/revision_01/Bohai_Revised.docx) · [PDF](reproducibility/phase_29_bohai_skill/revision_01/Bohai_Revised.pdf) · [图件、代码与修改清单](reproducibility/phase_29_bohai_skill/revision_01/README.md)
+[最新版 Word](reproducibility/phase_29_bohai_skill/revision_02/Bohai_Final.docx) · [最新版 PDF](reproducibility/phase_29_bohai_skill/revision_02/Bohai_Final.pdf) · [507号与586号格点诊断](reproducibility/phase_29_bohai_skill/revision_02/README.md)
+
+[上一版 Word](reproducibility/phase_29_bohai_skill/revision_01/Bohai_Revised.docx) · [PDF](reproducibility/phase_29_bohai_skill/revision_01/Bohai_Revised.pdf) · [图件、代码与修改清单](reproducibility/phase_29_bohai_skill/revision_01/README.md)
 
 ## Phase 20 research draft
 

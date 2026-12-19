@@ -77,3 +77,18 @@ for j,(field,title,unit,cmap) in enumerate([('mld','a   混合层厚度','m','vi
     cb.set_label(unit)
     if j==2:cb.set_ticks([lo,10,hi])
 save(fig,'Fig3')
+d=pd.read_csv('spring_map.csv')
+fig,ax=plt.subplots(1,3,figsize=(6.5,2.35),layout='constrained')
+for j,(field,title,unit,cmap) in enumerate([('diff','a   记忆差值','天','RdBu_r'),('delta9','b   春季上层温差','°C','magma'),('mld_change','c   混合层厚度变化','m','viridis')]):
+    a=ax[j]
+    a.scatter(d.lon,d.lat,c='#e1e5e8',marker='s',s=34,lw=0)
+    vals=d[field]
+    lo,hi=np.floor(vals.min()),np.ceil(vals.max())
+    norm=colors.TwoSlopeNorm(0,vmin=-40,vmax=40) if not j else colors.Normalize(lo,hi)
+    m=a.scatter(d.lon,d.lat,c=vals,cmap=cmap,norm=norm,s=34,marker='s',lw=0)
+    a.set(aspect=1.28,xticks=[118,119,120,121],yticks=[38,39,40],xlabel='经度（°E）',ylim=(37.4,40.6),xlim=(117.35,121.4))
+    a.set_title(title,loc='left')
+    if not j:a.set_ylabel('纬度（°N）')
+    cb=fig.colorbar(m,ax=a,orientation='horizontal',pad=.08,aspect=24)
+    cb.set_label(unit)
+save(fig,'FigSpring')

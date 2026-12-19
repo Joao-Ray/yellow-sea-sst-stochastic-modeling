@@ -1,0 +1,134 @@
+\section{What a finite record can identify}
+\label{sec:finite}
+\paragraph{Sharp population interval.}
+Suppose even the exact population covariance $K$ of $n$ consecutive
+stationary real Gaussian samples is available. Assume positive definite
+Toeplitz $K$ and require all extended prefixes positive definite. The
+possible masses of a zero-frequency spectral atom are exactly
+\[
+ [0,v),\qquad v=(\mathbf 1^\top K^{-1}\mathbf 1)^{-1}.
+\]
+Normalize spectral mass to marginal variance. The extremal bound is a
+classical Christoffel variational calculation (Simon, 2008, Theorem 9.2). A filter with coefficients
+summing to one has variance at least the atom by integration of its squared
+frequency response. The minimizing weights are $vK^{-1}\mathbf 1$.
+Equality would force the remaining spectrum onto the finitely many zeros
+of that nonzero polynomial and hence some longer covariance would be
+singular. Conversely for $0\le b<v$, $C=K-b\mathbf 1\mathbf 1^\top$
+is positive definite by whitening. We construct an atomless extension of
+$C$ and add an independent Gaussian intercept of variance $b$.
+
+For $n=1$ use white noise. Otherwise let $p=n-1$ and regress the last
+coordinate under $C$ on the preceding $p$ in reverse time order, with
+coefficient vector $\beta$ and positive innovation variance $q$. Start a
+companion recursion with first row $\beta^\top$, subdiagonal ones and
+independent $N(0,q)$ innovations in the first coordinate. The covariance
+$P$ of a reversed block of $p$ readings satisfies
+$P=APA^\top+qe_1e_1^\top$ for companion matrix $A$, by the regression and
+Toeplitz identities. This yields a stationary Gaussian process with the
+specified block. The columns $A^j e_1$, $0\le j<p$, form a triangular
+basis. Iteration gives $P-A^pP(A^p)^\top>0$, hence strict contraction
+in whitened coordinates every $p$ steps. Covariances decay geometrically,
+giving a continuous spectrum, and fresh innovations keep all blocks
+positive definite. This proves attainability throughout the interval.
+For $K=I_n$, any $b<1/n$ is attainable, improving the earlier sufficient
+construction $b<1/(2n-1)$ for $n>1$. Rational examples in
+\texttt{spectral\_extension.csv} approach the upper endpoint. The identity
+concerns the population block, with no claim that a sample estimate equals it.
+
+For the constant mean, optimal unbiased linear variance decreases to the
+atom. Indeed the equal-weight filter has squared modulus at most one and
+tends to zero off frequency zero, so dominated convergence supplies the
+matching upper bound. Thus all observations inside the specified window,
+including arbitrarily many independent copies, have identical laws under
+extensions with opposite saturation behaviour. Adaptive processing inside
+that window preserves equality. A slowly decaying covariance such as
+$(1+|k|)^{-\eta}$ for $0<\eta<1$ is an AR mixture obtained by averaging
+$\exp(-T|k|)$ over a unit-rate gamma variable of shape $\eta$. Its sample
+mean variance is $O(n^{-\eta})$ by summing lags. The divergent sum of
+correlations does not imply saturation. More generally in an exponential
+mixture indexed by nonnegative decay rate, only mass at rate zero persists,
+by dominated convergence. Concentrating positive rates near zero can
+approximate an intercept on every finite block.
+
+\paragraph{Even an unbounded stopping horizon can fail.}
+Compare an intercept of variance $a>0$ with a stationary latent signal of
+covariance $a\exp(-|t-s|/\tau)$, both with independent reading variance
+$s_0^2>0$ and the same deterministic means. Allow arbitrarily many
+independent deployments, on a countable schedule of finite times. If a
+rule stops almost surely under the intercept and reports persistence with
+probability at least $.95$ there, then its supremum probability of reporting
+persistence over finite $\tau$ is at least $.95$. Indeed number all potential
+readings. The event of reporting persistence while using only indices
+through $N$ is measurable from that finite block and private randomness
+(run the rule until it requests a forbidden index). These events increase
+to the declaration up to a null set. Every fixed block converges in total
+variation to its intercept law as $\tau\to\infty$ by nonsingularity and
+the Gaussian formula below. First take that limit then $N\to\infty$.
+This argument allows data-dependent times on the schedule and gives no
+finite-cost escape. Exact noise-free simultaneous comparisons may be
+singular and require separate analysis.
+
+\paragraph{A quantitative design constraint.}
+Let $P,Q$ be the two equal-mean block laws with covariances $K_0,K_1$,
+respectively. Integration of the log-density ratio and completing the
+square in the geometric mean of the densities give
+\[
+ {\rm KL}(P,Q)=\tfrac12\{\mathrm{tr}(K_1^{-1}K_0)-n+
+ \log(\det K_1/\det K_0)\},
+\]
+\[
+ A=\int\sqrt{dP\,dQ}=
+ \frac{(\det K_0\det K_1)^{1/4}}{\det((K_0+K_1)/2)^{1/2}} .
+\]
+For $d$ independent deployments, squared Hellinger distance in the
+unit convention is $1-A^d$. Factoring the density difference into sum
+and difference of square roots and applying Cauchy--Schwarz yields
+$\mathrm{TV}\le\sqrt{1-A^{2d}}$. Equal-prior error is
+$(1-\mathrm{TV})/2$ by integrating the smaller density. Two errors at most
+$.05$ require $A^{2d}\le .19$. For span $T$, put
+$E=K_1^{-1/2}(K_0-K_1)K_1^{-1/2}$. Its Frobenius norm is at most
+$x=naT/(s_0^2\tau)$ by the entrywise exponential bound. When $x\le1/2$,
+$\lambda-\log(1+\lambda)\le\lambda^2$ for its eigenvalues by integration,
+so KL is at most $x^2/2$. Pinsker then requires
+$T\ge (s_0^2\tau/na)\min(1/2,1.8/\sqrt d)$, also true when $x>1/2$.
+These bounds depend separately on sampling density and span. With $a=s_0^2=1$
+and 32 evenly spaced samples, the affinity gives necessary counts of 2898
+at $T/\tau=.01$ and 4 at $T/\tau=1$ (floating evaluation,
+\texttt{spectral\_span.csv}). Neither count certifies sufficient power.
+
+\paragraph{A sufficient and necessary separation assumption for replicated blocks.}
+For centred Gaussian blocks of fixed dimension with covariance eigenvalues
+in $[c,C]$, $0<c<C<\infty$, independent repetitions at the same design can
+make both errors uniformly arbitrarily small exactly when the two covariance
+sets have disjoint closures. Intersecting closures imply arbitrarily close
+laws at any fixed count by continuity. Disjoint compact closures have
+positive Frobenius gap. Each empirical second moment has variance at most
+$3C^2/d$ by the Gaussian fourth moment and Cauchy--Schwarz. Markov's
+inequality for the squared Frobenius error and nearest-set classification
+give uniform convergence. A common unknown mean can be removed by differencing
+independent blocks and dividing by $\sqrt2$. Unknown site-specific changes
+need external contrasts. For example, if the atomless class has spectral
+density bounded by $M$ relative to normalized Lebesgue measure, equal-weight
+mean variance is at most $M/n$ by orthogonality. A minimum atom $b_0>0$
+therefore guarantees a gap once $n>M/b_0$.
+
+A co-located independent reference could isolate two endpoint residuals
+per deployment after physical changes and drift are accounted for. For
+known total independent variance $s_0^2$, equal latent variance $a$, and
+$\tau\le\tau_{\max}$, the endpoint difference variance relative to the
+intercept value $2s_0^2$ is at least
+$r=1+a(1-\exp(-T/\tau_{\max}))/s_0^2$. Its standardized sum of squares
+over independent deployments has null law $\chi^2_d$ and alternative law
+at least $r\chi^2_d$ in stochastic order. The likelihood ratio against the
+boundary increases in this sum, so the smallest count for contrasts alone
+is the first $d$ with
+$\Pr(\chi^2_d>\chi^2_{d,.95}/r)\ge.95$. For $r=2$ the count is 46
+(power .95034 versus .94689 at 45 by floating evaluation in
+\texttt{spectral\_contrast.csv}). Given $d$, invert with
+$r_{\rm req}=\chi^2_{d,.95}/\chi^2_{d,.05}$ to obtain minimum span
+$-\tau_{\max}\log[1-(r_{\rm req}-1)s_0^2/a]$ when the log argument is
+positive, otherwise no finite span suffices for this design. These are
+conditional design calculations. Shared references across deployments,
+unresolved ocean gradients or estimated variances invalidate the stated
+calibration unless included in the law.

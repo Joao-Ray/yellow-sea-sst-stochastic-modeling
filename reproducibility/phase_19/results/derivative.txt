@@ -1,0 +1,2 @@
+equicorrelation derivative of any-call probability 0.1 1.1977625510324696 0.029021533681441655
+equicorrelation derivative of any-call probability 1.1 -1.6748419146651257 0.04605846086035206

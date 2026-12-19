@@ -1,0 +1,31 @@
+\section{Shared-null constraints with unavoidable loss at stopping}
+
+\paragraph{A finite collection of states and decisions.}
+Let $d$ range over a finite decision set, including abstention. Fix one observable null law $Q$ and alternatives $P_i$. Allow state-specific sets $A_i$ of correct decisions and require $P_i(A_i)\ge p_i$. At the null impose nonnegative loss constraints $Lq\le b$ on $q_d=Q(D=d)$. Suppose the stopped history $H$ includes the report and satisfies
+\[
+ {\rm KL}(P_i^H\Vert Q^H)\le a_i+G_i(v)
+\]
+whenever the worst alternative expected cost is at most $v$. Assume finite divergences. Let $\ell_i(v)$ lower bound the expected conditional divergence of histories given the binary report $1_{A_i}$. A necessary condition is feasibility of the following linear system in $q$ at fixed $v$:
+\[
+ q\ge0,\quad \sum_dq_d=1,\quad Lq\le b,\quad
+ \sum_{d\in A_i}q_d\ge t_i(v)\quad\text{for all }i.
+\]
+Here $t_i$ is the lower root in $(0,p_i]$ of
+$\mathrm{kl}(p_i,t_i)=a_i+G_i(v)-\ell_i(v)$ for $0<p_i<1$. A negative right side excludes feasibility. Indeed the KL chain rule subtracts the conditional divergence before projecting to binary probabilities. If the null mass exceeds $p_i$ the constraint is automatic, otherwise monotonicity gives the root bound. The system is exact for these scalar inequalities with alternative probabilities free above $p_i$, by choosing the larger of $p_i$ and the corresponding null mass. Simultaneous realization by one policy is a separate question.
+
+This extends the earlier disjoint-event sum to overlapping rankings, asymmetric prices of mistakes and distinct powers. For example two acceptable sets sharing a single decision can both have lower mass $.04$ under a $.05$ union budget. Summing the two constraints would incorrectly reject this assignment. Each admissible common null gives its own necessary system, even for composite alternatives. Coupling distinct observable nulls needs an additional comparison. With fixed Gaussian covariance and unequal mean gaps, regress each new action on previous ones. The conditional KL is half the squared whitened difference of predicted means. These quantities telescope along each action sequence to half the joint squared Mahalanobis distance, by Schur complementation. A nondecreasing concave majorant of that quantity versus total cost gives $G_i$ by the chain rule, truncation and Jensen. This includes correlated data with fixed exogenous covariance and predictable selection. Changing covariance across worlds requires a fresh divergence calculation. The chain rule, binary projection and expected information accounting are standard. The following refinement concerns information discarded within a declaration.
+
+\paragraph{A positive residual from the last informative purchase.}
+Suppose purchases cost at least $c>0$, the initial private seed has the same law, and through purchase $m$ each conditional log likelihood increment under $P$ is either zero or has conditional density bounded by $B_m$, with the case determined before observing the increment. Let $T$ be the almost surely finite stopping time under both laws, $E_P C\le v$, and $A$ a single report with $p=P(A)\ge p_0>q_0\ge q=Q(A)>0$. For $0<t<\log(p_0/q_0)$ the residual for the full decision satisfies
+\[
+ {\rm KL}(P^H\Vert Q^H)-{\rm KL}(P^D\Vert Q^D)
+ \ \ge\ (t+e^{-t}-1)
+ \left[p_0-\frac{v}{c(m+1)}-2tmB_m\right]_+ .
+\]
+The same bound applies to projection onto $1_A$ and to an aggregate event for that binary projection alone.
+
+To prove it put $Z=\log(dP^H/dQ^H)$ and $u=\log(p/q)$. On $A$ the contribution to the conditional loss is at least
+$E_P[1_A\{Z-u+e^{u-Z}-1\}]$, since $E_P[1_A e^{u-Z}]\le p$. The function $x+e^{-x}-1$ is nonnegative and outside $(-t,t)$ has minimum $t+e^{-t}-1$. If $T\le m$ and $|Z-u|<t$, some informative purchase occurred because $u>t$. At the last such purchase the partial log likelihood already lay in that interval. Union over the first $m$ purchases bounds this probability by $2tmB_m$, even when the final purchase is selected from the observed data. Markov's inequality handles later stopping. No independence of stopping and overshoots is required.
+
+\paragraph{A numerical instance.}
+Use the negative comparison in the benchmark audit, without an auxiliary intercept. After $n$ scalar components including $k$ ordinary or first joint components, the posterior variance of $U$ is $1/(4+n)$ by Gaussian completion of squares. Its posterior mean difference is $1.2k/(4+n)$ at a common history. For the next first or ordinary component add $-1.2$, for a reference or calibration add zero. Every nonzero shift has magnitude at least $1.2/(4+n)$ and conditional marginal variance at most $1.25$. The log likelihood increment is normal with standard deviation equal to the whitened shift norm, at least the standardized shift of any one component. At $m=60$ we have $n\le118$, so this standard deviation exceeds $.008$ whenever positive. Thus $B_m=50$ suffices. For $v=30,c=1,p_0=.95,q_0=.05,t=.00004$ the bracket exceeds $.21$. The alternating expansion gives $t+e^{-t}-1\ge t^2/2-t^3/6$, hence a uniform loss above $10^{-10}$ nats. This excludes vanishing conditional loss along near-optimal randomized benchmark policies. It has negligible numerical impact on the cost ratio. Without regularity a single Bernoulli observation with success probabilities $.95$ and $.05$ reported verbatim has exactly zero loss. The density hypothesis is consequential.

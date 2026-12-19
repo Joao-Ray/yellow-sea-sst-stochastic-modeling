@@ -1,0 +1,100 @@
+\section{What heat and salt contrasts can exclude}
+
+\paragraph{Accounting for a moving interface.}
+Consider two Boussinesq slabs of positive thickness $h_s,h_d$ with
+depth-mean horizontal velocities $u_i$. Write $D_i=\partial_t+u_i\cdot\nabla$,
+$\Delta X=X_s-X_d$, and $e$ for net volume transport per unit area
+from deep to surface relative to the moving interface. In a rigid-lid
+virtual-salt-flux convention,
+$\partial_t h_i+\nabla\cdot(h_i u_i)$ equals $e$ above and $-e$ below.
+With $e_+=\max(e,0)$ and $e_-=\max(-e,0)$ the tracer equations are
+\[
+ h_s D_s X_s=F_s^X-(\kappa_X+e_+)\Delta X+\eta_s^X,\qquad
+ h_d D_d X_d=F_d^X+(\kappa_X+e_-)\Delta X+\eta_d^X.
+\]
+For heat, use a conservative temperature variable and divide fluxes
+positive into the water by $\rho c_p$. Assign penetrative radiation to
+its receiving layer and include bottom heating below. For salt, use
+surface $S_0(E-P-R)$ for reference salinity $S_0$, evaporation,
+precipitation and area-normalized runoff in velocity units, with a
+separate seabed source if needed. Deviations from this convention,
+unresolved lateral transport and sublayer structure enter $\eta_i^X$.
+The exchange velocity $\kappa_X$ in metres per second corresponds to
+diffusivity $K_X$ divided by gradient thickness for a linear gradient.
+It excludes donor-water transport. In conservative form the upper
+interfacial contribution adds $eX_s$ to the displayed right side,
+yielding $e_+X_d-e_-X_s-\kappa_X\Delta X$. The lower term is its
+negative. Hence the inventory sums conserve both tracers subject to
+boundary and residual fluxes. Adding a second mixed-layer deepening
+term would violate this accounting.
+
+\paragraph{A partial identification criterion.}
+Follow one prescribed trajectory and put all horizontal velocity
+differences into the forcing. Assume a common exchange velocity for the
+two tracers. Their contrasts obey
+$\dot z=-[A(t)\kappa(t)+B(t)]z+f(t)$ with
+$A=1/h_s+1/h_d$ and $B=e_+/h_s+e_-/h_d$.
+The integrating factor gives $z(T)=r z(0)+d$,
+where $r=\exp[-\int_0^T(A\kappa+B)\,dt]$ and $d$ integrates $f$
+against the analogous retention from each time to $T$.
+An integrated absolute bound on $f$ therefore suffices to bound $d$.
+Moving volumes alter both $A$ and $B$. A varying depth does not justify
+substituting the terminal depth in a fixed-depth response.
+Without forcing or volume change, conservation gives the deep response
+$(h_s/(h_s+h_d))(1-r)$ to a unit upper anomaly.
+
+Let $x,y$ denote measured initial and final contrasts. Suppose initial
+and final measurement deviations lie in boxes of radii $a_j,b_j$ and
+the integrated discrepancies in boxes of radii $c_j$. The exact feasible
+set for this rectangular endpoint relaxation is
+\[
+ I=[0,1]\cap\bigcap_j\{r:\ |y_j-rx_j|\le b_j+c_j+r a_j\}.
+\]
+Indeed signed sums of independent interval choices fill the interval
+with radius equal to the sum of their radii. Intersection enforces the
+same retention for all tracers. Thus the set is a closed interval or
+empty. Zero is a limiting retention for finite rates. If only zero
+survives there is no finite-rate fit. With positive feasible values,
+$0<A_-\le A\le A_+<\infty$ and $\int B\in[L,U]$, an outer bound for
+the integrated exchange is
+\[
+ \frac{\max(0,-\log\sup I-U)}{A_+}
+ \ \le\ \int_0^T\kappa(t)\,dt\ \le\
+ \frac{-\log\inf I-L}{A_-}.
+\]
+Incompatible bounds reject the assumptions. A finite upper endpoint
+requires $\inf I>0$ in the box relaxation. Equivalently at least one
+final contrast exceeds its final-error plus forcing allowance in
+absolute value. Under independent box choices and fixed admissible
+$A,B$ with a feasible positive retention, if zero is included then
+arbitrarily small positive retentions are possible by increasing
+constant exchange. This argument bounds integrated exchange only.
+Even a finite integral permits arbitrarily high short pulses. With
+unbounded forcing any prescribed contrast path is reproduced by
+$f=\dot z+(A\kappa+B)z$ for arbitrary $\kappa$. Neither tracer then
+identifies an exchange rate.
+
+\paragraph{A historical falsification screen.}
+Use adjusted in situ temperature and practical salinity as proxies
+for the two tracers, with pressure averages over 8--20 and 20--40 dbar.
+For the upper minus lower contrasts scale temperature by 1 degree
+Celsius and salinity by 0.10. For each adjacent cast pair compute
+$\min_{0\le r\le1}\|y-rx\|_\infty$. The maximum of four affine lines
+attains its minimum at an endpoint or intersection, including flat
+minima. We enumerate these candidates and independently intersect
+intervals at unit and double allowances. These thresholds describe
+sensitivity to total discrepancy, including translation between casts,
+forcing and sampling error. They have no coverage guarantee.
+
+Of 94 delayed-mode profiles from Argo float 6990659, 45 span the
+specified bins with jointly accepted levels. Among 41 adjacent pairs
+19 exceed unit allowance and seven exceed double. Restricting both
+profiles to gaps no greater than 5 dbar anywhere leaves 9 and 3
+exceedances among 20 pairs. Moving the lower endpoint to 50 or
+60 dbar yields 14 of 32 or 12 of 25 above unit allowance. The pairs
+overlap and sample a moving platform. We cannot attribute these
+mismatches to turbulent exchange. Independent bounds on tracer
+forcing, interface motion and representativeness remain missing.
+The observational exchange set with unrestricted residuals is
+$[0,\infty)$. The accompanying ocean physics archive specifies the
+data, exclusions and regional limits.

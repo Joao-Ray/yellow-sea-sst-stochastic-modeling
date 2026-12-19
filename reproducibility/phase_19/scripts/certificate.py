@@ -21,4 +21,4 @@ p=Phi((w/2-B)/w.sqrt())-rival
 z=(B-v/2)/v.sqrt()
 c=A(11)/2+2*Phi(z)+A(25)/2*((B-v/2)*Phi(z)+v.sqrt()*(-z*z/2).exp()/(2*A.pi()).sqrt())
 print('rival upper',rival,'power lower',p,'cost upper',c)
-assert p>A('0.95') and c<A('35.93')
+assert p>A('0.95713') and c<A('35.926')

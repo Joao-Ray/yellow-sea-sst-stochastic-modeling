@@ -1,0 +1,49 @@
+\section{Independent reconstruction of the independent-noise benchmark}
+
+\paragraph{Experiment.}
+In this section $U\sim N(0,1/4)$ persists across purchases. Each component has fresh independent unit Gaussian noise. The means given $U$ are $\theta+b+U$ for $O$, $b+e+U$ for $C$, and $(\theta+b+U,b+U)$ for $J$. Prices are $1,1,5/2$. Here $\theta$ is real, $0\le b\le .2$, $|e|\le b/2$. Both declarations are errors for $|\theta|\le .1$, and otherwise only the opposite sign is wrong. Total wrong probability is at most $.05$ everywhere. Required correct probability is at least $.95$ for $|\theta|\ge1.1$. Write $V$ for the worst expected price there.
+
+\paragraph{Two projections onto the same observable law.}
+Use $z=.55051$, $\beta=2.4-4z=.19796$ and the three admissible triples
+\[
+Q=(.1,.2,-.1),\quad P_+=(1.1,.00204,.00102),\quad
+P_-=(-1.1,.2,-.1).
+\]
+Expose $W=U$ under each alternative and $W=U-a$ under $Q$, with $a_+=z-\beta$ and $a_-=-.6$. Integrating out either shifted variable gives exactly the same $Q$ on the data and policy seeds. The initial relative entropy is $2a^2$. At common $W$, mean differences for $O,C,J$ are
+\[
+(1-z,.2-\beta/2-z,(1-z,-z)),\qquad
+(-.6,.6,(-.6,.6)).
+\]
+Consequently the maximum conditional relative entropy per price is
+\[
+r_+=\max\{(1-z)^2/2,(.2-\beta/2-z)^2/2,
+((1-z)^2+z^2)/5\},\qquad r_-=.18 .
+\]
+Assume finite $V$ and almost sure stopping. Pad the transcript after stopping and include private seeds independent of the world. At equal histories action, stopping and reporting kernels agree. The chain rule to purchase $m$ charges at most $2a_s^2+r_sV$. Projection onto reporting $s$ by $m$, passage to the limit by lower semicontinuity and monotonicity in the first argument give
+$\mathrm{kl}(.95,q_s)\le2a_s^2+r_s V$, where $q_s=Q(D=s)$. This argument covers adaptive and randomized actions without optional sampling of an unbounded likelihood. Since $q_++q_-\le.05$, one of the two masses is no larger than its allocated share. At shares $(.04634,.00366)$ the two cost endpoints exceed $24.48446$ and $24.50803$. At $(.04632564,.00367436)$ they exceed $24.487375$ and $24.487368$. Thus even the infimum exceeds $24.48736$. The latter change tightens arithmetic only. These states need not be least favourable.
+
+\paragraph{Independent upper enclosure.}
+Take the mean $Y$ of three $O$ purchases and differences $X_i$ from successive $J$. They are mutually independent with variances $7/12,2,\ldots$ and means $\theta+b,\theta,\ldots$. Check both
+\[
+S_s(k)=\tfrac{48}{35}\{s(Y-.1)-.6\}+
+\tfrac12\sum_{i=1}^k(sX_i-.6)
+\]
+against $1107/400$ at $k=0,\ldots,26$ and $627/400$ at $27$. Stop at the first hit and abstain if neither hits. Their sum is negative. Reflection replaces $(\theta,b)$ by $(-\theta,.2-b)$ for this policy. Ignoring competition, positive hits increase with $\theta$ and decrease with $d=.2-b$ by identical-noise coupling. Therefore a box $400(\theta,d)\in[a,b']\times[c,d']$ on the nonnegative tie has error bounded by the sum of single hits at scaled $(b',c)$ and $(-a,80-d')$. Reflection covers the other half. Outside the tie the wrong side is dominated by the positive hit at scaled $(0,0)$.
+
+For separated states the correct single hit is smallest and the single-barrier expected price largest at $(\theta,b)=(1.1,0)$ after reflection. The rival starts with mean at most $-384/175$ and variance $192/175$. Later increments have mean at most $-.85$ and variance $1/2$. The exponential of $3.4$ times its score is a nonnegative supermartingale with starting expectation at most one, by the Gaussian moment formula. The unrestricted terminal score is over six standard deviations below threshold. Hence rival competition costs at most $e^{-9.409}+e^{-18}<.0001$ by the maximal inequality and Gaussian Chernoff bound.
+
+\paragraph{Rounding and independent regression.}
+The script \texttt{tests/audit18.py} uses Arb enclosures of the normal CDF and natural logarithm, independently of the historical series. Let $Q_0=3\cdot10^9$. Floor each scaled CDF, using symmetry for negative arguments with a one-unit allowance and the strict finite upper bound $Q_0$ for a positive tail rounding to unity. Subtract one unit from every differenced bin and upper tail, clipping at zero. Lower tails use the floor. These disjoint masses sum to at most $Q_0$. Thus convolution plus boundary terms fits signed 64-bit integers since $Q_0^2<2^{63}$, and every division rounds down.
+
+In grid units $1/400$ keep sites $-4000,\ldots,1106$. For survival round the initial score and increments up, clipping low escapes to the bottom. For hits round down and kill low escapes. Pathwise ordering gives lower bounds for each target. With displacement $D$, site $i$ in zero-based indexing and value $v$, sum $P(D=j-i)v_j$ over live $j$. Add $P(D<-i)v_0$ for survival or $P(D\ge5107-i)$ for hits. The terminal vector indicates survival below or hits at and above site $627$ in physical grid units. Apply 27 updates then integrate the initial law. For cost, begin a separate recursion with zero future hits and integrate at depths $0,\ldots,26$ to give $h_k$. The upper price is $3+2.5\sum_{k=0}^{26}(1-h_k)$. Charging the lower terminal threshold at every depth caused the withdrawn $21.2215$ estimate. A regression uses $Y=.7,X_1=4.6,X_{2:27}=.6$, holding the positive score at 2 from look one. It must cost $70.5$. A separate assertion excludes a cost certificate below 28 in this specific reconstruction.
+
+Adaptive subdivision of the deterministic tie cover yielded 29 boxes. The resulting upper error, lower power and upper price are respectively
+\[
+149398556/Q_0,\qquad 1-147226974/Q_0,\qquad168751539115/(2Q_0).
+\]
+Separated abstention is at most $147226974/Q_0$. At ties abstention is at least $1-149398556/Q_0$. These enclosures verify the earlier claims for exact real comparisons.
+
+\paragraph{Audit of the saturation argument.}
+For constant mean, unbiased weights have Fourier response one at zero. Their variance dominates the spectral atom there. Equal weights have modulus at most one and converge off zero to zero, so dominated convergence attains the same limit. Long memory with vanishing covariance therefore need not saturate. A fixed stationary AR coefficient below one in modulus gives no atom, yet the variance of the optimal constant estimate approaches one at each fixed horizon as the unit-variance coefficient approaches one. For a white prefix of length $m$, adding an atom $\epsilon$ and subtracting $\epsilon\sum_{j=1-m}^{m-1}e^{ij\lambda}$ from the unit density relative to normalized Lebesgue measure preserves every observed lag and positivity for $0<\epsilon<1/(2m-1)$.
+
+For nested positive definite residual blocks $R_n$ and finitely many persistent loadings $L_n$, completing the square gives precision $\min_u(\|u\|^2+\|h_n-L_nu\|_{R_n^{-1}}^2)$. At fixed $u$ this increases weakly by the conditional residual square. Bounded minima give a convergent subsequence of minimizers whose limit bounds every fixed prefix. The converse follows by substitution. For compact convex positive definite covariance classes, the derivative of $1/(h^\top K^{-1}h)$ at its maximizer toward any member is the change in variance of the maximizing matrix's optimal unbiased weights, hence nonpositive. The midpoint test and the common maximizing covariance sandwich the minimax simple-pair risk. This requires a common class under both means and a fixed design. Adaptive subsetting of a full bounded-information record obeys data processing, whereas bounding just one fixed stream cannot exclude an independent reference with unbounded precision.

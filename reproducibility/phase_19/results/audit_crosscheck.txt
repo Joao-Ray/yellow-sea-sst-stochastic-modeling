@@ -1,0 +1,10 @@
+rho, finite-scan lower endpoint 0.0 24.48736838106721
+rho, finite-scan lower endpoint 0.001 24.502627462193594
+rho, finite-scan lower endpoint 0.0025 24.52288757914028
+rho, finite-scan lower endpoint 0.005 24.55407733408503
+rho, finite-scan lower endpoint 0.01 24.603849303600956
+rho, finite-scan lower endpoint 0.025 24.682791549634793
+rho, finite-scan lower endpoint 0.05 24.76637770363181
+rho, finite-scan lower endpoint 0.1 24.7738709356972
+feasible grid maximum, 200 times theta,b,e (0.04985530036476943, 20, 40, -20)
+endpoint power less rival allowance 0.9571345508036727

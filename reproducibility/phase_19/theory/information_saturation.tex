@@ -1,0 +1,130 @@
+\section{When calibration restores uniform discrimination}
+\label{sec:recover}
+A depth change can separate two forecasts even if neither depth alone can.
+This depends on the entire sequence of responses. For example, a linear
+propagator $F_t$ and sensor row $H_t$ give signal row
+$G_t=H_tF_{t-1}\cdots F_0$ for an initial perturbation. Process noise with
+known propagation enters the residual covariance. A persistent upstream
+error has rows $G_tB_0$ for initial loading $B_0$, whereas an instrument
+offset follows its instrument. This distinction allows time-varying exchange
+and several layers without identifying those quantities from temperatures.
+
+\paragraph{Experiment.}
+A countable array of potential readings has a Gaussian law, fixed before
+sampling. Each finite prefix can be acquired together in chronological order
+at some finite budget. For hypothesis $i=0,1$ let its possible means form a
+nonempty compact convex set $M_i$ in the topology of coordinatewise
+convergence. Under either hypothesis and any allowed mean the possible
+covariances form the same nonempty compact convex set $\mathcal K$ in that
+topology, with every finite block positive definite. This Cartesian product
+assumption matters if the dynamics determine both signal and covariance.
+All uncertainty describes a fixed world. The goal here is two-way
+discrimination at a specified separation, a subproblem of ranking with a tie.
+
+\paragraph{Uniform recovery criterion.}
+Write $d=m_1-m_0$ and
+\[
+ D_n=\min_{m_i\in M_i,\,K\in\mathcal K}d_n^\top K_n^{-1}d_n .
+\]
+The exact minimax maximum error at prefix $n$ is $\Phi(-\sqrt{D_n}/2)$.
+The following conditions are equivalent.
+\begin{enumerate}
+\item Finite prefixes allow both errors to approach zero uniformly.
+\item Even allowing randomized adaptive queries and stopping, both errors
+can approach zero uniformly.
+\item There is no single admissible triple $(m_0,m_1,K)$ for which
+$\sup_n d_n^\top K_n^{-1}d_n<\infty$.
+\end{enumerate}
+For any fixed triple with decomposition $K=R+LL^\top$, positive definite
+residual prefixes and finitely many persistent loading columns, the
+obstruction in (3) is precisely a vector $u$ with
+\[
+ \sup_n (d_n-L_nu)^\top R_n^{-1}(d_n-L_nu)<\infty .
+\]
+Here $d$ can represent a vector parameter contrast $G(\kappa)\Delta\theta$.
+A Gaussian random effect independent of the residuals is represented by
+absorbing its covariance square root into $L$. Correlation within residuals,
+including calibration errors, is unrestricted. Unknown loadings are covered
+when the resulting covariance class meets the stated assumptions.
+
+\paragraph{Proof.}
+This finite saddle uses standard convex Gaussian discrimination geometry
+(Kim and Boyd, 2008). At minimizing coordinates denote the difference by
+$d_*$ and put $w=K_*^{-1}d_*$, suppressing prefix indices.
+Varying the two means separately along segments gives
+$w^\top m_1\ge w^\top m_{1*}$ and
+$w^\top m_0\le w^\top m_{0*}$. Differentiating the inverse along covariance
+segments gives $w^\top K w\le w^\top K_*w=D_n$. The projected midpoint
+therefore gives the stated upper bound when $D_n>0$. The minimizing pair
+at common covariance gives the matching equal-prior lower bound by its
+Gaussian likelihood ratio. At zero distance use a fair coin. Counting
+abstentions as failures cannot improve both success probabilities.
+
+For a fixed triple, block elimination adds a nonnegative squared conditional
+mean difference divided by conditional variance at each step. Thus the
+sublevel sets at a fixed bound are nested closed subsets of a compact
+product. If $\sup_n D_n$ is finite, their intersection at that bound gives
+a single obstructing triple. For this pair any decision based on the entire
+array and independent seeds has average error at least
+$\Phi(-\sqrt{\sup_n D_n}/2)>0$. Indeed the conditional expectations of its
+decision indicator given successive prefixes and seeds converge in $L^1$
+under the mixture of the two laws, and each randomized prefix rule satisfies
+that bound. Every adaptive transcript is a function of the full array and
+seeds. Conversely divergence of $D_n$ supplies deterministic tests.
+Finally, completing the square gives
+\[
+ d_n^\top K_n^{-1}d_n
+ =\min_u\{\|u\|^2+\|d_n-L_nu\|^2_{R_n^{-1}}\},
+ \qquad \|x\|_A^2=x^\top A x .
+\]
+Bounded minima yield bounded minimizers. Pass to a convergent subsequence
+at each fixed shorter prefix using monotonicity of residual energy, obtaining
+the same limiting $u$ for all prefixes. A witness bounds the minima directly.
+This also verifies the finite-loading argument of the preceding study.
+
+\paragraph{Design implication.}
+Append calibration rows with zero signal difference, loading $A_j$ on the
+same effects and independent unit residuals. For a triple let $U$ be the
+set of witnesses above. In the enlarged experiment replace $U$ by
+\[
+ U\cap\{u:\ \sum_j\|A_j u\|^2<\infty\}.
+\]
+Indeed the two residual energies add. Under the same compact convex
+assumptions on the enlarged experiment every such intersection must be
+empty for uniform recovery. Finite noisy calibrations cannot remove a
+witness. Repeating a finite menu of rows infinitely often requires their
+common kernel to miss $U$, even when no individual row suffices. A noiseless
+standard falls outside the positive residual assumption.
+For known repeated rows $G,L$ with independent unit residuals, $n$ physical
+cycles and $m$ independent calibrations of matrix $A$ give squared distance
+$\min_u\{\|u\|^2+n\|G\Delta\theta-Lu\|^2+m\|Au\|^2\}$.
+If $G\Delta\theta=Lu_0$ and no such solution lies in $\ker A$, then
+$c=\min_u\{\|G\Delta\theta-Lu\|^2+\|Au\|^2\}>0$ by closedness of a
+finite-dimensional range. Distance squared lies between
+$c\min(n,m)$ and
+$\min(n\|G\Delta\theta\|^2,\|u_0\|^2+m\|Au_0\|^2)$.
+Thus both counts of order $\log(1/\alpha)$ are necessary and sufficient
+as $\alpha\downarrow0$ for this fixed-design binary target, by Gaussian
+tail asymptotics and the threshold $4[\Phi^{-1}(1-\alpha)]^2$.
+For rows $(g_1,g_2)^\top$ and offset loading $(1,1)^\top$,
+$g_1\ne g_2$ already gives linear growth without calibration. An upstream
+column proportional to the response restores an obstruction, even if an
+offset column is also present. A transient response $g_t=g_\infty+r^t$
+with $|r|<1$ and a constant offset has square-summable residual and still
+saturates. Repeated excitation matters.
+
+\paragraph{Adaptation and rates.}
+At a fixed hard budget in a finite, jointly observable static library with
+known common covariance and two specified means, let $D$ be the largest
+squared distance of an affordable subset. On a realized query sequence,
+conditional Gaussian regression gives a unit-normal residual with means
+zero and $a$ after centering at the first hypothesis. Multiplication by
+$a$ gives an increment with variance $a^2$ and drift zero or $a^2$.
+When $a=0$ generate fresh independent noise. Schur complements telescope
+the lengths $a^2$ to at most $D$ on every path. A Brownian endpoint at $D$
+with drift zero or one generates the increments online via drift-independent
+bridges, querying the next time using only already simulated history.
+Inverting the regressions reconstructs the transcript. Thus no adaptive
+rule improves the best subset's error exponent or finite error. Uniform
+recovery above uses only exhaustion and gives no such rate conclusion
+for unknown worlds, incompatible choices or expected costs.

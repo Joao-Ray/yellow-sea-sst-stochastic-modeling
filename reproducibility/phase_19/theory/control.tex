@@ -1,0 +1,141 @@
+\section{An independent fallback and the value of an early deployment}
+\subsection{A policy insensitive to the paired channel}
+Allow any law for the joint channel $J$ while retaining the Phase 18
+marginal tape for ordinary and calibration purchases $O,C$.
+Its paired differences $X_i=O_i-C_i$ are independent
+$N(\theta-e,2)$ draws. The same persistent intercept cancels, and
+$|e|\le .1$. The controller leaves $J$ unused. This provides an upper
+bound for the full menu even if the unused tape depends on the other
+two. A differential random drift in $O-C$ would invalidate this argument.
+
+For $s=\pm1$, start at zero and add $.4(sX_i-.6)$ at each purchase of
+both channels. For each sign separately, flag a crossing of level 3 if the
+new score $y$ exceeds or equals 3. Otherwise, with previous score $x$,
+flag with probability
+\[
+  \exp\{-2(3-x)(3-y)/.32\},
+\]
+using independent private uniforms. Stop at the first flagged purchase
+and declare its sign, preferring positive on a double flag. Abstain if
+neither sign has triggered by purchase 49. Each step costs two. The
+randomization interpolates a Brownian path conditional on observed
+endpoints. It requires no extra observation and charges for the full step.
+
+\paragraph{One-sided crossing law.}
+For either potential score, ignore the rival, complete all 49 draws and
+interpolate each interval by a Brownian bridge of variance rate $v=.32$.
+The resulting marginal process has drift $m=.4(s(\theta-e)-.6)$.
+Reflection after a first hit of level 3 maps paths ending below 3
+to paths ending above 3 under zero drift. The reflected Gaussian
+density at $6-y$ divided by that at $y$, starting at $x$ over one
+unit, gives the flag probability. Conditioning on the endpoint cancels
+the exponential drift tilt. Over $t$ units the endpoint tilt is
+$\exp(my/v-m^2t/(2v))$. Integrating it over endpoints above 3 and
+over reflected paths ending below 3 gives
+\[
+ H_t(m)=\Phi\left(\frac{mt-3}{\sqrt{vt}}\right)
+ +e^{6m/v}\Phi\left(\frac{-mt-3}{\sqrt{vt}}\right).
+\]
+The two marginal interpolations need no common continuous path.
+Adding drift pathwise shows that $H_t$ increases with $m$.
+
+\paragraph{Global error.}
+Differentiating in time gives the first-hit density
+$3(2\pi v t^3)^{-1/2}\exp[-(3-mt)^2/(2vt)]$.
+Its second derivative in drift has the sign of $(3-mt)^2-vt$,
+nonnegative for $m\le-.16$ since $(3+.16t)^2\ge1.92t$.
+Integration preserves convexity. On the tie, $\theta-e\in[-.2,.2]$,
+so the sum of the two hit probabilities is convex in this scalar
+and symmetric. Its maximum is at either endpoint. Outside the tie
+the sole wrong direction has drift at most $-.24$. Hence the global
+wrong probability is at most $H_{49}(-.16)+H_{49}(-.32)<.049845$.
+
+\paragraph{Power and price.}
+At separation the correct drift is at least $.16$ and the rival
+drift at most $-.64$. The latter yields eventual hit probability
+at most $e^{-12}$ by taking the time limit. Power is therefore at least
+$H_{49}(.16)-e^{-12}>.951364$. The separated abstention probability is
+below $.048636$. Even ignoring the rival, summing survival probabilities
+bounds the worst separated expected price by
+\[
+  2\left(49-\sum_{k=1}^{48} H_k(.16)\right)<36.731 .
+\]
+The hard cap is 98. The price does not measure deployment currency.
+
+\paragraph{Directed arithmetic.}
+The certificate in \texttt{experiments/control.py} uses rational arithmetic.
+For $\Phi(z)$ put $h=z^2/2$. Its absolute deviation from $1/2$ equals
+$\sqrt{h/\pi}\int_0^1\exp(-hu^2)\,du$.
+Taylor polynomials through degrees 100 and 101 in $-hu^2$ enclose the
+integrand from above and below by the signed remainder. Machin's identity
+$\pi=16\arctan(1/5)-4\arctan(1/239)$ and alternating sums bracket
+$\pi$. Integer square roots round outwards on a $10^{-24}$ grid.
+For $0\le x\le12$, the degree-100 exponential sum misses at most
+$x^{101}/[101!(1-x/102)]$. Inversion covers negative arguments.
+Only the display column uses floating-point conversion. The policy
+implementation illustrates the real-arithmetic rule in floating point.
+
+\subsection{A noisy pilot can strictly lower cost in an evolving column}
+This separate example extends the Phase 15 coupling argument to a noisy
+regime signal and a continuous target. It has its own menu. Two
+equal-volume layers start at $(\theta,0)$ and evolve during one window by
+\[
+ F_\lambda=\begin{pmatrix}1-\lambda&\lambda\\
+ \lambda&1-\lambda\end{pmatrix},\qquad \lambda\in\{0,1/3\}.
+\]
+There is no forcing. The contrast retentions 1 and $1/3$ are feasible
+under nonnegative exchange. An early optional observation costing $.1$
+measures the deep component of an independent unit tracer initialized
+at $(1,0)$ in a preceding window with the same exchange regime. Its
+law is $N(\lambda, .04^2)$. It expires before the main window.
+At the end, two single-use instruments on the terminal sample
+$(S,D)$ report $S-2D$ and $3D$, respectively, each for one unit,
+with independent $N(0,.1^2)$ errors independent of the pilot.
+Only the scalar outputs are released. Exactly one has mean $\theta$,
+the other zero. The target is the initial anomaly, with the original
+tie, separation and risk requirements. All loadings, variances and
+prices are assumed.
+
+\paragraph{Lower bounds.}
+In each regime couple the tie $\theta=0$ and both endpoints
+$\theta=\pm1.1$ with common coins and noises. Up to purchase of the
+informative instrument all histories agree. If its purchase probability
+is $u$, the sum of the two powers is at most $2u+.05$, counting the
+common uninformative calls under the tie. Hence $u\ge p=.925$.
+A deterministic complete subset needs both instruments. A fixed order
+with stopping costs at least $2p$ in the regime requiring its second
+instrument. A randomized complete subset costs at least $2p$ by adding
+the two inclusion probabilities. For randomized preorders with stopping,
+average over equal regimes at a fixed separated truth. The probability
+that the first purchased terminal instrument is informative is at most
+$1/2$, since the preassigned first index is independent of regime and
+stopping can only delete purchases. The chance of buying any terminal
+instrument is at least $p$, and that of buying two is at least
+$p-1/2$. This gives cost at least $1.35$.
+
+For adaptive acquisition let $w$ be the probability of buying the pilot,
+decided before any data. The first terminal choice is informative with
+unconditional probability at most $(1-w)/2+w$. The same argument yields
+\[
+  p+.1w+\max(0,p-.5-.5w)\ge1.01.
+\]
+Even an oracle told the regime needs expected price at least $p$.
+
+\paragraph{Achievability and separation.}
+Call a sign on magnitude above $.6$, otherwise abstain. An oracle uses
+one informative reading. An adaptive policy buys the pilot and selects the
+second instrument if its value exceeds $1/6$, the first otherwise.
+Misrouting has probability at most $\exp(-4^2/2)$.
+On the informative channel either wrong direction has probability at most
+$e^{-25/2}$ when wrong, and a separated correct call fails with probability
+at most $e^{-25/2}$. An inactive reading triggers with probability at most
+$2e^{-18}$. Thus even counting misrouting as failure gives the required
+guarantees at cost 1.1. Buying both channels and calling the first
+trigger also works by the same union bounds. A fair preordering stopped
+on the first trigger costs at most $1.5+e^{-25/2}/2$ at separation.
+Consequently the minimax expected prices lie in strictly ordered intervals
+for oracle $[.925,1]$, adaptive $[1.01,1.1]$, randomized stopped order
+$[1.35,1.501]$, and randomized complete subsets or single stopped orders
+$[1.85,2]$. The deterministic complete optimum is 2. These bounds require
+the pilot to predict the future exchange regime. They give no general
+switching rule for unrestricted ocean dynamics or uncalibrated loadings.

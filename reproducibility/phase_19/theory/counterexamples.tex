@@ -1,0 +1,28 @@
+\section{Boundaries of the recovery results}
+\paragraph{Open parameter spaces.}
+Unit-variance AR(1) errors of correlation $0\le f<1$ give constant-mean
+precision $1+(n-1)(1-f)/(1+f)$ by independent innovations. Each fixed
+world has infinite limiting precision, yet the finite-prefix infimum
+is one. Adding a unit nugget preserves this failure by data processing
+while every fixed world still has vanishing mean variance. Compactness in
+the recovery criterion cannot simply be dropped.
+
+\paragraph{Nonconvex physical hypotheses.}
+Compare the zero mean with either constant $+1$ or constant $-1$ under
+independent unit noises. The absolute sample mean threshold $1/2$ is uniformly
+consistent by concentration, but convexifying the second hypothesis
+includes zero. A failed convex relaxation cannot certify impossibility.
+
+\paragraph{Changing the available actions.}
+Suppose a free initial signal reveals a regime uniform on $1,\ldots,m$,
+independent of the binary label $\pm1$. Each subsequent unit-cost purchase
+chooses one of $m$ sensors with fresh unit Gaussian noise. Only the matching
+sensor has mean equal to the label, and others have zero mean. At budget
+$m$, matching throughout gives error $\Phi(-\sqrt m)$. For a randomized
+schedule independent of the regime, let $N$ count matching purchases after
+padding to full budget. Then $E N=1$, so $\Pr(N\le 2)\ge2/3$.
+Even using the regime in the final decision and allowing early stopping,
+equal-prior error is at least $(2/3)\Phi(-\sqrt2)$ by conditioning on
+regime and schedule and giving the decision maker all scheduled values.
+This growing-menu example separates rates when state information guides
+purchases. It does not establish a gain for a fixed known Gaussian pair.

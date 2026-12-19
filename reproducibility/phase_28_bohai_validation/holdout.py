@@ -88,7 +88,7 @@ for yr in range(2016,2027):
         out[key]=P[i,j]
         rows.append([yr,key,np.sqrt(e[i,j].mean()),gain(e[:,j].mean(1))[i],lo[i],hi[i],spearmanr(Y[j],P[i,j]).statistic])
     maps.append(out)
-pd.concat(maps).rename_axis('cell').to_csv('predictions.csv',float_format='%.12g')
+pd.concat(maps).rename_axis('cell').to_csv('predictions.csv',float_format='%.17g')
 r=pd.DataFrame(rows,columns='year model rmse gain lower upper rho'.split())
 r.to_csv('scores.csv',index=False)
 print(r.tail(3),coefs,flush=True)

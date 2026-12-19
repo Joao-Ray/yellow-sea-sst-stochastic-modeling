@@ -1,0 +1,19 @@
+\section{A bounded switch policy for an unknown noise law}
+Retain all actions, states and prices in the audit. Write the two noises at joint purchase $i$ as $(A_i+D_i,A_i-D_i)/\sqrt2$, where $A$ is white standard Gaussian and $D$ has standard Gaussian marginals. The entire streams are independent of each other, of fresh ordinary and calibration noises and of $U$. Dependence within $D$ is unrestricted. Only its first marginal matters. Choose $y=48/35$, $B=3.06$. Buy three ordinary readings with average $Y$ and one joint difference $X$. Initialize
+\[
+ S_s=y[s(Y-.1)-.6]+(sX-.6)/2,\quad
+ m_s=y[s(\theta+b-.1)-.6]+(s\theta-.6)/2,\quad v=.8y+.5.
+\]
+Call a sign reaching $B$. Otherwise take up to 65 fresh ordinary and calibration pairs, adding $.4[s(O-C)-.6]$ per pair. Between successive scores $u,w<B$, also flag a crossing with probability $\exp[-2(B-u)(B-w)/.32]$ using fresh independent uniforms per sign and step. Stop on either flag or endpoint crossing, prefer plus on simultaneous flags and abstain after exhaustion. Each sign separately has the crossing law of a Brownian motion of variance rate $.32$ with drift $.4[s(\theta-e)-.6]$, by conditioning on endpoints and reflecting the bridge. The two interpolations need no joint Brownian interpretation. All observations are purchased before their flags.
+ 
+For a tie set $a_s=1+2.5[.2-s(\theta-e)]$. The drift equals $-.16a_s$. Conditional on the initial score the exponential martingale bounds each crossing probability by $\exp[a_s(S_s-B)]$, even if already above. Integrate and add the two bounds
+\[
+ \sum_s\exp\{a_s(m_s-B)+va_s^2/2\}.
+\]
+On the enlarged box $|\theta|,|e|\le.1,0\le b\le.2$ each exponent is separately convex. The second derivatives for $b,e,\theta$ are $0,6.25v,6.25v-5(y+.5)$, all nonnegative. Iterating the chord inequality reduces the sum to eight vertices. Outside the tie the only wrong crossing is dominated by its tie endpoint under the same initial and Brownian noises. This bounds any tie-breaking convention.
+
+On separated states the true sign has initial mean at least $v/2$ and drift at least $.16$. Its unrestricted final crossing probability is at least $\Phi((W/2-B)/\sqrt W)$ with $W=v+.32(65)$ by the endpoint alone. The rival starts with mean at most $-1.6y-.85$ and drift at most $-.64$, so exponent 2 gives crossing probability at most $\exp[2(-1.6y-.85-B+v)]$. Subtract it. Write $z=(B-v/2)/\sqrt v$. Conditional on starting below $B$, continuous first passage has expected duration at most $(B-S_s)/.16$ by optional stopping at passage truncated at $t$ and monotone convergence. Rounding up costs at most one extra pair. Integrating the positive part yields
+\[
+ C\le 5.5+2\Phi(z)+12.5[(B-v/2)\Phi(z)+\sqrt v\,\phi(z)].
+\]
+The hard cap is 135.5. Directed balls in \texttt{scripts/certificate.py} give wrong probability below .049856, correct above .95713, separated abstention below .04287 and cost below 35.926. The endpoint argument at 60 pairs gave only .94609, a failed proof attempt retained in the archive. This is a sufficient policy, with no assertion that switching after one joint purchase is optimal.

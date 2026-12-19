@@ -4,9 +4,9 @@ from scipy.stats import spearmanr
 R=T@W.T
 D=[];F=[];S=[];grid=[];folder=root/'pred';folder.mkdir(exist_ok=True)
 for yr in range(2016,2026):
- n=np.where(year==yr)[0][0];test=np.where(year==yr)[0];orig=test-30
+ n=np.where(year==yr)[0][0]-30;test=np.where(year==yr)[0];orig=test-30
  C=fit(T,n);Z=T-C;A=Z@W.T;N=n-30
- assert max(orig)<n+len(test) and max(np.arange(14,N))+30<n
+ assert min(orig)>=n and max(np.arange(14,N))+30<n
  train=np.arange(14,N);B=Z[:n];E=np.linalg.eigh(B.T@B)[1][:,-12:];U=Z@E
  feats=lambda i:np.c_[U[i],U[i-1],U[i-7],X[i,1:3]]
  targets=np.column_stack([U[train+h] for h in lags])

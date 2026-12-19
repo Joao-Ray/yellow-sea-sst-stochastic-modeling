@@ -1,0 +1,1 @@
+PASS dates, masks, external hashes, origin embargo, raw and AP fields, 1280 scores, 20 memory thresholds

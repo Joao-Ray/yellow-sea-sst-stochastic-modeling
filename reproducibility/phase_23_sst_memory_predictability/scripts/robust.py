@@ -5,7 +5,7 @@ rng=np.random.default_rng(234)
 a=pd.read_csv('results/link_grid.csv')
 rows=[]
 for yr,g in a.groupby('year'):
- n=np.nonzero(year==yr)[0][0];z=T-fit(T,n);ii=np.where(year==yr)[0]
+ n=np.nonzero(year==yr)[0][0]-30;z=T-fit(T,n);ii=np.where(year==yr)[0]
  for h in [1,3,5,7,10,15,20,30]:
   acc=corr(z[ii-h],z[ii]);r=corr(z[:n-h],z[h:n])
   if h==7:assert np.allclose(acc,g.ap_acc7)

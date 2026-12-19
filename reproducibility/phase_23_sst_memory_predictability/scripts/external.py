@@ -33,7 +33,7 @@ for yr,g in a.groupby(a.date.dt.year):
   for model in p.files:
    z=p[model]
    for (dt,src,ps),u in g.groupby(['date','source','passage']):
-    e=z[dt.dayofyear-1,u.cell]-u.temp
+    e=z[dt.day_of_year-1,u.cell]-u.temp
     out.append([dt,src,ps,h,model,len(u),np.average(e**2,weights=W[-1,u.cell]),np.average(e,weights=W[-1,u.cell])])
 r=pd.DataFrame(out,columns='date source pass h model cells mse bias'.split())
 r.to_csv('results/external_daily.csv',index=False)

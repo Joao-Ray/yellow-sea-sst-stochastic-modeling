@@ -13,7 +13,7 @@ def xyz(x,y):
     return np.c_[np.cos(x)*np.cos(y),np.sin(x)*np.cos(y),np.sin(y)]
 tree=cKDTree(xyz(q.lon,q.lat))
 def extract(f,date):
-    if date.day:
+    if date.day in (1,8,15,22):
         x,y=f['lon'][:],f['lat'][:]
         i,j=np.searchsorted(y,q.lat),np.searchsorted(x,q.lon)
         assert np.allclose(y[i],q.lat) and np.allclose(x[j],q.lon)
@@ -42,6 +42,8 @@ def get(args):
     date,sat=args
     url=(f'https://data.remss.com/amsr2/ocean/L3/v08.2/daily/{date:%Y}/RSS_AMSR2_ocean_L3_daily_{date:%Y-%m-%d}_v08.2.nc' if sat else
          f'https://star.nesdis.noaa.gov/pub/socd/sst/iquam/v2.10/{date:%Y%m}-STAR-L2i_GHRSST-SST-iQuam-V2.10-v01.0-fv02.0.nc')
+    if not sat and date.year==2025 and date.month>1:
+        url=url.replace('fv02.0','fv01.0')
     with tempfile.NamedTemporaryFile() as tmp:
         r=subprocess.run(['curl','-fsSL','--retry','1','--max-time','240',url,'-o',tmp.name],capture_output=True)
         if r.returncode or not h5py.is_hdf5(tmp.name):

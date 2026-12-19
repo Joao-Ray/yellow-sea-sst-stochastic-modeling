@@ -20,6 +20,7 @@ python ocean_physics/exchange.py
 python ocean_physics/check.py
 python calibration/audit.py
 python validation/design.py
+python validation/uncertain.py
 python scripts/figures.py > figures/QA.txt
 if [[ "${1:-}" != --science-only ]]; then
   cd manuscript

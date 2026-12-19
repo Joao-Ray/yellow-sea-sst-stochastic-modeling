@@ -1,0 +1,21 @@
+claim,status,evidence,limitation
+M0 lower above 24.48736 and upper below 28.125257,directed,results/audit18.txt,bounds on optimum
+Original error above .052358 at .005,directed,results/failure.txt,one tie and one dependence law
+Switch error below .049856 and power above .95713,directed,results/certificate.txt,independent fresh channels required
+Reused calibration .1 implies error above .06529,directed,results/certificate.txt,original switch only
+Worst separated switch cost below 35.926,directed,theory/robust_sequential_identification.tex,hard path cap 135.5
+Fallback cost below 36.731,rational,results/control.csv,fresh O and C
+Upper bound on nested premium 11.43864,derived,results/envelope.csv,no positive premium established
+Right continuity at independence,proof,theory/dependence.tex,no rate
+Last informative increment loss above 1e-10 nats,proof,theory/robust_cost_bounds.tex,M0 negative comparison at cost at most 30
+Uniform recovery equivalence,proof,theory/information_saturation.tex,compact convex Cartesian classes and exhaustion
+Finite-prefix spectral mass interval,proof,theory/finite_horizon_identifiability.tex,exact population blocks and PD extensions
+No uniform finite stopping persistence test,proof,theory/finite_horizon_identifiability.tex,unbounded decay time and positive independent noise
+Pilot strict benefit,proof,theory/control.tex,illustrative evolving two-layer model
+Original error .054258 at .005,simulation,results/paths.csv,120000 point paths
+282 simultaneous scans,exploratory,calibration/summary.csv,software archive and no independent standard
+19 of 41 discrepancies above budget,observed diagnostic,ocean_physics/pairs.csv,illustrative tolerance and moving float
+Exchange ceiling unresolved,partial identification,theory/physical_observation_design.tex,no calibrated residual envelope
+77 blocks at known variance,planning,validation/planning.csv,conditional Gaussian scenario
+203 blocks at 120 noise degrees of freedom,planning,validation/uncertain.csv,independent matched variance sample
+First discovery,unestablished,literature/ORIGINALITY_AUDIT.md,focused search only

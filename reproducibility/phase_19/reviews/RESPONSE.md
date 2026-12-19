@@ -20,7 +20,7 @@ These responses cover the technical files available to each role at review time.
 * JPO-M1. Specified normalized gains. A separate estimate of physical transfer and its uncertainty is required. No field gain is inferred.
 * JPO-M2. Added a tidal leakage calculation and spring and neap balance. Before empirical use, hold out an entire site and test transportability with new deployments. Current two-site planning cannot itself validate transportability.
 * JPO-M3. Added independent forcing and allowed the interpretation to remain inconclusive. Local baths do not identify upstream error.
-* JPO-m1. Planning counts are conditional floating calculations. A complete deployment quote remains unavailable.
+* JPO-m1. Planning counts are conditional floating calculations. Added a separate F-test sensitivity calculation in validation/uncertain.py. At 120 independent noise degrees of freedom, the first qualifying count rises to 203. A complete deployment quote remains unavailable.
 
 ## Sequential decisions and metrology
 * SD-M1 and MTR-1. The supplement now proves failure even if only calibration errors have correlation .1. A separate 48-pair guard avoids that stream under a stronger joint bound. Repeated channel offsets are retained as a second counterexample.

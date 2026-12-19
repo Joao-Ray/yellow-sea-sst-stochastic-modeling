@@ -59,7 +59,7 @@ ax[1].axvline(0,c=grey,lw=.65)
 ax[1].set(yticks=np.arange(5),yticklabels=['2001—2014','2006—2014','逐年扩展','滚动十年','滚动五年'],ylim=(4.55,-.55),xlim=(-2.25,3.6),xlabel='排名误差降幅（%）')
 for a,t in zip(ax,['a   渤海春季记忆与七天技巧','b   训练窗口敏感性']):a.set_title(t,loc='left')
 save(fig,'Fig2')
-d=pd.read_csv('panel.csv.gz').query('season=="JJA"').groupby('cell').median(numeric_only=True)
+d=pd.read_csv('summer_map.csv',index_col='cell')
 g=pd.read_csv('../phase_26_sst_validation/analysis/geography.csv')
 fig,ax=plt.subplots(1,3,figsize=(6.5,3.1),layout='constrained')
 for j,(field,title,unit,cmap) in enumerate([('mld','a   混合层厚度','m','viridis'),('delta9','b   上层温差','°C','magma'),('t40','c   40 m 温度','°C','coolwarm')]):

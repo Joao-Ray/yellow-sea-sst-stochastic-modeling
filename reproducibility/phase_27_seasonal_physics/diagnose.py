@@ -36,6 +36,7 @@ panel['depth']=g.depth.values[panel.cell]
 panel['km']=g.km.values[panel.cell]
 panel['saving']=(panel.H-panel.target)**2-(panel.HM-panel.target)**2
 panel.to_csv('panel.csv.gz',index=False,float_format='%.8g',compression={'method':'gzip','mtime':0})
+pd.read_csv('panel.csv.gz').query('season=="JJA"').groupby('cell')[['mld','delta9','t40']].median().to_csv('summer_map.csv')
 
 def partial(x,y,c):
     d=np.column_stack([np.ones(len(x)),rankdata(c,axis=0)])

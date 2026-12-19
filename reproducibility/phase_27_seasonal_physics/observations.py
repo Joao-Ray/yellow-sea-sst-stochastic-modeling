@@ -13,7 +13,7 @@ def xyz(x,y):
     return np.c_[np.cos(x)*np.cos(y),np.sin(x)*np.cos(y),np.sin(y)]
 tree=cKDTree(xyz(q.lon,q.lat))
 def extract(f,date):
-    if date.day in (1,8,15,22):
+    if date.day:
         x,y=f['lon'][:],f['lat'][:]
         i,j=np.searchsorted(y,q.lat),np.searchsorted(x,q.lon)
         assert np.allclose(y[i],q.lat) and np.allclose(x[j],q.lon)
@@ -54,9 +54,10 @@ def get(args):
         digest=hashlib.file_digest(tmp,'sha256').hexdigest()
         print(date,sat,len(rows),flush=True)
         return (url,digest,len(rows)),rows
-jobs=[(pd.Timestamp(y,m,d or 1),bool(d)) for y in [2023,2025] for m in [1,4,7,10] for d in [0,1,8,15,22]]
-with ThreadPoolExecutor(4) as pool:
-    log,parts=zip(*pool.map(get,jobs))
-pd.DataFrame(log,columns=['url','sha256','rows']).to_csv('obs_sources.csv',index=False)
-df=pd.DataFrame([r for rows in parts for r in rows],columns='date product cell pass temp'.split())
-df.groupby(['date','product','cell','pass']).temp.mean().groupby(level=[0,1,2]).mean().to_csv('external.csv.gz',compression={'method':'gzip','mtime':0})
+if __name__=="__main__":
+    jobs=[(pd.Timestamp(y,m,d or 1),bool(d)) for y in [2023,2025] for m in [1,4,7,10] for d in [0,1,8,15,22]]
+    with ThreadPoolExecutor(4) as pool:
+        log,parts=zip(*pool.map(get,jobs))
+    pd.DataFrame(log,columns=['url','sha256','rows']).to_csv('obs_sources.csv',index=False)
+    df=pd.DataFrame([r for rows in parts for r in rows],columns='date product cell pass temp'.split())
+    df.groupby(['date','product','cell','pass']).temp.mean().groupby(level=[0,1,2]).mean().to_csv('external.csv.gz',compression={'method':'gzip','mtime':0})

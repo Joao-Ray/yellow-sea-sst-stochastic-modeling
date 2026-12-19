@@ -1,0 +1,5 @@
+DJF
+MAM
+JJA
+SON
+All

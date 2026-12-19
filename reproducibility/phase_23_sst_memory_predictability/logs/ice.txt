@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/work/repo/reproducibility/phase_23_sst_memory_predictability/scripts/ice.py", line 4, in <module>
+    d=list(csv.DictReader(open('../phase_01_audit/ICE_MANIFEST.csv')))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../phase_01_audit/ICE_MANIFEST.csv'

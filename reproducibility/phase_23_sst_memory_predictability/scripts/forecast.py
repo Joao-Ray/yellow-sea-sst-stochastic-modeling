@@ -28,6 +28,7 @@ for yr in range(2016,2026):
     f=A[:,col];V=np.column_stack([np.roll(f,m) for m in range(L)])
     coef=np.linalg.solve(V[j].T@V[j]+alpha*np.eye(L),V[j].T@f[j+h])
     P[key][:,col]=V[i]@coef
+  if yr>=2023 and h in (1,7,30):np.savez_compressed(folder/f"{yr}_{h}.npz",**{key:(z+C[test]).astype("f4") for key,z in pred.items()})
   for key,z in pred.items():
    for col in range(4):F.append([yr,h,names[col],key,np.sqrt((((z-truth)**2)@W[col]).mean())])
   if h==7:

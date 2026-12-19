@@ -2,6 +2,10 @@
 
 This project studies daily sea surface temperature (SST) forecasts in the Yellow–Bohai Sea and asks when a ranking is supported under observation error, incomplete spatial coverage and temporal dependence.
 
+## Phase 29 · 渤海春季海温记忆对持续性预报技巧空间排序的影响
+
+[导师审阅稿 Word](reproducibility/phase_29_bohai_skill/revision_01/Bohai_Revised.docx) · [PDF](reproducibility/phase_29_bohai_skill/revision_01/Bohai_Revised.pdf) · [图件、代码与修改清单](reproducibility/phase_29_bohai_skill/revision_01/README.md)
+
 ## Phase 20 research draft
 
 *Joint calibration dependence can make sequential ocean forecast decisions unattainable*

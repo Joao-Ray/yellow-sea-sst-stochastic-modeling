@@ -1,0 +1,120 @@
+\section{Cost obstructions and attainable restricted designs}
+\paragraph{A full-menu impossibility certificate.}
+Retain every Phase 19 purchase, including the joint sum. Let ordinary,
+calibration and standardized difference noises be independent fresh
+innovations of variance $1-r$ plus persistent factors of variance $r$.
+Use a single jointly Gaussian vector $(Z_O,Z_C,Z_D)$ for the persistent
+factors with unit diagonal and correlation matrix $R$; keep $A$ and $U$
+independent. For $0<r\le1$, every off-diagonal residual correlation is
+at most $r$ in absolute value. Give the decision maker the stronger
+oracle consisting of
+\[
+ S=\theta+2b+2U,\quad
+ W=(\theta/2+\sqrt r Z_O,\ e-\theta/2+\sqrt r Z_C,          \theta/\sqrt2+\sqrt r Z_D).
+\]
+Given these and fresh independent innovations, the entire tape is
+generated: $O_i=S/2+W_1+\sqrt{1-r}\epsilon_i$,
+$C_i=S/2+W_2+\sqrt{1-r}\eta_i$,
+$J_{1i}+J_{2i}=S+\sqrt2 A_i$,
+$(J_{1i}-J_{2i})/\sqrt2=W_3+\sqrt{1-r}\xi_i$.
+Hence even arbitrary adaptive policies are randomized functions of
+the four-dimensional oracle, whose covariance is $\operatorname{diag}(1,rR)$.
+Compare tie $(.1,.2,-.1)$ with separated $(1.1,0,0)$.
+The mean shifts are $.6$ and $d=(.5,-.4,1/\sqrt2)^\top$.
+When $R=I$, squared distance is $.36+.91/r$.
+For the larger joint uncertainty class, let
+$a=1/\sqrt2$, $c=-.4\sqrt2$,
+$Z_O=aZ+\sqrt{1-a^2}Z_1$,
+$Z_C=cZ+\sqrt{1-c^2}Z_2$, $Z_D=Z$,
+with three independent standard Gaussians.
+This produces a positive definite $R$ with $R e_3=(a,c,1)^\top$.
+Because $d=Re_3/\sqrt2$, its Mahalanobis energy is exactly $1/2$.
+Indeed no unit-diagonal positive definite $R$ makes the distance less
+than $d_3^2$ (projection onto coordinate three). Thus the squared
+oracle distance is
+\[
+ H(r)=.36+.5/r .
+\]
+For two simple Gaussian laws with common covariance, the likelihood
+ratio has normal score; Neyman--Pearson bounds the power of ANY
+declaration whose probability at this tie is at most $\alpha$ by
+$\Phi(\sqrt{H(r)}-z_{1-\alpha})$. This includes rules that abstain,
+randomize, adapt and stop at arbitrary cost. The desired positive
+declaration has probability at least .95 at the alternative.
+Therefore no policy can meet the Phase 19 two constraints for
+\[
+ r>r_*={.5\over(2z_{.95})^2-.36}.
+\]
+For independent persistent streams the analogous necessary ceiling
+is $.91/[(2z_{.95})^2-.36]$. These are impossibility thresholds for
+specific admissible comparisons, not sufficient conditions below them.
+The bound does not assert a new Neyman--Pearson theorem or global
+novelty. It is a new concrete obstruction for the jointly extended
+Phase 19 menu, including the information in the joint sum. It is not
+an empirical correlation estimate.
+
+\paragraph{Finite hard cost and expected cost.}
+For a cap $B$, an oracle reveals $S$ and the potential adjusted mean
+vectors for $n=m=\lfloor B\rfloor$, $k=\lfloor B/2.5\rfloor$.
+It deliberately grants possibly unaffordable simultaneous purchases.
+For positive counts let
+$V_B=rR+(1-r)\operatorname{diag}(1/n,1/m,1/k)$;
+drop unavailable coordinates for zero counts. Fresh normal residuals
+about their sample means and the $A$ stream are ancillary given $S$ and
+these vectors. The two-law squared distance is
+$H_B=.36+d^\top V_B^{-1}d$. Its power bound $q_B$ is the same normal
+formula as above with $H_B$. Thus any hard cap with $q_B<.95$ is impossible.
+For a finite expected cost on the separated state, stop a putative
+policy just before the next purchase would exceed $B$, abstaining then.
+It retains size and loses at most $\Pr(C>B)\le E C/B$ in power.
+Consequently $E C\ge \sup_{B>0}B(.95-q_B)_+$.
+This lower bound can be loose; it does not use the shared two-sign risk
+or all state pairs. In the impossible regime the actual feasible value
+is infinite, not this finite-cap comparison.
+
+\paragraph{Matching bound in a restricted two-channel experiment.}
+For $Y_i=\theta+b+\epsilon_i$, $C_j=b+\eta_j$, suppose the Gaussian
+group means have variances $s_n^2,t_m^2>0$ and correlation in
+$[-\rho,\rho]$ with $0\le\rho<1$. Assume the ambiguity class includes
+a covariance with correlation $-\rho$ and ancillary group residuals,
+and $b$ is unrestricted. The largest variance of $\bar Y-\bar C$
+is $v=s_n^2+t_m^2+2\rho s_nt_m$. For one-sided size $\alpha$
+at $\theta\le\theta_0$, worst power at $\theta\ge\theta_0+\Delta$
+when $\Delta\ge z_{1-\alpha}\sqrt v$ is exactly $\Phi(\Delta/\sqrt v-z_{1-\alpha})$. In particular the size/power feasibility equivalence holds for target power greater than one half. Below this margin the least-variance law may instead reduce power.
+The upper bound on attainable power follows by selecting the most
+difficult two means at the least favourable covariance $V$:
+with $w=(1,-1)$ take their difference $\Delta Vw/v$, which has
+contrast $\Delta$ and is attainable by a shift in $b$.
+The squared distance is $\Delta^2/v$. The contrast threshold attains
+the bound uniformly. This is a specialization of Gaussian saddle
+geometry, not a general optimal sequential design. The bounded $b$
+in Phase 19 does not automatically permit this least-favourable shift.
+
+\paragraph{Constructive upper price and restricted switching rule.}
+For one fixed two-sided look allocate $\alpha/2$ per sign. Put
+$L_J=[1/(z_{1-\alpha/2}+z_{1-\beta})]^2$ and
+$L_{OC}=[.8/(z_{1-\alpha/2}+z_{1-\beta})]^2$.
+Then $k=\lceil2(1-r_J)/(L_J-2r_J)\rceil$ joint purchases when the
+denominator is positive, or $n=m=\lceil2(1-r_{OC})/(L_{OC}-4r_{OC})\rceil$
+ordinary/calibration pairs when feasible, guarantee the target.
+At total pair cost $n+m$, balance minimizes $1/n+1/m$; the integer
+odd allocation can be checked directly. Choose the cheaper feasible
+fixed contrast. For continuous balanced counts the switch boundary
+is
+$5(1-r_J)/(L_J-2r_J)=4(1-r_{OC})/(L_{OC}-4r_{OC})$,
+with feasibility checked first; integer rounding gives the exact
+comparison for the balanced menu. This is optimal only among the
+two specified conservative fixed certification designs, not for
+arbitrary tests or adaptive strategies.
+
+A two-stage schedule may buy an early contrast with risk $.01$ and,
+if no call, buy a registered terminal contrast with risk $.04$.
+Use terminal power $.96$ to compensate for earlier incorrect calls;
+the expected cost on separated states is bounded by early cost plus
+terminal purchase cost times one minus the early marginal correct
+crossing lower bound. For a negative alternative margin, a lower variance bound (not the upper variance) is needed to lower-bound that probability; if none is available use zero. We compare both purchase orders and retain also
+fixed designs. Reuse or dependence changes no risk proof provided
+the potential tape assumption holds. Calibration failure can fall
+back on $J$ with a reserved risk allocation and enough budget; if $J$
+also fails its cap, abstain. There is no globally optimal switching
+threshold or matched adaptive expected-cost bound here.

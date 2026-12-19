@@ -1,0 +1,140 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[margin=21mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\title{\bfseries When repeated ocean observations cannot resolve forecast rankings}
+\author{Research manuscript for review}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A smaller forecast error against an ocean analysis can disappear when the verifying product changes. We ask which decisions survive bounded changes in the target and which can be certified by purchasing more measurements. In a retrospective comparison of persistence and extrapolation, 320 of 329 Yellow--Bohai daily rankings cleared a practical margin under a specified cellwise perturbation. This stability says little about the independence of new measurements. In a separate Gaussian design experiment, a persistent residual correlation cap of 0.05 admits a world in which even unlimited access to three measurement channels leaves at least one of two correct-call probabilities below 93.39\% at 5\% error control. We derive the obstruction by retaining the information in both components of synchronous measurements. A common heat and salt constraint rejects three additional pairs of float profiles beyond single-tracer screening. Using that constraint for certification would require independently justified physical tolerances.
+\end{abstract}
+\section{Which temperature defines skill?}
+On the Yellow and Bohai shelves a forecast made today can be compared a month later with a gridded analysis, a satellite retrieval or an in situ reading. The comparisons sample different depths, hours and weather conditions. Even after matching the footprint, the choice matters. In an archived 2023--2025 reconstruction, the estimated 30-day mean squared error advantage of an extremely randomized tree ensemble over an autoregression of empirical orthogonal function scores fell from 0.251 to 0.018 degrees Celsius squared when nighttime microwave retrievals replaced the gridded verifier. The calendar-block 95\% interval for the latter was $[-0.281,0.323]$. The data allow either ordering. They do not document a reversal of latent skill.
+
+This reconstruction and the frozen historical forecasts are distinct. Across 1,002 nights the archived relative root mean squared error gain was 0.262\%, compared with 0.237\% after refitting. Both comparisons have been inspected during development. We therefore use them as motivation and choose two transparent, training-free forecasts for a reproducible geographical comparison.
+
+The design question differs from estimating skill against a chosen product. In best-arm identification, sampling a competitor can resolve an uncertain ordering \cite{Kaufmann}. For an ocean observer, measuring a second quantity can be more useful than repeating the first. Even a calibration reading can retain an error shared with the entire record. We separate uncertainty about the target field from uncertainty in a prospective measurement channel.
+\section{A ranking that survives changes in the verifying field}
+\textbf{Definition 1.} For fixed forecasts $A,B$ and nonnegative weights summing to one, let $D(y)=\sum_i w_i[(A_i-y_i)^2-(B_i-y_i)^2]$. Positive values favour $B$. We require a margin $\delta=0.10$ in squared degrees Celsius. A decision is robust if every compatible field gives the same sign beyond this margin.
+
+\textbf{Lemma 1 (sharp interval).} If $y_i=Y_i+u_i$ with $|u_i|\le h_i$, the identified set is
+\[
+ [D(Y)-R,D(Y)+R],\qquad R=2\sum_i w_i|B_i-A_i|h_i.
+\]
+\emph{Proof.} The quadratic target terms cancel. Choosing the sign of each perturbation to match $B_i-A_i$ attains the upper endpoint. Negating that vector gives the lower endpoint and convex combinations fill the interval. A missing cell with finite physical bounds can use their midpoint and half-width. An unrestricted missing value with nonzero leverage makes both signs possible. For one common unknown additive error bounded by $h$, the radius contracts to $2h|\sum_i w_i(B_i-A_i)|$. Thus a spatially uniform bias can cancel even when cellwise uncertainty is large.
+
+\textbf{Regional replay.} We used daily 2024 OISST v2.1 analyses \cite{SST}. At issue day $t$, persistence uses $A=Y_t$ and extrapolation uses $B=2Y_t-Y_{t-7}$ for target day $t+30$. We perturb only the verifying field by up to 0.10 degrees Celsius per cell. The input analyses remain fixed. This exercise cannot detect a common error propagated through training and verification.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Region & Nominal & Robust & Reversible & Lag one\\
+\midrule
+Yellow--Bohai &325&320&4&0.959\\
+Kuroshio Extension &317&300&17&0.957\\
+North Sea &279&266&20&0.912\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each row covers 329 target days. Nominal and robust require $|D|>\delta$ and $|D|>\delta+R$, respectively. Reversible means $|D|<R$ regardless of margin. These columns need not partition the days. Strong serial dependence and overlapping inputs preclude treating the counts as independent trials (Fig.~\ref{regional}). Neither the perturbation size nor the different spatial averages establish which ocean is easier to predict.
+
+\section{From a score interval to an observing decision}
+\textbf{Definition 2.} We now design a prospective experiment for a standardized advantage. One possible link is a difference of forecast losses divided by a prespecified scale. A target reading contributes linearly through the leverage in Lemma 1. No instrument-specific conversion, scale or Gaussian covariance has been fitted to the regional record. A bias interval alone can prevent identification: observing $\theta+b$ exactly with $b\in[0,.2]$ leaves a width of .2. The following experiment adds channels intended to remove this ambiguity.
+
+Consider the standardized advantage $\theta$, unknown common shift $b\in[0,.2]$, and calibration response discrepancy $|e|\le b/2$. Sign $s$ is wrong when $s\theta\le.1$; require a global probability of any wrong call at most $.05$ and a probability of the correct sign at least $.95$ when $|\theta|\ge1.1$. Let $U\sim N(0,1/4)$ be a persistent intercept. Ordinary $O$, calibration $C$ and synchronous $J$ measurements have conditional means
+\[
+ \theta+b+U,\quad b+e+U,\quad(\theta+b+U,b+U).
+\]
+Their prices are 1, 1 and 2.5 design units, respectively. These units are neither currency nor temperature. Joint component noises are $(A+D,A-D)/\sqrt2$. Extend the model so that ordinary residual $E$, calibration residual $F$ and standardized difference residual $D$ may depend jointly across purchases. Treat each standardized residual variance as one, with all off-diagonal residual correlations bounded in absolute value by $r$. This cap applies before adding $U$; it is not a bound on total observed correlation. Retain independent white $A$ and independent $U$ for the explicit Gaussian comparison. Each world is fixed before acquisition, not altered after a purchase. Figure 1 depicts the persistent factor correlations in one admissible member.
+
+\section{Information available at unlimited cost}
+\textbf{Theorem 1.} For the class containing all the Gaussian constructions below, uniform error and power targets are incompatible at and above the shared-tie root defined below. The claim covers randomized adaptive purchasing with abstention.
+
+\emph{Proof.} Take $E,F,D$ to share a persistent factor vector of covariance $rR$, adding independent unit-variance innovations scaled by $\sqrt{1-r}$. The positive definite $R$ has unit diagonal and third column $(1/\sqrt2,-.4\sqrt2,1)^\top$. This can be constructed by independent Gaussian variables $Z,Z_1,Z_2$: set the three factors to $(aZ+\sqrt{1-a^2}Z_1,cZ+\sqrt{1-c^2}Z_2,Z)$, with $a=1/\sqrt2,c=-.4\sqrt2$.
+
+The following four oracle coordinates can generate every potential reading using fresh independent randomness:
+\[
+ S=\theta+2b+2U,\quad
+ W=\begin{pmatrix}\theta/2\\ e-\theta/2\\\theta/\sqrt2\end{pmatrix}+\sqrt r\,Z_R.
+\]
+In particular the joint sum is $S+\sqrt2 A$ and the standardized joint difference is $W_3+\sqrt{1-r}\xi$. An adaptive transcript and its stopped report are post-processing of this oracle and private randomness. Compare the allowed tie $(.1,.2,-.1)$ with the separated state $(1.1,0,0)$. The mean differences of $S,W$ are $.6$ and $d=(.5,-.4,1/\sqrt2)^\top$. Because $d=Re_3/\sqrt2$, the squared Mahalanobis distance is
+\[
+ H(r)=.36+\frac{1}{2r}.
+\]
+The Gaussian likelihood ratio gives the exact two-law maximum power $\Phi(\sqrt{H(r)}-z_{.95})$ at one-sided size .05. The actual rule must also respect the other wrong sign at the tie, so this is an upper bound, not attainable power for the full task. At $r=.05$, the bound is .942238. In this uncertainty class no policy, regardless of purchase budget or stopping rule, can achieve .95 power when
+\[
+ r>\frac{.5}{(2z_{.95})^2-.36}\simeq .0477912.
+\]
+A shared tie $(.1,.2,0)$ with alternatives $(1.1,0,0)$ and $(-1.1,.2,0)$ allows a stronger obstruction. Using $a=1/\sqrt2,c=-1/\sqrt2$ yields distances squared $H_+=.36+.5/r$ and $H_-=1.44+.72/r$. At desired power .95 the two declaration probabilities at this tie must sum to at least $\Phi(z_{.95}-\sqrt{H_+})+\Phi(z_{.95}-\sqrt{H_-})$. The sum must be at most .05, requiring $r\lesssim .0459046$ for this comparison. The precise threshold is the unique root of that inequality at equality. At equality the two individually optimal likelihood-ratio rejection regions overlap, so even the root itself is infeasible (Supplement).
+
+With independent persistent streams $R=I$ the corresponding bound has $.91/r$ in place of $.5/r$, giving threshold .0869800 and power at most .9237645 at $r=.10$ (Fig. 2). Allowing cross-channel dependence strengthens the obstruction. Neither fraction is estimated from instruments. A value below the threshold does not establish feasibility. The narrower independent model excludes the cross-channel witness.
+
+\section{Risk certification when a decision remains possible}
+\textbf{Proposition 2.} For a prespecified library of potential contrasts $T_j$ with mean within $m_j$ of $\theta$ and joint covariance bound $v_j=\sup_{K\in\mathcal K}w_j^\top K w_j$, use sign-specific thresholds $.1+m_j+\sqrt{v_j}z_{1-a_{js}}$ with $\sum_{j,s}a_{js}\le.05$. For merely second-moment control replace the Gaussian quantile by $\sqrt{(1-a_{js})/a_{js}}$. The positive semidefinite set $\mathcal K$ constrains all entries jointly. \emph{Proof.} The union bound over the entire finite family covers arbitrary selection and stopping without conditional independence. It does not protect an unregistered searched contrast or observations whose law is changed by the policy. An arbitrary abstention rule retains size, but cannot guarantee power.
+
+For $n$ ordinary and $m$ calibration readings, subtract sample means. The common intercept cancels, $m_j=.1$, and the worst variance for the common cap is $4r+(1-r)(1/n+1/m)$. For $k$ joint differences, $m_j=0$ and the worst variance is $2r+2(1-r)/k$. Both envelopes are attained by valid persistent-factor constructions. A fixed, two-sided Gaussian look spends .025 per sign. A sufficient power criterion is
+\[
+  \sqrt{v_j}(z_{.975}+z_{.95})\le 1-2m_j .
+\]
+With balanced ordinary--calibration purchases or joint-only observations, enumerate the smallest counts satisfying the criterion. At $r=0$ the sufficient costs are 82 and 65, respectively; at $r=.01$ they are 430 and 87.5. These are conservative path caps, not improved expected-cost results for adaptive policies. A two-stage schedule can reserve .01 for an early look and .04 for a terminal one, requiring .96 marginal power at the terminal look to allow earlier errors. Figure 3 compares certified cost upper bounds at matched risk and separated power. No globally optimal adaptive switching threshold has been proved. A missing calibration channel can use a registered joint fallback if its variance cap and budget remain valid; otherwise abstain.
+
+A finite hard-cost oracle gives all maximum possible counts (even though their joint purchase would exceed the cap), together with $S$. Its simple-law power bound is conservative for all adaptive allocations (Fig. 5). Truncating any proposed policy at such a cap and applying Markov's inequality gives an expected-cost lower bound; it does not match the upper bounds. In a restricted one-sided paired Gaussian design with an unrestricted common deterministic bias, the least-favourable covariance argument gives matching fixed-design bounds (Supplement). These operations use established Gaussian decision theory, finite-family error control and variance support optimization \cite{Kaufmann}. We claim a model-specific full-menu obstruction, not a novel general minimax theorem.
+
+\section{Numerical checks and the price of dependence}
+For a fixed joint design we simulated the sufficient statistic directly. At each grid point we drew 100,000 standard normal variates, multiplied by the square root of the joint variance envelope and shifted by either zero or 1.1. At zero we counted either declaration and at 1.1 only positive declarations. Across 112 comparisons the largest absolute difference from Gaussian tail integration was 0.00347 or less. The largest possible pointwise Monte Carlo standard error was 0.00159. The same noise was used for both means within a grid point. This calculation checks fixed-look probabilities, not adaptive implementation. A negative sample mean is a raw ranking reversal, even if no decision would be issued (Fig.~\ref{simulation}).
+
+A separate archived stress test found that a policy designed under residual independence exceeded 5.2358\% error at a particular tie with correlation .005. Switching to fresh ordinary and calibration streams bounded error below 4.9856\% under that restricted law. The switch relies on freshness. Reusing a calibration residual invalidates its proof. Failure of that policy at .005 and failure of every policy above the shared-tie threshold are different statements.
+
+\section{What physical constraints can exclude}
+The Yellow Sea presents a variable seasonal thermocline, cold water mass, mixed-layer depth and tidal fronts. Temporal offsets, thermal lag and instrument gain can be confounded with vertical heave, horizontal advection and mixing. Let measured tracer contrast be $z_t+m_t$. When a model posits retention $r_T$ (distinct from residual correlation $r$), the discrepancy between late and retained early values has physical departure plus $m_1-r_Tm_0$. For stacked errors the transformation of covariance is $AK A^\top$, not a sum of independent variances. A deterministic bound requires a justified joint set. It cannot be inferred from reanalysis residuals.
+
+We reclassify adjacent cast pairs of the previously analyzed Argo float 6990659 \cite{Argo}. Using pressure averages over 8--20 minus 20--40 dbar and diagnostic tolerances 1 degree Celsius and 0.10 practical salinity, 22 of 41 pairs admit a common retention in $[0,1]$. Nine fail temperature alone, two salinity alone, five both and three admit each tracer separately but no common retention. At doubled tolerances all seven failures concern at least one tracer individually (Fig. 6). These overlaps and thresholds are descriptive, not independent binomial trials or certified uncertainty bounds. In the absence of independent current, tracer forcing and interface observations we do not infer a closed heat budget or actual exchange rate. The archival data are not independent validation of calibration assumptions; we report no prospective regional holdout.
+
+For each tracer with early and late contrasts $x,y$, intersect $[0,1]$ with $\{q:|y-qx|\le\tau\}$. When $x=0$ the set is either full or empty. A joint constraint requires overlap of the two sets. This can narrow a score interval only if the tracer state also restricts the scored temperature. A disconnected tracer parameter leaves the projection onto the target unchanged.
+\section{Discussion}
+The most informative measurement would separate states that are otherwise observationally indistinguishable. A reference exposed to the same persistent error may fail that test. Conversely, decorrelation after genuine resets would remove the specific infinite-tape witness. The distinction is experimentally testable only if common reference errors are tracked across resets.
+
+\textbf{Proposed experiment.} Two rotating temperature instruments and two separately traced reference systems are required (Fig. 4). R1 supplies the correction and R2 remains sealed for prospective verification. The role register intentionally contains no serial numbers or certificates. Different instruments or laboratories alone do not prove statistical independence; uncertain standards, readout, time and bath effects can be shared. The five planned resets include device swaps, randomized order, thermal response, alignment, repeated plateaux, as-found checks, immutable raw logs and covariance bookkeeping. Five resets only assess process feasibility; they cannot validate 5\% risk or reliably quantify rare faults. No instruments, quotations, measurements or pilot outcomes were available. A future frozen study must choose sample counts from independent variance estimates and obtain separate acquisition and calibration prices. Data from a pilot cannot be reused as confirmatory evidence. The design incorporates uncertainty propagation and traceability principles.
+
+\section{Methods and availability}
+We selected native finite triplets within longitude and latitude boxes $117$--$126$ E, $32$--$41$ N; $142$--$160$ E, $32$--$40$ N; and $0$--$8$ E, $54$--$60$ N. All cells received equal weight within day. Targets span days 38--366. Monthly fractions use target month. Lag correlations pair consecutive gaps. No gap was filled. Issue dates index archived fields without an operational release-time check. Historical learning algorithms were not retrained here. The regional data, derived cast classifications, design tables and seeded simulation code accompany the article. The supplement gives the covariance and cost arguments. Independent calibration data do not yet exist.
+\begin{thebibliography}{9}
+\bibitem{SST} Huang, B. et al. Improvements of the Daily Optimum Interpolation Sea Surface Temperature (DOISST) Version 2.1. Journal of Climate 34, 2923--2939 (2021). doi:10.1175/JCLI-D-20-0166.1.
+\bibitem{Kaufmann} Kaufmann, E., Capp\'e, O. \& Garivier, A. On the complexity of best-arm identification in multi-armed bandit models. \emph{JMLR} (2016). \href{https://jmlr.org/papers/volume17/kaufman16a/kaufman16a.pdf}{Journal full text}.
+\bibitem{Argo} Argo. Argo float data and metadata from Global Data Assembly Centre (Argo GDAC). \href{https://doi.org/10.17882/42182}{doi:10.17882/42182}.
+\end{thebibliography}
+
+\clearpage
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{figures/Fig1.pdf}
+\caption{\textbf{Persistent errors can couple readings across purchases.} a, The correlation matrix R describes the persistent factors in the one-sign Gaussian comparison. b, For distinct purchases, the correlation between standardized residuals from channels i and j is r times the corresponding entry of R. These are model assumptions. The shared-tie comparison uses a different matrix.}
+\vspace{12pt}\par
+\includegraphics[width=\linewidth]{figures/Fig2.pdf}
+\caption{\textbf{A shared error budget tightens the upper bound on power.} a, One-sign bounds use Gaussian likelihood ratios. The shared-tie bound limits the smaller of the two correct-call probabilities. b, The shaded range in a shows where the joint-factor curves cross 95\%. The shared-tie threshold is about 0.04590, and equality at the exact root is infeasible. Lower values alone do not establish feasibility.}
+\end{figure}
+\clearpage
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{figures/Fig3.pdf}
+\caption{\textbf{Certified costs rise as the residual correlation cap increases.} a, Upper bounds on expected cost in separated states, on a logarithmic scale. OC pairs ordinary and calibration readings. J denotes a joint purchase. Two-stage designs start with six purchases or six OC pairs. b, Dots mark the last certified grid points (step 0.001) for 5\% error, 95\% power and 5\% abstention targets. Grey denotes a lack of certification.}
+\vspace{12pt}\par
+\includegraphics[width=\linewidth]{figures/Fig4.pdf}
+\caption{\textbf{Probe rotation and the effect of unequal immersion depths.} a, One possible allocation of probes A and B over five resets. The order must be randomized and recorded before measurement. R1 calibrates the probes and R2 remains sealed for verification. b, The predicted temperature difference equals the assumed gradient times the depth mismatch. These are design calculations. No probes have been tested.}
+\end{figure}
+\clearpage
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth]{figures/Fig5.pdf}
+\caption{\textbf{A finite purchase cap further limits correct decisions.} a, The oracle receives the maximum count of each purchase type simultaneously and the exact joint sum mean. b, Markers identify the first integer cap from 3 to 200 at which the upper bound reaches 95\%. At r = 0.05 and 0.10, it stays below 95\% throughout. Crossing the target does not guarantee that an adaptive policy can attain it.}
+\vspace{12pt}\par
+\includegraphics[width=\linewidth]{figures/Fig6.pdf}
+\caption{\textbf{Temperature and salinity can fit separately but conflict jointly.} a, Each cell compares cycles k and k + 1 of float 6990659 in 2024. White dots mark incompatible retention ranges despite separate fits. Rows vary the deep-bin edge and scale the tolerances of 1 $^{\circ}$C for temperature (T) and 0.10 for practical salinity (S). b, Counts cover eligible pairs only. Pairs overlap, so the counts are descriptive.}
+\end{figure}
+\clearpage
+\begin{figure}[p]\centering
+\includegraphics[width=.86\linewidth]{figures/Fig7.pdf}
+\caption{Daily loss gaps and monthly decision frequencies. Blue traces on the left show persistence loss minus extrapolation loss. Orange and green show nominal and robust fractions among available targets. January has no targets.}\label{regional}
+\includegraphics[width=.94\linewidth]{figures/Fig8.pdf}
+\caption{Persistent noise limits the value of repetition. Left, Gaussian power curves with simulated proportions at the same counts. Right, simulated probability of a negative estimate at a positive advantage of 1.1. Colours identify residual caps in both panels.}\label{simulation}
+\end{figure}
+\end{document}

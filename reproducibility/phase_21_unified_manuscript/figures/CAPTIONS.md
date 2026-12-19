@@ -1,0 +1,15 @@
+Fig. 1 \textbf{Persistent errors can couple readings across purchases.} a, The correlation matrix R describes the persistent factors in the one-sign Gaussian comparison. b, For distinct purchases, the correlation between standardized residuals from channels i and j is r times the corresponding entry of R. These are model assumptions. The shared-tie comparison uses a different matrix.}
+
+Fig. 2 \textbf{A shared error budget tightens the upper bound on power.} a, One-sign bounds use Gaussian likelihood ratios. The shared-tie bound limits the smaller of the two correct-call probabilities. b, The shaded range in a shows where the joint-factor curves cross 95\%. The shared-tie threshold is about 0.04590, and equality at the exact root is infeasible. Lower values alone do not establish feasibility.}
+
+Fig. 3 \textbf{Certified costs rise as the residual correlation cap increases.} a, Upper bounds on expected cost in separated states, on a logarithmic scale. OC pairs ordinary and calibration readings. J denotes a joint purchase. Two-stage designs start with six purchases or six OC pairs. b, Dots mark the last certified grid points (step 0.001) for 5\% error, 95\% power and 5\% abstention targets. Grey denotes a lack of certification.}
+
+Fig. 4 \textbf{Probe rotation and the effect of unequal immersion depths.} a, One possible allocation of probes A and B over five resets. The order must be randomized and recorded before measurement. R1 calibrates the probes and R2 remains sealed for verification. b, The predicted temperature difference equals the assumed gradient times the depth mismatch. These are design calculations. No probes have been tested.}
+
+Fig. 5 \textbf{A finite purchase cap further limits correct decisions.} a, The oracle receives the maximum count of each purchase type simultaneously and the exact joint sum mean. b, Markers identify the first integer cap from 3 to 200 at which the upper bound reaches 95\%. At r = 0.05 and 0.10, it stays below 95\% throughout. Crossing the target does not guarantee that an adaptive policy can attain it.}
+
+Fig. 6 \textbf{Temperature and salinity can fit separately but conflict jointly.} a, Each cell compares cycles k and k + 1 of float 6990659 in 2024. White dots mark incompatible retention ranges despite separate fits. Rows vary the deep-bin edge and scale the tolerances of 1 $^{\circ}$C for temperature (T) and 0.10 for practical salinity (S). b, Counts cover eligible pairs only. Pairs overlap, so the counts are descriptive.}
+
+Fig. 7 Daily loss gaps and monthly decision frequencies. Blue traces on the left show persistence loss minus extrapolation loss. Orange and green show nominal and robust fractions among available targets. January has no targets.}\label{regional}
+
+Fig. 8 Persistent noise limits the value of repetition. Left, Gaussian power curves with simulated proportions at the same counts. Right, simulated probability of a negative estimate at a positive advantage of 1.1. Colours identify residual caps in both panels.}\label{simulation}

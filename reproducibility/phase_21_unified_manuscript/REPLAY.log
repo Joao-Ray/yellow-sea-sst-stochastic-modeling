@@ -1,0 +1,25 @@
+Matplotlib is building the font cache; this may take a moment.
+Yellow–Bohai 329 325 320 4 0.9594477309295452
+Kuroshio Extension 329 317 300 17 0.9573252657739386
+North Sea 329 279 266 20 0.911816958945932
+0.045904596755397334 0.9338901584503001
+max deviation 0.0034613191458717774
+40 1 [22  9  2  5  3]
+40 2 [34  2  3  2  0]
+50 1 [18  6  1  5  2]
+50 2 [26  1  2  3  0]
+60 1 [13  6  0  4  2]
+60 2 [21  1  1  2  0]
+note: Running TeX ...
+warning: main.tex:107: Underfull \hbox (badness 1708) in paragraph at lines 106--107
+note: Rerunning TeX because "main.out" changed ...
+warning: main.tex:107: Underfull \hbox (badness 1708) in paragraph at lines 106--107
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `main.pdf` (377.8583984375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+note: Running TeX ...
+note: Rerunning TeX because "supplement.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `supplement.pdf` (62.7412109375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)

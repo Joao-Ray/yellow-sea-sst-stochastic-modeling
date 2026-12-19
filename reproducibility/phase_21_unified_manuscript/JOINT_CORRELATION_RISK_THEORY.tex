@@ -1,0 +1,102 @@
+\section{Joint uncertainty and risk under arbitrary stopping}
+The baseline state is $(\theta,b,e)$, $0\le b\le .2$, $|e|\le b/2$;
+a sign $s$ is erroneous if $s\theta\le .1$ and power is required for
+$|\theta|\ge1.1$. The ordinary, calibration and simultaneous two-component
+observations have means $\theta+b+U$, $b+e+U$ and
+$(\theta+b+U,b+U)$ respectively, with $U\sim N(0,1/4)$.
+Costs remain $(1,1,2.5)$ in design units. The joint noises are
+$(A+D,A-D)/\sqrt2$. We retain Gaussian marginals and extend the uncertainty
+to the joint residual law of the ordinary noise $E$, calibration noise $F$
+and difference noise $D$; no independence among these three streams is
+assumed. For the numerical Gaussian subclass $A$ is white and independent
+of these streams and $U$. Each stream has unit variance. A finite
+potential tape $Z$ has covariance
+\[
+ \mathcal K=\{K\succeq0:K_{ii}=1,\ |K_{ij}|\le r_{ij}\ (i\ne j)\}.
+\]
+The caps may be time-, stream- or lag-specific. A common factor model
+$K=LGL^\top+R$ with $G,R\succeq0$ and the same entry constraints is a
+subclass (or a parametrization with unconstrained $R$); do not add
+independent variance terms unless independence is assumed. A consistent
+infinite tape is required if a statement concerns multiple horizons.
+All worlds choose their law before observation. No martingale or
+conditional zero mean is assumed.
+
+\paragraph{Finite-family certificate.}
+On a predeclared finite library of observable contrasts $T_j$ with
+$E T_j=\theta+d_j$, $|d_j|\le m_j$, set
+$v_j=\sup_{K\in\mathcal K}w_j^\top K w_j$ for its residual weight $w_j$.
+With only diagonal variance caps $\sigma_i^2$, the maximum is
+$(\sum_i|w_{ji}|\sigma_i)^2$: Cauchy--Schwarz gives the bound and the
+rank-one matrix aligned with the signs of $w_j$ attains it.
+With entry caps use the PSD support problem, not arbitrary incompatible
+pairwise correlations. The intercept cancels from the contrasts below.
+Let $0<a_{js}<1/2$ satisfy $\sum_{j,s}a_{js}\le\alpha$.
+Declare sign $s$ only if
+\[
+ sT_j>.1+m_j+\sqrt{v_j}\,q(a_{js}),
+\]
+where $q(a)=\Phi^{-1}(1-a)$ for jointly Gaussian tapes and
+$q(a)=\sqrt{(1-a)/a}$ with only finite second moments.
+For $s\theta\le.1$, the one-sided Gaussian bound or Cantelli is at most
+$a_{js}$. Union over the entire library (including unused potential
+branches) proves a global error bound $\alpha$ for any stopped selection.
+No error debit is allocated to abstention. This holds even if acquisition
+or failure selection uses earlier values, provided a jointly defined
+potential tape with the specified *unconditional* law exists and selection
+does not alter readings. It does not cover an intervention that changes
+the residual law, or an unregistered data-dependent contrast.
+Zero variance is interpreted deterministically.
+
+Suppose a designated terminal contrast is guaranteed to be observed on
+every continuing path and the correct sign is called if it crosses.
+At separation the correct crossing probability is at least $1-\beta'$
+if
+\[
+ 1-2m_j\ge\sqrt{v_j}\{q(a_{js})+q(\beta')\}.
+\]
+This is a marginal statement on the potential tape, not a conditional
+power after survival. With earlier wrong-call mass at most $\alpha_E$,
+correct-decision probability is at least $1-\beta'-\alpha_E$,
+and abstention at most $\beta'+\alpha_E$ (the sharper $\beta'$ holds
+if abstention requires terminal noncrossing). A rule that may stop
+arbitrarily with abstention has no nontrivial power guarantee.
+For several possible terminal branches, replace terminal failure by a
+union bound over their noncrossings; if a channel can fail with
+unbounded probability, uniform power cannot be promised. An always
+available registered fallback preserves size, but requires its own
+power and budget. Spending covers the whole family of contrasts, not
+merely the realized count.
+
+\paragraph{Exact contrast envelopes for a capped tape.}
+For $n$ ordinary and $m$ calibration readings, $T=\bar O-\bar C$,
+$m_j=.1$. If each within-stream and across-stream off-diagonal
+correlation has absolute cap $r\in[0,1]$, its sharp variance is
+\[
+ v_{OC}=4r+(1-r)(1/n+1/m).
+\]
+Attainment is $E_i=\sqrt r Z+\sqrt{1-r}\epsilon_i$,
+$F_i=-\sqrt r Z+\sqrt{1-r}\eta_i$ with mutually independent innovations.
+For $k$ joint purchases, $T=\overline{J_1-J_2}$, $m_j=0$ and
+$v_J=2r+2(1-r)/k$, attained by equicorrelated $D$.
+When caps differ across streams, one may use separate within-stream
+variance bounds and the lesser of a cross-entry bound and
+Cauchy--Schwarz, or solve the support problem. These are exact
+single-contrast variance envelopes for the specified caps, not exact
+two-sided composite minimax risks. In particular a common nuisance
+cancels algebraically, while unknown residual correlations need not.
+The finite-family certificate applies jointly without assuming that
+successive contrasts have independent innovations.
+\paragraph{Deterministic alias.}
+For a mean model $h\theta+B\eta$ with unrestricted nuisance $\eta$,
+$h\in\operatorname{col}(B)$ implies exactly identical tape laws at
+distinct $\theta$ (fix one covariance). No adaptive sampling or stopping
+can distinguish them; a declaration with size $\alpha$ has power at
+most $\alpha$ for an aliased alternative. Conversely
+$h\notin\operatorname{col}(B)$ gives a linear contrast orthogonal to
+$B$ with unit response, not necessarily sufficient finite-sample power.
+For bounded nuisances the exact mean-alias condition is
+$h(\theta_1-\theta_0)\in B(\mathcal E-\mathcal E)$ with the appropriate
+nuisance sets. Two reference systems with a shared free upstream bias
+in the signal direction need not restore rank. A stochastic permanent
+factor is different: it can limit, rather than eliminate, information.

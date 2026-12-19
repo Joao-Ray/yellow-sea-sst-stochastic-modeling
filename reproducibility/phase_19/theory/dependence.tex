@@ -28,3 +28,20 @@ Let $V(r)$ allow equicorrelation from zero through $r$ on the difference tape al
 
 \paragraph{When calibration itself is reused.}
 Replace each fresh calibration noise by $\sqrt h Z+\sqrt{1-h}Z_i$, independent of other streams. At $(.1,.2,-.1)$ the unrestricted terminal positive score has mean $-.4y-.25-.16(65)$ and variance $v+.16(130+65\cdot64h)$. If above threshold, some call must occur, and both signs are wrong. At $h=.1$ this alone exceeds .065. A separate guard against arbitrary calibration corruption is available if $r\le.01$ and joint errors are equicorrelated. Buy 48 joint differences, calling beyond $\pm.6$ on their mean. The variance is at most $2(1+.47)/48<1/16$. Each wrong tail and the separated miss are below $\Phi(-2)<.023$, at fixed cost 120. This construction also tolerates arbitrary dependence with unused actions. It explicitly trades early stopping for weaker assumptions on calibration. For the class including independence the benchmark lower bound still applies.
+
+\subsection{A directed certificate of failure at correlation .005}
+At $(.1,.2,-.1)$ both signs are wrong. Keep the original rule and draw the full 27 differences even after a hypothetical stop. The wrong event is exactly the union of the two potential one-sided hits. Conditional on the common standard factor $z$, all differences and the initial mean are independent. The positive event increases coordinatewise and the negative event decreases. Their conditional intersection has mass at most the product of their probabilities. For one coordinate this follows by taking the expectation of the product of oppositely signed function differences on two independent copies. For more coordinates condition on the last coordinate, apply induction, and apply the one-coordinate result to the two conditional means. Thus at each factor value lower bounds $x,y$ give a union lower bound $x+y-xy$ by monotonicity on the unit square.
+
+At centres $z=k/4$ for odd $k=-19,-17,\ldots,19$, multiply the signed score increment by 400. Its mean is $20s-120+5sk$ and variance $79600$. The initial score times 14000 has mean $3840(s-3)$ and variance $215040000$. Round scores initially and increments subsequently down in units of $1/200$. Kill values below $-6$. Raise the high threshold to $554/200$ and the final one to $314/200$. This gives a subset of each original potential hit. On sites $-1200$ through 553 the terminal vector is the indicator of site at least 314. At each of 27 backward steps use the lower bin masses for displacements and add the tail reaching site 554 or higher. Then integrate the rounded initial law including its immediate hits. The integer lower mass arithmetic and overflow bound are the same as in the independent audit. In particular the integer at a CDF boundary lies between the scaled CDF minus one and the scaled CDF inclusive. At exact symmetry this also follows directly. The factor $Q/2$ in the code is an exactly representable integer.
+
+To extend the point bounds to whole intervals, write $f(z,w)$ for the joint density of the factor and the entire observable score inputs $w$ (initial mean and raw differences). The event does not depend on $z$ at fixed $w$. The negative second derivative of $\log f$ in $z$ is the constant $c=1+27/199$ by completing the Gaussian squares. Therefore
+\[
+ f(z+u,w)+f(z-u,w)\ge2 f(z,w)\exp(-cu^2/2)
+ \ge2 f(z,w)(1-cu^2/2).
+\]
+The omitted hyperbolic cosine is at least one. Integrate over the event and $0\le u\le1/4$. The half-unit cells tile $[-5,5]$. Dropping the remaining tails gives
+\[
+ P(\text{wrong})\ge \tfrac12(1-c/96)
+ \sum_k\phi(k/4)(x_k+y_k-x_ky_k)>.052358.
+\]
+The last inequality uses directed arithmetic in \texttt{scripts/failure.py}. No sampling or monotonicity in correlation is used.

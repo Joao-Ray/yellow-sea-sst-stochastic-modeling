@@ -1,0 +1,30 @@
+identification
+Confounded design rank 1 with reference 2
+status=0
+risk
+catalogue 8 cells, largest wrong fraction 0.2496
+risk 36 cells, largest wrong fraction 0.8024
+status=0
+fairness
+Matched price ceiling 32. Single-direction paired results coincide.
+status=0
+physics
+NorthSeaWide_08.npz [('T', 31), ('U', 31), ('V', 31), ('sub', 17), ('S', 3)]
+Shelf_08.npz [('T', 31), ('U', 31), ('V', 31), ('sub', 31), ('S', 31)]
+NorthSeaWide_02.npz [('T', 7), ('U', 7), ('V', 7), ('sub', 7), ('S', 7)]
+Shelf_02.npz [('T', 7), ('U', 7), ('V', 7), ('sub', 7), ('S', 7)]
+status=0
+independence
+Argo records 24 status {'unresolved': 24}
+status=0
+presentation
+MANUSCRIPT 9 pages
+MATHEMATICAL_SUPPLEMENT 3 pages
+1 (4322, 1606)
+2 (4322, 1606)
+3 (4322, 1606)
+4 (4322, 1606)
+5 (4322, 1606)
+6 (4322, 1606)
+7 (4322, 1606)
+status=0

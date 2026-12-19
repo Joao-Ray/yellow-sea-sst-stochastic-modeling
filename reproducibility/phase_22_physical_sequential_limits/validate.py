@@ -36,10 +36,41 @@ for (area,g),file,(a,b,c,d) in zip(pd.read_csv(q/'regional.csv').groupby('area',
  D=np.nanmean((A-B)*(A+B-2*Y),axis=(1,2))
  box=np.nanmean(abs(l),(1,2));common=abs(np.nanmean(l,(1,2)))
  assert np.allclose(D,g.D) and np.allclose(box*.1,g.radius) and np.all(common<=box+1e-12)
- for day,L,u,v in zip(g.day,D,box,common):
-  rows.append([area,day,L,u,v,max(abs(L)-.1,0)/u if u else np.nan])
-df=pd.DataFrame(rows,columns='area day D cell_slope common_slope cell_budget_C'.split())
+ weights=np.cos(np.deg2rad(y[(y>=c)&(y<=d)]))[None,:,None]*np.isfinite(l)
+ areaweight=weights/weights.sum((1,2),keepdims=True)
+ weighted=lambda z:np.nansum(z*areaweight,(1,2))
+ assert np.allclose((A+.1-(Y+.1))**2-(B+.1-(Y+.1))**2,(A-Y)**2-(B-Y)**2,equal_nan=True)
+ for day,L,u,v,count,wd,wb,wc,km in zip(g.day,D,box,common,np.isfinite(l).sum((1,2)),weighted((A-Y)**2-(B-Y)**2),weighted(abs(l)),abs(weighted(l)),weights.sum((1,2))*6371**2*np.deg2rad(abs(x[1]-x[0]))*np.deg2rad(abs(y[1]-y[0]))):
+  rows.append([area,day,L,u,v,max(abs(L)-.1,0)/u if u else np.nan,count,wd,wb,wc,km])
+df=pd.DataFrame(rows,columns='area day D cell_slope common_slope cell_budget_C cells area_D area_box area_common approximate_km2'.split())
 df.to_csv('physical.csv',index=False)
 for region,g in df.groupby('area',sort=False):
- print(region,*[sum(abs(g.D)>.1+.1*g[k]) for k in ['cell_slope','common_slope']],g.cell_budget_C.median())
+ print(region,*[sum(abs(g.D)>.1+.1*g[k]) for k in ['cell_slope','common_slope']],g.cell_budget_C.median(),*[sum(abs(g.area_D)>.1+.1*g[k]) for k in ['area_box','area_common']])
 print('PASS')
+import runpy
+mod=runpy.run_path('../phase_19/ocean_physics/exchange.py')
+casts=mod['casts']()
+pairs=pd.DataFrame(mod['pairs'](casts)).set_index(['bottom_dbar','start','end'])
+c=pd.DataFrame(casts).set_index('cycle')
+details=[]
+for edge,scale,total,*expected in pd.read_csv(q/'retention_summary.csv').itertuples(index=False,name=None):
+ counts=np.zeros(5,int)
+ for i in c.index:
+  if i+1 not in c.index:continue
+  v=c.loc[[i,i+1],['T'+str(edge),'S'+str(edge)]].to_numpy()
+  if not np.isfinite(v).all():continue
+  def possible(X):
+   grid=[0.,1.]
+   for x,y in X:
+    if x:grid.extend([np.clip((y+scale)/x,0,1),np.clip((y-scale)/x,0,1)])
+   return any(np.all(abs(X[:,1]-X[:,0]*t)<=scale+1e-10) for t in grid)
+  X=v.T*np.array([[1],[10]])
+  category=int(not possible(X[:1]))+2*int(not possible(X[1:]))
+  if not category and not possible(X):
+   category=4
+   a,b=c.loc[i],c.loc[i+1]
+   details.append([edge,scale,i,i+1,a.utc,b.utc,(pd.Timestamp(b.utc)-pd.Timestamp(a.utc)).total_seconds()/3600,pairs.loc[(edge,i,i+1),'km'],a.position_qc,b.position_qc,a.time_qc,b.time_qc])
+  counts[category]+=1
+ assert list(counts)==expected and sum(counts)==total
+pd.DataFrame(details,columns='edge scale first last start end hours km pos1 pos2 time1 time2'.split()).to_csv('conflicts.csv',index=False)
+print('Raw Argo PASS')

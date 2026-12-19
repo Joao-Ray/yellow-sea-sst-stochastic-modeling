@@ -1,0 +1,13 @@
+claim,grade,source,procedure,scope
+cell and common counts,B,physical.csv,validate.py,Phase21 three grids
+area sensitivity,B,physical.csv,validate.py,cosine latitude
+Argo conflicts,B,conflicts.csv,validate.py,Phase19 adjusted float
+T1 T2,C,MEASUREMENT_ERROR_MODEL.md,validate.py,conditional support and Taylor
+T3 T4,C,SUPPLEMENT.md,bounds.py,common Gaussian covariance
+151 lower and 175 upper,C,directed.txt,directed.py,Gaussian r=.03 hard budget
+T5,C,bounds.csv,bounds.py,single threshold only
+integrated cost,C,paths.csv,bounds.py,truncated float evaluation
+miscalibration,D,stress.csv,stress.py,seed 220726
+instrument plan,E,PROSPECTIVE_PROTOCOL.md,none,no observations
+mechanisms,F,OCEAN.md,none,unidentified
+adaptive matching in composite class,G,SUPPLEMENT.md,none,open

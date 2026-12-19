@@ -1,0 +1,49 @@
+/workspace/work/reproducibility/phase_02_theory/scripts/check.py:40: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  np.testing.assert_allclose(P.sum(0), 1)
+/workspace/work/reproducibility/phase_02_theory/scripts/check.py:41: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  np.testing.assert_allclose(P.sum(1), 1)
+18 paired contrasts, identities, tie radii and counts OK
+24 rank distributions doubly stochastic
+rho 0.99999999 numeric 4.501581594595905e-05 analytic 4.5015815958465306e-05
+rho -0.99999999 numeric 0.9999549841840539 analytic 0.9999549841840416
+covariance counts, PSD checks and figure decoding OK
+phase2=0
+Validated 5 figure triplets, complete PDFs, 17 input byte hashes and scientific regression invariants.
+phase7=0
+joint 498 gap      15.699209
+front     0.006746
+mld      10.528886
+dtype: float64
+mld constant
+front 0.26967848086175017 [np.float64(0.4410851049528139), np.float64(0.19457380294672647), np.float64(0.21383854450258974), np.float64(0.20237204750473164)]
+           area  month   n      mean       low      high
+0  NorthSeaWide    2.0   7 -0.192154       NaN       NaN
+1  NorthSeaWide    8.0  31 -0.186452 -0.234429 -0.155093
+2         Shelf    2.0   7 -0.216669       NaN       NaN
+3         Shelf    8.0  31 -1.280165 -1.480958 -1.025736
+verified 404
+analysis13=0
+rule     Bayes        DP     Fixed  ...    Margin    Random     c-opt
+goal                                ...                              
+0.05  0.079902  0.079902  0.079902  ...  0.105012  0.079902  0.079902
+0.08  0.258701  0.255699  0.255699  ...  0.284446  0.255699  0.258701
+0.10  0.407122  0.396530  0.396530  ...  0.412842  0.399550  0.407122
+0.11  0.481333  0.466946  0.466946  ...  0.477040  0.473761  0.481333
+0.12  0.555544  0.537361  0.537361  ...  0.541238  0.547972  0.555544
+0.13       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.14       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.15       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.16       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.17       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.18       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.19       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.20       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.30       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.40       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.50       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.60       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.70       NaN       NaN       NaN  ...       NaN       NaN       NaN
+0.80       NaN       NaN       NaN  ...       NaN       NaN       NaN
+
+[19 rows x 8 columns]
+decision13=0

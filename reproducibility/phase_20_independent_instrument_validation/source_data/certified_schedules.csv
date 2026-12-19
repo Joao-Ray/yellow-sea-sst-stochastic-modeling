@@ -1,0 +1,245 @@
+r,method,early_or_fixed_n,terminal_n,path_cost_cap,separated_expected_cost_upper,correct_lower,wrong_upper,abstain_upper,certificate
+0.0,fixed OC,41,0,82,82,0.9517626648659396,0.05,0.05,feasible
+0.0,fixed J,26,0,65.0,65.0,0.9500756212589294,0.05,0.05,feasible
+0.0,OC then J,6,29,84.5,76.01850592880416,0.9502965374802835,0.05,0.05,feasible
+0.0,J then OC,6,46,107.0,88.65551306899035,0.9527000360036256,0.05,0.05,feasible
+0.001,fixed OC,45,0,90,90,0.9531700314579545,0.05,0.05,feasible
+0.001,fixed J,27,0,67.5,67.5,0.9522842685102404,0.05,0.05,feasible
+0.001,OC then J,6,30,87.0,78.52886292484877,0.9511566354869367,0.05,0.05,feasible
+0.001,J then OC,6,50,115.0,95.29882845948694,0.950951511510809,0.05,0.05,feasible
+0.002,fixed OC,49,0,98,98,0.9519329393686411,0.05,0.05,feasible
+0.002,fixed J,28,0,70.0,70.0,0.9539656020439007,0.05,0.05,feasible
+0.002,OC then J,6,31,89.5,81.0544144497491,0.9516536975955727,0.05,0.05,feasible
+0.002,J then OC,6,56,127.0,105.20085371474684,0.9521067171752032,0.05,0.05,feasible
+0.003,fixed OC,54,0,108,108,0.9512202864516278,0.05,0.05,feasible
+0.003,fixed J,29,0,72.5,72.5,0.9551904043329653,0.05,0.05,feasible
+0.003,OC then J,6,32,92.0,83.59462569054594,0.9518271706128917,0.05,0.05,feasible
+0.003,J then OC,6,62,139.0,115.1588617563459,0.9502101877091393,0.05,0.05,feasible
+0.004,fixed OC,60,0,120,120,0.950191634364026,0.05,0.05,feasible
+0.004,fixed J,29,0,72.5,72.5,0.9506378858452164,0.05,0.05,feasible
+0.004,OC then J,6,33,94.5,86.14895488262647,0.9517082927364117,0.05,0.05,feasible
+0.004,J then OC,6,71,157.0,130.0330876521245,0.9505974935769329,0.05,0.05,feasible
+0.005,fixed OC,69,0,138,138,0.9515388600897569,0.05,0.05,feasible
+0.005,fixed J,30,0,75.0,75.0,0.9514913074298262,0.05,0.05,feasible
+0.005,OC then J,6,34,97.0,88.71685334944422,0.9513217579586168,0.05,0.05,feasible
+0.005,J then OC,6,83,181.0,149.86552220878644,0.950893168883004,0.05,0.05,feasible
+0.006,fixed OC,79,0,158,158,0.9503251376144369,0.05,0.05,feasible
+0.006,fixed J,31,0,77.5,77.5,0.9519779392389629,0.05,0.05,feasible
+0.006,OC then J,6,35,99.5,91.29776557005772,0.9506870653807111,0.05,0.05,feasible
+0.006,J then OC,6,99,213.0,176.32740579502655,0.9505073435659707,0.05,0.05,feasible
+0.007,fixed OC,94,0,188,188,0.9504639684260247,0.05,0.05,feasible
+0.007,fixed J,32,0,80.0,80.0,0.9521359889143949,0.05,0.05,feasible
+0.007,OC then J,6,37,104.5,96.16588286748002,0.953293450465924,0.05,0.05,feasible
+0.007,J then OC,6,123,261.0,216.01102566085538,0.9502654572277744,0.05,0.05,feasible
+0.008,fixed OC,116,0,232,232,0.950554982726453,0.05,0.05,feasible
+0.008,fixed J,33,0,82.5,82.5,0.9519965271206481,0.05,0.05,feasible
+0.008,OC then J,6,38,107.0,98.78006140942085,0.952063729065505,0.05,0.05,feasible
+0.008,J then OC,6,163,341.0,282.13813989769943,0.950171387505949,0.05,0.05,feasible
+0.009000000000000001,fixed OC,150,0,300,300,0.9501413750927152,0.05,0.05,feasible
+0.009000000000000001,fixed J,34,0,85.0,85.0,0.9515848692075689,0.05,0.05,feasible
+0.009000000000000001,OC then J,6,39,109.5,101.40537465290845,0.9506387607270994,0.05,0.05,feasible
+0.009000000000000001,J then OC,6,242,499.0,412.7305087288657,0.9501036387327326,0.05,0.05,feasible
+0.01,fixed OC,215,0,430,430,0.9501565718657942,0.05,0.05,feasible
+0.01,fixed J,35,0,87.5,87.5,0.9509217057035431,0.05,0.05,feasible
+0.01,OC then J,6,41,114.5,106.34227034831386,0.9518731946334954,0.05,0.05,feasible
+0.01,J then OC,6,470,955.0,789.6194070242381,0.9500196070745054,0.05,0.05,feasible
+0.011,fixed OC,377,0,754,754,0.9500155727220394,0.05,0.05,feasible
+0.011,fixed J,36,0,90.0,90.0,0.9500240257177487,0.05,0.05,feasible
+0.011,OC then J,6,43,119.5,111.30594759081029,0.952549984802822,0.05,0.05,feasible
+0.011,J then OC,6,9072,18159.0,15008.473934129197,0.9500000818179605,0.05,0.05,feasible
+0.012,fixed OC,1580,0,3160,3160,0.9500006701999986,0.05,0.05,feasible
+0.012,fixed J,38,0,95.0,95.0,0.9522842685102404,0.05,0.05,feasible
+0.012,OC then J,6,44,122.0,113.97760627031548,0.9504298665688014,0.05,0.05,feasible
+0.012,J then OC,6,,,,,,,not certified
+0.013000000000000001,fixed OC,,0,,,,,,not certified
+0.013000000000000001,fixed J,39,0,97.5,97.5,0.9508162588717095,0.05,0.05,feasible
+0.013000000000000001,OC then J,6,46,127.0,118.9833999539922,0.950420533640374,0.05,0.05,feasible
+0.013000000000000001,J then OC,6,,,,,,,not certified
+0.014,fixed OC,,0,,,,,,not certified
+0.014,fixed J,41,0,102.5,102.5,0.9520527265030474,0.05,0.05,feasible
+0.014,OC then J,6,48,132.0,124.01273940905611,0.9500175041847098,0.05,0.05,feasible
+0.014,J then OC,6,,,,,,,not certified
+0.015,fixed OC,,0,,,,,,not certified
+0.015,fixed J,42,0,105.0,105.0,0.9501198292824822,0.05,0.05,feasible
+0.015,OC then J,6,51,139.5,131.40575474580908,0.9510923353594939,0.05,0.05,feasible
+0.015,J then OC,6,,,,,,,not certified
+0.016,fixed OC,,0,,,,,,not certified
+0.016,fixed J,44,0,110.0,110.0,0.9505474433449579,0.05,0.05,feasible
+0.016,OC then J,6,54,147.0,138.83500158698288,0.9515200942120274,0.05,0.05,feasible
+0.016,J then OC,6,,,,,,,not certified
+0.017,fixed OC,,0,,,,,,not certified
+0.017,fixed J,46,0,115.0,115.0,0.9505189206951962,0.05,0.05,feasible
+0.017,OC then J,6,57,154.5,146.29874679517064,0.9514109459582969,0.05,0.05,feasible
+0.017,J then OC,6,,,,,,,not certified
+0.018000000000000002,fixed OC,,0,,,,,,not certified
+0.018000000000000002,fixed J,48,0,120.0,120.0,0.9500910958239898,0.05,0.05,feasible
+0.018000000000000002,OC then J,6,60,162.0,153.79524357239254,0.9508438712129134,0.05,0.05,feasible
+0.018000000000000002,J then OC,6,,,,,,,not certified
+0.019,fixed OC,,0,,,,,,not certified
+0.019,fixed J,51,0,127.5,127.5,0.9511632726333041,0.05,0.05,feasible
+0.019,OC then J,6,64,172.0,163.69293491099896,0.9510248260346866,0.05,0.05,feasible
+0.019,J then OC,6,,,,,,,not certified
+0.02,fixed OC,,0,,,,,,not certified
+0.02,fixed J,54,0,135.0,135.0,0.9515796732290218,0.05,0.05,feasible
+0.02,OC then J,6,68,182.0,173.63336712591774,0.9506316548528818,0.05,0.05,feasible
+0.02,J then OC,6,,,,,,,not certified
+0.021,fixed OC,,0,,,,,,not certified
+0.021,fixed J,57,0,142.5,142.5,0.951449427437347,0.05,0.05,feasible
+0.021,OC then J,6,73,194.5,185.99772153572655,0.9506354512135672,0.05,0.05,feasible
+0.021,J then OC,6,,,,,,,not certified
+0.022,fixed OC,,0,,,,,,not certified
+0.022,fixed J,60,0,150.0,150.0,0.9508531754979263,0.05,0.05,feasible
+0.022,OC then J,6,78,207.0,198.4128632598924,0.9500327085825374,0.05,0.05,feasible
+0.022,J then OC,6,,,,,,,not certified
+0.023,fixed OC,,0,,,,,,not certified
+0.023,fixed J,64,0,160.0,160.0,0.9510180119222633,0.05,0.05,feasible
+0.023,OC then J,6,85,224.5,215.6680357646735,0.95024280054257,0.05,0.05,feasible
+0.023,J then OC,6,,,,,,,not certified
+0.024,fixed OC,,0,,,,,,not certified
+0.024,fixed J,68,0,170.0,170.0,0.9505988794835518,0.05,0.05,feasible
+0.024,OC then J,6,93,244.5,235.39415519366352,0.9502404059740971,0.05,0.05,feasible
+0.024,J then OC,6,,,,,,,not certified
+0.025,fixed OC,,0,,,,,,not certified
+0.025,fixed J,73,0,182.5,182.5,0.9505833804151487,0.05,0.05,feasible
+0.025,OC then J,6,103,269.5,260.0123849111519,0.9503756674492808,0.05,0.05,feasible
+0.025,J then OC,6,,,,,,,not certified
+0.026000000000000002,fixed OC,,0,,,,,,not certified
+0.026000000000000002,fixed J,79,0,197.5,197.5,0.9507133950488454,0.05,0.05,feasible
+0.026000000000000002,OC then J,6,114,297.0,287.13815279789134,0.9500070996873299,0.05,0.05,feasible
+0.026000000000000002,J then OC,6,,,,,,,not certified
+0.027,fixed OC,,0,,,,,,not certified
+0.027,fixed J,85,0,212.5,212.5,0.9501455148473443,0.05,0.05,feasible
+0.027,OC then J,6,129,334.5,324.03851868354985,0.9500129069977615,0.05,0.05,feasible
+0.027,J then OC,6,,,,,,,not certified
+0.028,fixed OC,,0,,,,,,not certified
+0.028,fixed J,93,0,232.5,232.5,0.9501235363500912,0.05,0.05,feasible
+0.028,OC then J,6,149,384.5,373.1937256771763,0.9501036962394332,0.05,0.05,feasible
+0.028,J then OC,6,,,,,,,not certified
+0.029,fixed OC,,0,,,,,,not certified
+0.029,fixed J,103,0,257.5,257.5,0.9502413859594427,0.05,0.05,feasible
+0.029,OC then J,6,176,452.0,439.52856799609054,0.9501342352750679,0.05,0.05,feasible
+0.029,J then OC,6,,,,,,,not certified
+0.03,fixed OC,,0,,,,,,not certified
+0.03,fixed J,115,0,287.5,287.5,0.95020474218763,0.05,0.05,feasible
+0.03,OC then J,6,214,547.0,532.8685464473568,0.9500599847626805,0.05,0.05,feasible
+0.03,J then OC,6,,,,,,,not certified
+0.031,fixed OC,,0,,,,,,not certified
+0.031,fixed J,130,0,325.0,325.0,0.9501127570366985,0.05,0.05,feasible
+0.031,OC then J,6,274,697.0,680.1752871709665,0.950042029709401,0.05,0.05,feasible
+0.031,J then OC,6,,,,,,,not certified
+0.032,fixed OC,,0,,,,,,not certified
+0.032,fixed J,150,0,375.0,375.0,0.950115232367711,0.05,0.05,feasible
+0.032,OC then J,6,381,964.5,942.7953199736926,0.9500221735266013,0.05,0.05,feasible
+0.032,J then OC,6,,,,,,,not certified
+0.033,fixed OC,,0,,,,,,not certified
+0.033,fixed J,177,0,442.5,442.5,0.9500672274833463,0.05,0.05,feasible
+0.033,OC then J,6,626,1577.0,1543.994162457119,0.9500029774434327,0.05,0.05,feasible
+0.033,J then OC,6,,,,,,,not certified
+0.034,fixed OC,,0,,,,,,not certified
+0.034,fixed J,216,0,540.0,540.0,0.9500240257177487,0.05,0.05,feasible
+0.034,OC then J,6,1772,4442.0,4355.747685846273,0.9500009926472466,0.05,0.05,feasible
+0.034,J then OC,6,,,,,,,not certified
+0.035,fixed OC,,0,,,,,,not certified
+0.035,fixed J,278,0,695.0,695.0,0.9500288520904127,0.05,0.05,feasible
+0.035,OC then J,6,,,,,,,not certified
+0.035,J then OC,6,,,,,,,not certified
+0.036000000000000004,fixed OC,,0,,,,,,not certified
+0.036000000000000004,fixed J,390,0,975.0,975.0,0.9500260899426918,0.05,0.05,feasible
+0.036000000000000004,OC then J,6,,,,,,,not certified
+0.036000000000000004,J then OC,6,,,,,,,not certified
+0.037,fixed OC,,0,,,,,,not certified
+0.037,fixed J,652,0,1630.0,1630.0,0.9500009750347792,0.05,0.05,feasible
+0.037,OC then J,6,,,,,,,not certified
+0.037,J then OC,6,,,,,,,not certified
+0.038,fixed OC,,0,,,,,,not certified
+0.038,fixed J,2016,0,5040.0,5040.0,0.950000063505888,0.05,0.05,feasible
+0.038,OC then J,6,,,,,,,not certified
+0.038,J then OC,6,,,,,,,not certified
+0.039,fixed OC,,0,,,,,,not certified
+0.039,fixed J,,0,,,,,,not certified
+0.039,OC then J,6,,,,,,,not certified
+0.039,J then OC,6,,,,,,,not certified
+0.04,fixed OC,,0,,,,,,not certified
+0.04,fixed J,,0,,,,,,not certified
+0.04,OC then J,6,,,,,,,not certified
+0.04,J then OC,6,,,,,,,not certified
+0.041,fixed OC,,0,,,,,,not certified
+0.041,fixed J,,0,,,,,,not certified
+0.041,OC then J,6,,,,,,,not certified
+0.041,J then OC,6,,,,,,,not certified
+0.042,fixed OC,,0,,,,,,not certified
+0.042,fixed J,,0,,,,,,not certified
+0.042,OC then J,6,,,,,,,not certified
+0.042,J then OC,6,,,,,,,not certified
+0.043000000000000003,fixed OC,,0,,,,,,not certified
+0.043000000000000003,fixed J,,0,,,,,,not certified
+0.043000000000000003,OC then J,6,,,,,,,not certified
+0.043000000000000003,J then OC,6,,,,,,,not certified
+0.044,fixed OC,,0,,,,,,not certified
+0.044,fixed J,,0,,,,,,not certified
+0.044,OC then J,6,,,,,,,not certified
+0.044,J then OC,6,,,,,,,not certified
+0.045,fixed OC,,0,,,,,,not certified
+0.045,fixed J,,0,,,,,,not certified
+0.045,OC then J,6,,,,,,,not certified
+0.045,J then OC,6,,,,,,,not certified
+0.046,fixed OC,,0,,,,,,not certified
+0.046,fixed J,,0,,,,,,not certified
+0.046,OC then J,6,,,,,,,not certified
+0.046,J then OC,6,,,,,,,not certified
+0.047,fixed OC,,0,,,,,,not certified
+0.047,fixed J,,0,,,,,,not certified
+0.047,OC then J,6,,,,,,,not certified
+0.047,J then OC,6,,,,,,,not certified
+0.048,fixed OC,,0,,,,,,not certified
+0.048,fixed J,,0,,,,,,not certified
+0.048,OC then J,6,,,,,,,not certified
+0.048,J then OC,6,,,,,,,not certified
+0.049,fixed OC,,0,,,,,,not certified
+0.049,fixed J,,0,,,,,,not certified
+0.049,OC then J,6,,,,,,,not certified
+0.049,J then OC,6,,,,,,,not certified
+0.05,fixed OC,,0,,,,,,not certified
+0.05,fixed J,,0,,,,,,not certified
+0.05,OC then J,6,,,,,,,not certified
+0.05,J then OC,6,,,,,,,not certified
+0.051000000000000004,fixed OC,,0,,,,,,not certified
+0.051000000000000004,fixed J,,0,,,,,,not certified
+0.051000000000000004,OC then J,6,,,,,,,not certified
+0.051000000000000004,J then OC,6,,,,,,,not certified
+0.052000000000000005,fixed OC,,0,,,,,,not certified
+0.052000000000000005,fixed J,,0,,,,,,not certified
+0.052000000000000005,OC then J,6,,,,,,,not certified
+0.052000000000000005,J then OC,6,,,,,,,not certified
+0.053,fixed OC,,0,,,,,,not certified
+0.053,fixed J,,0,,,,,,not certified
+0.053,OC then J,6,,,,,,,not certified
+0.053,J then OC,6,,,,,,,not certified
+0.054,fixed OC,,0,,,,,,not certified
+0.054,fixed J,,0,,,,,,not certified
+0.054,OC then J,6,,,,,,,not certified
+0.054,J then OC,6,,,,,,,not certified
+0.055,fixed OC,,0,,,,,,not certified
+0.055,fixed J,,0,,,,,,not certified
+0.055,OC then J,6,,,,,,,not certified
+0.055,J then OC,6,,,,,,,not certified
+0.056,fixed OC,,0,,,,,,not certified
+0.056,fixed J,,0,,,,,,not certified
+0.056,OC then J,6,,,,,,,not certified
+0.056,J then OC,6,,,,,,,not certified
+0.057,fixed OC,,0,,,,,,not certified
+0.057,fixed J,,0,,,,,,not certified
+0.057,OC then J,6,,,,,,,not certified
+0.057,J then OC,6,,,,,,,not certified
+0.058,fixed OC,,0,,,,,,not certified
+0.058,fixed J,,0,,,,,,not certified
+0.058,OC then J,6,,,,,,,not certified
+0.058,J then OC,6,,,,,,,not certified
+0.059000000000000004,fixed OC,,0,,,,,,not certified
+0.059000000000000004,fixed J,,0,,,,,,not certified
+0.059000000000000004,OC then J,6,,,,,,,not certified
+0.059000000000000004,J then OC,6,,,,,,,not certified
+0.06,fixed OC,,0,,,,,,not certified
+0.06,fixed J,,0,,,,,,not certified
+0.06,OC then J,6,,,,,,,not certified
+0.06,J then OC,6,,,,,,,not certified

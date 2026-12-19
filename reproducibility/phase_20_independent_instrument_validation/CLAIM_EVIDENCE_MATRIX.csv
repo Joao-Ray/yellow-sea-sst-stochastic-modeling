@@ -1,0 +1,16 @@
+claim_id,claim,status,evidence,assumptions,limit
+M1,Full-menu single-sign obstruction,PROVED_CONDITIONAL,SHARP_COST_BOUNDS.tex;STAT_REVIEW.md,Gaussian joint factor tape; Phase19 state space,Not a field correlation estimate
+M2,Shared-tie threshold r strictly below exact root near 0.0459046 necessary,PROVED_CONDITIONAL,SHARP_COST_BOUNDS.tex;STAT_SHARED_TIE_REVIEW.md;source_data/oracle_power.csv,Same covariance for common tie and two alternatives,No sufficiency below root; floating decimal
+M3,Finite-family anytime error control,PROVED_CONDITIONAL,JOINT_CORRELATION_RISK_THEORY.tex;STAT_REVIEW.md,Predeclared complete family; joint tape; valid unconditional moments,No unregistered adaptive weights
+M4,Separated power and abstention control,PROVED_CONDITIONAL,JOINT_CORRELATION_RISK_THEORY.tex;source_data/certified_schedules.csv,Accessible terminal look; earlier errors debited,No guarantee under arbitrary abstention
+M5,Calibration fallback,DESIGNED_CONDITIONAL,JOINT_CORRELATION_RISK_THEORY.tex;SHARP_COST_BOUNDS.tex,Reserved risk and available alternative channel,Failed channels may require abstention
+M6,Fixed paired Gaussian one-sided matching,PROVED_RESTRICTED,SHARP_COST_BOUNDS.tex;STAT_REVIEW.md,Unrestricted nuisance; allowed least favourable Gaussian law,Not Phase19 bounded nuisance general adaptive optimum
+M7,Finite/expected cost bounds and restricted switch,PROVED_CONDITIONAL,SHARP_COST_BOUNDS.tex;source_data/finite_cap_oracle.csv;source_data/certified_schedules.csv,Design units and stated candidate menu,Not matched global optimum; no currency conversion
+M8,Deterministic alias,PROVED_CONDITIONAL,JOINT_CORRELATION_RISK_THEORY.tex,Signal lies in free nuisance column space,Rank separation alone insufficient for finite power
+P1,Retrospective Yellow Sea tracer failure partition,RECOMPUTED_HISTORICAL,OCEAN_PHYSICAL_VALIDATION.md;source_data/retention_pairs.csv,Previously used cast contrasts; assumed discrepancy scales,Overlapping pairs; no independent causal evidence
+P2,Independent reference calibration verified,UNVERIFIED,INSTRUMENT_REGISTRY.csv;INDEPENDENCE_AUDIT.md,Requires real certificates and chain evidence,No equipment accessed
+P3,Feasibility pilot completed,NOT_RUN,PILOT_EXPERIMENT_REPORT.md,Five separately reset attempts proposed,Zero actual data
+P4,Actual ocean error mechanism or heat budget established,NOT_ESTABLISHED,OCEAN_PHYSICAL_VALIDATION.md,Requires independent contemporaneous physical measurements,No closed heat budget
+P5,Real currency savings and optimal shipping/deployment,UNPRICED,COST_AND_POWER_ANALYSIS.md,Requires authenticated quotes and operational prices,Design prices not dollars
+N1,New global mathematics priority established,NOT_ESTABLISHED,ORIGINALITY_AUDIT.md,Focused literature screen,Model-specific increment only
+N2,Nature flagship readiness,NOT_ESTABLISHED,NATURE_REVIEW_REPORT.md;NATURE_EDITOR_REVIEW.md,Independent metrology and physical validation needed,Internal simulated review only

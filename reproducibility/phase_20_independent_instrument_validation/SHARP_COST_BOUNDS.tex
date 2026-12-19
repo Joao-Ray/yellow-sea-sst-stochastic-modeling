@@ -53,6 +53,31 @@ novelty. It is a new concrete obstruction for the jointly extended
 Phase 19 menu, including the information in the joint sum. It is not
 an empirical correlation estimate.
 
+\paragraph{A stronger shared-tie obstruction.}
+The two signs must compete for one null budget. Use a single tie
+$(.1,.2,0)$ with alternatives $(1.1,0,0)$ and $(-1.1,.2,0)$.
+In the same persistent construction choose $a=1/\sqrt2,c=-1/\sqrt2$;
+now both alternative mean differences in $W$ are proportional to
+$Re_3$, with signed standardized difference $(\theta_i-.1)/\sqrt2$.
+The differences in $S$ are $.6,-1.2$. Thus the oracle distances are
+$H_+=.36+.5/r$ and $H_-=1.44+.72/r$.
+At that common tie let $q_+,q_-$ be the probabilities of the two calls.
+They satisfy $q_++q_-\le .05$. The two separate Neyman--Pearson bounds
+for power at least $p=.95$ imply $q_s\ge\Phi(z_p-\sqrt{H_s})$.
+A necessary condition for any policy is therefore
+\[
+ \Phi(z_{.95}-\sqrt{.36+.5/r})+
+ \Phi(z_{.95}-\sqrt{1.44+.72/r})\le .05 .
+\]
+Its left side is strictly increasing on $r>0$, and its unique crossing
+in $(0,1)$ is approximately $.0459045968$ (floating evaluation).
+This improves the one-sign threshold. More generally invert the
+left side in $p$ to upper-bound the smaller of the two correct-call
+probabilities. The scalar risk allocation is necessary, not sufficient
+for realizability by a common decision function. At equality even this necessary bound cannot be attained: both declarations would have to be their unique (up to null sets) Neyman--Pearson halfspaces. In the whitened sufficient two coordinates their directions are $(.6,1/\sqrt{2r})$ and $(-1.2,-1.2/\sqrt{2r})$, not collinear. The two open halfspaces intersect in an open set of positive tie probability, contradicting mutually exclusive declarations. The two oracle states
+and covariance are in the same model; independent per-sign adversaries
+would not support this shared-null argument.
+
 \paragraph{Finite hard cost and expected cost.}
 For a cap $B$, an oracle reveals $S$ and the potential adjusted mean
 vectors for $n=m=\lfloor B\rfloor$, $k=\lfloor B/2.5\rfloor$.

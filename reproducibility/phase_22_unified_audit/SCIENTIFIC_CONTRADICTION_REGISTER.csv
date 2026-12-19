@@ -1,0 +1,6 @@
+phase,observation,resolution
+10/10a,24.96 vs 19.42 percent false calls at 32,different simulation inputs see 3f98234
+19,original 5 percent exceeded at .005,restrict independence or change policy
+19,switch reuse .1 exceeds .06529,fresh calibration required
+20/21,shared root below one-sign root,nested necessary bounds
+21,3 conflicts become zero at doubled tolerance,conditional sensitivity

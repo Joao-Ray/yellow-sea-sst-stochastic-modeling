@@ -36,9 +36,35 @@ rows=[]
 for j,year in enumerate(range(2016,2026)):
     current=panel[panel.year==year]
     v=current[current.season=='MAM'].sort_values('cell')
-    w=current[current.season=='DJF'].sort_values('cell')
+    winter=current[current.season=='DJF'].sort_values('cell')
     assert np.allclose(v.memory,a[0,j+20]) and np.allclose(v.HM,P[1][j])
     for name,arr in [('target',a[0,j+20]),('inside',b[0,j+20])]:
-        rows.append([year,name,np.median(arr),spearmanr(arr,v.skill).statistic,spearmanr(arr,w.memory).statistic,
+        rows.append([year,name,np.median(arr),spearmanr(arr,v.skill).statistic,spearmanr(arr,winter.memory).statistic,
                      np.mean((P[0][j]-Y[j+20])**2),np.mean((P[1+(name=='inside')][j]-Y[j+20])**2)])
 pd.DataFrame(rows,columns='year mode days rho_skill rho_winter mse_H mse_HM'.split()).to_csv('winter_link.csv',index=False)
+# Annual Spearman scores, paired changes with original ranks held fixed.
+def unit(v):
+    z=rank(v)
+    return z/np.sqrt((z*z).sum(1,keepdims=True))
+target=unit(Y[20:])
+forecasts=np.stack([unit(p) for p in P])
+scores=(forecasts*target).sum(2)
+df=pd.DataFrame(scores.T,columns=['H','target','inside'])
+df.insert(0,'year',np.arange(2016,2026))
+for name in ['target','inside']:df['delta_'+name]=df[name]-df.H
+df.to_csv('ordering.csv',index=False)
+def tile_sum(v):
+    return np.stack([v[:,:,t==k].sum(2) for k in keys],2)
+def resample(v):
+    return np.einsum('myk,bk->mby',tile_sum(v),w)
+def cc(x,y):
+    n=w@np.array([(t==k).sum() for k in keys])
+    def dev(a,b):return resample(a*b)-resample(a)*resample(b)/n[None,:,None]
+    return dev(x,y)/np.sqrt(dev(x,x)*dev(y,y))
+cr=cc(forecasts,target[None,:,:])
+yr=np.take_along_axis(cr,draw[None,:,:],axis=2).mean(2)
+vals=np.vstack([yr,yr[1:]-yr[0]])
+out=pd.DataFrame(np.c_[df.iloc[:,1:].mean(),np.percentile(vals,[2.5,97.5],axis=1).T],
+                 index=df.columns[1:],columns=['mean','lo','hi'])
+out.to_csv('ordering_blocks.csv')
+print(out)
